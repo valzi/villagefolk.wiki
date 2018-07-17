@@ -1,0 +1,1 @@
+[_B/X Essentials: Core Rules_ License](https://github.com/valzi/villagefolk/wiki/Open_Game_License_BXE)
