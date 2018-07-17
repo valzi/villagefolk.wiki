@@ -36,13 +36,9 @@ To make a moral check, the referee rolls 2d6 and, if the result is lower than or
 
 Morale rolls are made in two circumstances:
 
-- Each time the retainer is exposed to a particularly perilous
+- Each time the retainer is exposed to a particularly perilous situation. If the roll fails, the retainer will likely flee.
 
-> situation. If the roll fails, the retainer will likely flee.
-
-- At the end of an adventure. If the roll fails, the NPC will not work
-
-> for the PC again.
+- At the end of an adventure. If the roll fails, the NPC will not work for the PC again.
 
 ### Experience
 

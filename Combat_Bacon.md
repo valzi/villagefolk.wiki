@@ -211,7 +211,7 @@ Check **Morale** if the enemy is outnumbered, outclassed, or reduced to half STR
 
 ------
 
-## Morale, Hireling
+## Morale, Retainer
 
 > **Retainer Morale** = 2D6 under Morale.
 > Success = hold ground. Failure = flee or surrender.
