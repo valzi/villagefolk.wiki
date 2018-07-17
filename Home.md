@@ -1,16 +1,18 @@
 
 
+# How Do I use this?
+
+Browse through the wiki and find rules you like. Then copy and paste them into your own document to create a game. 
+
+All files are tagged at the end to help you find files from the same creator or from the same system. For example, all rules from Gavin Norman's book series, B/X Essentials, are tagged "BXE." You can type that in the "Find a Page" filter to see only the rules from that series.
+
 # Contribute!
 
-Please send me a document (preferably a text file written in Markdown) with any section you'd like to add.
-
-I'd also love help with anything on the To-do list, below.
-
-For more information, see this [blog post](https://buildingsarepeople.blogspot.com/2018/07/modular-osr-documents-starting-with-glog.html). We're also discussing the project in this [G+ thread](https://plus.google.com/+MichaelBacon/posts/hkBfGBGYoBC).
+Please join the wiki and add your favorite house rules! Give your document a name that is similar to those already here, if possible, so that it will be sorted accordingly.
 
 ## Style Guide for Rules
 
-> Formulas and summary notes which are useful if you've already read. These may be copied and pasted onto a GM screen.
+> Formulas and summary notes which are useful if you've already read. These may be copied and pasted to make a GM screen.
 
 Full length explanation.
 
@@ -18,22 +20,7 @@ Full length explanation.
 
 Examples and advice.
 
-# GLOG Class Templates
-
-[Class Template](https://www.dropbox.com/s/aebvu5dl82630ef/Template_Class.md?dl=1).
-
-[Wizard School Template](https://www.dropbox.com/s/pum1hjoixj9h05s/Template_Class_Wizard.md?dl=1).
-
 # Mission Statement
 
-- A rules document that focuses on quick and easy reference, especially for experienced players.
-- Each section of the document should be broadly compatible so that it might be added to an OSR ruleset as seamlessly as possible.
-
-# To-do
-
-- Make the website look better. CSS stuff. Anyone want to do it?
-- Add a bazillion classes.
-- The equipment list isn't ready to use.
-- The Random Starting Items table is barely even started.
-- The advice sections are almost entirely stolen without credit from random places. I think it's great advice, but I need to replace it with something that is credited. They were originally meant just for me and for my players.
-
+- Create a collection of rules documents focusing on quick and easy reference.
+- Each section of the document should be broadly compatible so that it might be added to almost any OSR ruleset as seamlessly as possible. Specifically, it should be compatible with B/X and B/X Essentials.
