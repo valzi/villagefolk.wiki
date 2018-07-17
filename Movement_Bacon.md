@@ -25,7 +25,7 @@ However, the referee (or a published adventure) may choose other measurements.
 
 ------
 
-## Encounters, Movement in
+## Combat, Movement in
 
 > **Combat Round** = MOVE*10'÷3.
 
