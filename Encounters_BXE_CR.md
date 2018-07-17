@@ -18,17 +18,11 @@ Note that aquatic monsters are usually not surprised by ships. Special circumsta
 
 The situation in which the encounter occurs often determines how far away the monster is. If there is uncertainty (for example, in the case of ***Wandering Monsters***):
 
-- **In a dungeon**, the monster encountered is 2d6 × 10 feet away,
+- **In a dungeon**, the monster encountered is 2d6 × 10 feet away,moving in the direction of the party.
 
-> moving in the direction of the party.
+- **In the wilderness**, the monster is 4d6 × 10 yards away. If eitherside is surprised, this is reduced to 1d4 × 10 yards.
 
-- **In the wilderness**, the monster is 4d6 × 10 yards away. If either
-
-> side is surprised, this is reduced to 1d4 × 10 yards.
-
-- **At sea**, monsters are encountered at the same distance as in the
-
-> wilderness (see above). Ships may be sighted and identified at 300 > yards on a clear day or as little as 40 yards in dense fog.
+- **At sea**, monsters are encountered at the same distance as in thewilderness (see above). Ships may be sighted and identified at 300 > yards on a clear day or as little as 40 yards in dense fog.
 
 ### Monster Reactions
 
