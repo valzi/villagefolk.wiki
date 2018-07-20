@@ -6,10 +6,4 @@
 
 ### Critical Failure
 
-> Check for breakage if ATK roll or DEF roll = natural 20.
-
-> **Fragile** weapons always break.
-> **Standard** weapons = 3-in-6 chance on d6. All weapons are Standard unless specified otherwise.
-> **Masterwork** weapons= 1-in-6 chance on d6. First break = -1 to ATK. Second break = useless.
-
-> **Armor break** = -1 to DEF per break. Useless when penalty equals the bonus.
+> Do a *Breakage Check* if ATK roll or DEF roll = natural 20.
