@@ -1,0 +1,1 @@
+[Dan D Unified Cooking Rules](http://throneofsalt.blogspot.com/2018/07/unified-food-theory.html).
