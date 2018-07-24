@@ -28,9 +28,9 @@ If you were also attended to by healers who used appropriate medicines, you get 
 
 ### Recovering from Disease via Exorcism
 
-Casting *protection against evil *on a person gives them a new save against all ongoing diseases, with no penalty for failure.
+Casting *protection against evil* on a person gives them a new save against all ongoing diseases, with no penalty for failure.
 
-If *protection against evil *is cast as part of an exorcism (and all priests and clerics know how to perform an exorcism), the save is made at a +2bonus. An exorcism ceremony takes an hour and requires an assistant. Using a vial of holy water (or its equivalent) confers another +2 bonus. If the Con check vs disease is a critical failure, all participants are exposed to the disease.
+If *protection against evil* is cast as part of an exorcism (and all priests and clerics know how to perform an exorcism), the save is made at a +2bonus. An exorcism ceremony takes an hour and requires an assistant. Using a vial of holy water (or its equivalent) confers another +2 bonus. If the Con check vs disease is a critical failure, all participants are exposed to the disease.
 
 *Remove curse *instantly cures a disease, but is not a spell that players will ever be able to cast reliably.
 
@@ -89,29 +89,29 @@ Please relay this information to players when they first contract a disease, so 
 
 ### Random Disease Table [d20]
 
-1                          Barghopsis             1d4Dex, 1 Con. Long grey hairs sprout in patches.You can only move on all fours. Your speechcan only speak one word per round (amidst involuntary growls.)
+1                          Barghopsis             1d4Dex, 1 Con. Long grey hairs sprout in patches. You can only move on all fours. Your speech can only speak one word per round (amidst involuntary growls.)
 
  2                       Black Death            1d6 Con. Fever, headaches, vomiting,and buboes. No side effects; it's bad enough.
 
- 3                        Blisterscale             1d4Cha. You begin growing scales. Yourthroat thickens, giving you a 1-in-6 chance to fumble any spell you attempt tocast. If you have taken at least 5 point of Cha damage from this disease, youcan breathe underwater. If you would die from this disease, you instead turninto a Deep One NPC.
+ 3                        Blisterscale             1d4 Cha. You begin growing scales. Your throat thickens, giving you a 1-in-6 chance to fumble any spell you attempt to cast. If you have taken at least 5 point of Cha damage from this disease, you can breathe underwater. If you would die from this disease, you instead turn into a Deep One NPC.
 
  4                            Bog Pox                1d4Dex, 1 Con. Your skin becomes jaundiced and your joints swell. You can no longer eat normal food, and canonly gain nourishment from fresh blood, at least one large blood meal a day.The amount of required blood loss would kill a human and weaken a cow.
 
- 5                   Bottler's Froth          1d4 Wis, 1 Con. Your constantlysalivate a reddish foam. You areexhausted by combat, and take a cumulative -1 penalty after each round ofcombat. If you spend a round resting, this penalty is reset.
+ 5                   Bottler's Froth          1d4 Wis, 1 Con. Your constantly salivate a reddish foam. You are exhausted by combat, and take a cumulative -1 penalty after each round of combat. If you spend a round resting, this penalty is reset.
 
- 6                      Brain Worms           1d4 Wis, 1d4 Cha. Once per day, youexperience a perfect hallucination (all senses.) The worms use this abilityin order to spread their infection to others (all of your bodily fluids are infectious, as usual.) Ideally,they'd like you to get eaten by a dragon or drown in a popular water source.Timing and details are up the DM. (Be malicious!)
+ 6                      Brain Worms           1d4 Wis, 1d4 Cha. Once per day, you experience a perfect hallucination (all senses.) The worms use this abilityin order to spread their infection to others (all of your bodily fluids are infectious, as usual.) Ideally,they'd like you to get eaten by a dragon or drown in a popular water source.Timing and details are up the DM. (Be malicious!)
 
- 7                    Butterfly Skin           1d6 Str. Your skin produces“sequins”. For every point of damage this disease does, you produce anexceptional sequin worth 1c. If you take maximum damage from this disease, oneof the six sequins is a magnificent sequin worth 10c. Sunlight deals you 1damage per round of exposure.
+ 7                    Butterfly Skin           1d6 Str. Your skin produces “sequins.” For every point of damage this disease does, you produce an exceptional sequin worth 1c. If you take maximum damage from this disease, one of the six sequins is a magnificent sequin worth 10c. Sunlight deals you 1 damage per round of exposure.
 
  8                    Common Cold          1d4 Str. You lose your sense of smell. The risk of sneezing gives you -2 Stealth.
 
- 9                     Dauntledregs          1d6Int. Your skull softens and swells. You automatically fail all saves againstfear and confusion.
+ 9                     Dauntledregs          1d6Int. Your skull softens and swells. You automatically fail all saves against fear and confusion.
 
  10              Dungeon Slough       1d4 Dex, 1 Con. Your skin begins to peeloff in large sheets. Whenever you take damage, you take an additional +1 damage.
 
-11                     Dwindle Pox            1d4 Str, 1 Con. You begin shrinking. If you take at least7 points of Str damage from this disease, you drop to Small size (as ahalfling.) This change is permanent until cured by *remove curse*.
+11                     Dwindle Pox            1d4 Str, 1 Con. You begin shrinking. If you take at least7 points of Str damage from this disease, you drop to Small size (as a halfling.) This change is permanent until cured by *remove curse*.
 
- 12                       Filth Fever              1d6 Str. Every stressful moment(such as a round of combat), you have a 1-in-6 chance of losing your standardaction as you soil yourself (defecation, urination, vomiting bile, etc.)
+ 12                       Filth Fever              1d6 Str. Every stressful moment(such as a round of combat), you have a 1-in-6 chance of losing your standard action as you soil yourself (defecation, urination, vomiting bile, etc.)
 
  13                     The Gobbles            1d4 Str, 1 Con. Your eyes bug out.Your mouth grows extra teeth. You areblind, except in perfect darkness.
 
@@ -125,9 +125,9 @@ Please relay this information to players when they first contract a disease, so 
 
  18            Sleeping Sickness      1d6 Wis. Purple rings around the eyes. Forevery point of Wis damage you take from this disease, you require an additionalhour of sleep each night.
 
- 19                         Slow Pox               1d4 Dex, 1 Con. An incrementalparalysis. You get a penalty toInitiative and Movement equal to your Dexterity penalty from this disease. Ifyou die from this disease, your body will take an extremely long time to rot.
+ 19                         Slow Pox               1d4 Dex, 1 Con. An incremental paralysis. You get a penalty to Initiative and Movement equal to your Dexterity penalty from this disease. If you die from this disease, your body will take an extremely long time to rot.
 
- 20            Wandering Heart      1d3 Con. Your heart is slowly and visiblyexiting your chest. Whenever you are crit, you take an additional +1d6 damage.
+ 20            Wandering Heart      1d3 Con. Your heart is slowly and visibly exiting your chest. Whenever you are crit, you take an additional +1d6 damage.
 
 ### Non-Random Diseases
 
