@@ -11,6 +11,10 @@ Herbs with rarity of 0 may be found by scavenging for herbs. Those with special 
 | 2          | 200 GP        |
 | 3          | 300 GP        |
 
+## Note
+
+My costs list does not match my herbs list. Some herbs are used for more than one spell, and some of those spells are of different power levels. This means that my herb list needs reworking. I need our help! Please make suggestions! Rework the WHOLE THING if you want. Other than this issue, I think this is totally ready to go.
+
 ## Replaced Spells
 
 ### Key:
@@ -166,4 +170,4 @@ Rarer herbs:
 
 # Credit
 
-[Michael R. Bacon](https://buildingsarepeople.blogspot.com/). Spell format modified from [Mike Evans](https://wrathofzombie.files.wordpress.com/2012/07/the-short-concise-spell-list.pdf).
+[Michael R. Bacon](https://buildingsarepeople.blogspot.com/). Spell format modified from [Mike Evans](https://wrathofzombie.files.wordpress.com/2012/07/the-short-concise-spell-list.pdf). Ideas used (with permission) from [James Young](http://tenfootpolemic.blogspot.com/) and [The Lawful Neutral](http://unlawfulgames.blogspot.com/) in a chat room.
