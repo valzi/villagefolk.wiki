@@ -1,6 +1,14 @@
 ## Herbs Replace Clerics
 
-Herbs with rarity of 0 may be found by scavenging for herbs. Those with special knowledge may roll a larger die. Roll a d12. Other herbs must usually be found by questing, but may occasionally be available for purchase.
+## Note
+
+My costs list does not match my herbs list. Some herbs are used for more than one spell, and some of those spells are of different power levels. This means that my herb list needs reworking. I need our help! Please make suggestions! Rework the WHOLE THING if you want. Other than this issue, I think this is totally ready to go.
+
+## Mechanics
+
+Herbs with rarity of 0 may be found by scavenging for herbs.
+
+Roll a d12. Those with special knowledge may roll a larger die. Other herbs must usually be found by questing, but may occasionally be available for purchase.
 
 ## Cost
 
@@ -11,10 +19,6 @@ Herbs with rarity of 0 may be found by scavenging for herbs. Those with special 
 | 2          | 200 GP        |
 | 3          | 300 GP        |
 
-## Note
-
-My costs list does not match my herbs list. Some herbs are used for more than one spell, and some of those spells are of different power levels. This means that my herb list needs reworking. I need our help! Please make suggestions! Rework the WHOLE THING if you want. Other than this issue, I think this is totally ready to go.
-
 ## Replaced Spells
 
 ### Key:
@@ -22,17 +26,15 @@ My costs list does not match my herbs list. Some herbs are used for more than on
 **Rarity - Spell Name - Herb Needed**
 **Range - Duration - Cast Time - Save - Effect**
 
+1.
+
 0 - Bless - High John The Conqueror
 
 > 50 ft - 1 min/lvl - CT 1 rnd - SV no
 >
 > -+1 hit/+1 save VS fear. Opposite is Bane.
 
-0 - Command - Blowfish Poison
-
-> 25ft - 1 rnd - CT 1 rnd - SV Chr neg 
->
-> One word command, 1 creature/2lvls. Can reverse magical effects like Sleep.
+2.
 
 0 - Cure Light Wounds - Heal-all
 
@@ -40,11 +42,15 @@ My costs list does not match my herbs list. Some herbs are used for more than on
 >
 > ½ dmg Heal for 1d8/3 lvls (max 4d8). Hurt undead, get Wis save.
 
+3.
+
 0 - Detect Alignment - An Egg
 
 > 150x10 ft - 10 min/lvl - CT 1 - SV no
 >
 > Concentrate for 1 round in direction and sense alignment specified in range.
+
+4.
 
 0 - Invisibility to Undead - Fava Beans or a black cat bone
 
@@ -52,11 +58,15 @@ My costs list does not match my herbs list. Some herbs are used for more than on
 >
 > Invisible until ends/attack/cast buff/attack spell. Those attacking suffer  -8 at roll. Intelligent undead get save.
 
+5.
+
 0 - Protection from Alignment - Sage
 
 > Touch - 3 rnd/lvl - CT 3 rnd/lvl - SV no
 >
 > -+2 AC/Saves against chosen alignment. Protects against possession as well.
+
+6.
 
 0 - Purify Food & Drink - Cilantro
 
@@ -64,11 +74,15 @@ My costs list does not match my herbs list. Some herbs are used for more than on
 >
 > Make food eatable.
 
+7.
+
 0 - Remove Fear - Cayenne 
 
 > Touch - Special - CT 1 rnd - SV no
 >
 > -+4 to save effects. If already Feared get another save at +1.
+
+8.
 
 0 - Sanctuary - Chilipowder and salt
 
@@ -76,11 +90,15 @@ My costs list does not match my herbs list. Some herbs are used for more than on
 >
 > Warded character can’t attack or cast offensive spells or ends. Attackers must make Wis save or can’t attack warded char.
 
+9.
+
 0 - Turn Undead - Salt 
 
 > - Visible area. Perm - CT 1 rnd - SV no
 >
 > Repel undead of HD equal to the character's level+1. Roll 2d6 to determine the number of undead turned, with a minimum of 1. Turned undead will attempt to leave the area. Undead with the lowest HD are affected first.
+
+10.
 
 0 - Detect Magic - Burned Sage 
 
@@ -88,11 +106,15 @@ My costs list does not match my herbs list. Some herbs are used for more than on
 >
 > Concentrate for 1 round in direction to sense magic in varying degrees of strength. Passes through thin barriers. 
 
+11.
+
 0 - Detect Poison - Bezoar 
 
 > 50ft - 10 min/lvl- CT 1 - SV no
 >
 > Detect whether one target has been poisoned/is poisonous. 
+
+12.
 
 0 - Endure Elements - Cinnamon against cold, mint against heat 
 
