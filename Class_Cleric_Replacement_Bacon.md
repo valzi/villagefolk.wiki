@@ -13,7 +13,7 @@ Key: **Rarity - Herb Needed - Range - Duration - Cast Time - Save - Effect**
 
 0 - Bless - High John The Conqueror
 
-    50 ft - 1 min/lvl - CT 1 rnd - SV no - +1 hit/+1 save VS fear. Opposite is Bane   
+> 50 ft - 1 min/lvl - CT 1 rnd - SV no - +1 hit/+1 save VS fear. Opposite is Bane   
 
 0 - Command - Blowfish Poison
 
