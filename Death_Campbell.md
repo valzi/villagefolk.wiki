@@ -1,0 +1,1 @@
+http://angband.oook.cz/steamband/Crittable.pdf

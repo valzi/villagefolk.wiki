@@ -7,3 +7,9 @@ Weapons do 1d6 damage by default. Two-handed swords deal higher damage on averag
 # Credit
 
 [Brendan S](http://www.necropraxis.com/2013/08/02/house-rules/).
+
+# Related
+
+http://saveversusallwands.blogspot.com/2014/09/should-all-weapons-do-1d6-damage.html
+
+http://save.vs.totalpartykill.ca/grab-bag/philotomy/

@@ -6,4 +6,4 @@
 
 ### Critical Failure
 
-> Do a *Breakage Check* if ATK roll or DEF roll = natural 20.
+Do a *Breakage Check* if ATK roll or DEF roll = natural 20.
