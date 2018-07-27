@@ -1,123 +1,5 @@
 # Cleric Spells Are Herbs
 
-## Herbs for Your Setting
-
-I recommend using this [herb generator](https://drive.google.com/file/d/134BW-1RX0yA9frUoWdEqr-owIYmlRRQh/view) by [ktrey parker](http://blog.d4caltrops.com/) to work out what herbs belong to what "spells."
-
-| **Roll or Choose** | **Form**   | **Name #1**                | **Name #2** |
-| ------------------ | -------- | -------------------------- | ----------- |
-| 1                  | Algae    | Bear                       | ball        |
-| 2                  | Bark     | Bee                        | balm        |
-| 3                  | Berry    | Black                      | bark        |
-| 4                  | Bud      | Bone                       | beard       |
-| 5                  | Cactus   | Buck                       | berry       |
-| 6                  | Clove    | Burr                       | bloom       |
-| 7                  | Cone     | Butter                     | bonnet      |
-| 8                  | Flower   | Cat's                      | bread       |
-| 9                  | Fruit    | Chaste                     | breath      |
-| 10                 | Fungus   | Cone                       | burr        |
-| 11                 | Grass    | Cough                      | buttons     |
-| 12                 | Kelp     | Elf                        | cap         |
-| 13                 | Leaf     | Fairy                      | cherry      |
-| 14                 | Lichen   | Fever                      | clock       |
-| 15                 | Moss     | Goat                       | crown       |
-| 16                 | Mushroom | Horn                       | grass       |
-| 17                 | Nectar   | Knot                       | head        |
-| 18                 | Nodule   | Lion's                     | helmet      |
-| 19                 | Nut      | Monk's                     | herb        |
-| 20                 | Pod      | Penny                      | hood        |
-| 21                 | Pollen   | Priest's                   | leaf        |
-| 22                 | Reed     | Saint [Name]'s | moss        |
-| 23                 | Resin    | Skull                      | pepper      |
-| 24                 | Root     | Slip                       | pine        |
-| 25                 | Sap      | Stink                      | root        |
-| 26                 | Seeds    | Stone                      | seed        |
-| 27                 | Spine    | Sweat                      | thorn       |
-| 28                 | Stalk    | Sweet                      | vine        |
-| 29                 | Stem     | Wet                        | weed        |
-| 30                 | Thorn    | Wolf                       | wort        |
-
-| **Roll or Choose** | **Application/Delivery Mechanism**               |
-| ---------------------------------------------- | ------------------------------------------------------------ |
-| 1                                              | Rub                                                          |
-| 2                                              | Snort                                                        |
-| 3                                              | Apply                                                        |
-| 4                                              | Brew/Infuse                                                  |
-| 5                                              | Inject                                                       |
-| 6                                              | Smoke                                                        |
-| 7                                              | Dilute - In Water                                |
-| 8                                              | Dilute - In Alcohol                              |
-| 9                                              | Ingest - With Food                               |
-| 10                                             | Ingest - Empty Stomach                           |
-| 11                                             | Ingest - Emetic                                  |
-| 12                                             | Ophthalmic (Eye)                                 |
-| 13                                             | Poultice                                                     |
-| 14                                             | Otic ( Ear)                                      |
-| 15                                             | Dissolve                                                     |
-| 16                                             | Inhale                                                       |
-| 17                                             | Buccal (inside the cheek)/Sublingual (under the tongue) |
-| 18                                             | Paste/Ointment                                               |
-| 19                                             | Chew                                                         |
-| 20                                             | Ashes                                                        |
-
-### Historically accurate herb effects
-
-If you'd like more historically accurate herbs, here's a list by [The Lawful Neutral](http://unlawfulgames.blogspot.com/):
-
-Bless - High John The Conqueror
-
-Cure Light Wounds - Heal-all
-
-Detect Alignment - An Egg
-
-Invisibility to Undead - Fava Beans or a black cat bone
-
-Protection from Alignment - Sage
-
-Purify Food & Drink - Cilantro
-
-Remove Fear - Cayenne
-
-Sanctuary - Chilipowder and salt
-
-Turn Undead - Salt
-
-Detect Magic - Burned Sage
-
-Detect Poison - Bezoar
-
-Endure Elements - Cinnamon against cold, mint against heat
-
-Command - Blowfish Poison
-
-Detect Undead - Burned Sage
-
-Resist Elements - Cinnamon against cold, mint against heat
-
-Augery - This is just watching birds, but Betony tea leaves could work
-
-Consecrate - Salt
-
-Delay Poison - Bezoar
-
-Hold Person - Curare
-
-Remove Paralysis - Ginger and Black Pepper
-
-Dispel Magic - Rue or Salt
-
-Remove Blindness - Ginko
-
-Remove Deafness - Figs
-
-Remove Curse - Fava Beans or Salt
-
-Remove Disease - Thyme
-
-Neutralize Poison - Bezoar
-
-Restoration - Heal All
-
 ## Mechanics
 
 Herbs with rarity of 0 may be found by scavenging for herbs.
@@ -331,6 +213,124 @@ One word command, 1 creature/2lvls. Can reverse magical effects like Sleep.
 > Touch - Perm - CT 1 hour - SV no
 >
 > Restores 1 level lost by level drain (not death). Restores ability scores affected by temporary drain, but not perm.
+
+## Herb Generator
+
+I recommend using this [herb generator](https://drive.google.com/file/d/134BW-1RX0yA9frUoWdEqr-owIYmlRRQh/view) by [ktrey parker](http://blog.d4caltrops.com/) to work out what herbs belong to what "spells."
+
+| **Roll or Choose** | **Form** | **Name #1**    | **Name #2** |
+| ------------------ | -------- | -------------- | ----------- |
+| 1                  | Algae    | Bear           | ball        |
+| 2                  | Bark     | Bee            | balm        |
+| 3                  | Berry    | Black          | bark        |
+| 4                  | Bud      | Bone           | beard       |
+| 5                  | Cactus   | Buck           | berry       |
+| 6                  | Clove    | Burr           | bloom       |
+| 7                  | Cone     | Butter         | bonnet      |
+| 8                  | Flower   | Cat's          | bread       |
+| 9                  | Fruit    | Chaste         | breath      |
+| 10                 | Fungus   | Cone           | burr        |
+| 11                 | Grass    | Cough          | buttons     |
+| 12                 | Kelp     | Elf            | cap         |
+| 13                 | Leaf     | Fairy          | cherry      |
+| 14                 | Lichen   | Fever          | clock       |
+| 15                 | Moss     | Goat           | crown       |
+| 16                 | Mushroom | Horn           | grass       |
+| 17                 | Nectar   | Knot           | head        |
+| 18                 | Nodule   | Lion's         | helmet      |
+| 19                 | Nut      | Monk's         | herb        |
+| 20                 | Pod      | Penny          | hood        |
+| 21                 | Pollen   | Priest's       | leaf        |
+| 22                 | Reed     | Saint [Name]'s | moss        |
+| 23                 | Resin    | Skull          | pepper      |
+| 24                 | Root     | Slip           | pine        |
+| 25                 | Sap      | Stink          | root        |
+| 26                 | Seeds    | Stone          | seed        |
+| 27                 | Spine    | Sweat          | thorn       |
+| 28                 | Stalk    | Sweet          | vine        |
+| 29                 | Stem     | Wet            | weed        |
+| 30                 | Thorn    | Wolf           | wort        |
+
+| **Roll or Choose** | **Application/Delivery Mechanism**                      |
+| ------------------ | ------------------------------------------------------- |
+| 1                  | Rub                                                     |
+| 2                  | Snort                                                   |
+| 3                  | Apply                                                   |
+| 4                  | Brew/Infuse                                             |
+| 5                  | Inject                                                  |
+| 6                  | Smoke                                                   |
+| 7                  | Dilute - In Water                                       |
+| 8                  | Dilute - In Alcohol                                     |
+| 9                  | Ingest - With Food                                      |
+| 10                 | Ingest - Empty Stomach                                  |
+| 11                 | Ingest - Emetic                                         |
+| 12                 | Ophthalmic (Eye)                                        |
+| 13                 | Poultice                                                |
+| 14                 | Otic ( Ear)                                             |
+| 15                 | Dissolve                                                |
+| 16                 | Inhale                                                  |
+| 17                 | Buccal (inside the cheek)/Sublingual (under the tongue) |
+| 18                 | Paste/Ointment                                          |
+| 19                 | Chew                                                    |
+| 20                 | Ashes                                                   |
+
+## Historically Accurate Herb List
+
+If you'd like more historically accurate herbs, here's a list by [The Lawful Neutral](http://unlawfulgames.blogspot.com/):
+
+Bless - High John The Conqueror
+
+Cure Light Wounds - Heal-all
+
+Detect Alignment - An Egg
+
+Invisibility to Undead - Fava Beans or a black cat bone
+
+Protection from Alignment - Sage
+
+Purify Food & Drink - Cilantro
+
+Remove Fear - Cayenne
+
+Sanctuary - Chilipowder and salt
+
+Turn Undead - Salt
+
+Detect Magic - Burned Sage
+
+Detect Poison - Bezoar
+
+Endure Elements - Cinnamon against cold, mint against heat
+
+Command - Blowfish Poison
+
+Detect Undead - Burned Sage
+
+Resist Elements - Cinnamon against cold, mint against heat
+
+Augery - This is just watching birds, but Betony tea leaves could work
+
+Consecrate - Salt
+
+Delay Poison - Bezoar
+
+Hold Person - Curare
+
+Remove Paralysis - Ginger and Black Pepper
+
+Dispel Magic - Rue or Salt
+
+Remove Blindness - Ginko
+
+Remove Deafness - Figs
+
+Remove Curse - Fava Beans or Salt
+
+Remove Disease - Thyme
+
+Neutralize Poison - Bezoar
+
+Restoration - Heal All
 
 # Credit
 
