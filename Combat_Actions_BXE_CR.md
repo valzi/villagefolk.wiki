@@ -1,3 +1,0 @@
-## Actions in One Round
-
-Characters can generally move and perform one action in a round. The most common actions are attacking, casting a spell, or using an item that is easily to hand, but many other actions are possible and must be adjudicated by the referee. The referee has the final say on what can or cannot be done in one round. Note that, when casting a spell, the character may not move as well.

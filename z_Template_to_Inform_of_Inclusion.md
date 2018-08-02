@@ -1,1 +1,0 @@
-I've added your work to the OSR Rules Library. You are credited and your post is linked. You can join the wiki and edit the entry if you like. Please let us know if you would like your work removed. [Provide link to entry here.] 

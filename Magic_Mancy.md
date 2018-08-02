@@ -1,1 +1,0 @@
-http://hmmmarquis.blogspot.com/2018/07/mancy-or-why-divination-is-cool.html
