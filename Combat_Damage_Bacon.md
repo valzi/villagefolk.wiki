@@ -13,9 +13,3 @@ An additional damage die may be added to the roll if the ideal weapon was used a
 ### Two-handed Weapons
 
 Two-handed weapons roll damage (d6) with advantage.
-
-## Monster Adaptation
-
-If a monster is designed for Original Dungeons and Dragons (aka 0e or OD&D), don't make any changes.
-
-To adapt monsters from a bestiary, module, or other OSR resource, you may wish to adjust their damage. If the monster does d4 or d8 damage, change their damage die to a d6. If they do d10 or more, drop the damage down by one die. 
