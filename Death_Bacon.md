@@ -10,27 +10,27 @@ All attribute damage may be recovered as usual unless noted otherwise.
 
 ## Injuries
 
-| **Roll**     | **Effect**                                       |
-| ------------ | ------------------------------------------------ |
-| 1            | -1 related Attribute (roll on Body Part Table)   |
-| 2            | -2 related Attribute (roll on Body Part Table)   |
-| 3            | -4 related Attribute (roll on Body Part Table)   |
-| 4            | -1/4th Movement (foot injury)                    |
-| 5            | -1/2 Movement and knocked to ground (leg injury) |
-| 6            | Minor Mental Damage (Roll 1d4 on table)          |
-| **Critical** | **Injuries**                                     |
-| 7            | Severe Mental Damage (Roll 1d4+4 on table)       |
-| 8            | -10 related attribute (roll on Body Part Table)  |
-| 9            | -6 related attribute (roll on Body Part Table)   |
-| 10           | Maim/remove body part (save vs CON)              |
-| 11           | Maim/remove body part (save vs CON)              |
-| 12           | -6 related attribute (roll on Body Part Table)   |
-| 13           | -10 related attribute (roll on Body Part Table)  |
-| 14           | Death                                            |
-| 15           | Death                                            |
-| 16           | Death                                            |
-| 17           | Death                                            |
-| 18           | Death                                            |
+| **Roll**     | **Effect**                                             |
+| ------------ | ------------------------------------------------------ |
+| 1            | -1 related Attribute (roll on Body Part Table)         |
+| 2            | -2 related Attribute (roll on Body Part Table)         |
+| 3            | -4 related Attribute (roll on Body Part Table)         |
+| 4            | -1/4th Movement (foot injury)                          |
+| 5            | -1/2 Movement and knocked to ground (leg injury)       |
+| 6            | Minor Brain Damage (Roll 1d4 on Brain Damage table)    |
+| **Critical** | **Injuries**                                           |
+| 7            | Severe Brain Damage (Roll 1d4+4 on Brain Damage table) |
+| 8            | -10 related attribute (roll on Body Part Table)        |
+| 9            | -6 related attribute (roll on Body Part Table)         |
+| 10           | Maim/remove body part (save vs CON)                    |
+| 11           | Maim/remove body part (save vs CON)                    |
+| 12           | -6 related attribute (roll on Body Part Table)         |
+| 13           | -10 related attribute (roll on Body Part Table)        |
+| 14           | Death                                                  |
+| 15           | Death                                                  |
+| 16           | Death                                                  |
+| 17           | Death                                                  |
+| 18           | Death                                                  |
 
 ## Body Part
 
