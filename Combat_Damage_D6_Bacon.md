@@ -8,6 +8,10 @@ Similarly, the referee may sometimes grant initiative without calling for a roll
 
 An additional damage die may be added to the roll if the ideal weapon was used against an enemy type (for example, using a blunt weapon vs. a skeleton.)
 
+## Damage Die Explode
+
+When a 6 is rolled on a damage die, an additional damage die will be rolled and added to the result. This only applies to one die per roll.
+
 ## Two-handed Weapons
 
 Two-handed weapons roll 2d6 and keep the highest.
