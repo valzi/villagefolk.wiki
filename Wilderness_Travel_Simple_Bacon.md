@@ -1,16 +1,14 @@
-# Overland Travel
+# Wilderness Travel
 
 > For compatibility, note that the following rules work as if assuming that Player Characters have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, it is as if every player character has a MOVE score of 12.
->
-> 
 >
 > Also, you may need to make adjustments to your hexes or to these rules if you're not using a 6 mile hex.
 
 ## Navigation
 
-To navigate accurately (without getting lost,) roll 1d6. A player character with relevant local knowledge may improve the roll by 1.
+To navigate accurately (without getting lost,) roll 1d6. A player character with relevant (usually local) knowledge may improve the roll by 1.
 
-Keeping a large landmark in sight ensures the chances of accurate navigation.
+Keeping a large landmark in sight ensures accurate navigation.
 
 | **Terrain**            | **Chance of Getting Lost** |
 | ---------------------- | -------------------------- |
@@ -33,11 +31,7 @@ A party cannot partially enter a hex. They must spend the required time to enter
 
 They may travel up to 12 hours.
 
-They may push it and travel up to 16 hours. If they do, they may only travel 6 hours the next day.
-
-## Exploration
-
-Spending 6 hours allows one player to make a Wisdom check to explore a hex. Upon failure, spending another 6 hours will yield success without a roll, unless the GM has determined that the location of interest is very well-hidden.
+They may push it and travel up to 16 hours. If they do, they gain Fatigue and may only travel 6 hours the next day.
 
 ## Travel Chart
 
@@ -53,3 +47,19 @@ Hours to move 6 miles (the size of a standard hex.)
 | **Jungle**   | 6                  | 12          | 2                   | 3 in 6                     |
 | **Swamp**    | 6                  | 12          | 2                   | 3 in 6                     |
 | **Mountain** | 7                  | 6           | 1                   | 2 in 6                     |
+
+## Daylight
+
+Traveling at night is nearly impossible without a road. (You might choose to make an exception for a full moon.) 
+
+When night travel occurs, increase the probability of a random encounter by one die face at night.
+
+Winter - 8 hours of light
+Spring/Fall - 11 hours of light
+Summer - 14 hours of light
+
+## Overland Sight
+
+Characters can usually see for three miles around them, in open terrain. 
+
+This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
