@@ -2,7 +2,7 @@
 
 Attack with a penalty equal to the enemy's HD/Level. 
 
-If the defender wins, the attacker is stunned and doesn't get to do anything else.
+If the defender wins, the attacker is stunned for the rest of the round.
 
 If the attacker wins, the defender is pinned and disarmed.
 
