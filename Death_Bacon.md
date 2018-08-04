@@ -1,26 +1,27 @@
 # Death and Dismemberment
 
-At 6 or fewer HP, a character has been physically harmed. They must roll 1d6 on the *Table of Injuries*. 
+When a character's HP is reduced to fewer than 6 roll 1d6 on the *Table of Injuries*.
 
-At 0 HP, a character must roll 3d6 on the *Table of Injuries*. HP cannot drop below 0.
+At 0 HP, a damaged character must roll 3d6 on the *Table of Injuries*. HP cannot drop below 0.
 
 If an Attribute drops to 0, the character dies.
 
 ## Table of Injuries
 
-| 1            | -1 related Attribute                             |
+| Roll         | Effect                                           |
 | ------------ | ------------------------------------------------ |
+| 1            | -1 related Attribute                             |
 | 2            | -2 related Attribute                             |
 | 3            | -4 related Attribute                             |
 | 4            | -1/4th Movement (foot injury)                    |
 | 5            | -1/2 Movement and knocked to ground (leg injury) |
 | 6            | Minor Mental Damage (Roll 1d4 on table)          |
 | **Critical** | **Injuries**                                     |
-| 7            | Severe Mental Damage (Roll 1d4+4 on table)        |
+| 7            | Severe Mental Damage (Roll 1d4+4 on table)       |
 | 8            | -10 related attribute                            |
 | 9            | -6 related attribute                             |
-| 10           | Maim/remove body part   (save vs CON)                          |
-| 11           | Maim/remove body part (save vs CON)                           |
+| 10           | Maim/remove body part   (save vs CON)            |
+| 11           | Maim/remove body part (save vs CON)              |
 | 12           | -6 related attribute                             |
 | 13           | -10 related attribute                            |
 | 14           | Death                                            |
@@ -33,16 +34,18 @@ If an Attribute drops to 0, the character dies.
 
 Roll 1d4 when appropriate. Reroll if the result does not fit the situation.
 
-| 1    | Head (D6: 1-2 Intelligence 3-4 Wisdom 5-6 Charisma) |
+| Roll | Effect                                              |
 | ---- | --------------------------------------------------- |
+| 1    | Head (D6: 1-2 Intelligence 3-4 Wisdom 5-6 Charisma) |
 | 2    | Torso/Groin (Constitution)                          |
 | 3    | Arm (Strength)                                      |
 | 4    | Hand (Dexterity)                                    |
 
 ## Mental Damage
 
-| 1    | -1 Intelligence and -1 Wisdom                                |
+| Roll | Effect                                                       |
 | ---- | ------------------------------------------------------------ |
+| 1    | -1 Intelligence and -1 Wisdom                                |
 | 2    | -3 Wisdom                                                    |
 | 3    | -3 Intelligence                                              |
 | 4    | Save vs lowest Attribute (Wisdom, Intelligence, or Constitution) at the start of battle. Flee on failure. |
