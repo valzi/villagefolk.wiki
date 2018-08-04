@@ -1,6 +1,10 @@
 # Death and Dismemberment
 
+<<<<<<< HEAD
 When a character's HP is reduced to fewer than 6 roll 1d6 on the *Table of Injuries*.
+=======
+If a character is damaged at fewer than 6 HP, the character has been physically harmed. Roll 1d6 on the *Table of Injuries*. 
+>>>>>>> 210cca605550ebb1f2889c3fb5d92ec5cf6255e2
 
 At 0 HP, a damaged character must roll 3d6 on the *Table of Injuries*. HP cannot drop below 0.
 
