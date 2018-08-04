@@ -1,6 +1,4 @@
-# Damage
-
-## Weapon Damage
+# Weapon Damage
 
 Every weapon uses a d6 when determining damage.
 
@@ -10,6 +8,6 @@ Similarly, the referee may sometimes grant initiative without calling for a roll
 
 An additional damage die may be added to the roll if the ideal weapon was used against an enemy type (for example, using a blunt weapon vs. a skeleton.)
 
-### Two-handed Weapons
+## Two-handed Weapons
 
-Two-handed weapons roll damage (d6) with advantage.
+Two-handed weapons roll 2d6 and keep the highest.
