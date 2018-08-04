@@ -6,7 +6,7 @@ At 0 HP, a damaged character must roll 3d6 on the *Table of Injuries*. HP cannot
 
 If an Attribute drops to 0, the character dies.
 
-If an 
+All attribute damage may be recovered as usual unless noted otherwise.
 
 ## Table of Injuries
 
@@ -49,11 +49,11 @@ Save vs Con to prevent permanence.
 
 | **Roll** | **Effect**                                                   |
 | -------- | ------------------------------------------------------------ |
-| 1        | -1 Intelligence and -1 Wisdom                                |
-| 2        | -3 Wisdom                                                    |
+| 1        | -1 Intelligence and -1 Wisdom.                               |
+| 2        | -3 Wisdom.                                                   |
 | 3        | -3 Intelligence.                                             |
-| 4        | Save vs lowest Attribute (Wisdom, Intelligence, or Constitution) at the start of battle. Flee on failure. |
-| 5        | Unable to speak.                                             |
-| 6        | Change personality and lose one level                        |
-| 7        | Intelligence and Wisdom become 3                             |
-| 8        | Intelligence is 1                                            |
+| 4        | Save vs lowest Attribute (Wisdom, Intelligence, or Constitution) at the start of battle. Flee on failure. Permanent, no save. |
+| 5        | Unable to speak. Permanent, no save.                         |
+| 6        | Change personality and lose one level. Permanent, no save.   |
+| 7        | Intelligence and Wisdom become 3.                            |
+| 8        | Intelligence is 1.                                           |
