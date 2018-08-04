@@ -8,6 +8,8 @@ If an Attribute drops to 0, the character dies.
 
 All attribute damage may be recovered as usual unless noted otherwise.
 
+Injuries that are interpreted as severe bleeding or any kind of head trauma cause unconsciousness.
+
 ## Injuries
 
 | **Roll**     | **Effect**                                             |
@@ -45,7 +47,7 @@ Roll 1d4 when appropriate. Reroll if the result does not fit the situation.
 
 ## Brain Damage
 
-Save vs Con to prevent permanence.
+Save vs Con to prevent permanence. Become unconscious.
 
 | **Roll** | **Effect**                                                   |
 | -------- | ------------------------------------------------------------ |
