@@ -16,11 +16,11 @@ If an Attribute drops to 0, the character dies.
 | 5            | -1/2 Movement and knocked to ground (leg injury) |
 | 6            | Minor Mental Damage (Roll 1d4 on table)          |
 | **Critical** | **Injuries**                                     |
-| 7            | Severe Mental Damge (Roll 1d4+4 on table)        |
+| 7            | Severe Mental Damage (Roll 1d4+4 on table)        |
 | 8            | -10 related attribute                            |
 | 9            | -6 related attribute                             |
-| 10           | Maim/remove body part                            |
-| 11           | Maim/remove body part                            |
+| 10           | Maim/remove body part   (save vs CON)                          |
+| 11           | Maim/remove body part (save vs CON)                           |
 | 12           | -6 related attribute                             |
 | 13           | -10 related attribute                            |
 | 14           | Death                                            |
