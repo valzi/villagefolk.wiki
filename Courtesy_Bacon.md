@@ -1,5 +1,5 @@
-If a player uses their phone, everyone stop playing and stare at them until they join the game again.
+You must leave the table to use your phone.
 
 A rolled die that falls off the table is treated as the worst possible result. 
 
-Anyone can start a timer to speed up anyone else's turn. This includes the GM's turn.
+Anyone can start a 5 minute timer. When the timer ends, the current turn must be concluded. This includes the GM's turn.
