@@ -1,6 +1,6 @@
 ### Grapple
 
-Attack with a penalty equal to the enemy's HD/Level. 
+Make a normal attack, but announce that you're dropping what's in your hand and grappling.
 
 If the defender wins, the attacker is stunned for the rest of the round.
 
