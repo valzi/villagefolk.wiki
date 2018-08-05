@@ -79,9 +79,11 @@ A shield functions exactly the same way armor does except that it requires one h
 
 
 
+# Adventuring Gear
+
 | **ADVENTURING GEAR**    |      |                |      |
 | ----------------------- | ---- | -------------- | ---- |
-| **Short Name**          | **Cost** | **Inventory Slot** | Town Availability |
+| **Short Name**          | **Cost** | **Inventory Slots** | Town Availability |
 | Blanket                 | 5    | 1              | Town |
 | Bottle, glass           | 5    | 1              |      |
 | Caltrops, bag         | 5    | 1    | Town |
@@ -119,7 +121,7 @@ A shield functions exactly the same way armor does except that it requires one h
 
 | **ALCHEMICAL ITEMS**     |      |      |      |
 | ------------------------ | ---- | ---- | ---- |
-| **Short Name** | **Cost** | **Inventory Slot** | **Availability** |
+| **Short Name** | **Cost** | **Inventory Slots** | **Availability** |
 | Acid, vial               | 50   | 1/3  | City |
 | Antidote, greater        | 300  | 1/3  |      |
 | Antidote, lesser         | 100  | 1/3  | City |
