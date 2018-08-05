@@ -1,4 +1,4 @@
-### Gambits
+# Gambits
 
 When a player character tries to do anything that affects a creature that's more interesting than a regular attack or a wrestle, the GM calls for a gambit. 
 
