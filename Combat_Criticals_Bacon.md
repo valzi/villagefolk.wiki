@@ -2,7 +2,7 @@
 
 ### Critical Successes
 
-A roll of a natural 1 in combat is a Critical Success. This grants a free combat maneuver or an additional roll of the damage die.
+A roll of a natural 1 in combat is a Critical Success. This grants a reduction of the foe's armor or a free combat maneuver.
 
 ### Critical Failure
 

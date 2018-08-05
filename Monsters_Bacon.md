@@ -32,3 +32,4 @@ AC 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20’), ML 12
 - **Paralysis:**  For 2d4 turns (**save vs Dexterity**.)
 - **Energy immunity:** Unharmed by cold or lightning.
 - **Embedded items:** Indigestible items (e.g. gems, coins) are carried inside the cube.
+

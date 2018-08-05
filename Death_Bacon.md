@@ -12,27 +12,27 @@ Injuries that are interpreted as severe bleeding or any kind of head trauma caus
 
 ## Injuries
 
-| **Roll** | **Effect**                                             |
-| -------- | ------------------------------------------------------ |
-| 1        | -1 to related Attribute (roll on Body Part Table)      |
-| 2        | -2  to related Attribute (roll on Body Part Table)     |
-| 3        | -4  to related Attribute (roll on Body Part Table)     |
-| 4        | -1/4th Movement (foot injury)                          |
-| 5        | -1/2 Movement and knocked to ground (leg injury)       |
-| 6        | Minor Brain Damage (Roll 1d4 on Brain Damage table)    |
-| **-**    | **Critical Injuries**                                  |
-| 7        | Severe Brain Damage (Roll 1d4+4 on Brain Damage table) |
-| 8        | -10 to related attribute (roll on Body Part Table)     |
-| 9        | -6  to related attribute (roll on Body Part Table)     |
-| 10       | Maim/remove body part (save vs CON)                    |
-| 11       | Maim/remove body part (save vs CON)                    |
-| 12       | -6  to related attribute (roll on Body Part Table)     |
-| 13       | -10  to related attribute (roll on Body Part Table)    |
-| 14       | Death                                                  |
-| 15       | Death                                                  |
-| 16       | Death                                                  |
-| 17       | Death                                                  |
-| 18       | Death                                                  |
+| **Roll** | **Effect**                                                   |
+| -------- | ------------------------------------------------------------ |
+| 1        | -1 to related Attribute (roll on Body Part Table)            |
+| 2        | -2  to related Attribute (roll on Body Part Table)           |
+| 3        | -4  to related Attribute (roll on Body Part Table)           |
+| 4        | -1/4th Movement (foot injury)                                |
+| 5        | -1/2 Movement and knocked to ground temporarily (leg injury) |
+| 6        | Minor Brain Damage (Roll 1d4 on Brain Damage table)          |
+| **-**    | **Critical Injuries**                                        |
+| 7        | Severe Brain Damage (Roll 1d4+4 on Brain Damage table)       |
+| 8        | -10 to related attribute (roll on Body Part Table)           |
+| 9        | -6  to related attribute (roll on Body Part Table)           |
+| 10       | Maim/remove body part (save vs CON)                          |
+| 11       | Maim/remove body part (save vs CON)                          |
+| 12       | -6  to related attribute (roll on Body Part Table)           |
+| 13       | -10  to related attribute (roll on Body Part Table)          |
+| 14       | Death                                                        |
+| 15       | Death                                                        |
+| 16       | Death                                                        |
+| 17       | Death                                                        |
+| 18       | Death                                                        |
 
 ## Body Part
 
