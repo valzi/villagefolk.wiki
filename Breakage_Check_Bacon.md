@@ -8,7 +8,7 @@ When falling more than 10' or when a pack or other container is damaged, check C
 
 **Fragile** items always break.
 **Standard** items = 3-in-6 chance to break. All weapons are Standard unless specified otherwise.
-**Sturdy** items = 1-in-6 chance to break. 
+**Sturdy** items = 1-in-6 chance to break.
 
 ## Breakage types
 

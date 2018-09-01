@@ -15,7 +15,7 @@ An unmodified (natural) roll of 1 is always a success and a natural 20 is always
 
 ### Advantage and Disadvantage
 
- "Advantage" and "Disadvantage" may be used to replace +5 bonuses and -5 penalties. When a roll has advantage, roll 2 dice and take the better result. When a roll has disadvantage, roll 2 dice and take the worst result.
+ "Advantage" and "Disadvantage" may be used to replace +5 bonuses and -5 penalties. When a roll has advantage, roll 2 dice and take the better result. When a roll has disadvantage, roll 2 dice and take the worse result.
 
 ------
 
