@@ -1,4 +1,4 @@
-Enterprises each cost 100g to establish. Detachments demand a further d60g in upkeep each month, or else they revolt.
+Enterprises each cost 100g to establish.
 
 Income: New Enterprises generate d4g of Income each month. They also face a Threat that will cause d4g in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
 

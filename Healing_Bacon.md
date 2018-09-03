@@ -1,6 +1,6 @@
 # Healing
 
-DMG to Attributes heals at 1 point per week. Recover 2 points of Constitution lost from Starvation per week.
+DMG to Attributes heals at 1 point per week.
 
 ## Long Rest
 
