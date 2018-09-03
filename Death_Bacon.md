@@ -1,8 +1,8 @@
 # Death and Dismemberment
 
-When a character's HP is reduced to fewer than 6, roll 1d6 on the *Injuries* table.
+When a character's HP is reduced to exactly 0, roll 1d6 on the *Injuries* table.
 
-At 0 HP, a damaged character must roll 3d6 on the *Injuries* table. HP cannot drop below 0.
+When HP is reduced to below 0, a damaged character must roll 2d6+damage after dropping to 0 HP on the *Injuries* table.
 
 If an Attribute drops to 0, the character dies.
 

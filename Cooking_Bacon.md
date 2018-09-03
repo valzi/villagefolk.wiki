@@ -12,21 +12,21 @@
 
  Base preparation chance is 1-in-6. Increase success odds by 1 for each of the following.
 
-- - Fire
+- Fire
 
-  - Water
+- Water
 
-  - Utensils
+- Utensils
 
-  - Pots & pans
+- Pots & pans
 
-  - Spices
+- Spices
 
-  - A well-supplied party able to take time while camping succeeds automatically.
+A well-supplied party able to take time while camping succeeds automatically.
 
 ## The Meal
 
-For normal meat, roll d6. Add +1 if the food was properly cooked and prepared, subtract -4 if the meat is rotten.
+For normal meat, roll 1d6. Add +1 if the food was properly cooked and prepared, subtract -4 if the meat is rotten.
 
 - 0 or less: Save vs CON or lose d6HP from food poisoning.
 - 1: Save vs CON or no benefit from meal

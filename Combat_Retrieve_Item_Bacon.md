@@ -1,3 +1,3 @@
-### Retrieve Item from Backpack
+# Retrieve Item from Backpack
 
-> **Retrieve** from backpack = 1D4 combat rounds.
+**Retrieving** an item from inventory spends 1D4 combat rounds.

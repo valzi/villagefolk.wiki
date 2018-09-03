@@ -1,9 +1,9 @@
 ### Combat Maneuvers
 
-Instead of attacking, a PC may attempt a combat maneuver.
+Instead of attacking, a PC may attempt a combat maneuver against an enemy.
 
 Shoving, tripping, disarming, grappling, and other opposed stunts are combat manuevers. 
 
-1. Check ATK - target's HD.
-2. Failure = target hits player character.
-3. **Regardless**, make an opposed check with an ability score to see if the maneuver succeeds.
+1. Roll an opposed check.
+2. If it succeeds, the maneuver occurs.
+3. If it fails, the enemy prevents the maneuver, putting the PC in a disadvantageous situation if possible.

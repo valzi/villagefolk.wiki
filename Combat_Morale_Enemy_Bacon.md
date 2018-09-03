@@ -1,7 +1,7 @@
-## Morale, Enemy
+# Morale, Enemy
 
-### Morale Checks
+## Morale Checks
 
-Check **Morale** if the enemy is outnumbered, outclassed, or reduced to half STR (in number or HP.)
+Check Morale if the enemy is outnumbered, outclassed, or reduced to half STR (in number or in HP.)
 
-Roll 2D6 under the enemy's Morale. Success causes the enemy to flee or surrender. If Morale is 12, the enemy never succeeds.
+To **check Morale**, roll 2D6. If the result is higher than the enemy's Morale, the enemy flees or surrenders. If the enemy's Morale is 12, the enemy never flees or surrenders.

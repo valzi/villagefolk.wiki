@@ -1,3 +1,3 @@
 ## Currency
 
-Only one coin is in popular usage. It's made of copper. 100 of them use one slot. 1000 of them fit in a coin purse, which uses one slot.
+Only one coin is in popular usage. It's made of silver. 100 of any coin fit in one slot. 1 Gold coin is equal to 100 silver coins.

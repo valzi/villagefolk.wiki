@@ -1,11 +1,7 @@
 # Combat Actions
 
-A character may take two actions on its turn. Actions include moving about 30’, making an attack, attempting a stunt, or anything else the referee permits. 
+A character may take two actions per combat turn.
 
-Casting a spell uses both of the character’s actions.
+Example Actions: moving about 30’, making an attack, attempting a stunt, casting a spell or anything else the referee permits. 
 
-Characters may not make an attack and attempt a stunt on the same turn.
-
-# Credit
-
-Creative Commons Attribution 4.0 International License. From Knave by Ben Milton.
+Characters may not make an attack and attempt a stunt on the same turn. They may not make two attacks or attempt two stunts on the same turn. 
