@@ -1,0 +1,49 @@
+# Magic, Spells
+
+## Storing Spells
+
+A Wizard's **skull** may contain 4 spell slots. Spells remain in a dead Wizard's skull for one day and may be extracted in a laboratory.
+
+A **spellbook** holds **10** spells.
+
+A **scroll** holds **1** spell, and 3 scrolls fit in 1 Inventory Slot. Acid or fire damage to character = 50% chance to destroy scrolls.
+
+**Any number of spells can be moved** to and from scrolls or spellbooks or wizard's brains in an hour. Spells **cannot be copied**. They are living spirits, not simply words on a page.
+
+## Spell Research
+
+No one sells spellbooks or scrolls unless they're full of trashy spells ([like these](https://coinsandscrolls.blogspot.com/2017/09/osr-1d50-discount-spells.html).) They're much too rare and too valuable. 
+
+Spells may be gained if you
+
+- Expand your mind to make room for a spell to move in. (Choose a wizard template when leveling.)
+- Take hallucinogenic drugs to expand your mind even further. 1 in 6 chance of success.
+- Transfer spells out of a dead wizard's skull.
+- Steal a wizard's spellbook and scrolls.
+- Capture an escaped spell/spirit.
+
+## Spellcasting
+
+### Casting from Memory
+
+1 Magic Die (MD) is 1 D6.
+
+[**Dice**] = the number of Magic Dice (MD) invested. [**Sum**] = sum of values rolled.
+
+1. Choose # [dice] to **invest**.
+2. **Roll** invested [dice].
+3. [Dice] that show **1-3 return** to casting pool.
+4. Spells return to their Wizard after an 8-hour rest.
+
+### Casting from a Scroll or Book
+
+A scroll containing a spell or a page from a spellbook containing a spell  may be disintegrated to cast a spell. This will invest one free MD into the spell.  Spells cast this way do not return to their Wizard. Instead, they search for something to inhabit or a way to manifest themselves. If they can't do this quickly enough, they're expended into the environs as energy and lose their sentience.
+
+### Consult a Spell
+
+A spell may be expended to allow a Wizard to consult the spell about relevant information instead of  applying its regular effect. [Sum] = number of turns to allow conversation.
+
+### Mishaps and Doom
+
+Rolling doubles causes a Mishap. Rolling triples causes a Doom. A character can only ever suffer three Dooms. Mishaps and Dooms are described in a **Wizard's School**.
+
