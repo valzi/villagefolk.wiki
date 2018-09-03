@@ -2,11 +2,7 @@
 
 ## Templates
 
-Whenever a PC gains a Level, they gain a new Class Template (up to a max of 4.) Attack, HP, and Save also increase as shown on the Level Chart.
-
-## Attribute Improvement
-
-A PC who has leveled can also attempt to improve whichever Attribute the other players' believe best suits their character's style by rolling 3D6. If the sum is greater than the Attribute, the Attribute is permanently raised by +1. A player may attempt the same for an Attribute of their choice.
+Whenever gaining a Level, gain a new Class Template (up to a max of 4.) Attack and HP also increase as shown on the Level Chart.
 
 ## Level Chart
 

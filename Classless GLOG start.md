@@ -7,12 +7,6 @@ Classes always include a horrible disadvantage.
 
 Losers finding a way to kill/rob/blackmail a wizard = the first quest EXCEPT that no one knows about any wizards, because magic is horrible and evil, so the adventurers instead have to learn from a fighter or a thief or a guild etc.
 
-# carousing
-Eat a scone 
-Drink gourmet coffee
-Have a bath
-Read poetry or hear it read
-
 
 
 # Hobo
