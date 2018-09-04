@@ -17,7 +17,7 @@ No one sells spellbooks or scrolls unless they're full of trashy spells ([like t
 Spells may be gained if you
 
 - Expand your mind to make room for a spell to move in. (Choose a wizard template when leveling.)
-- Take hallucinogenic drugs to expand your mind even further. 1 in 6 chance of success.
+- Spend a month (a *Haven Turn* action) taking hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. 4 in 6 chance that it will be from your wizard school. 1 in 6 chance to also lose 1 Intelligence permanently.
 - Transfer spells out of a dead wizard's skull.
 - Steal a wizard's spellbook and scrolls.
 - Capture an escaped spell/spirit.
