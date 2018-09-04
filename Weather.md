@@ -25,4 +25,4 @@ Hail, rain, thunderhead, storm, drizzle, hazy, snowflakes.
 
 ### Otherwise
 
-Cloudy, windy, breezy, mild, clear, overcast, foggy.
+Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
