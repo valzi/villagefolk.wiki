@@ -1,13 +1,13 @@
 
 # Movement
 
-Moving at a fast pace prevents mapping.
-
 ## Dungeon Movement
 
 The slow, careful exploration that happens in an adventure location, such as a dungeon, is usually 120' per turn.
 
 A square on a dungeon map is usually 10'x10'. 
+
+Moving at a fast pace prevents mapping.
 
 ## Combat Movement
 

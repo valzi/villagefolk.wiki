@@ -1,4 +1,6 @@
-Describe creatures but never name them.
+# Monsters
+
+Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but making up a brand new creature is the best option of all.
 
 ## Monster Details
 
@@ -6,11 +8,7 @@ Description of the monster.
 
 **AC:** Armor Class.
 
-**HD:** Hit Dice. 
-
-- A monster's level is essentially 10+HD.  Since a monster's stats are usually derived from its HD, this means that a 4 HD monster usually has 14 STR, 14 WIS, 14 CHA, etc.
-- Roll this number of d8s to determine each individual’s hit points.
-- The average hit point value is listed in parentheses. You may use this instead of rolling HD.
+**HD:** Hit Dice. See *Hit Dice*.
 
 **Att:** Attacks per round.
 
