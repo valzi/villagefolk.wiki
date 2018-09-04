@@ -11,6 +11,8 @@ Roll d6 each morning/afternoon/evening.
 
 ## Descriptors
 
+Words that might be useful after rolling weather, for your reference.
+
 ### Cold
 
 Chilly, breezy.
@@ -23,6 +25,6 @@ Hot, sunny, humid, sweltering.
 
 Hail, rain, thunderhead, storm, drizzle, hazy, snowflakes.
 
-### Otherwise
+### Other
 
-Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
+Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.	
