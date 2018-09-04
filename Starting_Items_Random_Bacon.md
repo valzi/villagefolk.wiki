@@ -1,16 +1,8 @@
-
-# Random Starting Items
-
-
-# INCOMPLETE
-
-Want to help? Contact me?
-
 # Starting items
 
-A party always starts with the basics: a lantern, 3 flasks of oil (which fill one slot.)
+A party always starts with the basics: a lantern, a rope, and 3 flasks of oil.
 
-Each player character also starts with a backpack (which does not use a slot and grants two extra slots) a blanket (1 slot) a waterskin (1 slot)  1 meal, 2 rations (2 slots) and flint and tinder (0 slots.)
+Each player character also starts with a backpack (which does not use a slot), a blanket, a waterskin, 1 meal, 2 rations and flint and tinder. 
 
 Some classes or professions might also include items.
 

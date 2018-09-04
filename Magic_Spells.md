@@ -14,13 +14,13 @@ A **scroll** holds **1** spell, and 3 scrolls fit in 1 Inventory Slot. Acid or f
 
 No one sells spellbooks or scrolls unless they're full of trashy spells ([like these](https://coinsandscrolls.blogspot.com/2017/09/osr-1d50-discount-spells.html).) They're much too rare and too valuable. 
 
-Spells may be gained if you
+Spells may be gained if you:
 
 - Expand your mind to make room for a spell to move in. (Choose a wizard template when leveling.)
-- Spend a month (a *Haven Turn* action) taking hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. 4 in 6 chance that it will be from your wizard school. 1 in 6 chance to also lose 1 Intelligence permanently.
 - Transfer spells out of a dead wizard's skull.
 - Steal a wizard's spellbook and scrolls.
 - Capture an escaped spell/spirit.
+- Spend a month (a *Haven Turn* action) taking hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. 4 in 6 chance that it will be from your wizard school. 1 in 6 chance to also lose 1 Intelligence permanently.
 
 ## Spellcasting
 

@@ -2,6 +2,8 @@
 
 # Professions
 
+PCs do not take weapons from this list. They are only for NPCs. 
+
 | 1    | Armorer            | G    | helmet                         | hammer                     | light,improvised    |
 | ---- | ------------------ | ---- | ------------------------------ | -------------------------- | ------------------- |
 | 2    | Astrologer         |      | book of star tables            | dagger                     | light               |
