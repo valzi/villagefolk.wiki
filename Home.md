@@ -1,4 +1,8 @@
-The OSR Rules Library has moved!
-https://github.com/valzi/OSR_Rules_Library/wiki
+Rules for Michael Bacon's game, Village Folk.
 
-This is now Michael Bacon's rules for his game in development, Village Folk.
+GLOG-compatible, but with inspiration from:
+Knave
+Into the Odd
+James Young
+Courtney Campbell
+Chris Kutalik
