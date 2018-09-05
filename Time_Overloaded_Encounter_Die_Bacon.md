@@ -5,7 +5,7 @@ When the party moves into a new area or spends time on an exploration activity, 
 ## Encounter Die
 
 1. Nothing (or progression of local events, if relevant.)
-2. Nerves
+2. Stress (only in especially stressful locations)
 3. Lantern 1/3rd depleted
 4. Torch/Candle depleted
 5. Environmental Encounter (Clues, Strange Occurrences, Wildlife)
@@ -19,11 +19,17 @@ Results 5 and 6 can be combined into a single ‘Light Exhaustion” result  one
 
 When the party is noisy, roll an additional time but only apply the result of it is an encounter. 
 
+### Stress
 
-Nerves
-The Hull is a strange place, filled with the physical challenges of climbing, fighting and forcing doors as well as the stress of intruding into a terrible, magically charged nightmare. A lot of people deal with stress and strain by eating, and there is nothing like a quick bite to restore a person physically and mentally.
+When the party gains a stress point from the Encounter Die, mark it on the party sheet. When three points accrue the characters have become exhausted. Exhaustion is a state of being overwhelmed physically and mentally by the rigors and horrors of an expedition. While exhausted characters receive a -4 to all rolls, cumulative to any other negative effects for darkness, injury or encumbrance.
 
-Fatigue is modeled as a random effect on the “Exploration Die” and when a ‘6’ results the party takes gains a fatigue point, which the GM should track. When three points accrue the characters have become exhausted. Exhaustion is a state of being overwhelmed physically and mentally by the rigors and horrors of the Apollyon, the stink of old death and rotten metal, the creaking of the tired hull, and hissing whispers of the damned all take their toll, just as much as climbing slime encrusted chains or swinging a crowbar into the skull of another zombie. While exhausted characters receive a -4 to all rolls, cumulative to any other negative effects for darkness, injury or encumbrance.
+The GM should clearly describe each fatigue point, as there is nothing hidden about the characters growing tired and frightened, but after the third is rolled the negative effects of exhaustion – a culmination of hunger, thirst, paranoia, minor injury and overwork – are evident and penalties apply. 
+
+Fatigue can be overcome with rest and food. The comforting feeling of a full stomach and a brief rest is the only way to mitigate the penalty of exhaustion, either fending it off through the occasional snack or with a full meal and a longer rest. 
+
+Sharing a single ration of food amongst the party as a snack will remove one fatigue point, allowing the scavengers to catch their breath and wolf down some seaweed crackers, a handful of dried shrimp or a few strips of dog jerky. This act of generosity and camaraderie takes an exploration turn (and results in a die roll).
+
+When complete exhaustion has set in (after three fatigue points accumulate) the party is spent and penalties immediately accrue. Each party member must eat an entire ration and rest for a full turn or continue to suffer -4 to all rolls. If a random encounter is indicated during this rest period the party will have not completed their rest and must engage the encounter while suffering the exhaustion penalty 
 
 ## Credit
 
