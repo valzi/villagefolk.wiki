@@ -1,4 +1,4 @@
-# Time (Overloading the Encounter Die)
+# Time - Overloading the Encounter Die
 
 When the party moves into a new area or spends time on an exploration activity, roll the encounter die and interpret the results as follows.
 
