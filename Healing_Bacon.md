@@ -9,4 +9,3 @@ DMG to Attributes heals at 1 point per week.
 
 ## Restful Lunch
 1. A Restful Lunch requires 1 hour, water, and a meal. It restores 1D6+Level HP.
-

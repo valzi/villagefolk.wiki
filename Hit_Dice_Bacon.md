@@ -18,7 +18,7 @@ To determine Hit Points of a non-player character or monster, do whichever the f
 
 A non-player character or monster gets a bonus to ATK equal to their number of Hit Dice (unless they are assigned a specific bonus in their stat block or description.) 
 
-A monster with 3 HD would have a bonus of +3.
+A monster with 3 HD has a bonus of +3.
 
 ### Ability Scores derived from Hit Dice
 
@@ -26,4 +26,4 @@ A non-player character or monster has a default ability score equal to 10 + HD w
 
 A monster with 3 HD usually has 13 Strength, 13 Dexterity, 13 Intelligence, etc.
 
-Modify their ability scores as needed, when appropriate. A gigantic, rampaging hippo with 2 HD probably doesn't have an intelligence as high as 12, for example. 
+Modify their ability scores as needed, when appropriate. A gigantic, rampaging hippo with 2 HD probably doesn't have an intelligence as high as 12, for example.

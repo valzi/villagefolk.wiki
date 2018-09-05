@@ -4,7 +4,7 @@
 
 Herbs with a rarity of 0 may be found by scavenging for herbs.
 
-Roll a d12 on the *Replaced Spells* list when foraging for herbs to gain the associated herb. Those with special knowledge may roll a larger die. Rarer herbs must usually be found by questing, but may occasionally be available for purchase.
+Roll a d12 on the *Replaced Spells* list when foraging for herbs to gain the associated herb. Those with special knowledge may roll a larger die. Rarer herbs (with a number higher than 12) must usually be found by questing, but may occasionally be available for purchase.
 
 Replace the range of whichever spell you are using with "touch."
 
