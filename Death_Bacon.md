@@ -1,5 +1,9 @@
 # Death and Dismemberment
 
+When a character has 0 HP, they are dead. If that is too harsh for your game, use this system instead. 
+
+---
+
 When a character's HP is reduced to exactly 0, roll 1d6 on the *Injuries* table.
 
 When HP is reduced to below 0, a damaged character must roll 2d6+damage after dropping to 0 HP on the *Injuries* table.

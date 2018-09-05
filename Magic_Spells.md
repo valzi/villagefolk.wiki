@@ -45,5 +45,11 @@ A spell may be expended to allow a Wizard to consult the spell about relevant in
 
 ### Mishaps and Doom
 
-Rolling doubles causes a Mishap. Rolling triples causes a Doom. A character can only ever suffer three Dooms. Mishaps and Dooms are described in a **Wizard's School**.
+After a spell is cast, a Mishap or Doom may occur. 
+
+Rolling doubles causes a Mishap.
+
+Rolling triples causes a Doom. A character can only ever suffer three Dooms.
+
+Mishaps and Dooms are described in each **Wizard's School**.
 

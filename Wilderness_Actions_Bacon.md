@@ -12,11 +12,13 @@ To explore the hex the characters are in, spend the same number of hours it woul
 
 ## Forage for Food
 
-A party may forage when in a wilderness environment. (Doing this requires every party member to search together.) It does not take extra time or slow travel, but it may only be done once per 6 miles per day. Roll under half the Wisdom of one party member to gain the party d3 rations.
+Foraging requires every party member to search together. Roll under half the Wisdom of one party member to gain d3 rations for the party.
+
+Foraging does not take extra time or slow travel, but it may only be done once per 6 miles per day. 
 
 ## Forage for Herbs
 
-A character with expertise in herbs may search for a beneficial herb, if herbs are present. It takes no extra time to randomly discover one (see *Herbs*) but searching for a specific herb takes 3 hours and  is usually only found on a 3 in 6 check, if it's present in the hex.
+See *Herbs*.
 
 ## Hunt
 

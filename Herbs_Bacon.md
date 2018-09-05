@@ -2,14 +2,18 @@
 
 ## Mechanics
 
-Herbs with a rarity of 0 may be found by scavenging for herbs.
+### Foraging
 
-Roll a d12 on the *Replaced Spells* list when foraging for herbs to gain the associated herb. Those with special knowledge may roll a larger die. Rarer herbs (with a number higher than 12) must usually be found by questing, but may occasionally be available for purchase.
+Herbs with a rarity of 0 may be found by scavenging for herbs during a normal forage action. This takes no extra time.
 
-Replace the range of whichever spell you are using with "touch."
+Roll a d12 on the *Replaced Spells* list when foraging for herbs to gain the associated herb. Rarer herbs (with a number higher than 12) must usually be found by questing, but may occasionally be available for purchase.
+
+### Search for Herb
+
+A character with expertise in herbs may spend a Wilderness turn searching for a specific beneficial herb, if herbs are present. Searching for a specific herb takes 3 hours and is usually only found on a 3 in 6 check, if it's present in the hex.
 
 ## Cost
-
+
 | Herb Level | Baseline Cost |
 | ---------- | ------------- |
 | 0          | 100 GP        |
@@ -20,9 +24,11 @@ Replace the range of whichever spell you are using with "touch."
 
 ## Replaced Spells
 
+Replace the range of whichever spell you are using with "touch."
+
 ### Key
 
-**Rarity - Spell Name -** **Range - Duration - Cast Time - Save - Effect**
+**Rarity - Spell Name -**Duration - Save - Effect**
 
 ### 1. 0 - Bless
 

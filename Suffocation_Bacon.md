@@ -1,4 +1,4 @@
-## Holding Breath
+# Holding Breath
 
 A character can hold their breath for combat rounds equal to their Constitution÷2.
 
