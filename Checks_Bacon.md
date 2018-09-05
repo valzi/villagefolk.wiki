@@ -6,15 +6,11 @@ Sometimes, the referee might ask a player character to make a check against a st
 
 To check a stat, a player rolls 1D20 and, if the result is less than or equal to the stat, the check succeeds. If the roll is greater than the ability, the check fails.
 
-### Advantage and Disadvantage
-
- When a roll has advantage, roll 2 dice and take the better result. When a roll has disadvantage, roll 2 dice and take the worse result.
-
 ## Opposed Check
 
 > **Opposed Check: ATR + [10-Opposing ATR]**
 
-An opposed check is a check that has a penalty (or bonus) based on an opposing force. The target number to roll under is the sum of the player character's relevant attribute score and 10 minus the opposing attribute.
+An opposed check is a check that has a penalty (or bonus) based on an opposing force (normally a character or creature.) The target number to roll under is the sum of the player character's relevant attribute score and 10 minus the opposing attribute.
 
 ------
 
