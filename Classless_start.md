@@ -9,19 +9,19 @@ Losers finding a way to kill/rob/blackmail a wizard will more less automatically
 
 This will appear to be a no-magic world at first, but players should reveal more and more magic over time. The world is actually low-magic, but there are islands and maybe even continents with more magic at use in them. 
 
-# Hobo
+## Hobo
 
-# Scrapper
+## Scrapper
 
-# Wizard
+## Wizard
 
-# Witch
+## Witch
 
-# Tinkerer
+## Tinkerer
 
-# Survivalist
+## Survivalist
 
-# Goliard
+## Goliard
 
 # Failed Professional
 
