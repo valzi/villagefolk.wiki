@@ -2,13 +2,13 @@
 
 - Training.
 - Carousing. See *Carousing*.
-- Wizards can take hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. There is a 4 in 6 chance that it will be from your wizard school. There is a 1 in 6 chance to also lose 1 Intelligence permanently.
+- A Wizard can take hallucinogenic drugs to expand the mind in a hurry, thereby gaining a random spell. There is a 4 in 6 chance that it will be from their wizard school. There is a 1 in 6 chance to also lose 1 Intelligence permanently after the spell is gained.
 
 Other things that might show up, if you have a class that fits:
 
 - Crafters (such as alchemists) can craft.
 - Those who know how to repair something can repair it.
-- Players can recover from debilitating injuries such as broken legs. (I always have players return to max HP over a Haven Turn, but if they had a particularly severe injury, like a broken leg, they must spend their whole turn convalescing.)
+- Players can recover from debilitating injuries such as broken legs., L pm
 
 ## Haven Training
 
@@ -42,11 +42,8 @@ If a talent is taken multiple times, the training time remains the same, but the
 **Tough:** +3 hit points per future level.
 **Innovator:** Allow Weapon Training with a second weapon.
 **Indomitable** Gain one AC.
-**Interceptor:** Redirect one enemy attack per round to hit you instead of an ally.
+**Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
 **Precise Shot:** Fire into melee without any chance of hitting allies.
-**Criticator:** You land a critical blow on a 19 or a 20.
-**Deadly Strike:** Critical hits deal triple damage instead of double.
-**Good Opener\*:** Once per day you may re-roll a single die used as part of a reaction roll, and take the higher option.
 
 ### Carousing
 

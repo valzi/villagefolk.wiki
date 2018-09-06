@@ -1,4 +1,4 @@
-# Encumbrance
+# Inventory
 
 ## Inventory Slots
 
