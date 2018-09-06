@@ -1,4 +1,4 @@
-## Falling
+# Falling
 
 Every 10 feet fallen beyond the first 10 feet incurs 1d6 damage. If falling more than 40 feet, also check CON to avoid death.
 

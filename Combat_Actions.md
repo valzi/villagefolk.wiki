@@ -1,4 +1,4 @@
-# Combat Actions
+## Combat Actions
 
 A character may take two actions per combat turn.
 

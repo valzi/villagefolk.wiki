@@ -1,4 +1,4 @@
-# Wilderness Encounters, Simple
+# Wilderness Encounters
 
 Encounters are checked once when the party is sleeping, once per hex moved through (or once per 6 miles), and whenever the party is loud.
 

@@ -1,6 +1,6 @@
-# Weapon Damage
+## Weapon Damage
 
-## Appropriate Weapon
+### Appropriate Weapon
 
 Add another damage die when attacking from hiding or when using the ideal weapon against an enemy type. This can result in several damage die.
 
@@ -8,7 +8,7 @@ Add another damage die when attacking from hiding or when using the ideal weapon
 
 Using a blunt weapon against a skeleton grants one extra damage dice. Using a silver sword dipped in holy water against a vampire grants two extra damage dice. Using a silver sword dipped in holy water against a vampire who doesn't know he is being attacked grants three extra damage dice.
 
-## Weapons
+### Weapons
 
 On a successful hit, ranged weapons cause 1d6 damage. Melee weapons cause 1d6 + STR mod damage.  Exceptions exist in the list below.
 

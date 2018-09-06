@@ -29,8 +29,4 @@ Fatigue can be overcome with rest and food. The comforting feeling of a full sto
 
 Sharing a single ration of food amongst the party as a snack will remove one fatigue point, allowing the scavengers to catch their breath and wolf down some seaweed crackers, a handful of dried shrimp or a few strips of dog jerky. This act of generosity and camaraderie takes an exploration turn (and results in a die roll).
 
-When complete exhaustion has set in (after three fatigue points accumulate) the party is spent and penalties immediately accrue. Each party member must eat an entire ration and rest for a full turn or continue to suffer -4 to all rolls. If a random encounter is indicated during this rest period the party will have not completed their rest and must engage the encounter while suffering the exhaustion penalty 
-
-## Credit
-
-[Brendan S.](http://www.necropraxis.com/2014/02/03/overloading-the-encounter-die/)
+When complete exhaustion has set in (after three fatigue points accumulate) the party is spent and penalties immediately accrue. Each party member must eat an entire ration and rest for a full turn or continue to suffer -4 to all rolls. If a random encounter is indicated during this rest period the party will have not completed their rest and must engage the encounter while suffering the exhaustion penalty.

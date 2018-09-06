@@ -1,5 +1,4 @@
-
-# Magic, Items
+# Magic Items
 
 When a wizard's mind expands, it provides more room for comprehending nearby spirits. When this happens, whatever spirit the wizard is nearest to and capable of understanding (determined by a roll on a wizard school's table) enters their skull. A spirit trapped in a skull is a spell.
 

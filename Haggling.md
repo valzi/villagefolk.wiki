@@ -5,6 +5,6 @@
 3. The GM keeps their roll secret.
 4. The player can either accept their own roll, or accept the (unknown) GM's roll.
 
-# Credit
+## Credit
 
 [David Schirduan](https://plus.google.com/116124411286229550721) [G+ Post](https://plus.google.com/+DavidSchirduan/posts/APqxiQPPsiR).

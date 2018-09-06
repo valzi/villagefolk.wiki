@@ -1,4 +1,4 @@
-## Doors
+# Doors
 
 Typically, doors in a dungeon are heavy.
 

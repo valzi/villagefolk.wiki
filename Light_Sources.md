@@ -1,4 +1,4 @@
-## Light Sources, Usage Die
+# Light Sources
 
 A Light Source depletes according to *Overloaded Encounter Die* rolls and illuminates an area.
 

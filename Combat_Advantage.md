@@ -1,8 +1,8 @@
-# Combat Advantage
+## Combat Advantage
 
 The referee may sometimes grant initiative based on tactical advantages, including tactically appropriate use of a weapon, a mount, etc.
 
-## Choices
+### Choices
 
 When a character has a tactical advantage (appropriate weaponry, terrain, or maneuvering, for example) against an enemy, they may choose to 
 

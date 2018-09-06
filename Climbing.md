@@ -1,4 +1,4 @@
-## Climbing
+# Climbing
 
 Check Strength or Dexterity to **climb**. If a new segment becomes visible, do a second check to progress.
 

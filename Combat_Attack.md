@@ -1,4 +1,4 @@
-### Attack
+## Attack
 
 A character's attack score is derived from the **Level Chart**. It starts at 11.
 

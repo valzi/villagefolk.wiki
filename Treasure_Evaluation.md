@@ -1,4 +1,4 @@
-## Treasure
+## Treasure Evaluation
 
 PCs can evaluate raw metals and they count directly as coins.
 
