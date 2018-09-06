@@ -2,7 +2,7 @@
 
 **Fatigue, Soaked, Cold, Overheated, Starvation, Famishment, and Thirst** use 1 Inventory slot each.
 
-**Fatigue** is gained as a result of an exhausting activity. It applies Disadvantage to all rolls. Additional Fatigue may be added each day. A night's rest only removes one Fatigue. Fatigue can be caused by:
+**Fatigue** is gained as a result of an exhausting activity. It applies Bane to all rolls. Additional Fatigue may be added each day. A night's rest only removes one Fatigue. Fatigue can be caused by:
 
 * getting less than 8 hours of sleep in a day.
 * being Famished

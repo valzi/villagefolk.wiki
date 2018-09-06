@@ -1,4 +1,4 @@
 
 # Skills
 
-Skills grant advantage to related checks.
+Skills grant Boon to related checks.

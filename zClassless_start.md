@@ -3,7 +3,7 @@ Everyone is a Failed Professional until another class has been unlocked.
 
 Once a major feat is accomplished, a relevant class is unlocked.
 
-Classes always include a horrible disadvantage.
+Classes always include a horrible Bane.
 
 Losers finding a way to kill/rob/blackmail a wizard will more less automatically become the first quest EXCEPT that no one knows about any wizards, because magic is horrible and evil, so the adventurers instead have to learn from a fighter or a thief or a guild etc.
 

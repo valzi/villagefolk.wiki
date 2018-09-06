@@ -12,7 +12,7 @@ When falling more than 10' or when a pack or other container is damaged, check C
 
 ## Breakage types
 
-**Weapon break**: First break = disadvantage to ATK. Second break = useless.
+**Weapon break**: First break = Bane to ATK. Second break = useless.
 **Armor break:** -1 to DEF per break. Useless when penalty equals the bonus.
 
 ## **Repair**

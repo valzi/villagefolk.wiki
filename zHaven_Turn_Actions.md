@@ -16,7 +16,7 @@ Other things that might show up, if you have a class that fits:
 
 A player character will permanently gain a Skill if he or she successfully practices or studies it for one haven turn. Cost: 1,000 for an easy skill and 4,000 for a difficult skill.
 
-A player character will Master a Skill if he or she practices or studies it for one haven turn. An improved Skill grants double advantage to related rolls. Cost 8,000 for an easy skill and 12,000 for a difficult skill.
+A player character will Master a Skill if he or she practices or studies it for one haven turn. An improved Skill grants double Boon to related rolls. Cost 8,000 for an easy skill and 12,000 for a difficult skill.
 
 ### **Weapon Training**
 
@@ -26,7 +26,7 @@ Every weapon category has three levels of expertise: Skilled, Expert, and Master
 
 For each level of expertise, a character receives a +1 bonus to attack rolls for weapons of that category.
 
-An Expert in a weapon type gains advantage when using it to accomplish maneuvers.
+An Expert in a weapon type gains Boon when using it to accomplish maneuvers.
 
 ### **Talents**
 
@@ -37,8 +37,8 @@ Each talent requires 3 months of training time, and costs 4,000 to acquire.
 If a talent is taken multiple times, the training time remains the same, but the cost is multiplied by the number of times the character *will have* taken the talent.
 
 **Bravery:** Immune to Fear effects.
-**Penetrating Spells:** Saving throws made against your spells suffer disadvantage.
-**Spell Resistant:** Gain advantage on any saving throws made against a spell.
+**Penetrating Spells:** Saving throws made against your spells suffer Bane.
+**Spell Resistant:** Gain Boon on any saving throws made against a spell.
 **Tough:** +3 hit points per future level.
 **Innovator:** Allow Weapon Training with a second weapon.
 **Indomitable** Gain one AC.

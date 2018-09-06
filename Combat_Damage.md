@@ -1,4 +1,4 @@
-## Weapon Damage
+## Damage
 
 ### Appropriate Weapon
 
@@ -12,14 +12,14 @@ Using a blunt weapon against a skeleton grants one extra damage dice. Using a si
 
 On a successful hit, ranged weapons cause 1d6 damage. Melee weapons cause 1d6 + STR mod damage.  Exceptions exist in the list below.
 
-**Light weapons**. Throwable (disadvantage beyond 20'.)
+**Light weapons**. Throwable (Bane beyond 20'.)
 
-**Medium weapons**. Roll damage at advantage when wielding a medium weapon with two hands.
+**Medium weapons**. Roll damage at Boon when wielding a medium weapon with two hands.
 
-**Improvised Weapons**. disadvantage to attack.
+**Improvised Weapons**. Bane to attack.
 
-**Bows**. Disadvantage beyond 60 feet.
+**Bows**. Bane beyond 60 feet.
 
-**Crossbows**. 1D10 DMG. Disadvantage beyond 100 feet. Reload costs one turn. Ownership incurs the death penalty under most governments. 
+**Crossbows**. 1D10 DMG. Bane beyond 100 feet. Reload costs one turn. Ownership incurs the death penalty under most governments. 
 
 **Fists and feet**. d4 + STR MOD DMG.

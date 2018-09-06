@@ -66,7 +66,7 @@ Telling a lie which the NPC has cause to doubt or making an argument against som
 | 10-13 | Somewhat convinced but needs proof. |
 | 14+   | Fully convinced.                    |
 
-Players who expect something in exchange for nothing have disadvantage; players who offer much in exchange for little have advantage.
+Players who expect something in exchange for nothing have a Bane; players who offer much in exchange for little have a Boon.
 
 ### Intimidation
 

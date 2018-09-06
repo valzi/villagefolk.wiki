@@ -18,4 +18,4 @@ If there is a chance that either party is surprised, roll 1D6.
 If a 1 is rolled, the player characters surprise the opposition.
 If a 6 is rolled, the opposition surprises the players. 
 
-A party that has surprise will act 1st on round 1 without need for an initiative check and gain advantage for round 1.
+A party that has surprise will act 1st on round 1 without need for an initiative check and gain Boon for round 1.
