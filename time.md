@@ -11,8 +11,6 @@ When the party moves into a new area or spends time on an exploration activity, 
 5. Environmental Encounter (Clues, Strange Occurrences, Wildlife)
 6. Encounter
 
----
-
 Ignore results that do not make sense. As a guideline, ignore results above 3 for the first 6 or so turns.
 
 Results 5 and 6 can be combined into a single ‘Light Exhaustion” result  one replaced with an additional random encounter chance in more dangerous areas.

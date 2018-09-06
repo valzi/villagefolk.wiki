@@ -1,8 +1,8 @@
-# Death and Dismemberment
+# Death
 
 When a character has 0 HP, they are dead. If that is too harsh for your game, use this system instead. 
 
----
+## Death and Dismemberment
 
 When a character's HP is reduced to exactly 0, roll 1d6 on the *Injuries* table.
 
@@ -14,7 +14,7 @@ All attribute damage may be recovered as usual unless noted otherwise.
 
 Injuries that are interpreted as severe bleeding or any kind of head trauma cause unconsciousness.
 
-## Injuries
+### Injuries
 
 | **Roll** | **Effect**                                                   |
 | -------- | ------------------------------------------------------------ |
@@ -38,7 +38,7 @@ Injuries that are interpreted as severe bleeding or any kind of head trauma caus
 | 17       | Maim/remove body part (save vs CON)                          |
 | 18       | Maim/remove body part (save vs CON)                          |
 
-## Body Part
+### Body Part
 
 Roll 1d4 when appropriate. Reroll if the result does not fit the situation.
 
@@ -49,7 +49,7 @@ Roll 1d4 when appropriate. Reroll if the result does not fit the situation.
 | 3        | Arm (Strength)                                            |
 | 4        | Hand (Dexterity)                                          |
 
-## Brain Damage
+### Brain Damage
 
 Become unconscious, then save vs Constitution to prevent permanence. (D4 for minor damage and d4+4 for severe damage.)
 

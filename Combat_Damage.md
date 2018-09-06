@@ -4,9 +4,7 @@
 
 Add another damage die when attacking from hiding or when using the ideal weapon against an enemy type. This can result in several damage die.
 
-------
-
-Using a blunt weapon against a skeleton grants one extra damage dice. Using a silver sword dipped in holy water against a vampire grants two extra damage dice. Using a silver sword dipped in holy water against a vampire who doesn't know he is being attacked grants three extra damage dice.
+> Using a blunt weapon against a skeleton grants one extra damage dice. Using a silver sword dipped in holy water against a vampire grants two extra damage dice. Using a silver sword dipped in holy water against a vampire who doesn't know he is being attacked grants three extra damage dice.
 
 ### Weapons
 

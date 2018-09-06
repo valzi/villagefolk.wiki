@@ -13,7 +13,8 @@ Roll a d12 on the *Replaced Spells* list when foraging for herbs to gain the ass
 A character with expertise in herbs may spend a Wilderness turn searching for a specific beneficial herb, if herbs are present. Searching for a specific herb takes 3 hours and is usually only found on a 3 in 6 check, if it's present in the hex.
 
 ## Cost
-
+
+
 | Herb Level | Baseline Cost |
 | ---------- | ------------- |
 | 0          | 100 GP        |
@@ -178,6 +179,6 @@ Restores 1 level lost by level drain (not death). Restores ability scores affect
 
 I recommend using this [herb generator](https://drive.google.com/file/d/134BW-1RX0yA9frUoWdEqr-owIYmlRRQh/view) by [ktrey parker](http://blog.d4caltrops.com/) to create herbs for the above "spells." It's *very* good.
 
-## Credit
+### Credit
 
 [Michael R. Bacon](https://buildingsarepeople.blogspot.com/). Spell format modified from [Mike Evans](https://wrathofzombie.files.wordpress.com/2012/07/the-short-concise-spell-list.pdf). Ideas used (with permission) from [James Young](http://tenfootpolemic.blogspot.com/) in a chat room. [Herb generator](https://drive.google.com/file/d/134BW-1RX0yA9frUoWdEqr-owIYmlRRQh/view) by [ktrey parker](http://blog.d4caltrops.com/).
