@@ -12,7 +12,7 @@ If an Attribute drops to 0, the character dies.
 
 All attribute damage may be recovered as usual unless noted otherwise.
 
-Injuries that are interpreted as severe bleeding or any kind of head trauma cause unconsciousness.
+Severe bleeding or head trauma cause unconsciousness.
 
 ### Injuries
 
