@@ -15,7 +15,15 @@ An encounter usually occurs at the maximum range the player party can see.
 
 If there is a chance that either party is surprised, roll 1D6.
 
-If a 1 is rolled, the player characters surprise the opposition.
-If a 6 is rolled, the opposition surprises the players. 
-
 A party that has surprise will act 1st on round 1 without need for an initiative check and gain Boon for round 1.
+
+# Surprise
+
+| 1d6  | Result                                                     |
+| ---- | ---------------------------------------------------------- |
+| 1    | PCs Surprise in Dimness or Darkness or when opening a door |
+| 2    | PCs Surprise in Dimness or Darkness or when opening a door |
+| 3    | --                                                         |
+| 4    | --                                                         |
+| 5    | Enemies Surprise                                           |
+| 6    | Enemies Surprise                                           |

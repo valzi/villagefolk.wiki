@@ -6,7 +6,7 @@ Heavy doors require 1 exploration turn to open and are likely to swing shut if n
 
 ### Stuck Doors
 
-Doors have a 2 in 6 chance of being stuck. A stuck door will noisily open, only on a successful STR check.
+Doors have a 2 in 6 chance of being stuck. A stuck door will noisily open on a successful STR check. A failed check is just as noisy.
 
 ### Wedging Doors
 

@@ -1,15 +1,36 @@
-# Retainers
+# Henchmen and Hired Hands
 
-Retainers will not take dangerous risks without an equal share of the loot. They will usually refuse to do much more than carry loot and hold a torch.
+# Hands
 
-## Default Retainer
+Hands are level 0 and will usually stay out of a fight altogether. If forced to do anything dangerous, check morale. Regardless of success, remove one morale point afterward.
 
-HD1 ATK 10 DEF 10
+A Hand is an incompetent outcast, such as a street urchin, addict, or addled bum.
+
+Standard wage: 5GP per day.
+
+## Default Hand
+
+HD0 5HP ATK 10 DEF 10
+Move 12 Morale 6
+ATR 10 All
+Random Profession + associated gear and dagger, club, or other minor implement of self-defense.
+
+# Henchmen
+
+Henchmen require one half of their employer's share of loot and XP, but a Henchman can replace their dead employer as a player's character.
+
+They obey fair orders and act at the same time as their employer. Morale must be checked when the situation becomes worse than 
+
+A Henchman is generally hired from a faction, perhaps a guild.
+
+## Default Henchman
+
+HD1 5HP ATK 10 DEF 10
 Move 12 Morale 8
-SAVE 5 ATR 10 All
+ATR 10 All, roll 3d6 when necessary.
 Random Profession + associated gear and weapon.
 
-## Hiring Retainers
+## Hiring Hands and Henchmen
 
 | **2d6** | **Hiring Reaction** |
 | ------- | ------------------- |
@@ -19,4 +40,4 @@ Random Profession + associated gear and weapon.
 | 3-5     | Accept              |
 | 2       | Accept, impressed** |
 
-*Insulted: Reactions of other potential retainers in area penalized by 1. **Retainer's morale gets +1 bonus.
+*Insulted: Reactions of other potential employees in area penalized by 1. **Employee's morale gets +1 bonus.
