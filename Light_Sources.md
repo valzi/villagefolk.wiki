@@ -34,7 +34,7 @@ All rolls, including defense rolls, have one bane.
 
 A stealthy character (One with Stealth of 6 or better) suffers no Banes from dimness and gain a boon to stealthy actions.
 
-Retainers suffer a boon to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
+Retainers suffer a Bane to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
 
 | Light Condition | Penalties                | Surprise Chance          |
 | --------------- | ------------------------ | ------------------------ |
