@@ -1,9 +1,23 @@
 # Chases
 
-1. Before anything else, a **pursued** may drop an item. If it is something a **pursuer** desires, roll morale to see if the pursuer stops pursuit to take the item.
-2. To flee or pursue, the party member with the lowest Dexterity in the party does an **opposed Dexterity check** against the enemy's Dexterity.
-3. Find the difference between the rolled result and the Dexterity score. The player party gains that many "**steps**"* if they succeed. The enemy gains that many "steps" if they succeed. 
-4. **A.** If the pursued are 5 steps ahead, they've lost the pursuers. If the player party has successfully fled, check the enemy's morale to determine whether they search for the player party.
-   **B.** If the pursuers catch up to the pursued, the chase is over and the pursuers automatically win initiative.
+1. The **chased** begins one "**step**" (about 10') ahead of the **chasers**.
+2. To flee or pursue, the party **rolls 1d6**+DEX modifier of the slowest party member. They move this many steps.
+3. The non-player party rolls 1d6+modifier (-6 to +6 according the referee's discretion - see chart below.) They move this many steps.
+4. **A.** If the chased are out of sight, they've lost the chaserss. If the player party has successfully fled, check the enemy's morale to determine whether they search for the player party.
+   **B.** If the chaserss catch up to the chased, the chase is over and the chaserss automatically win initiative.
 
-*A "step" is usually about 10'.
+**At any time**, a chased may drop an item held in hands. for an additional 1 point of movement at any time. If it is something a chasers desires, roll morale to see if the chasers stops pursuit to take the item.
+
+Slow movement indicates an obstacle or problem of some sort.
+
+
+
+| Movement | Creature            |
+| -------- | ------------------- |
+| -2       | Injured             |
+| 0        | Heavy armor wearer  |
+| 1        | Medium armor wearer |
+| 2        | Light armor wearer  |
+| 4        | Unarmored/Unarmed   |
+| 5        | Cheetah             |
+| 6        | Ghost               |

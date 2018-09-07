@@ -1,14 +1,14 @@
 # Henchmen and Hired Hands
 
-# Hands
+# Hired Hands
 
-Hands are level 0 and will usually stay out of a fight altogether. If forced to do anything dangerous, check morale. Regardless of success, remove one morale point afterward.
+Hired Hands are level 0 and will usually stay out of a fight altogether. If forced to do anything dangerous, check morale. Regardless of success, remove one morale point afterward.
 
-A Hand is an incompetent outcast, such as a street urchin, addict, or addled bum.
+A Hired Hand is an incompetent outcast, such as a street urchin, addict, or addled bum.
 
 Standard wage: 5GP per day.
 
-## Default Hand
+## Default Hired Hand
 
 HD0 5HP ATK 10 DEF 10
 Move 12 Morale 6
@@ -27,7 +27,7 @@ A Henchman is generally hired from a faction, perhaps a guild.
 
 HD1 5HP ATK 10 DEF 10
 Move 12 Morale 8
-ATR 10 All, roll 3d6 when necessary.
+ATR 10 All, roll 3d6 if necessary.
 Random Profession + associated gear and weapon.
 
 ## Hiring Hands and Henchmen
@@ -41,3 +41,7 @@ Random Profession + associated gear and weapon.
 | 2       | Accept, impressed** |
 
 *Insulted: Reactions of other potential employees in area penalized by 1. **Employee's morale gets +1 bonus.
+
+
+
+Lackey and Flunky Thugs and Goons

@@ -12,4 +12,4 @@ Scouting requires an additional turn.
 
 **The Second Rank** can attack over the backs of the first rank with long weapons.
 
-**Later Ranks** cannot engage in melee in a narrow space.
+**Back Ranks** cannot engage in melee in a narrow space.
