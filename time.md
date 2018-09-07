@@ -15,7 +15,11 @@ Ignore results that do not make sense. As a guideline, ignore results above 3 fo
 
 Results 5 and 6 can be combined into a single ‘Light Exhaustion” result  one replaced with an additional random encounter chance in more dangerous areas.
 
+<<<<<<< HEAD
 When the party is noisy, roll an additional time but only apply the result of it is an encounter.
+=======
+When the party is noisy, roll an additional time but only apply the result if it is an encounter. 
+>>>>>>> e1e11941c0f51df8b3d61a826a2ab93ee57a4089
 
 ## Wilderness encounter die
 
