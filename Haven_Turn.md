@@ -1,6 +1,6 @@
 # Haven Turn
 
-1 month **Haven Turns** may be spent on one action per player.
+A **Haven Turn** (4 weeks) may be spent on one action per player.
 
 They may only be taken to celebrate a safe return from an adventure.  Major expeditions may allow for 2 Haven Turns to be taken at once.
 

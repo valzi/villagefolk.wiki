@@ -1,6 +1,6 @@
 # Local Turn
 
-Local turns are used in dungeons, cities, buildings, and so forth.
+A **Local Turn** (about ten minutes) is used in dungeons, cities, buildings, and so forth.
 
 1. If in an Adventure Location, roll the Adventure Location Encounter Die.
 2. Each PC describes their actions for one turn.
