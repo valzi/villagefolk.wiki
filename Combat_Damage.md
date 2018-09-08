@@ -18,6 +18,6 @@ On a successful hit, ranged weapons cause 1d6 damage. Melee weapons cause 1d6 + 
 
 **Bows**. Gain a Bane to ATK when fired beyond 60'.
 
-**Crossbows**. 1D10 DMG.  Gain a Bane to ATK when fired beyond 100'. Reload costs one turn. Ownership incurs the death penalty under most governments. 
+**Crossbows**. 1D6*2 DMG.  Gain a Bane to ATK when fired beyond 100'. Reload costs one turn. Ownership incurs the death penalty under most governments. 
 
-**Fists and feet**. d4 + STR MOD DMG.
+**Fists and feet**. 1D6/3.

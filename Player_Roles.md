@@ -1,9 +1,7 @@
-# Player Roles
-
-Players don't just play their characters. They also take on roles to improve the game for everyone,just like the referee. 
+# Player Duties
 
 ## Caller
-Resonating for ensuring the party makes decisions and moves forward. 
+Ensures the party quickly makes decisions and moves forward. 
 
 ## Mapper
 Takes notes to describe the world, especially adventure locations. 
@@ -12,7 +10,7 @@ Takes notes to describe the world, especially adventure locations.
 Writes a session log. 
 
 ## Timekeeper
-Tracks turns, light sources, days, etc. 
+Tracks turns, the encounter die, light sources, days, etc. 
 
 ## Damage Tracker
-Keeps track of damage applied to enemies and other NPCs. 
+Keeps track of damage applied to enemies and other NPCs.

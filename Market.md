@@ -112,8 +112,11 @@ Armor beyond light is usually funded and marked by factions. Wearing faction arm
 | **Sling** *(d4 damage, 1 slot, 1 hand,   3 quality)*         | 5    |
 | **Bow** *(d6 damage,  2 slots,*    *2 hands, 3 quality)*     | 15   |
 | **Crossbow** *(d8 damage, 3 slots, 2   hands, 3 quality)*    | 60   |
-| **Arrows** *(20)*                                            | 5    |
-| **Quiver** *(capacity 20)*                                   | 10   |
+| **Quiver** *(contains arrows)*                               | 15   |
+
+**Ammo**
+
+Don't keep track ammo, but if something happens that would deplete/damage a lot of it at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one left. On a 1-3, don't worry about it.
 
 **Dual Wielding**
 
@@ -121,7 +124,7 @@ Each round, choose which weapon you attack with and obtain the defensive benefit
 
 **Two-Handed Weapons**
 
--1 to initiative. Roll 2d6 and keep the higher for damage.
+Roll 2d6 and keep the higher for damage.
 
 ## Clothing
 

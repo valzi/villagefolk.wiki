@@ -2,9 +2,9 @@
 
 Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but making up a brand new creature is the best option of all.
 
-## Monster Details
+## Monster Template
 
-Description of the monster.
+Description.
 
 **AC:** Armor Class.
 
