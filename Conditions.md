@@ -2,8 +2,11 @@
 
 **Fatigue, Soaked, Cold, Overheated, Starvation, Famishment, Nervous, and Thirst** use 1 Inventory slot each. **Stress** does not use an inventory slot.
 
-**Fatigue** is gained as a result of an exhausting activity. It applies Bane to all rolls. Additional Fatigue may be added each day. A night's rest only removes one Fatigue. Fatigue can be caused by:
+**Fatigue** is gained as a result of an exhausting activity. Additional Fatigue may be added each day.
 
+Each Fatigue applies a Bane to all rolls. A night's rest only removes one Fatigue.
+
+Fatigue can be caused by:
 * getting less than 8 hours of sleep in a day.
 * being Famished
 * Traveling more than 12 hours in one day adds 1 Fatigue per additional hour. A player character may check Constitution to resist gaining Fatigue from travel.
@@ -18,7 +21,9 @@
 
 **Thirst** Lose 1d6 Con per day (per 12 hours if overheated) without water.
 
-**Stress** is rolled on the Encounter Die in certain adventure locations. (See *Time - Overloading the Encounter Die*.) When the party gains a stress point from the Encounter Die, mark it on the party sheet. When three points accrue the characters have become Nervous.
+**Stress** is rolled on the Encounter Die in certain adventure locations. (See *Time - Overloading the Encounter Die*.) When the party gains a stress point from the Encounter Die, mark it on the party sheet. It doesn't have any direct effect. 
+
+When three points accrue the characters become Nervous.
 
 One Stress can be removed by sharing a single ration amongst the party as a snack. A full meal removes all stress.
 

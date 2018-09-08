@@ -2,7 +2,7 @@
 
 ## Hunting and Gathering
 
- A dead monster has a 1-in-6 chance of being unusable.
+A dead monster has a 1-in-6 chance of being unusable.
 
 - Dead monsters can provide 1 field ration per hit die (Field rations last for 1 days).
 
@@ -10,7 +10,7 @@
 
 ## Preparation
 
- Base preparation chance is 1-in-6. Increase success odds by 1 for each of the following.
+Base preparation chance is 1-in-6. Increase success odds by 1 for each of the following.
 
 - Fire
 

@@ -1,16 +1,14 @@
 # Experience Points
 
-### Sold Treasure Becomes Experience
+# Liberated Treasure Becomes Experience
 
-1 experience point is gained for each gold piece of *treasure* spent. This is the only way to gain XP. Donations and paying debts qualify.
+1 experience point is gained for each silver penny of *treasure* returned to civilization. This is the only way to gain XP.
 
-Items stolen from civilized settlements do not count. Only treasure taken from a dungeon, wilderness hideaway, bandits, or other such "adventure locations" counts for experience.
+Items stolen from civilized settlements do not count. Only treasure taken from a dungeon, wilderness hideaway, bandits, or other such "adventure locations" generates experience.
 
 ### Division of Experience
 
-Each surviving player character receives an equal percentage of all experience gained from treasure that was obtained through a collaborative effort.
-
-Any NPC who willingly chooses to take combat risks or exploration risks (such as going first into an unexplored room) also receives an equal share of experience.
+Each surviving player character receives an equal percentage of all experience gained from treasure that was obtained through a collaborative effort. (Also see *Henchmen*.) 
 
 ### Maximum Experience in One Day
 

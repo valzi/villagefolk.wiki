@@ -1,5 +1,0 @@
-# Reputation
-
-A party has a reputation with each Faction they've come in contact with or have exerted influence over based on their direct actions, as well inadvertently, possibly through rumors and gossip spread about the party.
-
-A party's reputation with any one faction ranges from -5 to +5. (See *Reaction Check*.)

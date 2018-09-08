@@ -28,6 +28,12 @@ For each level of expertise, a character receives a +1 bonus to attack rolls for
 
 An Expert in a weapon type gains Boon when using it to accomplish maneuvers.
 
+### Armor Training
+
+This is only available for one category of armor per PC.
+
+A trained character gains +1 Defense when wearing a matching armor type.
+
 ### **Talents**
 
 Talents marked with an * may be taken multiple times, and their effects stack.
@@ -49,8 +55,7 @@ If a talent is taken multiple times, the training time remains the same, but the
 
 Swap sp for 100% of the value in exp. Carousing costs a random amount of money based on
 the size of the town, and a number of days equal to the highest number rolled by the carousers. Worth
-10% more experience when you start carousing on a weekend. Carousers roll 1d20 on the What The Fuck
-Did I Do Last Night table unless they pass a Save vs Doom. Wisdom modifier applies 
+10% more experience when you start carousing on a weekend. Carousers roll 1d20 on the What The Fuck Did I Do Last Night table unless they pass a Save vs Doom. Wisdom modifier applies 
 
 ### Philanthropy
 

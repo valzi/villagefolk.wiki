@@ -8,6 +8,6 @@ To check a stat, a player rolls 1D20 and, if the result is less than or equal to
 
 When making a roll in an advantageous circumstance, the player gains a Boon. When making a roll in a disadvantageous circumstance, the player gains a Bane. 
 
-Each Bane or Boon is a d6. Of all boons rolled, the highest number is subtracted from a roll's result. Of all banes rolled, the highest number to a roll's result.
+Each Bane or Boon is a d6. Of all the boons rolled, the highest number is subtracted from a roll's result. Of all banes rolled, the highest number is added to a roll's result.
 
-Banes and boons cancel each other, so only Banes or only Boons will be added to a roll.
+Banes and Boons cancel each other, so only Banes or only Boons will be added to a roll.

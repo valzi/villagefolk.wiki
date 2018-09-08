@@ -23,8 +23,6 @@
 
 ## Haven Turn
 
-http://www.paperspencils.com/2017/06/11/the-haven-turn/
-
 1 month **Haven Turns** may be spent on one action per player.
 
 They may only be taken to celebrate a safe return from an adventure.  Major expeditions may allow for 2 Haven Turns to be taken at once.
@@ -53,8 +51,6 @@ Much will happen in the world during this time.
 | 8    | PC impersonated    |
 | 9    | PC slandered       |
 | 10   | Invasion           |
-
-
 
 ## Wilderness Turn
 

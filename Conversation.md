@@ -1,8 +1,6 @@
 # Conversation
 
-The following is not the limit of what may happen in a conversation. Other factors may also influence the results of exchanges in a conversation.
-
-At the start of a conversation, every PC must make a Charisma check. The lowest successful roll will be addressed by the NPC first. Others may join in the conversation whenever they like.
+The following is not the limit of a conversation. Other factors may also influence a conversation's results.
 
 The first PC to engage in conversation makes a reaction roll: 2d6+CHA MOD.
 
