@@ -5,71 +5,79 @@
 
 ## Tools & Gear
 
-| Air Bladder             | 5    |
-| ----------------------- | ---- |
-| Bear Trap               | 20   |
-| Bedroll                 | 10   |
-| Bellows                 | 10   |
-| Black Grease            | 1    |
-| Block and Tackle        | 30   |
-| Book (Blank)            | 300  |
-| Book (Reading)          | 600  |
-| Bottle/Vial             | 1    |
-| Bucket                  | 5    |
-| Caltrops (bag)          | 10   |
-| Cards with an extra Ace | 5    |
-| Chain (10 ft)           | 10   |
-| Chalk (10 pieces)       | 1    |
-| Chisel                  | 5    |
-| Cookpots                | 10   |
-| Crowbar                 | 10   |
-| Drill                   | 10   |
-| Face Paint/Makeup       | 10   |
-| Fake Jewels             | 50   |
-| Fishing Rod/Tackle      | 10   |
-| Glass Marbles (bag)     | 5    |
-| Glue (bottle)           | 1    |
-| Grappling Hook          | 10   |
-| Hammer                  | 10   |
-| Holy Water              | 25   |
-| Horn                    | 10   |
-| Hourglass               | 300  |
-| Incense (packet)        | 10   |
-| Iron Tongs              | 10   |
-| Ladder (10 ft)          | 10   |
-| Large Sponge            | 5    |
-| Lens                    | 100  |
-| Lockpicks               | 100  |
-| Manacles                | 10   |
-| Metal File              | 5    |
-| Mirror (small, silver)  | 200  |
-| Musical Instrument      | 200  |
-| Nails (12)              | 5    |
-| Net                     | 10   |
-| Oilskin Bag             | 5    |
-| Oilskin Trousers        | 10   |
-| Padlock and Key         | 20   |
-| Perfume                 | 50   |
-| Pick                    | 10   |
-| Pole (10ft)             | 5    |
-| Quill and Ink           | 1    |
-| Rope (50ft)             | 10   |
-| Sack                    | 1    |
-| Saw                     | 10   |
-| Set of Loaded Dice      | 5    |
-| Shovel                  | 10   |
-| Small Bell              | 20   |
-| Soap                    | 1    |
-| Spike (iron)            | 5    |
-| Spike (wood)            | 1    |
-| Spiked boots            | 5    |
-| Spyglass                | 1000 |
-| Tar (Pot)               | 10   |
-| Tent (3 man)            | 100  |
-| Tent (personal)         | 50   |
-| Twine (300 ft)          | 5    |
-| Waterskin               | 5    |
-| Whistle                 | 5    |
+| Air Bladder            | 5    |
+| ---------------------- | ---- |
+| Bear Trap              | 20   |
+| Bedroll                | 10   |
+| Bellows                | 10   |
+| Black Grease           | 1    |
+| Block and Tackle       | 30   |
+| Book (Blank)           | 300  |
+| Book (Reading)         | 600  |
+| Bottle/Vial            | 1    |
+| Bucket                 | 5    |
+| Caltrops (bag)         | 10   |
+| Playing cards          | 3    |
+| Chain (10 ft)          | 10   |
+| Chalk (10 pieces)      | 1    |
+| Chisel                 | 5    |
+| Cookpots               | 10   |
+| Cowbell                |      |
+| Crowbar                | 10   |
+| Drill                  | 10   |
+| Face Paint/Makeup      | 10   |
+| Fishing Rod/Tackle     | 10   |
+| Glass Marbles (bag)    | 5    |
+| Glue (bottle)          | 1    |
+| Grappling Hook         | 10   |
+| Hammer                 | 10   |
+| Horn                   | 10   |
+| Hourglass              | 300  |
+| Incense (packet)       | 10   |
+| Iron Tongs             | 10   |
+| Ladder (10 ft)         | 10   |
+| Large Sponge           | 5    |
+| Lens                   | 100  |
+| Lockpicks              | 100  |
+| Manacles               | 10   |
+| Metal File             | 5    |
+| Mirror (small, silver) | 200  |
+| Musical Instrument     | 200  |
+| Nails (12)             | 5    |
+| Net                    | 10   |
+| Oilskin Bag            | 5    |
+| Oilskin Trousers       | 10   |
+| Padlock and Key        | 20   |
+| Perfume                | 50   |
+| Pick                   | 10   |
+| Pole (10ft)            | 5    |
+| Quill and Ink          | 1    |
+| Rope (50ft)            | 10   |
+| Sack                   | 1    |
+| Saw                    | 10   |
+| Shovel                 | 10   |
+| Small Bell             | 20   |
+| Soap                   | 1    |
+| Spike (iron)           | 5    |
+| Spike (wood)           | 1    |
+| Spiked boots           | 5    |
+| Spyglass               | 1000 |
+| Tar (Pot)              | 10   |
+| Tent (3 man)           | 100  |
+| Tent (personal)        | 50   |
+| Twine (300 ft)         | 5    |
+| Waterskin              | 5    |
+| Whistle                | 5    |
+
+## Unusual Tools and Gear
+
+| Fake Jewels                     | 50   |
+| ------------------------------- | ---- |
+| Playing cards with an extra ace | 5    |
+| Set of Loaded Dice              | 5    |
+|                                 |      |
+
+
 
 ## Light
 
@@ -179,15 +187,13 @@ Maces.
 **Entangling** - Grant a +1 bonus to initiative.
 Flails, chain whips and barbed nets.
 
-## **Firearms**
+### **Firearms**
 
 Require a powder horn or flask. **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
 
 3 rounds to **reload**.
 
-**Ammo**
-
-Don't track ammo, but if something happens that would deplete/damage a lot of it at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one left. On a 1-3, don't worry about it.
+Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
 
 **Pistol** attacks receive a Bane to hit beyond 30'. Reactive. 
 
@@ -196,6 +202,10 @@ Don't track ammo, but if something happens that would deplete/damage a lot of it
 **Muskets -** high-range. 3 rounds to reload. **Bayonets** turn a musket into a spear (1d6 Damage  Reach modifier). Causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
 
 **Blunderbuss** – very short range. Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage and failure is 1D6/2 damage.
+
+### Grenades
+
+Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
 
 ## Clothing
 

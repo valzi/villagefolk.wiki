@@ -1,8 +1,6 @@
 ## Hobo
 
-## Scrapper/Brawler. 
-
-## Wizard
+## Scrapper/Brawler.
 
 ## Witch
 
@@ -10,7 +8,7 @@
 
 ## Survivalist
 
-## Goliard
+## Showman (Goliard)
 
 ## Mountebank
 
@@ -18,9 +16,9 @@
 
 ## Root Doctor
 
-## Failed Professional
-
 ## Illusionist
+
+## Failed Professional
 
 You were great at something normal once, but you burned some bridges and accrued some debt. Now you adventure, but you don't have any relevant experiences or special skills. 
 
