@@ -6,7 +6,7 @@ When HP is reduced to below 0, roll 2d6+[additional damage] on the *Injuries* ta
 
 If an Attribute drops to 0, the character dies.
 
-All attribute damage may be recovered as usual unless noted otherwise.
+All Attribute damage may be recovered as usual unless noted otherwise.
 
 Severe bleeding or head trauma cause unconsciousness.
 
@@ -21,14 +21,14 @@ Severe bleeding or head trauma cause unconsciousness.
 | 5        | -1/2 Movement and knocked to ground temporarily (leg injury) |
 | 6        | Minor Brain Damage (Roll 1d4 on Brain Damage table)          |
 | **-**    | **Critical Injuries**                                        |
-| 7        | Severe Brain Damage (Roll 1d4+4 on Brain Damage table)       |
-| 8        | -6  to related attribute (roll on Body Part Table)           |
-| 9        | -6  to related attribute (roll on Body Part Table)           |
-| 10       | -10 to related attribute (roll on Body Part Table)           |
-| 11       | -10  to related attribute (roll on Body Part Table)          |
+| 7        | -5  to related Attribute (roll on Body Part Table)           |
+| 8        | -6  to related Attribute (roll on Body Part Table)           |
+| 9        | -6  to related Attribute (roll on Body Part Table)           |
+| 10       | -10 to related Attribute (roll on Body Part Table)           |
+| 11       | -10  to related Attribute (roll on Body Part Table)          |
 | 12       | Maim/remove body part (save vs CON)                          |
 | 13       | Maim/remove body part (save vs CON)                          |
-| 14       | Death                                                        |
+| 14       | Severe Brain Damage (Roll 1d4+4 on Brain Damage table)       |
 | 15       | Death                                                        |
 | 16       | Death                                                        |
 | 17       | Death                                                        |
