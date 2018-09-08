@@ -3,14 +3,18 @@
 **Caller**
 Ensures the party quickly makes decisions and moves forward.
 
+**Damage Tracker**
+Tracks damage applied to enemies and other NPCs.
+
 **Mapper**
-Takes notes to describe the world, especially adventure locations.
+Takes notes to describe the world, especially adventure locations. A flowchart is often enough.
 
 **Note-Taker**
-Writes a session log.
+Writes a session log. This is usually just bullet points, though some organization can help.
+
+**Quartermaster**
+
+Tracks consumables. Food, water, torches, ale, living pack animals.
 
 **Timekeeper**
-Tracks turns, the encounter die, light sources, days, etc.
-
-**Damage Tracker**
-Keeps track of damage applied to enemies and other NPCs.
+Rolls the encounter die and tracks  turns, hours, and days.
