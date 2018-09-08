@@ -99,6 +99,18 @@ Swap sp for 100% of the value in exp. Carousing costs a random amount of money b
 the size of the town, and a number of days equal to the highest number rolled by the carousers. Worth
 10% more experience when you start carousing on a weekend. Carousers roll 1d20 on the What The Fuck Did I Do Last Night table unless they pass a Save vs Doom. Wisdom modifier applies 
 
+
+
+Eat a scone 
+
+Drink gourmet coffee
+
+Have a bath
+
+Read poetry or hear it read
+
+
+
 #### Philanthropy
 
 Swap sp for 80% of the value in exp. Philanthropy has a minimum cost based on the size of
