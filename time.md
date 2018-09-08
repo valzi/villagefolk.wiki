@@ -1,4 +1,4 @@
-# Time Definitions
+# Time
 
 ## Turns/Rounds
 
