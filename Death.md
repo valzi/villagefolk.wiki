@@ -22,17 +22,17 @@ Severe bleeding or head trauma cause unconsciousness.
 | 6        | Minor Brain Damage (Roll 1d4 on Brain Damage table)          |
 | **-**    | **Critical Injuries**                                        |
 | 7        | Severe Brain Damage (Roll 1d4+4 on Brain Damage table)       |
-| 8        | -10 to related attribute (roll on Body Part Table)           |
+| 8        | -6  to related attribute (roll on Body Part Table)           |
 | 9        | -6  to related attribute (roll on Body Part Table)           |
-| 10       | Death                                                        |
-| 11       | Death                                                        |
-| 12       | -6  to related attribute (roll on Body Part Table)           |
-| 13       | -10  to related attribute (roll on Body Part Table)          |
+| 10       | -10 to related attribute (roll on Body Part Table)           |
+| 11       | -10  to related attribute (roll on Body Part Table)          |
+| 12       | Maim/remove body part (save vs CON)                          |
+| 13       | Maim/remove body part (save vs CON)                          |
 | 14       | Death                                                        |
 | 15       | Death                                                        |
 | 16       | Death                                                        |
-| 17       | Maim/remove body part (save vs CON)                          |
-| 18       | Maim/remove body part (save vs CON)                          |
+| 17       | Death                                                        |
+| 18       | Death                                                        |
 
 ### Body Part
 
