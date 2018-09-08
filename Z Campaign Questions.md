@@ -60,18 +60,32 @@ Everywhere, unless you can find some lonely wilderness to do your devil's craft 
 
 *Which way to the nearest tavern?*
 
-Well, there's The Leaky Tub, down the lane.
+There's The Leaky Tub, down the lane. Probably others all over. This village is confusingly large. 
 
 *What monsters are terrorizing the countryside sufficiently that if I kill them I will become famous?*
 
+Village life seems well-protected, though there's only a wooden fence going around it... for miles and miles. 
 
-Are there any wars brewing I could go fight?
+*Are there any wars brewing I could go fight?*
 
+No. Factions within the village are regularly murdered, so that seems like something. 
 
 How about gladiatorial arenas complete with hard-won glory and fabulous cash prizes?
-Are there any secret societies with sinister agendas I could join and/or fight?
-What is there to eat around here?
+
+I hate this question. NO. 
+
+*Are there any secret societies with sinister agendas I could join and/or fight?*
+
+Yes. Lots of them. Most involve throwing things down to the Rot. 
+
+*What is there to eat around here?*
+
+Mostly traditional American comfort food. Not hot dogs and pizza, but peanut butter sandwiches, potatoes and heavy, steak, etc. 
+
+
 Any legendary lost treasures I could be looking for?
+
+
 Where is the nearest dragon or other monster with Type H treasure?
 
 

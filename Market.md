@@ -130,17 +130,72 @@ Armor beyond light is usually funded and marked by factions. Wearing faction arm
 | **Crossbow** *(d8 damage, 3 slots, 2   hands, 3 quality)*    | 60   |
 | **Quiver** *(contains arrows)*                               | 15   |
 
-**Ammo**
-
-Don't keep track ammo, but if something happens that would deplete/damage a lot of it at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one left. On a 1-3, don't worry about it.
-
 **Dual Wielding**
 
 Each round, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
 
-**Two-Handed Weapons**
+**Two-Handed**
 
-Roll 2d6 and keep the higher for damage.
+Roll 2d6 and keep the higher for damage. 
+
+Pole weapons, most rifles, war hammers, long swords, battle axes.
+
+**Light or Improvised**
+
+D6/2 damage. 
+
+Clubs, furniture, torches, and (when used in melee) javelins, throwing knives, tomahawks.
+
+**Reach**
+
+Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker. 
+
+Pole weapons and spears.
+
+**Close**
+
+Close weapons allow damage while grappling. 
+
+Dagger, bagh naka, brass knuckles, etc.
+
+**Reactive** 
+
+When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can  complete their own attack. 
+
+Throwing knives, tomahawks and pistols.
+
+**Finesse** - Finesse weapons are handier then most arms and well suited to attack and defense. These weapons allow the near effortless switch between styles of combat and allow a point for point trade of attack bonus and AC - making a offensive combat a +2 to hit/-2 AC and Defensive combat a +2 AC/-2 Hit rather than the normal +2 hit/-4 AC or +2 AC/-4 to hit.
+
+Stabbing and other light or medium swords, such as arming swords and sabers, are the most common finesse weapon (cleaver like weapons are generally "Overpowering" weapons).
+
+**Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent. 
+
+Boarding axes, cutlasses and falchions.
+
+**Crushing** - Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF. 
+
+Maces.
+
+**Entangling** - Grant a +1 bonus to initiative.
+Flails, chain whips and barbed nets.
+
+## **Firearms**
+
+Require a powder horn or flask. **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
+
+3 rounds to **reload**.
+
+**Ammo**
+
+Don't track ammo, but if something happens that would deplete/damage a lot of it at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one left. On a 1-3, don't worry about it.
+
+**Pistol** attacks receive a Bane to hit beyond 30'. Reactive. 
+
+**Derringers** are pistols for melee only. 1d6-2 damage. Easily hidden. Reactive.
+
+**Muskets -** high-range. 3 rounds to reload. **Bayonets** turn a musket into a spear (1d6 Damage  Reach modifier). Causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
+
+**Blunderbuss** – very short range. Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage and failure is 1D6/2 damage.
 
 ## Clothing
 

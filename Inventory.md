@@ -12,7 +12,7 @@ The first three slots may be instantly accessed without searching the character'
 
 ## Encumbrance
 
-A PC may carry items into up to 4 additional encumbered slots. This causes all rolls made by and against the PC to be made with one Bane. Carrying an Encumbering item, such as a large piece of a statue, has the same effect. When encumbered, dropping all encumbering items spends one Combat Action.
+A PC may carry items into up to 4 additional encumbered slots. This causes all rolls made by and against the PC to be made with one Bane. When encumbered, dropping all encumbering items spends one Combat Action.
 
 ## Insignificant Items
 
@@ -22,3 +22,6 @@ Insignificant items take no slots. Examples: subtle pieces of jewelry, coins (up
 
 Small items of the same kind may be bundled (3 scrolls , 3 bottles, 5 torches, 6 candles) into 1 Slot.
 
+## Bulky Items
+
+Large Items such as statue chunks, rolled up carpets or furniture will take up multiple slots even immediately cause encumbrance regardless of free slots.
