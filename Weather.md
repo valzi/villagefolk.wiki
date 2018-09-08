@@ -11,7 +11,7 @@ Roll d6 each morning/afternoon/evening.
 
 ## Descriptors
 
-Words that might be useful after rolling weather, for your reference.
+These words might be inspirational after you've rolled the weather. 
 
 ### Cold
 

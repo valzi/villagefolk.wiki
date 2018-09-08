@@ -30,7 +30,7 @@ A party may spend half the hours required to enter the hex to search for a defen
 
 ## Track
 
- 1d4 exploding turns to find the source of tracks.
+1d6 turns to find the source of tracks.
 
 ## Travel
 

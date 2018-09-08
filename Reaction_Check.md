@@ -16,11 +16,11 @@ When a monster or NPC is encountered, a reaction may be rolled.
 | 11   | Aggressive/Hostile  |
 | 12+  | Violent             |
 
-These define general feelings, not a concrete response.
+These ARE general feelings, not a concrete, defined response.
 
-A pack of hateful, hungry monsters that has a genial reaction may bare their teeth in warning rather than immediately going for the throat.
+> A pack of hateful, hungry monsters that has a *genial* reaction may bare their teeth in warning rather than immediately going for the throat.
 
-A violent reaction from a gentle mother will result in fearful glances as she collects her children into her house, calls for help, and arms herself to watch the party from her window.
+> A *violent* reaction from a gentle mother will result in fearful glances as she collects her children into her house, calls for help, and arms herself to watch the party from her window.
 
 ## Modifying the Reaction Check
 

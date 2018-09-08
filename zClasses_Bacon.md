@@ -1,6 +1,6 @@
 ## Hobo
 
-## Scrapper/Brawler
+## Scrapper/Brawler. 
 
 ## Wizard
 

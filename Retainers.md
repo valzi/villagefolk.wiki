@@ -1,4 +1,4 @@
-# Henchmen and Hired Hands
+# Hired Hands and Henchmen
 
 # Hired Hands
 
@@ -30,7 +30,7 @@ Move 12 Morale 8
 ATR 10 All, roll 3d6 if necessary.
 Random Profession + associated gear and weapon.
 
-## Hiring Hands and Henchmen
+## Hiring Hired Hands and Henchmen
 
 | **2d6** | **Hiring Reaction** |
 | ------- | ------------------- |
@@ -41,7 +41,3 @@ Random Profession + associated gear and weapon.
 | 2       | Accept, impressed** |
 
 *Insulted: Reactions of other potential employees in area penalized by 1. **Employee's morale gets +1 bonus.
-
-
-
-Lackey and Flunky Thugs and Goons

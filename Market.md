@@ -73,23 +73,39 @@
 
 ## Light
 
-| Candle, 4 hours   | 1    |
+| Candle            | 1    |
 | ----------------- | ---- |
 | Lantern           | 30   |
-| Lamp Oil, 4 hours | 5    |
+| Lamp Oil          | 5    |
 | Tinderbox         | 10   |
-| Torch, 1 hour     | 1    |
+| Torch             | 1    |
+
+A Light Source depletes according to *Overloaded Encounter Die* rolls and illuminates an area.
+
+**Candle**: 20' dim light. 6 per 1 slot. May be worn on a hat brim.
+
+**Lantern**: 40' bright light. 1 per slot. 1d6/2 fire damage if thrown. 1d6 on the second round. An oil flask refills a lantern and requires 1 slot.
+
+Oil is stored in the lantern. It may be thrown to start a fire. If it's worn instead of held, critical defense failures will light the wearer on fire.
+
+Some lanterns have shutters to quickly close them, filters or screens to dim them or a directional lens to focus them in one direction (a bulls-eye lantern.)
+
+**Tinderbox** requires 1D4 rounds to ignite a light source.
+
+**Torch**: 30’ bright light. 4 per one slot. 1D6/3 fire damage if used as a weapon.
+
+Unless stated otherwise, characters set lanterns and torches down when starting a fight.
 
 ## Armor
 
 | **Shield**   *(Defense +1, 1   slot, 1 quality)*         | 40   |
 | -------------------------------------------------------- | ---- |
-| **Helmet**   *(Defense +1, 1   slot, 1 quality)*         | 40   |
-| **Gambeson**   *(Defense 12, 1   slot, 3 quality)*       | 60   |
-| **Brigandine**    *(Defense 13, 2 slots,   4* quality*)* | 500  |
-| **Chain**    *(Defense 14, 3 slots,   5 quality)*        | 1200 |
-| **Half Plate**    *(Defense 15, 4 slots,   6 quality)*   | 4000 |
-| **Full Plate**    *(Defense 16, 5   slots, 7 quality)*   | 8000 |
+| **Helmet**   *(Defense +1, 1 slot*)         | 40   |
+| **Gambeson**   *(Defense 12, 1   slot)*       | 60   |
+| **Brigandine**    *(Defense 13, 2 slots)* | 500  |
+| **Chain**    *(Defense 14, 3 slots)*        | 1200 |
+| **Half Plate**    *(Defense 15, 4 slots)*   | 4000 |
+| **Full Plate**    *(Defense 16, 5   slots)*   | 8000 |
 
 Maximum Defense is 8, regardless of armor.
 
