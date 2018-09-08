@@ -129,12 +129,11 @@ Armor beyond light is usually funded and marked by factions. Wearing faction arm
 
 ## Weapons
 
-| **Dagger, Cudgel, Sickle,   Staff, etc.** *(d6 damage, 1 slot, 1 hand, 3 quality)* | 5    |
+| **Dagger, Cudgel, Sickle, Staff, etc.** *1 slot, 1 hand)*    | 5    |
 | ------------------------------------------------------------ | ---- |
-| **Spear, Sword, Mace,   Axe, Flail, etc.** *(d8 damage, 2 slots, 1 hand, 3 quality)* | 10   |
-| **Halberd, War Hammer,   Long Sword, Battle Axe, etc.** *(d10 damage, 3 slots, 2 hands, 3 quality)* | 20   |
-| **Sling** *(d4 damage, 1 slot, 1 hand,   3 quality)*         | 5    |
-| **Bow** *(d6 damage,  2 slots,*    *2 hands, 3 quality)*     | 15   |
+| **Spear, Sword, Mace, Axe, Flail, etc.** *(2 slots, 1 hand)* | 10   |
+| **Halberd, War Hammer, Long Sword, Battle Axe, etc.** *(3 slots, 2 hands)* | 20   |
+| **Bow** *(2 slots* *2 hands)*                                | 15   |
 | **Crossbow** *(d8 damage, 3 slots, 2   hands, 3 quality)*    | 60   |
 | **Quiver** *(contains arrows)*                               | 15   |
 
