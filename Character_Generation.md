@@ -6,7 +6,7 @@
 
 2. Note Attribute score **Modifiers**. **ATR MOD** = (ATR Score÷3) – 3, rounding down. 
 
-   You may consult the chart instead of using the formula.
+   You may consult the chart below instead of using the formula.
 
    | **Score**    | 3-5  | 6-8  | 9-11 | 12-14 | 15-17 | 18   |
    | :----------- | :--- | :--- | :--- | :---- | :---- | :--- |
@@ -16,14 +16,14 @@
 
 4. Roll for your background **Profession**. *Gain whatever skills and items are attached.* 
 
-5. You may also roll for a **Random Race**. Otherwise, you're human.
+5. You may choose a race if it's unlocked (by discovering something meaningful about its culture.) Otherwise, you're human.
 
 6. Note scores derived from the level chart and scores derived from attributes.
 
    - **Hit Points**. *Hit Points for a level 1 PC begin at Con - 4. After level 1, consult the Level Chart.*
    - **Attack** for a level 1 PC begins at 11. *After level 1, consult the Level Chart.*
    - **Defense** score = 10 + worn armor.
-   - **Stealth** = 5 + Dexterity Modifier - Encumbrance.
+   - **Stealth** = 5 + Dexterity Modifier. 
    - **Initiative** = Wisdom.
    - **Inventory Slots** = Strength+2.
 

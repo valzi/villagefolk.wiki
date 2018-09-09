@@ -118,108 +118,6 @@ Some lanterns have shutters to quickly close them, filters or screens to dim the
 
 Unless stated otherwise, characters set lanterns and torches down when starting a fight.
 
-## Armor
-
-| **Shield**   *(Defense +1, 1   slot, 1 quality)*         | 40   |
-| -------------------------------------------------------- | ---- |
-| **Helmet**   *(Defense +1, 1 slot*)         | 40   |
-| **Gambeson**   *(Defense 12, 1   slot)*       | 60   |
-| **Brigandine**    *(Defense 13, 2 slots)* | 500  |
-| **Chain**    *(Defense 14, 3 slots)*        | 1200 |
-| **Half Plate**    *(Defense 15, 4 slots)*   | 4000 |
-| **Full Plate**    *(Defense 16, 5   slots)*   | 8000 |
-
-Maximum Defense is 8, regardless of armor.
-
-Armor beyond light is usually funded and marked by factions. Wearing faction armor can have dangerous social consequences, especially if it's acquired unofficially.
-
-### Penalties for Untrained Armor Use
-
-| Type   | Max Untrained Defense | Movement and DEX penalty | Initiative Penalty |
-| ------ | --------------------- | ------------------------ | ------------------ |
-| Light  | 2                     | 1 Bane                   | -1                 |
-| Medium | 4                     | 2 Banes                  | -3                 |
-| Heavy  | 5                     | 2 Banes                  | -5                 |
-
-## Weapons
-
-| **Dagger, Cudgel, Sickle, Staff, etc.** *1 slot, 1 hand)*    | 5    |
-| ------------------------------------------------------------ | ---- |
-| **Spear, Sword, Mace, Axe, Flail, etc.** *(2 slots, 1 hand)* | 10   |
-| **Halberd, War Hammer, Long Sword, Battle Axe, etc.** *(3 slots, 2 hands)* | 20   |
-| **Bow** *(2 slots* *2 hands)*                                | 15   |
-| **Crossbow** *(d8 damage, 3 slots, 2   hands, 3 quality)*    | 60   |
-| **Quiver** *(contains arrows)*                               | 15   |
-
-**Dual Wielding**
-
-Each round, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
-
-**Two-Handed**
-
-Roll 2d6 and keep the higher for damage. 
-
-Pole weapons, most rifles, war hammers, long swords, battle axes.
-
-**Light or Improvised**
-
-D6/2 damage. 
-
-Clubs, furniture, torches, and (when used in melee) javelins, throwing knives, tomahawks.
-
-**Reach**
-
-Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker. 
-
-Pole weapons and spears.
-
-**Close**
-
-Close weapons allow damage while grappling. 
-
-Dagger, bagh naka, brass knuckles, etc.
-
-**Reactive** 
-
-When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can  complete their own attack. 
-
-Throwing knives, tomahawks and pistols.
-
-**Finesse** - Finesse weapons are handier then most arms and well suited to attack and defense. These weapons allow the near effortless switch between styles of combat and allow a point for point trade of attack bonus and AC - making a offensive combat a +2 to hit/-2 AC and Defensive combat a +2 AC/-2 Hit rather than the normal +2 hit/-4 AC or +2 AC/-4 to hit.
-
-Stabbing and other light or medium swords, such as arming swords and sabers, are the most common finesse weapon (cleaver like weapons are generally "Overpowering" weapons).
-
-**Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent. 
-
-Boarding axes, cutlasses and falchions.
-
-**Crushing** - Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF. 
-
-Maces.
-
-**Entangling** - Grant a +1 bonus to initiative.
-Flails, chain whips and barbed nets.
-
-### **Firearms**
-
-Require a powder horn or flask. **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
-
-3 rounds to **reload**.
-
-Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
-
-**Pistol** attacks receive a Bane to hit beyond 30'. Reactive. 
-
-**Derringers** are pistols for melee only. 1d6-2 damage. Easily hidden. Reactive.
-
-**Muskets -** high-range. 3 rounds to reload. **Bayonets** turn a musket into a spear (1d6 Damage  Reach modifier). Causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
-
-**Blunderbuss** – very short range. Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage and failure is 1D6/2 damage.
-
-### Grenades
-
-Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
-
 ## Clothing
 
 | Poor     | 10   |
@@ -328,5 +226,131 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 | Stronghold           | 100,000   |
 | Cathedral            | 500,000   |
 | Imperial Palace      | 2,500,000 |
+
+## Armor
+
+| **Shield**   *(Defense +1, 1   slot, 1 quality)*         | 40   |
+| -------------------------------------------------------- | ---- |
+| **Helmet**   *(Defense +1, 1 slot*)                      | 100  |
+| **Helmet with Chain Veil**   *(Defense +1, 1 slot*)      | 150  |
+| **Padded**   *(Defense 2, 3 slots)*                      | 100  |
+| **Leather**    *(Defense 2, 1 slots)*                    | 500  |
+| **Chain**    *(Defense 4, 3 slots)*                      | 1200 |
+| **Half Plate**    *(Defense 5, 4 slots)* Bane to Stealth | 4000 |
+| **Full Plate**    *(Defense 6, 5 slots)* Bane to Stealth | 8000 |
+
+Maximum Defense is 8, regardless of armor.
+
+Armor beyond light is usually funded and marked by factions. Wearing faction armor can have dangerous social consequences, especially if it's acquired unofficially.
+
+### Armor Materials
+
+Bone and wood
+
+Wood
+
+Hide
+
+Padded Cloth
+
+Plate
+
+### Penalties for Untrained Armor Use
+
+| Type   | Defense | DEX     | Initiative |
+| ------ | ------- | ------- | ---------- |
+| Light  | 2       | 1 Bane  | -1         |
+| Medium | 4       | 2 Banes | -3         |
+| Heavy  | 5       | 2 Banes | -5         |
+
+## Weapons
+
+| Name                                  | Traits           | Cost |
+| ------------------------------------- | ---------------- | ---- |
+| *1 slot, 1 hand*                      |                  | 5    |
+| **Dagger, bagh naka, brass knuckles** | Close            |      |
+| **Sickle**                            |                  |      |
+| **Staff**                             | +1 DEF           |      |
+| **Sap**                               | Subdual, Shock   |      |
+| *2 slots, 1 hand*                     |                  | 10   |
+| **Spear**                             | Reach            |      |
+| **Sword**                             | Finesse          |      |
+| **Mace**                              | Crushing         |      |
+| **Axe**                               | Cleaving         |      |
+| **Flail**                             | Entangling       |      |
+| *3 slots, 2 hands*                    |                  | 20   |
+| **Halberd**                           | Reach            |      |
+| **War Hammer, Maul**                  | Crushing         |      |
+| **Long Sword**                        | Exploding Damage |      |
+| **Battle Axe**                        | Overpowering     |      |
+
+**Ranged**
+
+| Name                                                    | Traits                     | Cost |
+| ------------------------------------------------------- | -------------------------- | ---- |
+| **Bow** *(2 slots* *2 hands)*                           |                            | 15   |
+| **Crossbow** *(d8 damage, 3 slots, 2 hands, 3 quality)* | Exploding Damage           | 60   |
+| **Quiver** *(contains arrows)*                          |                            | 15   |
+| **Throwing Knife**, **Tomahawk**                        | Reactive, (Light in Melee) | 5    |
+
+**Dual Wielding**
+
+Each round, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
+
+### Traits
+
+**Two-Handed**
+
+Roll 2d6 and keep the higher for damage. 
+
+**Light or Improvised**
+
+D6/2 damage. 
+
+**Reach**
+
+Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker. 
+
+**Close**
+
+Close weapons allow use while grappling or partially restrained.
+
+**Reactive** 
+
+When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can  complete their own attack. 
+
+**Finesse** - Finesse weapons allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
+
+**Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent. 
+
+**Crushing** - Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF. 
+
+**Entangling** - Grant a +1 bonus to initiative.
+
+**Shock:** On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a saving throw versus death to avoid being knocked out.
+
+**Subdual:** Does subdual damage.
+
+### **Firearms**
+
+Require a powder horn or flask. **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
+
+3 rounds to **reload**.
+
+Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
+
+**Pistol** attacks receive a Bane to hit beyond 30'. Reactive. 
+
+**Derringers** are pistols for melee only. 1d6-2 damage. Easily hidden. Reactive.
+
+**Muskets -** 2-handed. 3 rounds to reload. A **Bayonet** turns a musket into a spear. An attached bayonet causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
+
+**Blunderbuss** – very short range. Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage and failure is 1D6/2 damage.
+
+### Grenades
+
+Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
+
+## Notes
 
 Consider this rule: Any item that may be bundled allows 3 items to share a slot. This means nothing is 5 items or 2.

@@ -17,9 +17,9 @@ Random Profession + associated gear and dagger, club, or other minor implement o
 
 # Henchmen
 
-Henchmen require one half of their employer's share of loot and XP, but a Henchman can replace their dead employer as a player's character.
+Henchmen require one half of their employer's share of loot and XP. They only apply half of the XP that they earn. A Henchman can replace their dead employer as a player's character.
 
-They obey fair orders and act at the same time as their employer. Morale must be checked when the situation becomes worse than 
+They obey fair orders and act at the same time as their employer. They are bound to their employer and will not leave them to complete long-term plans. Morale must be checked when the situation worsens in a  way that might not be tolerable.
 
 A Henchman is generally hired from a faction, perhaps a guild.
 
