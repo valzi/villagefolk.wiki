@@ -19,7 +19,7 @@ Fatigue can be caused by:
 
 **Famished** Every 24 hours without food, lose one Constitution point.
 
-**Thirst** Lose 1d6 Con per day (per 12 hours if overheated) without water.
+**Thirst** Lose 1d6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source somewhere whenever outdoors unless the environment would indicate otherwise.
 
 **Stress** is rolled on the Encounter Die in certain adventure locations. (See *Time - Overloading the Encounter Die*.) When the party gains a stress point from the Encounter Die, mark it on the party sheet. It doesn't have any direct effect. 
 
