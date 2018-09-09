@@ -1,4 +1,6 @@
-# Checks
+# Rolls
+
+## Checks
 
 Sometimes, the referee might ask a player character to make a check against a stat to determine if a character accomplishes a task. For example, STR might be checked to attempt to push a heavy or stuck object, and Wisdom might be used to notice a hidden detail.
 
@@ -11,3 +13,7 @@ When making a roll in an advantageous circumstance, the player gains a Boon. Whe
 Each Bane or Boon is a d6. Of all the boons rolled, the highest number is subtracted from a roll's result. Of all banes rolled, the highest number is added to a roll's result.
 
 Banes and Boons cancel each other, so only Banes or only Boons will be added to a roll.
+
+## Rounding
+
+Some roll results are fractional and must be rounded. When rounding *anything*, round down.

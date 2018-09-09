@@ -1,73 +1,89 @@
 # Market
 
 * Prices are in silver pennies. 
-* Payment for things like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.*
+* Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.*
 
 ## Tools & Gear
 
-| Air Bladder            | 5    |
-| ---------------------- | ---- |
-| Bear Trap              | 20   |
-| Bedroll                | 10   |
-| Bellows                | 10   |
-| Black Grease           | 1    |
-| Block and Tackle       | 30   |
-| Book (Blank)           | 300  |
-| Book (Reading)         | 600  |
-| Bottle/Vial            | 1    |
-| Bucket                 | 5    |
-| Caltrops (bag)         | 10   |
-| Playing cards          | 3    |
-| Chain (10 ft)          | 10   |
-| Chalk (10 pieces)      | 1    |
-| Chisel                 | 5    |
-| Cookpots               | 10   |
-| Cowbell                |      |
-| Crowbar                | 10   |
-| Drill                  | 10   |
-| Face Paint/Makeup      | 10   |
-| Fishing Rod/Tackle     | 10   |
-| Glass Marbles (bag)    | 5    |
-| Glue (bottle)          | 1    |
-| Grappling Hook         | 10   |
-| Hammer                 | 10   |
-| Horn                   | 10   |
-| Hourglass              | 300  |
-| Incense (packet)       | 10   |
-| Iron Tongs             | 10   |
-| Ladder (10 ft)         | 10   |
-| Large Sponge           | 5    |
-| Lens                   | 100  |
-| Lockpicks              | 100  |
-| Manacles               | 10   |
-| Metal File             | 5    |
-| Mirror (small, silver) | 200  |
-| Musical Instrument     | 200  |
-| Nails (12)             | 5    |
-| Net                    | 10   |
-| Oilskin Bag            | 5    |
-| Oilskin Trousers       | 10   |
-| Padlock and Key        | 20   |
-| Perfume                | 50   |
-| Pick                   | 10   |
-| Pole (10ft)            | 5    |
-| Quill and Ink          | 1    |
-| Rope (50ft)            | 10   |
-| Sack                   | 1    |
-| Saw                    | 10   |
-| Shovel                 | 10   |
-| Small Bell             | 20   |
-| Soap                   | 1    |
-| Spike (iron)           | 5    |
-| Spike (wood)           | 1    |
-| Spiked boots           | 5    |
-| Spyglass               | 1000 |
-| Tar (Pot)              | 10   |
-| Tent (3 man)           | 100  |
-| Tent (personal)        | 50   |
-| Twine (300 ft)         | 5    |
-| Waterskin              | 5    |
-| Whistle                | 5    |
+| Item                                        | SP   | Bundle Amount |
+| ------------------------------------------- | ---- | ------------- |
+| Air Bladder                                 | 5    |               |
+| Bear Trap                                   | 20   |               |
+| Backpack                                    | 10   |               |
+| Bedroll                                     | 10   |               |
+| Bell                                        | 2    |               |
+| Bellows                                     | 10   |               |
+| Black Grease                                | 1    |               |
+| Block and Tackle                            | 30   |               |
+| Book (Blank)                                | 300  |               |
+| Book (Reading)                              | 600  |               |
+| Bottle/Vial (8 oz)                          | 1    |               |
+| Brush                                       | 5    |               |
+| Bucket                                      | 5    |               |
+| Caltrops (bag)                              | 10   |               |
+| Case, Leather for Scroll/Map                | 50   |               |
+| Case, Leather, Waterproofed, for Scroll/Map | 70   |               |
+| Playing cards                               | 3    |               |
+| Chain (10 ft)                               | 40   |               |
+| Chalk (10 pieces)                           | 1    |               |
+| Chisel                                      | 5    |               |
+| Compass                                     | 30   |               |
+| Cookpots                                    | 10   |               |
+| Cowbell                                     | 2    |               |
+| Crowbar                                     | 10   |               |
+| Drill                                       | 10   |               |
+| Face Paint/Makeup                           | 10   |               |
+| Fishing Rod/Tackle                          | 10   |               |
+| Glass Marbles (bag)                         | 5    |               |
+| Glue (bottle)                               | 1    |               |
+| Grappling Hook                              | 10   |               |
+| Hammer                                      | 10   |               |
+| Horn                                        | 10   |               |
+| Hourglass                                   | 300  |               |
+| Incense (packet)                            | 10   |               |
+| Iron Tongs                                  | 10   |               |
+| Ladder (10')                                | 10   |               |
+| Ladder, Folding (10')                       | 50   |               |
+| Large Sponge                                | 5    |               |
+| Lens                                        | 100  |               |
+| Lockpicks                                   | 100  |               |
+| Manacles                                    | 10   |               |
+| Metal File                                  | 5    |               |
+| Mirror (small, silver)                      | 200  |               |
+| Musical Instrument                          | 200  |               |
+| Nails (12)                                  | 5    |               |
+| Net                                         | 10   |               |
+| Oilskin Bag                                 | 5    |               |
+| Oilskin Trousers                            | 10   |               |
+| Padlock and Key                             | 20   |               |
+| Perfume                                     | 50   |               |
+| Pick                                        | 10   |               |
+| Pole (10'), Collapsible                     | -    | Bulky         |
+| Pole (10'), Collapsible                     | 250  |               |
+| Quill and Ink                               | 1    |               |
+| Rope, Hemp (50')                            | 10   | Bulky         |
+| Rope, Silk (50')                            | 250  |               |
+| Sack                                        | 1    |               |
+| Saw                                         | 10   |               |
+| Shovel                                      | 10   |               |
+| Small Bell                                  | 20   |               |
+| Soap                                        | 1    |               |
+| Spike (iron)                                | 5    |               |
+| Spiked boots                                | 5    |               |
+| Spyglass                                    | 1000 |               |
+| Tar (Pot)                                   | 10   |               |
+| Tent (3 man)                                | 100  |               |
+| Tent (personal)                             | 50   |               |
+| Thief's tools                               | 200  |               |
+| Tongs                                       | 10   |               |
+| Trowel                                      | 10   |               |
+| Twine (300')                                | 5    |               |
+| Waterskin                                   | 5    |               |
+| Whip, 3', 1 DMG                             | 10   |               |
+| Whistle                                     | 5    |               |
+| Whistle, Bird                               | 20   |               |
+
+A **spade** can dig a six cubic foot hole in an hour.
 
 ## Unusual Tools and Gear
 
@@ -76,8 +92,6 @@
 | Playing cards with an extra ace | 5    |
 | Set of Loaded Dice              | 5    |
 |                                 |      |
-
-
 
 ## Light
 
@@ -94,11 +108,11 @@ A Light Source depletes according to *Overloaded Encounter Die* rolls and illumi
 
 **Lantern**: 40' bright light. 1 per slot. 1d6/2 fire damage if thrown. 1d6 on the second round. An oil flask refills a lantern and requires 1 slot.
 
-Oil is stored in the lantern. It may be thrown to start a fire. If it's worn instead of held, critical defense failures will light the wearer on fire.
+**Oil** is stored in the lantern. It may be thrown to start a fire. If it's worn instead of held, critical defense failures will light the wearer on fire.
 
 Some lanterns have shutters to quickly close them, filters or screens to dim them or a directional lens to focus them in one direction (a bulls-eye lantern.)
 
-**Tinderbox** requires 1D4 rounds to ignite a light source.
+**Tinderbox** requires 1d6/2 rounds to ignite a light source.
 
 **Torch**: 30’ bright light. 4 per one slot. 1D6/3 fire damage if used as a weapon.
 
@@ -289,6 +303,7 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 
 | Laborer               | 1    |
 | --------------------- | ---- |
+| Crier                 | 1    |
 | Scribe                | 2    |
 | Archer                | 3    |
 | Mason                 | 4    |
@@ -313,3 +328,5 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 | Stronghold           | 100,000   |
 | Cathedral            | 500,000   |
 | Imperial Palace      | 2,500,000 |
+
+Consider this rule: Any item that may be bundled allows 3 items to share a slot. This means nothing is 5 items or 2.
