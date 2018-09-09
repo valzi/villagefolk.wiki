@@ -265,43 +265,60 @@ Plate
 
 ## Weapons
 
-| Name                                  | Traits           | Cost |
-| ------------------------------------- | ---------------- | ---- |
-| *1 slot, 1 hand*                      |                  | 5    |
-| **Dagger, bagh naka, brass knuckles** | Close            |      |
-| **Sickle**                            |                  |      |
-| **Staff**                             | +1 DEF           |      |
-| **Sap**                               | Subdual, Shock   |      |
-| *2 slots, 1 hand*                     |                  | 10   |
-| **Spear**                             | Reach            |      |
-| **Sword**                             | Finesse          |      |
-| **Mace**                              | Crushing         |      |
-| **Axe**                               | Cleaving         |      |
-| **Flail**                             | Entangling       |      |
-| *3 slots, 2 hands*                    |                  | 20   |
-| **Halberd**                           | Reach            |      |
-| **War Hammer, Maul**                  | Crushing         |      |
-| **Long Sword**                        | Exploding Damage |      |
-| **Battle Axe**                        | Overpowering     |      |
-
-**Ranged**
-
-| Name                                                    | Traits                     | Cost |
-| ------------------------------------------------------- | -------------------------- | ---- |
-| **Bow** *(2 slots* *2 hands)*                           |                            | 15   |
-| **Crossbow** *(d8 damage, 3 slots, 2 hands, 3 quality)* | Exploding Damage           | 60   |
-| **Quiver** *(contains arrows)*                          |                            | 15   |
-| **Throwing Knife**, **Tomahawk**                        | Reactive, (Light in Melee) | 5    |
-
 **Dual Wielding**
 
 Each round, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
 
+**Silver** weapons cost 10x the normal price and are Fragile.
+
+
+
+
+
+### Melee Weapons
+
+Melee weapons cause 1d6 + STR mod damage.  Exceptions exist in the list below.
+
+| Name                                  | Traits                     | Cost |
+| ------------------------------------- | -------------------------- | ---- |
+| *1 slot, 1 hand*                      |                            | 5    |
+| **Dagger, bagh naka, brass knuckles** | Close                      |      |
+| **Sickle**                            |                            |      |
+| **Garrote**                           | Close                      |      |
+| **Staff**                             | +1 DEF                     |      |
+| **Sap**                               | Subdual, Shock             |      |
+| *2 slots, 1 hand*                     |                            | 10   |
+| **Spear**                             | Reach                      |      |
+| **Sword**                             | Finesse                    |      |
+| **Mace**                              | Crushing                   |      |
+| **Axe**                               | Cleaving                   |      |
+| **Flail**                             | Entangling                 |      |
+| *3 slots, 2 hands*                    |                            | 20   |
+| **Halberd**                           | Reach, 2-handed            |      |
+| **War Hammer, Maul**                  | Crushing, 2-handed         |      |
+| **Long Sword**                        | Exploding Damage, 2-handed |      |
+| **Battle Axe**                        | Overpowering, 2-handed     |      |
+
+### Ranged Weapons
+
+On a successful hit, ranged weapons cause 1d6 damage.
+
+Ranged weapons may  be shot up to double their range, but a Bane is gained.
+
+Crossbow notes: Reload costs 1 Local Turn. Ownership incurs the death penalty under most governments. 
+
+| Name                                             | Traits                     | Range | Cost |
+| ------------------------------------------------ | -------------------------- | ----- | ---- |
+| **Bow** *(2 slots* *2 hands)*                    |                            | 60'   | 15   |
+| **Crossbow** *(1D6\*2 damage, 2 slots, 2 hands)* | Exploding Damage           | 100'  | 60   |
+| **Quiver** *(contains arrows)*                   |                            |       | 15   |
+| **Throwing Knife**, **Tomahawk**                 | Reactive, (Light in Melee) | 20'   | 5    |
+
 ### Traits
 
-**Two-Handed**
+**2-Handed**
 
-Roll 2d6 and keep the higher for damage. 
+Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damage
 
 **Light or Improvised**
 
@@ -353,4 +370,4 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 
 ## Notes
 
-Consider this rule: Any item that may be bundled allows 3 items to share a slot. This means nothing is 5 items or 2.
+Consider this rule: Any item that may be bundled allows 4 items to share a slot. This means nothing is 5 items or 2.
