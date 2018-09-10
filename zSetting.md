@@ -6,9 +6,9 @@ Misuse and overuse of magic convinced most of the planet's spirits (who are spel
 
 Civilization gradually declined. Governments fell. Cities and other settlements were abandoned by seekers of change. 
 
-Some sought undiminished magic closer to the source, so they said, down below. Their holes and stairwells litter the lands,and some go very deep. 
+Some sought undiminished magic closer to the source, so they said, down below. Their holes and stairwells litter the lands,and some go very deep. (*Those who went furthest are in the Veins of the Earth.*)
 
-Others believed magic resources would be plentiful above and boarded giant white slabs of stone that carried them into the sky. Some slabs never left, but there's no evidence that they're hollow or that they have openings. 
+Others believed magic resources would be plentiful above and boarded giant white slabs of stone that carried them into the sky. Some slabs never left, but there's no evidence that they're hollow or that they have openings. (*This may allow one-way travel to Fomalhaut*.)
 
 ## Magic Now
 
