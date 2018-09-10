@@ -43,6 +43,14 @@ Have not declined mentally.
 Are mostly pacifistic
 Hate magic but know more about it than anyone - they remember the old days. 
 
+https://en.wikipedia.org/wiki/Ancient_Egyptian_concept_of_the_soul
+
+Ka and Ba
+
+Aye, one part goes off to be judged, one hangs out with the body for all time
+
+One is the Vital Essence and the other is the personality in the simplest terms
+
 ## Notes
 
 Humanoids are replaced or reskinned as human cultures - whenever they're not outright removed.
