@@ -1,8 +1,8 @@
 ## Ruination
 
-The world used to be full of spells, spell-driven technology and technology to drive spells. 
+The world used to be full of spells, spell-driven technology and technology to drive spells.
 
-Misuse and overuse of magic convinced the spirits (who are spells) that the environment was no longer a suitable habitat. 
+Misuse and overuse of magic convinced most of the planet's spirits (who are spells) that the environment was no longer a suitable habitat.
 
 Civilization gradually declined. Governments fell. Cities and other settlements were abandoned by seekers of change. 
 
@@ -14,7 +14,7 @@ Others believed magic resources would be plentiful above and boarded giant white
 
 Magic is no longer missing, but no one knows that or how to use it, so that's mostly irrelevant.
 
-No one knows how to make magic do much of anything. Those that do only use it for mundane purposes. A few dabblers claim to have learned to manipulate spells, but those who aren't especially superstitious and gullible don't believe the witches are anything but charlatans preying on the weak of mind. Their spells are simple and unreliable. 
+No one knows how to make magic do much of anything, beyond the mundane. A few dabblers claim to have learned to manipulate spells, but those who aren't especially superstitious and gullible don't believe the witches are anything but charlatans preying on the weak of mind. Their spells are simple and unreliable. 
 
 Magical artifacts often work when first found but usually fizzle out after d4 uses and occasionally backfire (1 in 10 chance.) This is because they need to be reinvoked after all this time or because the spirit that powered and inhabited them finally escaped.
 
