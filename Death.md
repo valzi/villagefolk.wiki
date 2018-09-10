@@ -65,3 +65,7 @@ Become unconscious, then save vs Constitution to prevent permanence. (D4 for min
 | 6        | Change personality and lose one level. Permanent, no save.   |
 | 7        | Intelligence and Wisdom reduced 3.                           |
 | 8        | Intelligence reduced to 1.                                   |
+
+## Death
+
+When a character dies, the player creates a new character takes control of a Henchman or an unleveled ally or neutral character.
