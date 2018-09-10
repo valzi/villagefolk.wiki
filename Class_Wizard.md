@@ -1,23 +1,21 @@
 
 # Wizards
 
-Starting Equipment: spellbook, ink, quill. Some schools may give additional items.
-
-Starting Skill: see Backgrounds
-
-A: +1 MD, +1 Spell Slot, +2 Spells (1-6), Spell Breeding
-
-B: +1 MD, +1 Spell Slot, +1 Spell (1-8), Book Casting
-
-C: +1 MD, +1 Spell Slot +1 Spell (1-10), Friendly Spell
-
-D: +1 MD, +1 Spell Slot, Master of Magics
+Starting Equipment: spellbook, ink, quill. Some wizard schools may give additional items.
 
 You gain +1 Magic Die (MD) and +1 Spell Slot for each Wizard template you possess, to a maximum of 4 each.
 
-When you first gain a Wizard template, you must choose a school from the list below. You cannot change schools later.
+A: +2 Spells (roll 1D6 on your spell list), Spell Breeding
 
-As you level, you will gain spells from your school’s spell list. You still can learn and cast spells from outside your school, but until you cast them 8 times, MD spent on them only return on a 1, rather than a 1-3.
+B: +1 Spell (roll 1D8 on your spell list), Book Casting
+
+C: +1 Spell (roll 1D10 on your spell list), Friendly Spell
+
+D: Master of Magics
+
+When you first gain a Wizard template, you must choose a school. You cannot change schools later.
+
+As you level, you will gain spells from your school’s spell list. You can learn and cast spells from outside your school by other methods.
 
 **Spell Breeding**
 You can attempt to crossbreed and combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
@@ -26,9 +24,8 @@ b) a random spell from a random spell list
 c) a [mutant ](http://goblinpunch.blogspot.ca/2016/05/mutant-spells.html)version of one of the two spells
 
 When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for
-a) every 1 gp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
+a) every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
 b) the number of Wizard templates you possess
-
 c) each ritual preparation you describe to the GM
 d) the number of times you'd previously cast the spells you are combining
 
