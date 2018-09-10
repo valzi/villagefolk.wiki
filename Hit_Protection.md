@@ -1,4 +1,4 @@
-# Hit Points
+# Hit Protection
 
 A Player Character's maximum Hit Points are derived from Constitution as shown on the Level Chart.
 

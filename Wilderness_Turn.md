@@ -17,23 +17,27 @@ Encounters are checked once when the party is sleeping, once per hex moved throu
 
 The following tables show *typical* results on a d6. You may wish to use different probabilities for specific locations.
 
-### Plains, Roads
+**Plains, Roads**
 
 | 1-3     | 4          | 5              | 6         |
 | ------- | ---------- | -------------- | --------- |
 | Nothing | Non-combat | Encounter Omen | Encounter |
 
-### Desert, Forest, Hills
+**Desert, Forest, Hills**
 
 | 1-2     | 3          | 4              | 5-6       |
 | ------- | ---------- | -------------- | --------- |
 | Nothing | Non-combat | Encounter Omen | Encounter |
 
-### Jungle, Mountains, Swamp
+**Jungle, Mountains, Swamp**
 
 | 1       | 2          | 3              | 4-6       |
 | ------- | ---------- | -------------- | --------- |
 | Nothing | Non-combat | Encounter Omen | Encounter |
+
+### Omens
+
+Each encounter has an Omen. If the PCs are moving slowly and cautiously, they will get the Omen before they run into the Encounter. They might have time to douse their lights, hide, observe, or plan an ambush. As they learn to recognize Omens, they will be able to plan and manipulate encounters. Not all encounters are hostile; the usual Reaction rolls still apply. 
 
 ## Weather
 
