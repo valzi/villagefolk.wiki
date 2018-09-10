@@ -2,6 +2,8 @@
 
 When a wizard's mind expands (by gaining a class template), it provides more room for comprehending nearby spirits. When this happens, whatever spirit the wizard is nearest to and capable of understanding (determined by a roll on a wizard school's table) enters their skull. A spirit trapped in a skull is a spell.
 
+Spells are creatures, not techniques.  You cannot prepare three copies of one spell unless you have three copies in your spellbook. You do not learn spells, they make nests in your skull. 
+
 ## Storing Spells
 
 A Wizard's **skull** may contain 4 spell slots. Spells typically remain in a dead Wizard's skull for one day and may be extracted in a laboratory.
