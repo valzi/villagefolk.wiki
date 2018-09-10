@@ -5,13 +5,13 @@ Starting Equipment: spellbook, ink, quill. Some wizard schools may give addition
 
 You gain +1 Magic Die (MD) and +1 Spell Slot for each Wizard template you possess, to a maximum of 4 each.
 
-A: +2 Spells (roll 1D6 on your spell list), Spell Breeding
+**A: +2 Spells (roll 1D6 on your spell list), Spell Breeding**
 
-B: +1 Spell (roll 1D8 on your spell list), Book Casting
+**B: +1 Spell (roll 1D8 on your spell list), Book Casting**
 
-C: +1 Spell (roll 1D10 on your spell list), Friendly Spell
+**C: +1 Spell (roll 1D10 on your spell list), Friendly Spell**
 
-D: Master of Magics
+**D: Master of Magics**
 
 When you first gain a Wizard template, you must choose a school. You cannot change schools later.
 
@@ -20,13 +20,18 @@ As you level, you will gain spells from your school’s spell list. You can lear
 **Spell Breeding**
 You can attempt to crossbreed and combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
 a) a random spell from your spell list (roll 1d10)
+
 b) a random spell from a random spell list
+
 c) a [mutant ](http://goblinpunch.blogspot.ca/2016/05/mutant-spells.html)version of one of the two spells
 
 When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for
 a) every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
+
 b) the number of Wizard templates you possess
+
 c) each ritual preparation you describe to the GM
+
 d) the number of times you'd previously cast the spells you are combining
 
 **Book Casting**
