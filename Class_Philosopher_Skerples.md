@@ -1,10 +1,10 @@
 # Philosopher
 
 Starting Equipment: 3 books (any subjects), ink, quill, paper, dagger
-A: Book Learning, Literacy
-B: Obscure Knowledge
-C: A Reputation for Wisdom, Deep Learning
-D: Danger Sense, Self Control
+**A: Book Learning, Literacy**
+**B: Obscure Knowledge**
+**C: A Reputation for Wisdom, Deep Learning**
+**D: Danger Sense, Self Control**
 
 You gain +2 to Save vs Fear for each Philosopher template you possess.
 

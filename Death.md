@@ -10,6 +10,12 @@ All Attribute damage may be recovered as usual unless noted otherwise.
 
 Severe bleeding or head trauma cause unconsciousness.
 
+## Scars
+
+When you are taken to 0 HP or below, you get a **Scar**. (Scars only occur in deadly situations, not training.)
+
+- Your first Scar adds **D6HP to your Maximum.**
+
 ## Injuries
 
 | **Roll** | **Effect**                                                   |
@@ -38,12 +44,12 @@ Severe bleeding or head trauma cause unconsciousness.
 
 Roll 1d4 when appropriate. Reroll if the result does not fit the situation.
 
-| **Roll** | **Effect**                                                |
-| -------- | --------------------------------------------------------- |
-| 1        | Head (D6: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blind) |
-| 2        | Torso/Groin (Constitution)                                |
-| 3        | Arm (Strength)                                            |
-| 4        | Hand (Dexterity)                                          |
+| **Roll** | **Effect**                                                   |
+| -------- | ------------------------------------------------------------ |
+| 1        | Head (D8: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blind 7-8 Disfigured) |
+| 2        | Torso/Groin (Constitution)                                   |
+| 3        | Arm (Strength)                                               |
+| 4        | Hand (Dexterity)                                             |
 
 ### Brain Damage
 
@@ -57,5 +63,5 @@ Become unconscious, then save vs Constitution to prevent permanence. (D4 for min
 | 4        | Save vs lowest Attribute (Wisdom, Intelligence, or Constitution) at the start of battle. Flee on failure. Permanent, no save. |
 | 5        | Unable to speak. Permanent, no save.                         |
 | 6        | Change personality and lose one level. Permanent, no save.   |
-| 7        | Intelligence and Wisdom become 3.                            |
-| 8        | Intelligence is 1.                                           |
+| 7        | Intelligence and Wisdom reduced 3.                           |
+| 8        | Intelligence reduced to 1.                                   |

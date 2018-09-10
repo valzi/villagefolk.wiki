@@ -28,3 +28,8 @@
    - **Inventory Slots** = Strength+2.
 
 7. **Name** character.
+
+8. The party shares a debt of 100,000 SP. Ask the Referee about your Debtor. They'll make things hard if you don't continue your payments. Your next character will inherit your debt.
+
+9. Ask the Referee about your Rival. The Referee has rolled or will roll a rival character who is also leading expeditions for treasure.
+
