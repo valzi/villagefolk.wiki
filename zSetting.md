@@ -1,6 +1,8 @@
 ## Ruination
 
-The world used to be full of spells, spell-driven technology and technology to drive spells, but misuse of magic and overuse of magic convinced the spirits (who are spells) that the environment was no longer a suitable habitat. 
+The world used to be full of spells, spell-driven technology and technology to drive spells. 
+
+Misuse and overuse of magic convinced the spirits (who are spells) that the environment was no longer a suitable habitat. 
 
 Civilization gradually declined. Governments fell. Cities and other settlements were abandoned by seekers of change. 
 
