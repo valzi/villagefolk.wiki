@@ -1,7 +1,7 @@
 
 # Goliard
 
-**Gear:** robes, walking stick (as quarterstaff), 3 wineskins full of cheap wine.
+**Gear:** walking stick (as quarterstaff), 3 wineskins full of cheap wine.
 
 A: Provoke, Fortune's Wheel, Dissolute
 
