@@ -12,7 +12,7 @@ For every Duelist template you have, gain +1 initiative.
 
 **D: Kinetic Sense**
 
-Starting Equipment: 
+Starting Equipment: Sword, dagger (or pistol if readily available), gambeson, pipe and tobacco.
 
 ## Anticipation
 

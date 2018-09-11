@@ -233,7 +233,7 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 | -------------------------------------------------------- | ---- |
 | **Helmet**   *(Defense +1, 1 slot*)                      | 100  |
 | **Helmet with Chain Veil**   *(Defense +1, 1 slot*)      | 150  |
-| **Padded**   *(Defense 2, 3 slots)*                      | 100  |
+| **Padded (Gambeson)**   *(Defense 2, 3 slots)*           | 100  |
 | **Leather**    *(Defense 2, 1 slots)*                    | 500  |
 | **Chain**    *(Defense 4, 3 slots)*                      | 1200 |
 | **Half Plate**    *(Defense 5, 4 slots)* Bane to Stealth | 4000 |
