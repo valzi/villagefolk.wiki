@@ -1,23 +1,5 @@
 ### Thieves aboard the Appolyon
 
-
-
-Below are the skills that Specialist's aboard the HMS Apollyon can train in and gain skills in.  Specialists begin with 5 skill points (with a limit of 2 maximum on a skill to start) and advance at a rate of 3 points per level, but a limit of spending 2 maximum on a skill.*
-
-**FIGHTING SKILLS** 
-
-**Duelist -** Specialized in one-handed weapons. Duelist skills only work when the Duelist is faced with a single opponent that may attack them that round. 
-
-| **Duelist**                                                  |
-| ------------------------------------------------------------ |
-| *Duelist* - Use DEX or STR modifier to increase melee ATK and damage. Double damage on 19 or 20. |
-| *Anticipation* - Skilled duelists develop the ability to predict an opponents next move, and so gain a +1 bonus to AC and a +1 bonus to Initiative. |
-| *Cold Blooded* - The Duelist remains calm in battle and strikes with the intent of killing his enemies as quickly as possible +1 Damage. |
-| *Uncanny Speed* - The specialist's rigorous training has made her unnaturally fast and she now strikes with +1 hit and gains a +1 to Initiative. |
-| *Lethal Strikes* - The specialist has become an advanced student of anatomy and terrifyingly accurate and now receives a critical strike on any roll above 16. Additionally, a hit roll of a natural 20 will kill any opponent with HD less than that of the duelist. |
-| *Kinetic Sense* - The Duelist has developed abnormal situational and kinetic awareness and can use duelist skills even when fighting up to two plus his Dexterity bonus number of opponents. |
-
-
 **Pugilist -** These Specialists are practiced unarmed combat and their skills are only effective when they are not wielding any weapon (fist weapons might be allowable under some circumstances). This discipline includes bare knuckle pit fighters and agile ninja types.
 
 | **Pugilist**                                                 |
@@ -202,18 +184,7 @@ Awareness
 
 ###  
 
-Hedge Magic – 
 
-Specialists often pick up a little bit of everything, including magic. While a dabbler will never compete with a trainer wizard, a little magical knowledge can provide an unexpected advantage to a Specialist.
-
-| **Hedge Magic**                                              |
-| ------------------------------------------------------------ |
-| *Defensive Wards* – The Specialist hasn't learned to cast spells, but has learned simple precautions to make magic less effective on her. Charms against the evil eye, elemental wards and other mystical bits provide a +1 to all Saves vs. Spells and Wands. |
-| *Learned* - Knowing anything about magic requires a great deal of systematic thinking and often a copious amount of reading. |
-| *Read Magic* – With practice and diligent study the Specialist is able to slowly pick out the meaning from Magical texts and obscure languages and may use scrolls of spells up to 4th Level. |
-| *Counterspell* – Not a proficient caster the Specialist still has enough understanding to distract and stymie the castings of magicians under his level and may counter any spell (using normal counterspell rules) he has read off a scroll or witnessed cast before at a -2. |
-| *Magic Knowledge* – The Specialist has a basic understanding of the practice of magic and can often identify magical works and effects as a mage might. On a successful intelligence check the Specialist can look at a magical effect or item and know that it is magical. |
-| *Casting –* The Specialist has the developed the ability to actually memorize and cast spells. Specialist may now cast Magic – User Spells as a mage of 3 less levels, but is limited to 1st and level spells.. |
 
 Appraisal 
 

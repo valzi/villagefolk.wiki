@@ -1,16 +1,16 @@
 # Duelist
 
-For every Duelist template you have, gain +1 initiative.
+For every Duelist template you have, gain +1 Initiative. 
 
 *Duelist abilities only work when the Duelist is faced with a single opponent to defend against that round.*
 
-**A: Anticipation +1DEF**
+**A: Anticipation, +1DEF**
 
-**B: Surgical**
+**B: Surgery**
 
-**C: Lethal Strikes**
+**C: Lethality**
 
-**D: Kinetic Sense**
+**D: Sensitivity **
 
 Starting Equipment: Sword, dagger (or pistol if readily available), gambeson, pipe and tobacco.
 
@@ -18,14 +18,14 @@ Starting Equipment: Sword, dagger (or pistol if readily available), gambeson, pi
 
 After successfully defending against an attack, make a free attack with a Bane.
 
-## Surgical
+## Surgery
 
-Use DEX or STR modifier to increase melee ATK and damage. Double damage on 1 or 2.
+Use DEX or STR MOD to increase melee ATK and damage. Double damage on an ATK roll of 1 or 2.
 
-## Lethal Strikes
+## Lethality
 
-Double damage on ATK rolls of 4 or less. Additionally, a hit roll of a natural 1 will (normally) kill any opponent with HD less than that of the duelist.
+Double damage on ATK rolls of 4 or less. Additionally, an ATK roll of 1 will (normally) kill any opponent with HD less than the level of the duelist.
 
-## Kinetic Sense
+## Sensitivity
 
-The Duelist can use duelist skills even when fighting up to two plus his Dexterity bonus number of opponents.
+The Duelist can use duelist skills even when fighting up to 2 + DEX MOD opponents.
