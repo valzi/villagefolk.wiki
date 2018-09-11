@@ -3,7 +3,7 @@
 Instead of attacking, a PC may attempt a combat maneuver against an enemy.
 
 1. Roll a check (usually Dexterity.) 
-2. Add a Boon if the enemy would find it difficult to prevent this Manuever or add a Bane if the enemy would be likely to prevent it. 
+2. Add a Boon if the enemy would find it difficult to prevent this Maneuver or add a Bane if the enemy would be likely to prevent it. 
 3. If it succeeds, the maneuver occurs.
 4. If it fails, the enemy prevents the maneuver, putting the PC in a disadvantageous situation if possible.
 
@@ -11,7 +11,4 @@ Instead of attacking, a PC may attempt a combat maneuver against an enemy.
 
 Shoving, tripping, disarming, grappling.
 
-Breaking through enemy lines to engage in melee beyond the first rank.
-
-
-
+Breaking through enemy lines to engage in melee beyond the first rank. (This will probably require an attack roll before the the maneuver, depending on circumstances.)

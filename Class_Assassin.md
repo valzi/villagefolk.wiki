@@ -2,34 +2,42 @@
 
 For every Assassin template you have, gain +1 Stealth. 
 
-**A: Asassination, Backstab**
+**A: Assassinate, Poison**
 
-**B: Deadly**
+**B: Opportunist, Paralyzing Poison**
 
-**C: Snipe**
+**C: Dramatic Infiltration, Draining Poison**
 
-**D: Anatomy**
+**D: Deadly Opportunist, Artisanal Poison**
 
 Starting Equipment: dagger, gambeson, black hood.
 
-## Assassination
+## Assassinate
 
-When undetected or unexpected, strike at melee-range to kill a human/humanoid. Targets with more HD than the level of the Assassin save to take backstab damage.
+For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat. 
 
-## Backstab
+## Poison
 
-Attacks from behind inflict X3 damage. (Stealth, maneuvering, and flanking may allow this.)
+Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage. 
 
-## Deadly
+## Opportunist
 
-A successful ATK roll of 4 or less inflicts 2x damage.
+Whenever you get a situational bonus to an Attack roll (surprise, elevation, etc) you deal an additional +1d6 damage.
 
-## Anatomy
+## Paralyzing Poison
 
-*Backstabs* inflict 4x damage. The *Deadly* ability now inflicts 3x damage.
+Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
 
-## Snipe
+## Dramatic Infiltration
 
-*Assassination* now applies to ranged weapons.
+You may declare that you are leaving the area then later declare yourself to have been one of the minor NPCs present all along, friend or enemy. You can also just walk back in undisguised.
+
+## Draining Poison
+
+Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to an ability score of your choice for 1d6 hours.
+
+## Deadly Opportunist
+
+The damage from your Opportunist ability increases to +2d6 total.
 
 ## Mechanical Notes

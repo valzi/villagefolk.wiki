@@ -1,67 +1,25 @@
-# Thieves aboard the Appolyon
-
-## **Pugilist**
-These Specialists are practiced unarmed combat and their skills are only effective when they are not wielding any weapon (fist weapons might be allowable under some circumstances). This discipline includes bare knuckle pit fighters and agile ninja types.
-
-| **Pugilist**                                                 |
-| ------------------------------------------------------------ |
-| *Fisticuffs –* Specialist is able to strike opponents with her hands and feet for 1D4 damage + STR bonus per attack. |
-| *Grappling* - The Specialist has become an expert in wrestling, dirty fighting and crippling his opponents. If the Specialist elects to grapple an enemy he will do only 1D2 damage on a successful strike, but will prevent the enemy from attacking that round as they struggle. While grappling the pugilist is easier to hit and suffers a 1 point penalty to AC. |
-| *Toughness* - Specialist has become used to the pain of combat +1 HP per Level. |
-| *Nimble* - Specialist is Nimble and gains +1 bonus to AC when wearing any armor that they have the skill "Efficient Use" in. |
-| *Stunning Blows* - On a successful strike the opponent of the pugilist is stunned and will strike at -1 to hit plus an additional -1 to hit for every point of Strength bonus the Specialist has. Additionally a pugilist with this level of training will do 1D6 points of damage + STR bonus per attack. |
-| *Deadly Blows* - The Specialist knows the secrets of deadly pressure points and spine snapping holds and on a to hit roll of a natural 20 will kill any opponent with HD equal to or below his own. Pugilists of this level of ability also gain +1 attack per round. |
-
-## **Two Weapons** 
-A specialization that depends on the use of two one handed weapons being wielded, one in each hand. Both hands may wield any one-handed weapon as limited by the below skill chart.
-
-| **Dual Weapon Skills**                                       |
-| ------------------------------------------------------------ |
-| *Basic Skill* - Specialist may use a large weapon in the dominant hand and a small or medium weapon in the other hand. If the main weapon attack misses, Specialist receives an additional attack at -1 to hit with the secondary weapon. |
-| *Defensive Weapon* - Specialist can adopt a defensive stance with their off-hand weapon and will gain a 1 point bonus to AC when doing so. The off-hand weapon cannot be used to attack if used defensively. |
-| *Feint* - The Specialist can use their off hand weapon to feint or distract an enemy, receiving a +1 (+1 an additional +1 for every DEX over 15/max +3) with a strike from their main weapon. May not use other striking or Defensive options with this skill. |
-| *Balanced Use* - Specialist has become effectively ambidextrous and may use any one-handed weapon in either hand without penalty. Always receives an off-hand weapon attack, even when first attack hits. |
-| *Flowing Blows* - Specialist's blows flow into each other in a complicated pattern of constant attacks. Specialist may use attacks to strike multiple targets and gains + 1 Attack per round. |
-| *Two Weapon Mastery* - Specialist is a master of dual weapon combat, all strikes are at +1 to hit when using two weapons and critical hit chance is increase to a natural 18,19 or 20. If using a weapon defensively Specialist gains an additional +1 AC (beyond Defensive Weapon Bonus) |
-
-## Firearms
-
-Familiarity and practice with firearms generally makes the gunman more accurate and efficient using any kind of powder and shot weapon.
 
 | **Firearms**                                                 |
 | ------------------------------------------------------------ |
-| *Basic Training* - A deeper understanding and familiarity with firearms allows the specialist to conduct preventative maintenance and avoid overcharging weapons. Any misfire or fumble will simply be a jam rather than an explosion. Friendly fire is still possible. |
 | *Marksmanship* - The specialist is a trained shootist. +1 to hit. |
-| *Quickdraw* - The specialist can fire multiple shots quickly and without a loss of accuracy. The shooter gains +1 to initiative, +1 shot per round with multi-shot weapons and +1 aimed shot with automatic weapons. |
-| *Sniper* - The shooter's aiming skills are incredible, an additional +1 to hit. When braced and having at least 2 rounds to prepare the Specialist receives an additional bonus of +1 damage per die for the first shot (Counts towards exploding damage). |
-| *Two Gun Mojo/Fast Reload* - The gun has become and extension of the Specialist's self. Two pistols may be used simultaneously without any penalty and when reloading the shooter may do it in 1/2 the time. |
-| *Dead-Eye* - The uncanny, and perhaps supernatural ability of the shooter to place bullets into the vitals of her enemies. A natural 20 will kill any opponent of up to equal HD to the specialist, and do x3 damage to all others. Specialist receives an additional +1 damage (this is counted for exploding damage purposes)**.** |
+| *Quickdraw* -. The shooter gains +1 to initiative. |
+| *Sniper* -  +1 to hit. When braced and having at least 2 rounds to prepare the Specialist receives an additional bonus of +1 damage per die for the first shot (Counts towards exploding damage). |
+| *Two Gun Mojo/Fast Reload* - Two pistols may be used simultaneously without any penalty and when reloading the shooter may do it in 1/2 the time. |
+| *Dead-Eye* -  A natural 20 will kill any opponent of up to equal HD to the specialist, and do x3 damage to all others. Specialist receives an additional +1 damage (this is counted for exploding damage purposes)**.** |
 
 ## Missile Weapons
 
-Specialists and Froglings often specialize in muscle powered missile weapons, from thrown axes, daggers, harpoons and spears to bows and crossbows. The abilities below may only be used with missile weapons, but become quite lethal as skill increases.
+thrown axes, daggers, harpoons and spears to bows and crossbows. The abilities below may only be used with such missile weapons. 
 
 | **Missile Weapons**                                          |
 | ------------------------------------------------------------ |
-| *Trained* - The Specialist has trained extensively with missile weapons and gains +1 to damage due to the accuracy of his attacks with them. Additionally he knows how to use special shot (such as flaming arrows) if it is available. |
-| *Marksmanship* - Additional training focused on hitting moving target allows the specialist +1 to hit with missile weapons. |
-| *Quick Shot* - Specialist can fire or throw missile weapons more quickly than most without a loss of accuracy and gains +1 attack/per round with missile weapons. |
-| *Crippling Shot* - The Specialist can shoot to injure and cripple. At the Specialist's request a shot can be used to damage and tangle an enemy's shield (-1 to AC) or to otherwise interfere with his fighting ability (-1 to enemy to hit). These shots do 1/2 damage and can only be used once per enemy. |
-| *Deadly Shot* - The uncanny, and perhaps supernatural ability of the Specialist to place her shots into the vitals of her enemies. A natural 20 will kill any opponent of up to equal HD to the Specialist, and do x3 damage to all others. Specialist receives an additional +1 damage. |
-| *Uncanny Aim* - Any natural roll over 15 cause a critical hit (assuming it hits at all) as the Specialist's missile seem to seek the vital organs of his targets with unerring accuracy. |
+| *Quick Shot* gains +1 attack/round with missile weapons. |
+| *Crippling Shot*  (-1 to enemy AC) or (-1 to enemy to hit). These shots do 1/2 damage and can only be used once per enemy. |
+| *Uncanny Aim* - Successful ATK roll of 1-4 causes x2 damage  |
 
 
 ## **Climbing**
 Acrobatic climbing skill far beyond the normal ability of even a practiced climber, this skill allows the Specialist to make their way up sheer surfaces, silently and without tools (though proper tools provide a +1 bonus)
-
-| **Climbing**                                                 |
-| ------------------------------------------------------------ |
-| *Basic Climbing* – Thief may climb smooth or sheer surfaces n a 1 in 6 chance. |
-| *Practiced Climbing* – Thief may climb smooth or sheer surfaces on a 2 in 6 chance. Additionally thief has become skilled at the use of climbing gear and any climbing route they set up will give a bonus equal to the thief climbing skill to other climbers. |
-| *Strengthened Sinews* – Long practice in climbing difficult surfaces has increased the thief's Strength by one point. |
-| *Adept Climbing* - Thief may climb smooth or sheer surfaces on a 3 in 6 chance. |
-| *Expert Climbing* - Thief may climb smooth or sheer surfaces on a 4 in 6 chance. |
-| *Master Climbing* – Thief may climb smooth or sheer surfaces on a 5 in 6 chance. Additionally thief has learned to fall gracefully and will take no damage for falls up to 40'. |
 
 
 
@@ -73,10 +31,10 @@ is the ability to do without and to find what is needed in the wilderness, witho
 | ------------------------------------------------------------ |
 | *Basic Survival* – The Survivalist can find food, shelter and water in almost any environment and will do so on a 1 in 6 chance (with bonuses or penalties depending on the resources of the specific environment). Each additional person who requires food and shelter will penalize the Specialist. |
 | *Tracking* – The Survivalist can track creatures or men over wild ground (but will be penalized in dungeon corridors) and determine the number, direction and health of his quarry. All tracking skills require a Survival Skill check – which is now at 2 in 6. |
-| *Detect Poison* – Knowledge of wild foods and animal poisons has given the Survivalist the ability to determine is something is poisonous with a Wisdom check. This skill does not work on magical poisons. The Specialist now also has a 3 in 6 chance with survival skills |
-| *Toughness* – Long privation and rough living has toughened the Specialist increasing CON by 1. In addition the Suvivialist now can find food shelter and water on a 4 in 6. |
-| *Awareness* – The Specialist’s instincts have been honed by long time in the wilds, and they, nor any party with them, can no longer be surprised. |
-| *Herbalism* – In any environment the Specialist can discover natural remedies to many ailments. On a successful survival room (now raised to 5 out of 6) the Specialist can slow poison or provide first aid that heals 1D6 points of damage to a wounded comrade. |
+| *Detect Poison* – Determine if something is poisonous (not *poisoned*) with a Wisdom check. This skill does not work on magical poisons.
+
+Party can not be surprised in wilderness. |
+| *Herbalism*
 
 ## Stealth 
 

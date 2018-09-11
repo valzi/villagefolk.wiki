@@ -2,30 +2,43 @@
 
 Acrobat abilities only work in light armor.
 
-**A: Acrobat, +1 AC**
+Gain +1 Defense while unarmored per template.
 
-**B: Disarm**
+**A: Tricky**
 
-**C: Precise, +1 to Initiative.**
+**B: Cat Feet, Great Escape**
 
-**D: Rapid Attack**
+**C: Acrobatics, Lucky**
+
+**D: Redirect, Tricky Tricky**
 
 Starting Equipment:
 
-## Acrobat
+## Tricky
 
-Acrobatic leaps and similar maneuvers usually automatically succeed, if reasonable. When something the manuever is so difficult that it requires a check, the roll will have a Boon.
+Boon to Combat Maneuver rolls. When rolling a 1 on an ATK roll, get a free Combat Maneuver attempt.
 
-## Disarm
+## Cat Feet
 
-Take an enemy's weapon into your hand (dropping whatever was in it before) on an ATK roll of 1 or 2.
+Treat your falls as if they were 20' shorter.
 
-## Precise
+## Great Escape
 
-May apply either DEX MOD or STR MOD to ATK and damage.
+Once per day, you can escape from something that is restraining you that you could plausibly escape from. This includes grapples, lynchings, and awkward social situations, but not sealed coffins.
 
-## Rapid Attack
+## Acrobatics
 
-Make an extra Attack each round.
+You can jump 2x as far.
+
+## Lucky
+
+Once per day, you can reroll one of your d20 rolls.
+
+## Redirect
+When an enemy misses you with a melee attack, you may force them to make another attack against another target within range. This attack is made with a -4 penalty against an adjacent target of your choice.
+
+## Tricky Tricky
+
+When rolling a 1-3 on an ATK roll, get a free Combat Maneuver attempt.
 
 ## Mechanical Notes
