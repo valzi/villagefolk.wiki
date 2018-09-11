@@ -4,9 +4,9 @@ For every Duelist template you have, gain +1 initiative.
 
 *Duelist abilities only work when the Duelist is faced with a single opponent to defend against that round.*
 
-**A: Surgical**
+**A: Anticipation +1DEF**
 
-**B: Anticipation, +1 DEF**
+**B: Surgical**
 
 **C: Lethal Strikes**
 
