@@ -51,19 +51,6 @@ Specialists and Froglings often specialize in muscle powered missile weapons, fr
 | *Uncanny Aim* - Any natural roll over 15 cause a critical hit (assuming it hits at all) as the Specialist's missile seem to seek the vital organs of his targets with unerring accuracy. |
 
 
-## **Agility**
-These skills are for Specialists who specialize in fast and agile melee using quickness and accuracy rather than brawn.
-
-| **Agility**                                       |
-| ------------------------------------------------- |
-| *Fast*                                            |
-| *Acrobatic* -                                     |
-| *Nimble* - +1 to AC in light armor                |
-| *Quickness* - +1 to all saving throws.            |
-|                                                   |
-| *Flowing Strikes* Make an extra attack per round. |
-
-
 ## **Climbing**
 Acrobatic climbing skill far beyond the normal ability of even a practiced climber, this skill allows the Specialist to make their way up sheer surfaces, silently and without tools (though proper tools provide a +1 bonus)
 
