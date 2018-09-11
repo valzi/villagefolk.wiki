@@ -6,9 +6,9 @@ For every Assassin template you have, gain +1 Stealth.
 
 **B: Opportunist, Paralyzing Poison**
 
-**C: Dramatic Infiltration, Draining Poison**
+**C: Infiltration, Draining Poison**
 
-**D: Deadly Opportunist, Artisanal Poison**
+**D: Deadly Opportunist**
 
 Starting Equipment: dagger, gambeson, black hood.
 
