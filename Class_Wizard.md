@@ -18,18 +18,20 @@ As you level, you will gain spells from your school’s spell list. You can lear
 
 ## **Spell Breeding**
 You can attempt to combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
-a) a random spell from your spell list (roll 1d10)
 
-b) a random spell from a random spell list
+1) a random spell from your spell list (roll 1d10)
 
-When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for
-a) every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
+2) a random spell from a random spell list
 
-b) the number of Wizard templates you possess
+When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for:
 
-c) each ritual preparation you describe to the GM
+1) every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
 
-d) the number of times you'd previously cast the spells you are combining
+2) the number of Wizard templates you possess
+
+3) each ritual preparation you describe to the GM
+
+4) the number of times you'd previously cast the spells you are combining
 
 ## **Book Casting**
 You can cast from a scroll or a spellbook in a way that does not consume the scroll. This allows you to cast directly from your spellbook without loading the spell into your brain first. You do not gain the bonus MD that consuming a scroll generates. You must declare you are casting a spell from a book before initiatives are rolled for the turn. You automatically go last in the initiative round, and you automatically fumble the spell if you take any damage during the round. The spell vanishes from the scroll or book and returns the next morning.
