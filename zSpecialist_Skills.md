@@ -1,6 +1,6 @@
 # Thieves aboard the Appolyon
 
-##**Pugilist**
+## **Pugilist**
 These Specialists are practiced unarmed combat and their skills are only effective when they are not wielding any weapon (fist weapons might be allowable under some circumstances). This discipline includes bare knuckle pit fighters and agile ninja types.
 
 | **Pugilist**                                                 |
@@ -24,7 +24,7 @@ A specialization that depends on the use of two one handed weapons being wielded
 | *Flowing Blows* - Specialist's blows flow into each other in a complicated pattern of constant attacks. Specialist may use attacks to strike multiple targets and gains + 1 Attack per round. |
 | *Two Weapon Mastery* - Specialist is a master of dual weapon combat, all strikes are at +1 to hit when using two weapons and critical hit chance is increase to a natural 18,19 or 20. If using a weapon defensively Specialist gains an additional +1 AC (beyond Defensive Weapon Bonus) |
 
-## Firearms - 
+## Firearms
 
 Familiarity and practice with firearms generally makes the gunman more accurate and efficient using any kind of powder and shot weapon.
 
@@ -104,45 +104,6 @@ Many Specialists find stealth important to survival. If the goal is to find and 
 | *Beast Handler* – Pack Handler has the skill and empathy to train and handle strange and unusual beast that have been subdued – Beasts must have less HD than handler and handler must take 1 week per HD of the beast and pass a Wisdom check in order to successfully tame a beast, even after it is subdued. |
 | *Animal Companion* – The Pack Handler has become more comfortable around animals than around other sentients and has developed a special relationship with one special creature. These creature will have the same HD as the handler and attacks for +2 damage, it is remarkably intelligent and communicate with the Handler almost as well as if the two could speak. |
 
-## Awareness
-
-Working within the hull and facing it's myriad dangers can put a person on edge. This isn't always a bad thing, as a specialist with keen skills of observation can detect things others miss. Traps, Secret doors, Sloping chambers and Concealed treasures can all be noticed with this skill.
-
-| **Awareness**                                                |
-| ------------------------------------------------------------ |
-| *Caution* - The Specialist is an extra cautious person and on a roll of 1 in 6 will notice things others wouldn't – hidden doors, gentle slopes in the floor, strange footprints. This skill may also be used for listening, when something more than a regular listening roll is required. |
-| *Observation* – The Specialist has become more paranoid and observant and can spot hidden things with a 2 in 6 chance. |
-| *Quick Reactions* – The Specialist is quick on his feet and notices things before others. He will gain a +1 to initiative and can spot the hidden on a 3 in 6. |
-| *Watchful* – Hardly anything escapes the senses of the Specialist, who can now detect hidden on a 4 in 6 chance. |
-| *Vigilant* – The Specialist nor any party with the Specialist may be surprised and the Specialist can spot hidden on a 5 in 6. |
-| *Sixth Sense* – The Specialist has become so attuned to danger that he has an unnatural ability to sense trouble and gains 1 Wisdom to represent this. |
-
-## Appraisal 
-
-– Sometimes knowing the value of salvaged objects is almost as valuable salvaging the objects in the first place.
-
-| **Appraisal**                                                |
-| ------------------------------------------------------------ |
-| *Appraise Gems and Jewelry* – The appraiser may appraise valuable metals and stones on a 1 in 6 chance. |
-| *Art Connoisseurship* - The Appraiser can now identify valuable art objects for their artistic content, not simply their material value. Appraisal skill increases to 2 in 6. |
-| *Antiquities* – The Specialist's Appraisal skill goes up to a 3 in 6 chance and they may also value antiquities and other random items of salvage. On a successful appraisal roll, followed by a successful intelligence check the appraiser will be able to determine the nature of the object as well. |
-| *Forgery* – The Appraiser may forge objects that appear to be valuable at 1/10 the cost of the value on a successful appraisal roll, and their appraisal skill increases to 4 in 6. Forgeries may be detected by a successful appraisal roll. |
-| *Detect Magic* – The appraiser is able to detect magical items by examining them closely, on a successful appraisal roll they will also know a small amount about the item's history. |
-| *Master Appraiser* – The Appraiser is highly skilled and can determine the value of almost everything. Appraisal skill is now 5 in 6. |
-
-## Confidence Artistry
-
-– Not all thieves depend on quick fingers and stealth, and many learn that tricking, bluffing and charming a mark or enemy can be just as effective as poisoned knives and ambush attacks. By building the skills of Confidence Artistry a Specialist can become an excellent negotiator and leader as well as a trickster or mountebank.
-
-| **Confidence Artistry**                                      |
-| ------------------------------------------------------------ |
-| *Ingratiating* – The Specialist has a gift with people, or has trained to learn the tricks of social interaction and gains +1 Charisma. |
-| *Intimidation* – The Specialist may belittle and demean his enemies , making them doubt their abilities and fear his, and all when he spends at least an entire round doing so his enemies will lose one point of Morale. |
-| *Disguise* – The Confidence Artist has learned to disguise himself as someone else. Those he doesn't know must save vs. spells to determine he is disguised and even those familiar with him must make a successful Wisdom check to determine that the Specialist is disguised. |
-| *Amiability –* The Con Artist is a natural diplomat, or has the ability to project likeability, he is able to talk those he encounters into a better response to him than normal. All reaction rolls will be made at a bonus of one point if the Specialist has a chance to speak to those he encounters. |
-| *Hypnotism –* Through the art of fast talk and compelling narrative, or the use of tiny shiny objects the Specialist may effectively cast hypnotism on 1 intelligent humanoid that can understand her speech. |
-| *Charming* – With concerted effort and a bit of time the Specialist can sweet talk almost anyone. This effect is like the spell charm person, and can be attempted once per session. Of course the target still gets a saving throw. |
-
 ## Tinkering
 
 – The Apollyon is an artificial environment, and its people technologically inclined. The ability to interact with and even understand mechanical devices is useful. At the simplest levels of skill it can be used to open locks and disarm mechanical traps, while more advanced tinkers can unwind magical or ancient technological wards and plant or disarm explosives.
@@ -155,19 +116,6 @@ Working within the hull and facing it's myriad dangers can put a person on edge.
 | *Organized Mind* – All this messing with fiddly parts has required that the Specialist develop a more organized mind, and she gains +1 Intelligence. |
 | *Explosives/Arcane Tinker* – Through long study and practice the Specialist has learned to apply his skills to magical locks and traps and now has the ability to open simple locks 4 out of 6 times. Additionally the Specialist understands explosives and may set up demolitions and safely build bombs using his Tinkering skill. |
 | *Engineer* – At this point the Specialist is a highly trained engineer, capable of finding and disarming simple traps simple mechanical locks with ease, 5 out of 6 times and is capable detecting the age and nature machines with a simple Wisdom check. |
-
-## Huckster Faith
-
-Some Specialists turn to religion as a way of dealing with the horrors within the hull. This group contains unschooled true believers, lapsed seminary students, conniving religious con artist and madmen. Still this skil also often allows a Specialist some measure of access to divine power. 
-
-| **Huckster Faith**                                           |
-| ------------------------------------------------------------ |
-| *Fractured Faith* – The Specialist is a wayward follower or half trained convert of some religion. Still they possess some knowledge of religion and can determine the presence of divine magic or the holiness of objects and people with a Wisdom check. |
-| *Holy Fool* – Despite the Huckster's lack of conventional faith the god's still favor her, and the Specialist gains +1 to all Saves. |
-| *Sublime* – The Specialist has a certain vaguely spiritual charm. Both a calm meditative demeanor and oleaginous charm are encompassed by this skill, which adds 1 CHR. |
-| *Holy Presence* – Despite the dubious nature of the Specialist's faith the gods have endowed him with some level of power and the Specialist may turn undead as a Cleric 2 levels lower and with a -3 to their roll. |
-| *Firebrand Preacher –* For either the purposes of bilking the faithful or earnest, if misguided religious conviction, the Specialist has become an effective lay preacher and may spread the world of his religion, inciting crowds 1D6+LVL people in a crowd (or more if his cause is especially good) to take actions he proposes for the purpose of religion. Saving throws vs. Poison are allowed, and the time that the preacher can whip his followers into a frenzy is limited to a simple task or a few hours. |
-| *Death Bed Conversion* – The Specialist may petition his deity when faced with certain death or an equally terrible situation. A successful Save vs. Death will allow the Huckster to avoid death much of the time through divine intervention. This skills is subjective and the benefit is determined by situation and GM whim. In no case can this skill be used again until the Specialist has accomplished a major question on behalf of the deity petitioned. |
 
 ## Sleight of Hand
 
@@ -209,15 +157,6 @@ The specialist has learned the skill of medicine or other non-magical healing an
 | *Toxicology* – The Specialist is now skilled enough to attempt to arrest the effect of poison. If the Specialist works on a poisoned individual for the rest of the encounter after they have failed a save, the victim may make another saving throw to only be rendered unconscious. |
 | *Anatomy* – Knowledge of the body's systems and anatomy allow the specialist to strike vital areas more effectively. Critical hits are now achieved on a natural 19 or 20. |
 | *Epidemiology –* The Doctor has an understanding of disease and may attempt to cure disease on a successful Intelligence check. If the check is successful the victim receives |
-
-
-
-
-
-
-
-## Deft 
-(adapted from the Whitehack)
 
 
 
