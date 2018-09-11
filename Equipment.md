@@ -350,7 +350,9 @@ When attacked while wielding a reactive weapon the defender will receive an auto
 
 ### **Firearms**
 
-Require a powder horn or flask. **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
+Require a powder horn or flask. 
+
+**Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
 
 3 rounds to **reload**.
 
