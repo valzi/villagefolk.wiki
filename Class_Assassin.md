@@ -28,7 +28,7 @@ Whenever you get a situational bonus to an Attack roll (surprise, elevation, etc
 
 Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
 
-## Dramatic Infiltration
+## Infiltration
 
 You may declare that you are leaving the area then later declare yourself to have been one of the minor NPCs present all along, friend or enemy. You can also just walk back in undisguised.
 
