@@ -50,30 +50,18 @@ Specialists and Froglings often specialize in muscle powered missile weapons, fr
 | *Deadly Shot* - The uncanny, and perhaps supernatural ability of the Specialist to place her shots into the vitals of her enemies. A natural 20 will kill any opponent of up to equal HD to the Specialist, and do x3 damage to all others. Specialist receives an additional +1 damage. |
 | *Uncanny Aim* - Any natural roll over 15 cause a critical hit (assuming it hits at all) as the Specialist's missile seem to seek the vital organs of his targets with unerring accuracy. |
 
-## **Light Armor** 
-Training in the use of light armor mostly focuses on making up for its defects. Light armor includes: padded, leather, scale, chain and banded armors as well as back and breast plate. Again these skills only apply when wearing light armor.
-
-| **Light Armor**                                              |
-| ------------------------------------------------------------ |
-| *Efficient Use* - Allows the use of light armor without movement penalty and allows the fighter to move and act almost as easily as would unarmored. With this skill a Specialist may even swim in light armor, though diving and actual combat in armor in any armor heavier than leather is still penalized. |
-| *Nimble* - Specialist is Nimble and gains +1 to AC when wearing any armor that they have the skill "Efficient Use" in. |
-| *Quickness* - With the added protection of his armor the Specialist is still quick enough to better able to avoid magical and other unexpected attacks, gaining a +1 to all saving throws. |
-| *Deflection* - The Specialist has learned the art of taking blows on the reinforced portions of his armor and gains a 1 point bonus to AC. |
-| *Rapid Attack* - A trained Specialist in light armor may attack more quickly than a Specialist in heavy armor could ever believe possible, +1 Attack every two rounds. |
-| *Endurance* - Long use of even light armor will harden a person, and the Specialist gains +1 HP per HD. |
-
 
 ## **Agility**
 These skills are for Specialists who specialize in fast and agile melee using quickness and accuracy rather than brawn.
 
-| **Agility**                                                  |
-| ------------------------------------------------------------ |
-| *Fast* - Specialist is quick, gaining +1 to Initiative.      |
-| *Acrobatic* - Specialist is capable of acrobatic leaps and similar feats, while there is some general utility to this skill, the most practical combat use is the ability to quickly leap back from combat |
-| *Nimble* - Specialist is Nimble and gains +1 to AC when wearing any armor that they have the skill "Efficient Use" in. |
-| *Quickness* - Specialist can use his speed and agility to dodge or avoid most attacks including magical attacks and gains +1 to all saving throws. Specialist may also opt to use DEX bonus instead of STR for melee to hit and damage bonuses. |
-| *Disarm* - Using her agility the Specialist can opt disarm an enemy on a critical hit. This attack will only work on opponents with a weapon, and will reduce them to unarmed attack until they can recover their weapon. |
-| *Flowing Strikes* - At this level of skill each of the Specialist's strikes is a set up for the next and she can attack far quicker than all but the most skilled, + 1 Attack. |
+| **Agility**                                       |
+| ------------------------------------------------- |
+| *Fast*                                            |
+| *Acrobatic* -                                     |
+| *Nimble* - +1 to AC in light armor                |
+| *Quickness* - +1 to all saving throws.            |
+|                                                   |
+| *Flowing Strikes* Make an extra attack per round. |
 
 
 ## **Climbing**
