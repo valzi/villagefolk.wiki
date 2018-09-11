@@ -2,13 +2,13 @@
 
 For every Duelist template you have, gain +1 initiative.
 
-Duelist abilities only work when the Duelist is faced with a single opponent to defend against that round.
+*Duelist abilities only work when the Duelist is faced with a single opponent to defend against that round.*
 
-**A: Surgical **
+**A: Surgical**
 
 **B: Anticipation, +1 DEF**
 
-**C: Lethal Strikes **
+**C: Lethal Strikes**
 
 **D: Kinetic Sense**
 
@@ -19,10 +19,10 @@ Starting Equipment:
 Use DEX or STR modifier to increase melee ATK and damage. Double damage on 1 or 2.
 
 ## Anticipation
-After successfully defending against an attack, get a free attack but at half damage.
+After successfully defending against an attack, make a free attack with a Bane.
 
 ## Lethal Strikes
-Double damage on attack rolls of 4 or less. Additionally, a hit roll of a natural 1 will kill any opponent with HD less than that of the duelist.
+Double damage on ATK rolls of 4 or less. Additionally, a hit roll of a natural 1 will kill any opponent with HD less than that of the duelist.
 
 ## Kinetic Sense
 The Duelist can use duelist skills even when fighting up to two plus his Dexterity bonus number of opponents.

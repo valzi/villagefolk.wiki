@@ -322,7 +322,7 @@ Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damag
 
 **Light or Improvised**
 
-D6/2 damage. 
+1D6-2 damage.
 
 **Reach**
 
@@ -360,7 +360,7 @@ Don't track plentiful **ammo**, only rare stuff. However, if something happens t
 
 **Pistol** attacks receive a Bane to hit beyond 30'. Reactive. 
 
-**Derringers** are pistols for melee only. 1d6-2 damage. Easily hidden. Reactive.
+**Derringers** are pistols for melee only. 1d6 damage. Easily hidden. Reactive.
 
 **Muskets -** 2-handed. 3 rounds to reload. A **Bayonet** turns a musket into a spear. An attached bayonet causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
 
