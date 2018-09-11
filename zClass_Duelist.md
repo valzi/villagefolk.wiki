@@ -2,7 +2,7 @@
 
 For every Duelist template you have, gain +1 Initiative. 
 
-*Duelist abilities **only** work when the Duelist is threatened by a single opponent to possibly defend against that round.*
+*Duelist abilities **only** work when the Duelist is threatened by a single opponent to defend against that round.*
 
 **A: Anticipation, +1DEF**
 
