@@ -38,7 +38,7 @@ Using 80 sp of ingredients purchased from criminal contacts, you can create drai
 
 ## Artisanal Poison
 
-With 6 facts, a sample of blood or hair from a target, and 40 sp of ingredients purchased from criminal contacts, you can make a poison that is A) lethal after 1d6 minutes, B) permanently paralytic, or C) deals 2d6 permanent damage to an ability score of your choice, but only for the specific target whose facts and blood or hair you have. No effect on other targets. 
+With 6 facts, a sample of blood or hair from a target, and 80 sp of ingredients purchased from criminal contacts, you can make a poison that is A) lethal after 1d6 minutes, B) permanently paralytic, or C) deals 2d6 permanent damage to an ability score of your choice, but only for the specific target whose facts and blood or hair you have. No effect on other targets. 
 
 ## Deadly Opportunist
 

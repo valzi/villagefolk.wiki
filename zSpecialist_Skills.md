@@ -42,7 +42,7 @@ Many Specialists find stealth important to survival. If the goal is to find and 
 
 | **Stealth**                                                  |
 | ------------------------------------------------------------ |
-| *Concealment* – on a roll of 1 in 6 the Specialist may conceal himself in almost any environment (even fairly bare locations). He may also move silently with the same chance of success |
+
 | *Silent Climbing* – The Specialist's general stealth skill increases to 2 in 6, and she is now capable of climbing walls, ropes and ladders silently and/or unseen. |
 | *Aquatic Stealth* – On a successful Stealth check (now a 3 in 6 chance) the Specialist may even move unseen and silently through water, swimming or wadding. |
 | *Dexterous* – Hiding and Sneaking has given the Specialist a great deal of poise and muscle control, increasing Dexterity by 1. |
