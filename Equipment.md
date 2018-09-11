@@ -322,7 +322,7 @@ Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damag
 
 **Light or Improvised**
 
-1D6-2 damage.
+1D6-1 damage.
 
 **Reach**
 

@@ -14,15 +14,18 @@ For every Duelist template you have, gain +1 initiative.
 
 Starting Equipment: 
 
-
-## Surgical
-Use DEX or STR modifier to increase melee ATK and damage. Double damage on 1 or 2.
-
 ## Anticipation
+
 After successfully defending against an attack, make a free attack with a Bane.
 
+## Surgical
+
+Use DEX or STR modifier to increase melee ATK and damage. Double damage on 1 or 2.
+
 ## Lethal Strikes
-Double damage on ATK rolls of 4 or less. Additionally, a hit roll of a natural 1 will kill any opponent with HD less than that of the duelist.
+
+Double damage on ATK rolls of 4 or less. Additionally, a hit roll of a natural 1 will (normally) kill any opponent with HD less than that of the duelist.
 
 ## Kinetic Sense
+
 The Duelist can use duelist skills even when fighting up to two plus his Dexterity bonus number of opponents.
