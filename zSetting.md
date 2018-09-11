@@ -2,7 +2,7 @@
 
 The world used to be full of spells, spell-driven technology and technology to drive spells.
 
-Misuse and overuse of magic convinced most of the planet's spirits (who are spells) that the environment was no longer a suitable habitat.
+Misuse and overuse of magic convinced the spells (all spells are spirits) that the environment was no longer a suitable habitat.
 
 Civilization gradually declined. Governments fell. Cities and other settlements were abandoned by seekers of change. 
 
