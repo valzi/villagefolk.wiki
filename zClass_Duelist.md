@@ -1,24 +1,28 @@
 # Duelist
 
-Specialized in one-handed weapons.
+For every Duelist template you have, gain +1 initiative.
 
-Duelist skills only work when the Duelist is faced with a single opponent to defend against that round.
+Duelist abilities only work when the Duelist is faced with a single opponent to defend against that round.
 
-## Duelist
+**A: Surgical **
 
-Use DEX or STR modifier to increase melee ATK and damage. Double damage on 19 or 20.
+**B: Anticipation, +1 DEF**
+
+**C: Lethal Strikes **
+
+**D: Kinetic Sense**
+
+Starting Equipment: 
+
+
+## Surgical
+Use DEX or STR modifier to increase melee ATK and damage. Double damage on 1 or 2.
 
 ## Anticipation
-Skilled duelists develop the ability to predict an opponents next move, and so gain a +1 bonus to AC and a +1 bonus to Initiative.
-
-## Cold Blooded
-The Duelist remains calm in battle and strikes with the intent of killing his enemies as quickly as possible +1 Damage.
-
-## Uncanny Speed
-The specialist's rigorous training has made her unnaturally fast and she now strikes with +1 hit and gains a +1 to Initiative.
+After successfully defending against an attack, get a free attack but at half damage.
 
 ## Lethal Strikes
-The specialist has become an advanced student of anatomy and terrifyingly accurate and now receives a critical strike on any roll above 16. Additionally, a hit roll of a natural 20 will kill any opponent with HD less than that of the duelist.
+Double damage on attack rolls of 4 or less. Additionally, a hit roll of a natural 1 will kill any opponent with HD less than that of the duelist.
 
 ## Kinetic Sense
-The Duelist has developed abnormal situational and kinetic awareness and can use duelist skills even when fighting up to two plus his Dexterity bonus number of opponents.
+The Duelist can use duelist skills even when fighting up to two plus his Dexterity bonus number of opponents.
