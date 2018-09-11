@@ -35,7 +35,7 @@ You can jump 2x as far.
 Once per day, you can reroll one of your d20 rolls.
 
 ## Redirect
-When an enemy misses you with a melee attack, you may force them to make another attack against another target within range. This attack is made with a -4 penalty against an adjacent target of your choice.
+When an enemy misses you with a melee attack, you may force them to make another attack against another target within range. This attack is made with a Bane against an adjacent target of your choice.
 
 ## Tricky Tricky
 
