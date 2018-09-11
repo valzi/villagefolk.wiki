@@ -1,6 +1,7 @@
-### Thieves aboard the Appolyon
+# Thieves aboard the Appolyon
 
-**Pugilist -** These Specialists are practiced unarmed combat and their skills are only effective when they are not wielding any weapon (fist weapons might be allowable under some circumstances). This discipline includes bare knuckle pit fighters and agile ninja types.
+##**Pugilist**
+These Specialists are practiced unarmed combat and their skills are only effective when they are not wielding any weapon (fist weapons might be allowable under some circumstances). This discipline includes bare knuckle pit fighters and agile ninja types.
 
 | **Pugilist**                                                 |
 | ------------------------------------------------------------ |
@@ -11,7 +12,8 @@
 | *Stunning Blows* - On a successful strike the opponent of the pugilist is stunned and will strike at -1 to hit plus an additional -1 to hit for every point of Strength bonus the Specialist has. Additionally a pugilist with this level of training will do 1D6 points of damage + STR bonus per attack. |
 | *Deadly Blows* - The Specialist knows the secrets of deadly pressure points and spine snapping holds and on a to hit roll of a natural 20 will kill any opponent with HD equal to or below his own. Pugilists of this level of ability also gain +1 attack per round. |
 
-**Two Weapons** - A specialization that depends on the use of two one handed weapons being wielded, one in each hand. Both hands may wield any one-handed weapon as limited by the below skill chart.
+## **Two Weapons** 
+A specialization that depends on the use of two one handed weapons being wielded, one in each hand. Both hands may wield any one-handed weapon as limited by the below skill chart.
 
 | **Dual Weapon Skills**                                       |
 | ------------------------------------------------------------ |
@@ -22,11 +24,9 @@
 | *Flowing Blows* - Specialist's blows flow into each other in a complicated pattern of constant attacks. Specialist may use attacks to strike multiple targets and gains + 1 Attack per round. |
 | *Two Weapon Mastery* - Specialist is a master of dual weapon combat, all strikes are at +1 to hit when using two weapons and critical hit chance is increase to a natural 18,19 or 20. If using a weapon defensively Specialist gains an additional +1 AC (beyond Defensive Weapon Bonus) |
 
-Firearms - 
+## Firearms - 
 
 Familiarity and practice with firearms generally makes the gunman more accurate and efficient using any kind of powder and shot weapon.
-
- 
 
 | **Firearms**                                                 |
 | ------------------------------------------------------------ |
@@ -37,11 +37,7 @@ Familiarity and practice with firearms generally makes the gunman more accurate 
 | *Two Gun Mojo/Fast Reload* - The gun has become and extension of the Specialist's self. Two pistols may be used simultaneously without any penalty and when reloading the shooter may do it in 1/2 the time. |
 | *Dead-Eye* - The uncanny, and perhaps supernatural ability of the shooter to place bullets into the vitals of her enemies. A natural 20 will kill any opponent of up to equal HD to the specialist, and do x3 damage to all others. Specialist receives an additional +1 damage (this is counted for exploding damage purposes)**.** |
 
-
-
-Missile Weapons –
-
- 
+## Missile Weapons
 
 Specialists and Froglings often specialize in muscle powered missile weapons, from thrown axes, daggers, harpoons and spears to bows and crossbows. The abilities below may only be used with missile weapons, but become quite lethal as skill increases.
 
@@ -54,24 +50,8 @@ Specialists and Froglings often specialize in muscle powered missile weapons, fr
 | *Deadly Shot* - The uncanny, and perhaps supernatural ability of the Specialist to place her shots into the vitals of her enemies. A natural 20 will kill any opponent of up to equal HD to the Specialist, and do x3 damage to all others. Specialist receives an additional +1 damage. |
 | *Uncanny Aim* - Any natural roll over 15 cause a critical hit (assuming it hits at all) as the Specialist's missile seem to seek the vital organs of his targets with unerring accuracy. |
 
-Assassin 
-
-Not all killing is fighting, and Assassins specialize in the cold art of murder. They are generally distrusted, but their abilities are also sought. While much of what Assassins do is inapplicable to real combat, certain skill shave overlap, and Assassins can become deadly fighters, even if it is simply because they lack any hesitation towards killing. 
-
-| **LVL** | **Assassin**                                                 |
-| ------- | ------------------------------------------------------------ |
-| 1       | *Back stab* – The Assassin may attack an opponent from behind, and inflict X3 damage when she does so. This may be accomplished by stealth, subterfuge or targeting an enemy who is distracted by another attacker. |
-| 2       | *Assassination* – When undetected or unexpected the assassin may make a sudden strike that kills any human/humanoid target if it hits. Targets with HD higher than the Assassin are allowed a save vs. Death to take backstab damage. |
-| 3       | *Schemer* – Long practice planning and plotting the details of assassination operations has given the Assassin practiced reasoning skills. +1 Intelligence. |
-| 4       | *Deadly Strikes* – Assassin has no mercy or sense of proportion when it comes to killing and will cause a critical strike on a 17,18,19 or 20 (assuming these rolls hit). |
-| 5       | *Anatomy* - The Assassin's knowledge of anatomy has increased to the point that their critical hits are unusually effective doing 3x damage and their backstab likewise increase to 4x damage. |
-| 6       | *Killshot* – Specialist may now Assassinate targets with ranged weapons, killing any human/humanoid target on a successful hit. Targets with HD higher than the Assassin are allowed a save vs. Death to take backstab damage. |
-
-
-
-
-
-**Light Armor** - Training in the use of light armor mostly focuses on making up for its defects. Light armor includes: padded, leather, scale, chain and banded armors as well as back and breast plate. Again these skills only apply when wearing light armor.
+## **Light Armor** 
+Training in the use of light armor mostly focuses on making up for its defects. Light armor includes: padded, leather, scale, chain and banded armors as well as back and breast plate. Again these skills only apply when wearing light armor.
 
 | **Light Armor**                                              |
 | ------------------------------------------------------------ |
@@ -83,7 +63,8 @@ Not all killing is fighting, and Assassins specialize in the cold art of murder.
 | *Endurance* - Long use of even light armor will harden a person, and the Specialist gains +1 HP per HD. |
 
 
-**Agility** - These skills are for Specialists who specialize in fast and agile melee using quickness and accuracy rather than brawn.
+## **Agility**
+These skills are for Specialists who specialize in fast and agile melee using quickness and accuracy rather than brawn.
 
 | **Agility**                                                  |
 | ------------------------------------------------------------ |
@@ -94,24 +75,9 @@ Not all killing is fighting, and Assassins specialize in the cold art of murder.
 | *Disarm* - Using her agility the Specialist can opt disarm an enemy on a critical hit. This attack will only work on opponents with a weapon, and will reduce them to unarmed attack until they can recover their weapon. |
 | *Flowing Strikes* - At this level of skill each of the Specialist's strikes is a set up for the next and she can attack far quicker than all but the most skilled, + 1 Attack. |
 
-WILDERNESS SKILLS
 
-Swimming
-
- 
-
-– The ability to act under or in the water very useful aboard the Apollyon, as many of the decks are flooded, and many other areas contain submerged areas.
-
-| **Swimming**                                                 |
-| ------------------------------------------------------------ |
-| *Swimming –* Swimmer can move in the water without making a Strength check for long periods of time. |
-| *Diving* -The Swimmer may dive and move underwater without additional penalty and more submerged at their normal swimming rate.  The Swimmer also becomes proficient with simple breathing equipment such as snorkels. |
-| *Submerged Combat* – Swimmer may act normally to attack and defend in a watery environment without penalty. Swimmer may even wear and fight in any armor they has the skill of “Efficent Use” in. |
-| *Deep Breathing* – Specialist has learned secrets of diving and may stay submerged for for their Con value of rounds without air.  The Swimmer's CON value also increases by 1. |
-| *Advanced Swimming* – Specialist is an incredibly strong Swimmer and may swim at their normal movement rate for their Con worth of rounds, before returning to their normal ½ movement rate for at least 4 turns. |
-| *Water Mastery* – Swimmer is so accustomed to being in water that they are more aquatic than not and receive a +1 to all rolls while swimming |
-
-**Climbing** – Acrobatic climbing skill far beyond the normal ability of even a practiced climber, this skill allows the Specialist to make their way up sheer surfaces, silently and without tools (though proper tools provide a +1 bonus)
+## **Climbing**
+Acrobatic climbing skill far beyond the normal ability of even a practiced climber, this skill allows the Specialist to make their way up sheer surfaces, silently and without tools (though proper tools provide a +1 bonus)
 
 | **Climbing**                                                 |
 | ------------------------------------------------------------ |
@@ -124,9 +90,9 @@ Swimming
 
 
 
-Survival – Survival
+## Survival
 
- is the ability to do without and to find what is needed in the wilderness, without regard to the nature of that wilderness – from tundra to jungle, to cyclopean decaying sea vessel, a skilled survivalist will be able to find food, shelter and water.
+is the ability to do without and to find what is needed in the wilderness, without regard to the nature of that wilderness – from tundra to jungle, to cyclopean decaying sea vessel, a skilled survivalist will be able to find food, shelter and water.
 
 | **Survival**                                                 |
 | ------------------------------------------------------------ |
@@ -137,7 +103,7 @@ Survival – Survival
 | *Awareness* – The Specialist’s instincts have been honed by long time in the wilds, and they, nor any party with them, can no longer be surprised. |
 | *Herbalism* – In any environment the Specialist can discover natural remedies to many ailments. On a successful survival room (now raised to 5 out of 6) the Specialist can slow poison or provide first aid that heals 1D6 points of damage to a wounded comrade. |
 
-Stealth – 
+## Stealth 
 
 Many Specialists find stealth important to survival. If the goal is to find and collect item of value, sneaking past monsters and beasts is far more desirable than confronting them. 
 
@@ -150,7 +116,7 @@ Many Specialists find stealth important to survival. If the goal is to find and 
 | *Detect Hidden* – The Specialist may apply her stealth abilities to spotting others who are concealing themselves (though this will not detect traps or secret doors). The Specialist's Stealth roll is now 4 in 6. |
 | *Shadow Walker* – The Specialist's skills of concealment are so great the his stealth roll is now 5 in 6. |
 
-Animal Handling –
+## Animal Handling
 
  Animal companions are invaluable within the hull, they can carry supplies, generally have better senses than humans and can fight, some with incredible ferocity. Yet to control and care for more than one beast in the complex situation
 
@@ -163,11 +129,9 @@ Animal Handling –
 | *Beast Handler* – Pack Handler has the skill and empathy to train and handle strange and unusual beast that have been subdued – Beasts must have less HD than handler and handler must take 1 week per HD of the beast and pass a Wisdom check in order to successfully tame a beast, even after it is subdued. |
 | *Animal Companion* – The Pack Handler has become more comfortable around animals than around other sentients and has developed a special relationship with one special creature. These creature will have the same HD as the handler and attacks for +2 damage, it is remarkably intelligent and communicate with the Handler almost as well as if the two could speak. |
 
-Awareness
+## Awareness
 
- 
-
-– Working within the hull and facing it's myriad dangers can put a person on edge. This isn't always a bad thing, as a specialist with keen skills of observation can detect things others miss. Traps, Secret doors, Sloping chambers and Concealed treasures can all be noticed with this skill.
+Working within the hull and facing it's myriad dangers can put a person on edge. This isn't always a bad thing, as a specialist with keen skills of observation can detect things others miss. Traps, Secret doors, Sloping chambers and Concealed treasures can all be noticed with this skill.
 
 | **Awareness**                                                |
 | ------------------------------------------------------------ |
@@ -178,15 +142,7 @@ Awareness
 | *Vigilant* – The Specialist nor any party with the Specialist may be surprised and the Specialist can spot hidden on a 5 in 6. |
 | *Sixth Sense* – The Specialist has become so attuned to danger that he has an unnatural ability to sense trouble and gains 1 Wisdom to represent this. |
 
-###  
-
-### **Urban Skills** 
-
-###  
-
-
-
-Appraisal 
+## Appraisal 
 
 – Sometimes knowing the value of salvaged objects is almost as valuable salvaging the objects in the first place.
 
@@ -199,15 +155,9 @@ Appraisal
 | *Detect Magic* – The appraiser is able to detect magical items by examining them closely, on a successful appraisal roll they will also know a small amount about the item's history. |
 | *Master Appraiser* – The Appraiser is highly skilled and can determine the value of almost everything. Appraisal skill is now 5 in 6. |
 
-
-
-Confidence Artistry
-
- 
+## Confidence Artistry
 
 – Not all thieves depend on quick fingers and stealth, and many learn that tricking, bluffing and charming a mark or enemy can be just as effective as poisoned knives and ambush attacks. By building the skills of Confidence Artistry a Specialist can become an excellent negotiator and leader as well as a trickster or mountebank.
-
- 
 
 | **Confidence Artistry**                                      |
 | ------------------------------------------------------------ |
@@ -218,9 +168,7 @@ Confidence Artistry
 | *Hypnotism –* Through the art of fast talk and compelling narrative, or the use of tiny shiny objects the Specialist may effectively cast hypnotism on 1 intelligent humanoid that can understand her speech. |
 | *Charming* – With concerted effort and a bit of time the Specialist can sweet talk almost anyone. This effect is like the spell charm person, and can be attempted once per session. Of course the target still gets a saving throw. |
 
-Tinkering
-
- 
+## Tinkering
 
 – The Apollyon is an artificial environment, and its people technologically inclined. The ability to interact with and even understand mechanical devices is useful. At the simplest levels of skill it can be used to open locks and disarm mechanical traps, while more advanced tinkers can unwind magical or ancient technological wards and plant or disarm explosives.
 
@@ -233,7 +181,7 @@ Tinkering
 | *Explosives/Arcane Tinker* – Through long study and practice the Specialist has learned to apply his skills to magical locks and traps and now has the ability to open simple locks 4 out of 6 times. Additionally the Specialist understands explosives and may set up demolitions and safely build bombs using his Tinkering skill. |
 | *Engineer* – At this point the Specialist is a highly trained engineer, capable of finding and disarming simple traps simple mechanical locks with ease, 5 out of 6 times and is capable detecting the age and nature machines with a simple Wisdom check. |
 
-Huckster Faith – 
+## Huckster Faith
 
 Some Specialists turn to religion as a way of dealing with the horrors within the hull. This group contains unschooled true believers, lapsed seminary students, conniving religious con artist and madmen. Still this skil also often allows a Specialist some measure of access to divine power. 
 
@@ -246,9 +194,7 @@ Some Specialists turn to religion as a way of dealing with the horrors within th
 | *Firebrand Preacher –* For either the purposes of bilking the faithful or earnest, if misguided religious conviction, the Specialist has become an effective lay preacher and may spread the world of his religion, inciting crowds 1D6+LVL people in a crowd (or more if his cause is especially good) to take actions he proposes for the purpose of religion. Saving throws vs. Poison are allowed, and the time that the preacher can whip his followers into a frenzy is limited to a simple task or a few hours. |
 | *Death Bed Conversion* – The Specialist may petition his deity when faced with certain death or an equally terrible situation. A successful Save vs. Death will allow the Huckster to avoid death much of the time through divine intervention. This skills is subjective and the benefit is determined by situation and GM whim. In no case can this skill be used again until the Specialist has accomplished a major question on behalf of the deity petitioned. |
 
-Sleight of Hand
-
- 
+## Sleight of Hand
 
 – A general skill involving manual dexterity. Useful for stealing small objects, picking pockets and magic tricks.
 
@@ -261,7 +207,7 @@ Sleight of Hand
 | *Dexterous* – Practice at Sleight of hand has increased the Specialist's dexterity by 1 point. |
 | *Master Trickster –* The Specialist’s object manipulation skills are unrivaled and in addition to a 5 in 6 chance of success the Specialist gains +1 hit with thrown weapons or objects. |
 
-Poisoncraft
+## Poisoncraft
 
 – A favorite tool of assassins and hunters is poison, and with the Poisoncrafting skill a Specialist may learn to prepare poison to apply to his or her weapons.
 
@@ -276,7 +222,9 @@ Poisoncraft
 
 
 
-**Medicine –** The specialist has learned the skill of medicine or other non-magical healing and aid. With this skill a Specialist will often increase their value to their fellows dramatically as they are able to save them from injury and harm.
+## Medicine 
+
+The specialist has learned the skill of medicine or other non-magical healing and aid. With this skill a Specialist will often increase their value to their fellows dramatically as they are able to save them from injury and harm.
 
 | **Medicine**                                                 |
 | ------------------------------------------------------------ |
@@ -293,11 +241,10 @@ Poisoncraft
 
 
 
-Deft (adapted from the Whitehack)
+## Deft 
+(adapted from the Whitehack)
 
-Deft characters attune to items or beings (could be an animal or person or rope or whatever), more attunements with more levels.
 
-1. Boon on everything related to the specified vocation (assassin, thief, politician, spy, whatever)
-2. Forgo a Boon in combat to deal double damage
-3. Automatically do something hard once per day if related to attunement (scopes it a bit)
-4. Roll as normal for something normally impossible once per day if related to attunement.
+
+
+

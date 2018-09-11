@@ -23,27 +23,15 @@ Gain an instance of the item. Name it and describe its appearance, if you like. 
 
 Once per day you may automatically succeed at doing something beyond what a normal adventurer would be able to do with the Signature Item. It must be something that, however, could be done by the world's foremost expert on the use of that object. Your ability is not magical and it cannot be used to generate extra damage.
 
-When you do this, roll a d6. If you roll a 5 or 6, something terrible will happen in addition to your success.
-
-The GM must make the terrible thing related to the thing that you succeeded at, in some way, if possible. The sooner it happens, the better, but it doesn't have to happen immediately. I mean like the whip breaking or something karmic, like someone who believes whips are sinful showing up. 
-
-**Example terrible things:**
-
-1. It breaks.
-2. Someone tries to steal the object at the soonest opportunity.
-3. Your feat harms yourself or another.
-4. Your feat has unintended consequences.
-5. A rival who is also an expert in the use of that object (or in the use of another object) will eventually arrive.
-
 **Example Signature items**
 
 1. Whip. Swing from a chandelier. Yoink a little golden statue.
 2. Hammer and Chisel. Create beautiful works of art. Provide components for contraptions. Alter architecture. Shape bone to make prosthetics, false teeth (with a capsule inside.) Perfectly imitate the ancient reliefs in the dungeon.
-3. Cane. Use to strike with the point or length (perhaps more to startle, stun, or knockout than to simply do mundane hit points), parry; throw to achieve same result; throw with a twist so the cane lodges in a gap to hold things apart. (Thanks to [Alistair Langsford](https://notifications.google.com/u/0/117865116271093018397) )
+3. Cane. Use to strike with the point or length (perhaps more to startle, stun, or knockout than to simply do mundane hit points), parry; throw to achieve same result; throw with a twist so the cane lodges in a gap to hold things apart.
 4. Glue. Piece together a smashed pot. Scale an unscalable wall.
-5. Playing Cards. You can throw/spin a card shaped item to place it. Sharp & strong items could be used like shuriken, to damage or cut open/sever twine. Or to place an item as fake evidence or as a dead drop message. As well as all the obvious card sharp shuffling and sleight of hand.  (Thanks to [Alistair Langsford](https://notifications.google.com/u/0/117865116271093018397) )
-6. Slingshot. Hit the tiny pressure plate of a trap at a distance. 
-7. Dagger. 
+5. Playing Cards. You can throw/spin a card shaped item to place it. Sharp & strong items could be used like shuriken, to damage or cut open/sever twine. Or to place an item as fake evidence or as a dead drop message. As well as all the obvious card sharp shuffling and sleight of hand.
+6. Slingshot. Hit the tiny pressure plate of a trap at a distance.
+7. Dagger.
 8. Lute. Pacify a beast.
 9. Tobacco pipe. Make perfect shapes of smoke to use as a signal. 
 10. Needle & Thread. Attach a mirror to your sleeve. Attach a hooked vial of poison to your ulna (a wristbone.)

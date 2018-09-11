@@ -22,7 +22,7 @@ After successfully defending against an attack, make a free attack with a Bane.
 
 Use DEX or STR MOD to increase melee ATK and damage. Double damage on a successful ATK roll of 1 or 2.
 
-## Lethality
+## Deadly
 
 Double damage on a successful ATK roll of 4 or less. Additionally, an ATK roll of 1 will (normally) kill any opponent with less HD than the level of the Duelist.
 
