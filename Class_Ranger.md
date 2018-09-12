@@ -1,6 +1,6 @@
 ## Ranger 
 
-For every two Ranger templates you have, gain +1 Sneak. 
+For every two Ranger templates you have, gain +1 Stealth. 
 
 **A: Animal Companion, Tracking**
 
