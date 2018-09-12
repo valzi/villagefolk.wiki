@@ -20,15 +20,21 @@ Start with a mundane animal that is horse-sized or smaller. Unlike other pet-own
 
 “Monster Omens” on wandering monster checks come up twice as often. When tracking something, you can glean details about it.
 
+## Monster Slayer
+
+Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD. 
+
+You can declare this ability after you hit. 
+
+## Weather Expert
+
+Roll under your Intelligence, with a Bane for each successful weather prediction in the past week. If you succeed, the GM will inform you of the weather.
+
 ## Advantageous Terrain
 
 When a random encounter occurs outside, can view the terrain map and choose starting positions from choices the GM will offer. 
 
 You have a Boon on checks to find food in the wilderness.
-
-## Weather Expert
-
-Roll under your Intelligence, with a Bane for each successful weather prediction in the past week. If you succeed, the GM will inform you of the weather.
 
 ## Trophies
 
@@ -37,12 +43,6 @@ You can collect trophies from corpses and wear them. Each uses an inventory slot
 ## Bait
 
 You can automatically trigger an encounter with the local wildlife by putting out bait and waiting one turn.
-
-## Monster Slayer
-
-Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD. 
-
-You can declare this ability after you hit. 
 
 ## Speak with Pet
 
