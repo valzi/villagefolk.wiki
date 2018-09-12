@@ -4,19 +4,17 @@ For every two Ranger templates you have, gain +1 Sneak.
 
 **A: Animal Companion, Tracking**
 
-**B: Advantageous Terrain, Weather Expert**
+**B: Monster Slayer, Weather Expert**
 
 **C: Trophies, Bait**
 
-**D: Monster Slayer, Speak With Pet**
+**D: Advantageous Terrain, Speak With Pet**
 
 Starting Equipment: Animal Companion, Shortbow
 
 ## Animal Companion
 
-Start with a mundane animal that is horse-sized or smaller. The ranger can give slightly more complex commands and doesn't need to spend an action to command their companion. 
-
-(Animals others own can't follow complex commands, and it takes an action to tell them to switch actions.) 
+Start with a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. 
 
 ## Tracking
 
@@ -34,16 +32,18 @@ Roll under your Intelligence, with a Bane for each successful weather prediction
 
 ## Trophies
 
-You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a worn trophy must save against fear or
+You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual. 
 
 ## Bait
 
-You can automatically trigger an encounter with the local wildlife by putting out bait and waiting 1d6x10 minutes. 
+You can automatically trigger an encounter with the local wildlife by putting out bait and waiting one turn.
 
 ## Monster Slayer
 
-Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to the HD of the highest level monster your party has ever killed. You must keep track of this. You can declare this ability after you hit. 
+Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD. 
+
+You can declare this ability after you hit. 
 
 ## Speak with Pet
 
-You can’t literally talk to your pet, but you are attuned to each other well enough that your communication is as detailed as speech. 
+You can't actually speak with your pet, but you can communicate better than any normal human-pet combination would. 
