@@ -30,12 +30,6 @@ You can declare this ability after you hit.
 
 Roll under your Intelligence, with a Bane for each successful weather prediction in the past week. If you succeed, the GM will inform you of the weather.
 
-## Advantageous Terrain
-
-When a random encounter occurs outside, can view the terrain map and choose starting positions from choices the GM will offer. 
-
-You have a Boon on checks to find food in the wilderness.
-
 ## Trophies
 
 You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual. 
@@ -43,6 +37,12 @@ You can collect trophies from corpses and wear them. Each uses an inventory slot
 ## Bait
 
 You can automatically trigger an encounter with the local wildlife by putting out bait and waiting one turn.
+
+## Advantageous Terrain
+
+When a random encounter occurs outside, can view the terrain map and choose starting positions from choices the GM will offer. 
+
+You have a Boon on checks to find food in the wilderness.
 
 ## Speak with Pet
 
