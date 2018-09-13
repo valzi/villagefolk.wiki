@@ -8,7 +8,7 @@ You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
 **B: Quick Fingers, Urchin**
 
-**C: Code Language, **
+**C: Code Language,**
 
 
 
