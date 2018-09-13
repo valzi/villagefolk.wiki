@@ -14,3 +14,4 @@ GLOG-compatible, but with inspiration from:
 * Courtney Campbell
 * Chris Kutalik
 * Type1Ninja
+* Gus L
