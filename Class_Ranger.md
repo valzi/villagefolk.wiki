@@ -28,7 +28,7 @@ You can declare this ability after you hit.
 
 ## Weather Expert
 
-Roll under your Intelligence, with a Bane for each successful weather prediction in the past week. If you succeed, the GM will inform you of the weather.
+Roll under your Intelligence, with a Bane added for each successful weather prediction made in the past week. If you succeed, the GM will inform you of the weather.
 
 ## Trophies
 
