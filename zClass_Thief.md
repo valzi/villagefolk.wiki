@@ -13,10 +13,7 @@ Starting Skill: see below. You also gain the Locksmith and Pickpocket skills whe
 You gain +1 Stealth for each Thief template you possess.
 
 ## Sleight of Hand
-
-Your're good at manipulating small objects unnoticed.
-
-Gain a Boon when pickpocketing if the target isn’t holding the item. Otherwise, roll normally, so long as you can create a minor distraction.
+Gain a Boon when attempting to manipulate small objects unnoticed.
 
 ## Quick Fingers
 Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
