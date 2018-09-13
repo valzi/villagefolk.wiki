@@ -17,12 +17,6 @@ thrown axes, daggers, harpoons and spears to bows and crossbows. The abilities b
 | *Crippling Shot*  (-1 to enemy AC) or (-1 to enemy to hit). These shots do 1/2 damage and can only be used once per enemy. |
 | *Uncanny Aim* - Successful ATK roll of 1-4 causes x2 damage  |
 
-
-## **Climbing**
-Acrobatic climbing skill far beyond the normal ability of even a practiced climber, this skill allows the Specialist to make their way up sheer surfaces, silently and without tools (though proper tools provide a +1 bonus)
-
-
-
 ## Survival
 
 is the ability to do without and to find what is needed in the wilderness, without regard to the nature of that wilderness – from tundra to jungle, to cyclopean decaying sea vessel, a skilled survivalist will be able to find food, shelter and water.

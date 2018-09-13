@@ -1,11 +1,9 @@
 
 # Humble Art
 
-Any human can use the Humble Art. You have spell dice equal to your WIS modifier, and these dice can only be used for casting spells of the Art. If you have at least 1 spell die, you know WIS - 10 spells. Learning new spells requires the tutelage of another individual. Spells of the Art cannot be written down or copied in spellbooks or scrolls. 
+You have spell dice equal to your WIS modifier, and these dice can only be used for casting spells of the Art. If you have at least 1 spell die, you know WIS - 10 spells. Learning new spells requires the tutelage of another individual. Spells of the Art cannot be written down or copied in spellbooks or scrolls. 
 
-Wizards do not use the Humble Art. Years of academia have blackened their opinion of it to such a degree that they would not consider using it except in a most desperate situation, and even then only after the rest of their magic has been spent.
-
-Spells of the Humble Art can be improved if the correct sympathetic components are in place. Add +1 spell die when casting with the components listed below. Additional dice are burned out upon use and do not return.
+Spells of the Humble Art can be improved if the correct sympathetic components are in place. Add +1 spell die when casting with the components listed on a spell's description. Additional dice do not return.
 
 ### Spell List
 
@@ -73,7 +71,7 @@ Gain +1 [dice] by consuming hallucinogenic mushrooms. Automatic success with the
 
 [sum]x5 / see below **T**: Object or creature **D**: concentration / 0
 
-Detec**T**: The caster can tell if the target is passing within range
+Detect: The caster can tell if the target is passing within range
 
 Locate: The caster can determine the specific location of the target 
 
@@ -89,9 +87,9 @@ If you have a piece of what you are trying to locate, you will be able to know i
 
 Cast out an evil spirit of [dice] HD or lower from an object or creature. This will not destroy the spirit, just remove it from its host.
 
-Gain +1[dice] from holy water or other objects / substances anathema to the spirit
+Gain +1 [dice] from holy water or other objects / substances anathema to the spirit
 
-Gain +2[dice] if you know the spirit's true name 
+Gain +2 [dice] if you know the spirit's true name 
 
 #### Identify
 
@@ -185,7 +183,7 @@ With the proper equipment (material components, a cooking pot, water), you can m
 
 **R**: local region **T**: environment **D**: 6 hours+
 
-The ritual has a base [sum]% chance of success, but there is no limit to the amount of people (and their dice) that can be added. Attempting to change the weather to something unseasonable or unnatural (ex: snow in summer, rain of frogs) halves the percentage of success.
+The ritual has a base [sum] % chance of success, but there is no limit to the amount of people (and their dice) that can be added. Attempting to change the weather to something unseasonable or unnatural (ex: snow in summer, rain of frogs) halves the percentage of success.
 
 Roll +1 [dice] for every two hours beyond the six required.
 
