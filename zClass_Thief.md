@@ -19,10 +19,7 @@ You gain +1 Stealth for each Thief template you possess.
 Check INT to appraise art and antiques, gaining some knowledge of their history.
 
 ## Sleight of Hand
-
-Your're good at manipulating small objects unnoticed.
-
-Gain a Boon when pickpocketing if the target isn’t holding the item. Otherwise, roll normally, so long as you can create a minor distraction.
+Gain a Boon when attempting to manipulate small objects unnoticed.
 
 ## Quick Fingers
 
