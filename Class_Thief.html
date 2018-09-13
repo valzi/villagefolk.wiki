@@ -1,0 +1,215 @@
+<!doctype html>
+<html>
+<head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width initial-scale=1'>
+<title>Class_Thief</title><link href='https://fonts.googleapis.com/css?family=Roboto:400,400i,700,700i&subset=latin-ext' rel='stylesheet' type='text/css' /><style type='text/css'>html {overflow-x: initial !important;}:root { --bg-color:#ffffff; --text-color:#333333; --select-text-bg-color:#B5D6FC; --select-text-font-color:auto; --monospace:"Lucida Console",Consolas,"Courier",monospace; }
+html { font-size: 14px; background-color: var(--bg-color); color: var(--text-color); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0px; padding: 0px; height: auto; bottom: 0px; top: 0px; left: 0px; right: 0px; font-size: 1rem; line-height: 1.42857; overflow-x: hidden; background: inherit; }
+iframe { margin: auto; }
+a.url { word-break: break-all; }
+a:active, a:hover { outline: 0px; }
+.in-text-selection, ::selection { text-shadow: none; background: var(--select-text-bg-color); color: var(--select-text-font-color); }
+#write { margin: 0px auto; height: auto; width: inherit; word-break: normal; word-wrap: break-word; position: relative; white-space: normal; padding-bottom: 70px; overflow-x: visible; }
+.first-line-indent #write div, .first-line-indent #write li, .first-line-indent #write p { text-indent: 2em; }
+.first-line-indent #write div :not(p):not(div), .first-line-indent #write div.md-htmlblock-container, .first-line-indent #write p *, .first-line-indent pre { text-indent: 0px; }
+.for-image #write { padding-left: 8px; padding-right: 8px; }
+body.typora-export { padding-left: 30px; padding-right: 30px; }
+@media screen and (max-width: 500px) {
+  body.typora-export { padding-left: 0px; padding-right: 0px; }
+  .CodeMirror-sizer { margin-left: 0px !important; }
+  .CodeMirror-gutters { display: none !important; }
+}
+#write > blockquote:first-child, #write > div:first-child, #write > figure:first-child, #write > ol:first-child, #write > p:first-child, #write > pre:first-child, #write > ul:first-child { margin-top: 30px; }
+#write li > figure:first-child { margin-top: -20px; }
+#write ol, #write ul { position: relative; }
+img { max-width: 100%; vertical-align: middle; }
+button, input, select, textarea { color: inherit; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; }
+input[type="checkbox"], input[type="radio"] { line-height: normal; padding: 0px; }
+*, ::after, ::before { box-sizing: border-box; }
+#write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write p, #write pre { width: inherit; }
+#write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write p { position: relative; }
+h1, h2, h3, h4, h5, h6 { break-after: avoid-page; break-inside: avoid; orphans: 2; }
+p { orphans: 4; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.6rem; }
+h4 { font-size: 1.4rem; }
+h5 { font-size: 1.2rem; }
+h6 { font-size: 1rem; }
+.md-math-block, .md-rawblock, h1, h2, h3, h4, h5, h6, p { margin-top: 1rem; margin-bottom: 1rem; }
+.hidden { display: none; }
+.md-blockmeta { color: rgb(204, 204, 204); font-weight: 700; font-style: italic; }
+a { cursor: pointer; }
+sup.md-footnote { padding: 2px 4px; background-color: rgba(238, 238, 238, 0.7); color: rgb(85, 85, 85); border-radius: 4px; cursor: pointer; }
+sup.md-footnote a, sup.md-footnote a:hover { color: inherit; text-transform: inherit; text-decoration: inherit; }
+#write input[type="checkbox"] { cursor: pointer; width: inherit; height: inherit; }
+figure { overflow-x: auto; margin: 1.2em 0px; max-width: calc(100% + 16px); padding: 0px; }
+figure > table { margin: 0px !important; }
+tr { break-inside: avoid; break-after: auto; }
+thead { display: table-header-group; }
+table { border-collapse: collapse; border-spacing: 0px; width: 100%; overflow: auto; break-inside: auto; text-align: left; }
+table.md-table td { min-width: 80px; }
+.CodeMirror-gutters { border-right: 0px; background-color: inherit; }
+.CodeMirror { text-align: left; }
+.CodeMirror-placeholder { opacity: 0.3; }
+.CodeMirror pre { padding: 0px 4px; }
+.CodeMirror-lines { padding: 0px; }
+div.hr:focus { cursor: none; }
+#write pre { white-space: pre-wrap; }
+#write.fences-no-line-wrapping pre { white-space: pre; }
+#write pre.ty-contain-cm { white-space: normal; }
+.CodeMirror-gutters { margin-right: 4px; }
+.md-fences { font-size: 0.9rem; display: block; break-inside: avoid; text-align: left; overflow: visible; white-space: pre; background: inherit; position: relative !important; }
+.md-diagram-panel { width: 100%; margin-top: 10px; text-align: center; padding-top: 0px; padding-bottom: 8px; overflow-x: auto; }
+#write .md-fences.mock-cm { white-space: pre-wrap; }
+.md-fences.md-fences-with-lineno { padding-left: 0px; }
+#write.fences-no-line-wrapping .md-fences.mock-cm { white-space: pre; overflow-x: auto; }
+.md-fences.mock-cm.md-fences-with-lineno { padding-left: 8px; }
+.CodeMirror-line, twitterwidget { break-inside: avoid; }
+.footnotes { opacity: 0.8; font-size: 0.9rem; margin-top: 1em; margin-bottom: 1em; }
+.footnotes + .footnotes { margin-top: 0px; }
+.md-reset { margin: 0px; padding: 0px; border: 0px; outline: 0px; vertical-align: top; background: 0px 0px; text-decoration: none; text-shadow: none; float: none; position: static; width: auto; height: auto; white-space: nowrap; cursor: inherit; -webkit-tap-highlight-color: transparent; line-height: normal; font-weight: 400; text-align: left; box-sizing: content-box; direction: ltr; }
+li div { padding-top: 0px; }
+blockquote { margin: 1rem 0px; }
+li .mathjax-block, li p { margin: 0.5rem 0px; }
+li { margin: 0px; position: relative; }
+blockquote > :last-child { margin-bottom: 0px; }
+blockquote > :first-child, li > :first-child { margin-top: 0px; }
+.footnotes-area { color: rgb(136, 136, 136); margin-top: 0.714rem; padding-bottom: 0.143rem; white-space: normal; }
+#write .footnote-line { white-space: pre-wrap; }
+@media print {
+  body, html { border: 1px solid transparent; height: 99%; break-after: avoid; break-before: avoid; }
+  #write { margin-top: 0px; border-color: transparent !important; }
+  .typora-export * { -webkit-print-color-adjust: exact; }
+  html.blink-to-pdf { font-size: 13px; }
+  .typora-export #write { padding-left: 1cm; padding-right: 1cm; padding-bottom: 0px; break-after: avoid; }
+  .typora-export #write::after { height: 0px; }
+  @page { margin: 20mm 0px; }
+}
+.footnote-line { margin-top: 0.714em; font-size: 0.7em; }
+a img, img a { cursor: pointer; }
+pre.md-meta-block { font-size: 0.8rem; min-height: 0.8rem; white-space: pre-wrap; background: rgb(204, 204, 204); display: block; overflow-x: hidden; }
+p > img:only-child { display: block; margin: auto; }
+p > .md-image:only-child { display: inline-block; width: 100%; text-align: center; }
+#write .MathJax_Display { margin: 0.8em 0px 0px; }
+.md-math-block { width: 100%; }
+.md-math-block:not(:empty)::after { display: none; }
+[contenteditable="true"]:active, [contenteditable="true"]:focus { outline: 0px; box-shadow: none; }
+.md-task-list-item { position: relative; list-style-type: none; }
+.task-list-item.md-task-list-item { padding-left: 0px; }
+.md-task-list-item > input { position: absolute; top: 0px; left: 0px; margin-left: -1.2em; margin-top: calc(1em - 10px); }
+.math { font-size: 1rem; }
+.md-toc { min-height: 3.58rem; position: relative; font-size: 0.9rem; border-radius: 10px; }
+.md-toc-content { position: relative; margin-left: 0px; }
+.md-toc-content::after, .md-toc::after { display: none; }
+.md-toc-item { display: block; color: rgb(65, 131, 196); }
+.md-toc-item a { text-decoration: none; }
+.md-toc-inner:hover { }
+.md-toc-inner { display: inline-block; cursor: pointer; }
+.md-toc-h1 .md-toc-inner { margin-left: 0px; font-weight: 700; }
+.md-toc-h2 .md-toc-inner { margin-left: 2em; }
+.md-toc-h3 .md-toc-inner { margin-left: 4em; }
+.md-toc-h4 .md-toc-inner { margin-left: 6em; }
+.md-toc-h5 .md-toc-inner { margin-left: 8em; }
+.md-toc-h6 .md-toc-inner { margin-left: 10em; }
+@media screen and (max-width: 48em) {
+  .md-toc-h3 .md-toc-inner { margin-left: 3.5em; }
+  .md-toc-h4 .md-toc-inner { margin-left: 5em; }
+  .md-toc-h5 .md-toc-inner { margin-left: 6.5em; }
+  .md-toc-h6 .md-toc-inner { margin-left: 8em; }
+}
+a.md-toc-inner { font-size: inherit; font-style: inherit; font-weight: inherit; line-height: inherit; }
+.footnote-line a:not(.reversefootnote) { color: inherit; }
+.md-attr { display: none; }
+.md-fn-count::after { content: "."; }
+code, pre, samp, tt { font-family: var(--monospace); }
+kbd { margin: 0px 0.1em; padding: 0.1em 0.6em; font-size: 0.8em; color: rgb(36, 39, 41); background: rgb(255, 255, 255); border: 1px solid rgb(173, 179, 185); border-radius: 3px; box-shadow: rgba(12, 13, 14, 0.2) 0px 1px 0px, rgb(255, 255, 255) 0px 0px 0px 2px inset; white-space: nowrap; vertical-align: middle; }
+.md-comment { color: rgb(162, 127, 3); opacity: 0.8; font-family: var(--monospace); }
+code { text-align: left; vertical-align: initial; }
+a.md-print-anchor { white-space: pre !important; border-width: initial !important; border-style: none !important; border-color: initial !important; display: inline-block !important; position: absolute !important; width: 1px !important; right: 0px !important; outline: 0px !important; background: 0px 0px !important; text-decoration: initial !important; text-shadow: initial !important; }
+.md-inline-math .MathJax_SVG .noError { display: none !important; }
+.md-math-block .MathJax_SVG_Display { text-align: center; margin: 0px; position: relative; text-indent: 0px; max-width: none; max-height: none; min-height: 0px; min-width: 100%; width: auto; overflow-y: hidden; display: block !important; }
+.MathJax_SVG_Display, .md-inline-math .MathJax_SVG_Display { width: auto; margin: inherit; display: inline-block !important; }
+.MathJax_SVG .MJX-monospace { font-family: var(--monospace); }
+.MathJax_SVG .MJX-sans-serif { font-family: sans-serif; }
+.MathJax_SVG { display: inline; font-style: normal; font-weight: 400; line-height: normal; zoom: 90%; text-indent: 0px; text-align: left; text-transform: none; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; direction: ltr; max-width: none; max-height: none; min-width: 0px; min-height: 0px; border: 0px; padding: 0px; margin: 0px; }
+.MathJax_SVG * { transition: none; }
+.MathJax_SVG_Display svg { vertical-align: middle !important; margin-bottom: 0px !important; }
+.os-windows.monocolor-emoji .md-emoji { font-family: "Segoe UI Symbol", sans-serif; }
+.md-diagram-panel > svg { max-width: 100%; }
+[lang="mermaid"] svg, [lang="flow"] svg { max-width: 100%; }
+[lang="mermaid"] .node text { font-size: 1rem; }
+table tr th { border-bottom: 0px; }
+video { max-width: 100%; display: block; margin: 0px auto; }
+iframe { max-width: 100%; width: 100%; border: none; }
+.highlight td, .highlight tr { border: 0px; }
+
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; src: url("./simple/Roboto-Regular.ttf"); }
+@font-face { font-family: Roboto; font-style: italic; font-weight: 400; src: url("./simple/Roboto-Italic.ttf"); }
+@font-face { font-family: Roboto; font-style: normal; font-weight: 700; src: url("./simple/Roboto-Bold.ttf"); }
+@font-face { font-family: Roboto; font-style: italic; font-weight: 700; src: url("./simple/Roboto-BoldItalic.ttf"); }
+html { line-height: 1.2; font-size: 16px; }
+@media print {
+  html { font-size: 10pt; }
+}
+@media print {
+  @page { margin: 10mm 0px; }
+}
+#write { font-family: Roboto; max-width: 860px; margin: 0px auto; color: rgb(68, 68, 68); counter-reset: h2 0 h3 0 h4 0; }
+@media not print {
+  #write { padding: 15mm 15mm 80vh; border-left: 1px solid rgb(238, 238, 238); border-right: 1px solid rgb(238, 238, 238); }
+}
+#write > :first-child { margin-top: 0px; }
+#write > :last-child { margin-bottom: 0px; }
+#write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write p, #write ol, #write ul, #write blockquote, #write dl, #write table { padding: 0px; margin: 0.5rem 0px; border: 0px; font-size: inherit; }
+#write h1 { font-size: 30px; margin-top: 3rem; margin-bottom: 1rem; }
+#write h2 { font-size: 22px; margin-top: 2rem; margin-bottom: 1.2rem; border-bottom: 1px solid rgb(221, 221, 221); counter-increment: h2 1; counter-reset: h3 0 h4 0; }
+#write h2:not(.md-focus)::before { display: inline-block; content: counter(h2); padding-right: 0.5rem; min-width: 3.5rem; }
+#write h3 { font-size: 18px; margin-top: 1.5rem; margin-bottom: 0.8rem; counter-increment: h3 1; counter-reset: h4 0; }
+#write h3:not(.md-focus)::before { display: inline-block; content: counter(h2) "." counter(h3); padding-right: 0.5rem; min-width: 3.5rem; }
+#write h4 { font-size: 16px; margin-top: 1rem; counter-increment: h4 1; }
+#write h4:not(.md-focus)::before { display: inline-block; content: counter(h2) "." counter(h3) "." counter(h4); padding-right: 0.5rem; min-width: 3.5rem; }
+#write h1 tt, #write h1 code, #write h2 tt, #write h2 code, #write h3 tt, #write h3 code, #write h4 tt, #write h4 code, #write h5 tt, #write h5 code, #write h6 tt, #write h6 code { font-size: inherit; }
+#write h1 + h2, #write h2 + h3, #write h3 + h4, #write h4 + h5, #write h5 + h6 { margin-top: 0px; }
+#write hr { box-sizing: content-box; height: 0px; margin: 1.5rem 0px; border-top: 1px solid rgb(221, 221, 221); }
+#write a { color: rgb(65, 131, 196); }
+#write blockquote { border-left: 4px solid rgb(221, 221, 221); padding: 0px 1em; color: rgb(119, 119, 119); line-height: 1.5; }
+#write pre.md-meta-block { padding: 1rem; font-size: 85%; line-height: 1.45; background-color: rgb(247, 247, 247); border: 0px; border-radius: 3px; color: rgb(119, 119, 119); margin-top: 0px !important; }
+#write ol, #write ul { padding-left: 1.2em; margin-bottom: 1rem; }
+#write ol p, #write ul p { margin: 0px; }
+#write ul ul, #write ul ol, #write ol ol, #write ol ul { margin-top: 0.25rem; margin-bottom: 0.5rem; }
+#write .md-fences, #write code, #write tt { border: 1px solid rgb(221, 221, 221); background-color: rgb(248, 248, 248); border-radius: 3px; font-family: Consolas, "Liberation Mono", Courier, monospace; padding: 2px 4px 0px; font-size: 0.9em; }
+#write .md-fences { margin-bottom: 15px; margin-top: 15px; padding: 8px 1em 6px; }
+#write img { border: 1px solid rgb(238, 238, 238); }
+#write .md-line > .md-image:only-child, #write p > .md-image:only-child { text-align: left; }
+#write table { padding: 0px; word-break: initial; }
+#write table tr { margin: 0px; padding: 0px; }
+#write table tr:nth-child(2n) { background-color: rgb(248, 248, 248); }
+#write table tr th { font-weight: bold; border-width: 1px 1px 0px; border-top-style: solid; border-right-style: solid; border-left-style: solid; border-top-color: rgb(204, 204, 204); border-right-color: rgb(204, 204, 204); border-left-color: rgb(204, 204, 204); border-image: initial; border-bottom-style: initial; border-bottom-color: initial; text-align: left; margin: 0px; padding: 6px 13px; }
+#write table tr td { border: 1px solid rgb(204, 204, 204); text-align: left; margin: 0px; padding: 6px 13px; }
+#write table tr th:first-child, #write table tr td:first-child { margin-top: 0px; }
+#write table tr th:last-child, #write table tr td:last-child { margin-bottom: 0px; }
+#write .md-toc { margin: 0.5rem 0px; }
+#write .md-toc a { color: inherit; }
+#write .md-toc-item { color: inherit; }
+#write .md-toc-h1 { display: none; }
+#write .md-toc-h2 { font-weight: bold; }
+* + #write .md-toc-h2 { margin-top: 0.25rem; }
+#write .md-toc-h2 .md-toc-inner { margin-left: 0px; }
+#write .md-toc-h3 .md-toc-inner { margin-left: 2em; }
+#write .md-toc-h4 .md-toc-inner { margin-left: 4em; }
+#write [mdtype="math_block"] { border: 1px dashed rgb(238, 238, 238); }
+
+
+
+
+
+ .typora-export p, .typora-export .footnote-line {white-space: normal;} 
+</style>
+</head>
+<body class='typora-export os-windows' >
+<div  id='write'  class = 'is-node'><h1><a name='header-n0' class='md-header-anchor '></a>Thief</h1><p>Starting Equipment: leather armor, lockpicks, dagger</p><p>You gain +1 Stealth for each Thief template you possess.</p><p>You may take a Template of your level or lower from any Thief Art.</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h1><a name='header-n76' class='md-header-anchor '></a>Art of Pilfery</h1><p>Starting Equipment: <em>see the Thief Class</em> and noisy firecrackers.</p><p>You gain the Sneaky Fingers Skill when you take your first Pilfery template.</p><p><strong>A: Fence, Silent Movement</strong></p><p><strong>B: Quick Fingers, Urchin</strong></p><p><strong>C: Code Language,</strong></p><p>&nbsp;</p><h2><a name='header-n83' class='md-header-anchor '></a>Fence</h2><p>Check INT to appraise art and antiques, gaining some knowledge of their history.</p><h2><a name='header-n85' class='md-header-anchor '></a>Quick Hands</h2><p>Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.</p><p>Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.</p><h2><a name='header-n88' class='md-header-anchor '></a>Urchin</h2><p>A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn&#39;t trust you. The urchin does not count toward your Minion Cap.</p><p>Urchins are willing to a bit more than a Hired Hand, so long as they&#39;re learning the ropes of thieving.</p><p>1HP. Street smart.</p><p>Give your urchin an equal share of your treasure (and therefore your XP) if you&#39;d like a backup character.</p><p>Anytime you don&#39;t have an urchin, you may attempt to recruit another, wherever urchins are plentiful. Use standard hiring rules, but they don&#39;t require pay. If you have a reputation for getting urchins killed, of course, it will be difficult to hire more.</p><h2><a name='header-n94' class='md-header-anchor '></a>Code Language</h2><p>You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to.</p><p>This may offend those who have a sense of what is happening, of course.</p><p>&nbsp;</p><h1><a name='header-n195' class='md-header-anchor '></a>Art of Burglary</h1><p>Starting Equipment: <em>see the Thief Class</em> and lockpicks.</p><p>You gain the Locksmith skill when you take your first Burglar template.</p><p><strong>A: Fence, Silent Movement, Spider</strong></p><p><strong>B: Contacts, Limber</strong></p><p><strong>C: Watchful, Forgery</strong></p><p>&nbsp;</p><h2><a name='header-n202' class='md-header-anchor '></a>Fence</h2><p>Check INT to appraise art and antiques, gaining some knowledge of their history.</p><h2><a name='header-n204' class='md-header-anchor '></a>Silent Movement</h2><p>Stealth checks that attempt to do no more than move silently usually succeed without a roll.</p><h2><a name='header-n206' class='md-header-anchor '></a>Spider</h2><p>You may climb a  sheer surface. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.</p><h2><a name='header-n208' class='md-header-anchor '></a>Contacts</h2><p>You, personally, know people who know the Right People. You know one semi-allied member of a criminal organization per Level. Negotiate where they live with the Referee. Write all of this on your sheet.</p><p>These low-class, unleveled thugs, mountebanks and pickpockets
+have information but are not adventurers or servants.</p><p>You will, however each contact a favor, if their reaction roll is less than Neutral.</p><h2><a name='header-n212' class='md-header-anchor '></a>Limber</h2><p>You can bend your body to fit into tight spaces, allowing you to go where others cannot and to easily escape when tied up.</p><h2><a name='header-n214' class='md-header-anchor '></a>Watchful</h2><p>Will notice anyone sneaking or hiding if at all possible. Enemies may not surprise the party.</p><h2><a name='header-n216' class='md-header-anchor '></a>Forgery</h2><p>Pay 1/10 of a real object&#39;s value, then forge it on a successful INT roll. This requires access to the object or detailed information about it.</p><p>&nbsp;</p><h1><a name='header-n322' class='md-header-anchor '></a>Art of Assassination</h1><p>For every Assassin template you have, gain +1 Stealth. </p><p><strong>A: Assassinate, Poison</strong></p><p><strong>B: Opportunist, Paralyzing Poison</strong></p><p><strong>C: Infiltration, Draining Poison</strong></p><p><strong>D: Deadly Opportunist, Artisanal Poison</strong></p><p>Starting Equipment: dagger, gambeson, black hood.</p><h2><a name='header-n329' class='md-header-anchor '></a>Assassinate</h2><p>For every non-trivial fact (something you can&#39;t learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat. </p><h2><a name='header-n331' class='md-header-anchor '></a>Poison</h2><p>Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage. </p><h2><a name='header-n333' class='md-header-anchor '></a>Opportunist</h2><p>Whenever you get a situational bonus to an Attack roll (surprise, elevation, etc) you deal an additional +1d6 damage.</p><h2><a name='header-n335' class='md-header-anchor '></a>Paralyzing Poison</h2><p>Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.</p><h2><a name='header-n337' class='md-header-anchor '></a>Infiltration</h2><p>You may declare that you are leaving the area then later declare yourself to have been one of the minor NPCs present all along, friend or enemy. You can also just walk back in undisguised.</p><h2><a name='header-n339' class='md-header-anchor '></a>Draining Poison</h2><p>Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to an ability score of your choice for 1d6 hours.</p><h2><a name='header-n341' class='md-header-anchor '></a>Artisanal Poison</h2><p>With 6 facts, a sample of blood or hair from a target, and 80 sp of ingredients purchased from criminal contacts, you can make a poison that is A) lethal after 1d6 minutes, B) permanently paralytic, or C) deals 2d6 permanent damage to an ability score of your choice, but only for the specific target whose facts and blood or hair you have. No effect on other targets. </p><h2><a name='header-n343' class='md-header-anchor '></a>Deadly Opportunist</h2><p>The damage from your Opportunist ability increases to +2d6 total.</p><h1><a name='header-n157' class='md-header-anchor '></a>Skills for creating new Thief Arts</h1><h2><a name='header-n158' class='md-header-anchor '></a>Boon to trip manuevers</h2><h2><a name='header-n159' class='md-header-anchor '></a>Know a secret</h2><p>Once per session:</p><p>Useful lore about a treasure or magic item</p><p>Embarrassing fact about an NPC</p><h2><a name='header-n163' class='md-header-anchor '></a>City Tricks</h2><p>Any successful Attack with a</p><ul><li>garrote causes loss of a turn.</li></ul><ul><li>Bola causes them to fall.</li><li>Whip or flail causes a limb to be entangled.</li><li>Caltrops or marbles causes them to fall.</li></ul><h2><a name='header-n175' class='md-header-anchor '></a>Mugger 1</h2><p>When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.</p><h2><a name='header-n177' class='md-header-anchor '></a>Mugger 2</h2><p>For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.</p><h2><a name='header-n179' class='md-header-anchor '></a>Adrenaline Speed</h2><p>Gain an extra Move action in combat.</p><h2><a name='header-n181' class='md-header-anchor '></a>Con-artist</h2><p>Add +1 to lying attempts if you&#39;re using Reaction Rolls for conversation. Add a Boon if you&#39;re using Attribute checks.</p><h2><a name='header-n188' class='md-header-anchor '></a>Accustomed to Darkness</h2><p>Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)</p><h2><a name='header-n190' class='md-header-anchor '></a>Immune to insanity, confusion</h2><p>But not fear.</p></div>
+</body>
+</html>
