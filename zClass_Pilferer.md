@@ -40,4 +40,3 @@ You can teach the party to speak Oppen Gloppish or some other dialect of the com
 
 This may offend those who have a sense of what is happening, of course.
 
-## 

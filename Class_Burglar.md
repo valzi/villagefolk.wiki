@@ -26,7 +26,12 @@ You may climb a  sheer surface. Climbing something that anyone could climb is do
 
 ## Contacts
 
-You know people who know the Right People. In populous areas, you can arrange for various sorts of criminal activity to occur without having to actually join a local criminal organization. You will, however, owe your contact a favor, if their reaction roll is less than Neutral.
+You, personally, know people who know the Right People. You know one semi-allied member of a criminal organization per Level. Negotiate where they live with the Referee. Write all of this on your sheet.
+
+These low-class, unleveled thugs, mountebanks and pickpockets
+have information but are not adventurers or servants.
+
+You will, however each contact a favor, if their reaction roll is less than Neutral.
 
 ## Limber
 
@@ -36,3 +41,14 @@ You can bend your body to fit into tight spaces, allowing you to go where others
 
 Will notice anyone sneaking or hiding if at all possible. Enemies may not surprise the party.
 
+## Forgery
+
+Pay 1/10 of a real object's value, then forge it on a successful INT roll. This requires access to the object or detailed information about it.
+
+## Accustomed to Darkness
+
+Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
+
+## Immune to insanity, confusion
+
+But not fear.
