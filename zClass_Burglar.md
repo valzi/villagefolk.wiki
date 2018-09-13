@@ -2,7 +2,7 @@
 
 Starting Equipment: leather armor, lockpicks, dagger
 
-Starting Skill: see below. You also gain the Locksmith and Pickpocket skills when you take your first Thief template.
+Starting Skill: see below. You gain the Locksmith skill when you take your first Burglar template.
 
 **A: Fence, Silent Movement, Spider**
 
