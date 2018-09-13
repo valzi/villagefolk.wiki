@@ -10,7 +10,106 @@ You may take a Template of your level or lower from any Thief Art.
 
 
 
-# Skills to allocate to Thief Arts:
+
+
+
+
+
+
+# Art of Pilfery
+
+Starting Equipment: *see the Thief Class* and noisy firecrackers.
+
+You gain the Sneaky Fingers Skill when you take your first Pilfery template.
+
+**A: Fence, Silent Movement**
+
+**B: Quick Fingers, Urchin**
+
+**C: Code Language,**
+
+
+
+## Fence
+
+Check INT to appraise art and antiques, gaining some knowledge of their history.
+
+## Quick Hands
+
+Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
+
+Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
+
+## Urchin
+
+A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn't trust you. The urchin does not count toward your Minion Cap.
+
+Urchins are willing to a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
+
+1HP. Street smart.
+
+Give your urchin an equal share of your treasure (and therefore your XP) if you'd like a backup character.
+
+Anytime you don't have an urchin, you may attempt to recruit another, wherever urchins are plentiful. Use standard hiring rules, but they don't require pay. If you have a reputation for getting urchins killed, of course, it will be difficult to hire more.
+
+## Code Language
+
+You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to.
+
+This may offend those who have a sense of what is happening, of course.
+
+
+
+# Art of Burglary
+
+Starting Equipment: *see the Thief Class* and lockpicks.
+
+You gain the Locksmith skill when you take your first Burglar template.
+
+**A: Fence, Silent Movement, Spider**
+
+**B: Contacts, Limber**
+
+**C: Watchful, Forgery**
+
+
+
+## Fence
+
+Check INT to appraise art and antiques, gaining some knowledge of their history.
+
+## Silent Movement
+
+Stealth checks that attempt to do no more than move silently usually succeed without a roll.
+
+## Spider
+
+You may climb a  sheer surface. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.
+
+## Contacts
+
+You, personally, know people who know the Right People. You know one semi-allied member of a criminal organization per Level. Negotiate where they live with the Referee. Write all of this on your sheet.
+
+These low-class, unleveled thugs, mountebanks and pickpockets
+have information but are not adventurers or servants.
+
+You will, however each contact a favor, if their reaction roll is less than Neutral.
+
+## Limber
+
+You can bend your body to fit into tight spaces, allowing you to go where others cannot and to easily escape when tied up.
+
+## Watchful
+
+Will notice anyone sneaking or hiding if at all possible. Enemies may not surprise the party.
+
+## Forgery
+
+Pay 1/10 of a real object's value, then forge it on a successful INT roll. This requires access to the object or detailed information about it.
+
+
+
+# Skills for creating new Thief Arts
 
 ## Boon to trip manuevers
 
@@ -26,11 +125,11 @@ Embarrassing fact about an NPC
 
 Any successful Attack with a
 
-* garrote causes loss of a turn.
+- garrote causes loss of a turn.
 
-* Bola causes them to fall.
-* Whip or flail causes a limb to be entangled.
-* Caltrops or marbles causes them to fall.
+- Bola causes them to fall.
+- Whip or flail causes a limb to be entangled.
+- Caltrops or marbles causes them to fall.
 
 ## Mugger 1
 
@@ -47,3 +146,11 @@ Gain an extra Move action in combat.
 ## Con-artist
 
 Add +1 to lying attempts if you're using Reaction Rolls for conversation. Add a Boon if you're using Attribute checks.
+
+## Accustomed to Darkness
+
+Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
+
+## Immune to insanity, confusion
+
+But not fear.
