@@ -93,6 +93,8 @@ A **spade** can dig a six cubic foot hole in an hour.
 | Set of Loaded Dice              | 5    |
 |                                 |      |
 
+Specialist’s Tools – Kits of Specialist Tools (alchemist’s kits, doctor’s bags, thieves tools and engineer’s kits) take up a single significant item slot and are useful because they contain many small useful items.  If a player searches their specialist’s equipment for a specific item they will likely find it if it is something fairly commonplace and reasonable for the profession or specialty to possesses.  A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require a Wisdom check and ultimately GM approval.  These items are available in a limited number, and for each item taken out and used the kit will be diminished by one point (all kits start with 10 points) which can be replenished for 10GP in a civilized area. Secondly, a specialist’s kit does not contain extraordinary amounts of these items, for example, an Engineer’s toolbox, will certainly have an oilcan and enough oil to grease the hinges on a near infinite number of doors, it is unlikely to contain enough oil to cover more then a single 10’ x 10’ area with slippery grease.
+
 ## Light
 
 | Candle            | 1    |
