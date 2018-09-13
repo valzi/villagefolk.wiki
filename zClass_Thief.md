@@ -2,9 +2,9 @@
 
 Starting Equipment: leather armor, lockpicks, dagger
 
-Starting Skill: see below. You also gain the Locksmith and Pickpocket skills when you take your first Thief template.
+You gain the Sneaky Fingers Skill when you take your first Thief template.
 
-**A: Fence, Sleight of Hand**
+**A: Fence**
 
 **B: Quick Fingers, Urchin**
 
@@ -18,10 +18,7 @@ You gain +1 Stealth for each Thief template you possess.
 
 Check INT to appraise art and antiques, gaining some knowledge of their history.
 
-## Sleight of Hand
-Gain a Boon when attempting to manipulate small objects unnoticed.
-
-## Quick Fingers
+## Quick Hands
 
 Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
 
