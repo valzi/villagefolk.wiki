@@ -177,17 +177,17 @@ When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
 # Art of Ranging
 
-**A: Animal Companion, Tracking**
+**A: Trophies, Monster Slayer **
 
-**B: Monster Slayer,  Bait**
+**B:Animal Companion ,  Bait**
 
-**C: Trophies, Advantageous Terrain**
+**C: Tracking, Advantageous Terrain**
 
 Starting Equipment: Animal Companion, Shortbow
 
 ## Animal Companion
 
-Start with a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. 
+You can train a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. 
 
 ## Tracking
 
