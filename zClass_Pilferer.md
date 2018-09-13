@@ -1,6 +1,6 @@
 # Art of Pilfery
 
-Starting Equipment: *see the Thief Class*.
+Starting Equipment: *see the Thief Class* and noisy firecrackers.
 
 You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
@@ -11,8 +11,6 @@ You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 **C: Code Language, Forgery**
 
 **D:**
-
-You gain +1 Stealth for each Thief template you possess.
 
 ## Fence
 

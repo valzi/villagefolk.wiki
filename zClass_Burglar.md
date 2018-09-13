@@ -1,8 +1,8 @@
 # Art of Burglary
 
-Starting Equipment: *see the Thief Class*.
+Starting Equipment: *see the Thief Class* and lockpicks.
 
-You gain the Locksmith skill when you take your first Burglary template.
+You gain the Locksmith skill when you take your first Burglar template.
 
 **A: Fence, Silent Movement, Spider**
 
@@ -11,8 +11,6 @@ You gain the Locksmith skill when you take your first Burglary template.
 **C: Watchful, Forgery**
 
 **D: **
-
-You gain +1 Stealth for each Thief template you possess.
 
 ## Fence
 
