@@ -179,11 +179,9 @@ When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
 **A: Animal Companion, Tracking**
 
-**B: Monster Slayer, Weather Expert**
+**B: Monster Slayer,  Bait**
 
-**C: Trophies, Bait**
-
-**D: Advantageous Terrain, Speak With Pet**
+**C: Trophies, Advantageous Terrain**
 
 Starting Equipment: Animal Companion, Shortbow
 
@@ -218,10 +216,6 @@ You can trigger an encounter with the local wildlife by putting out bait and wai
 When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer. 
 
 You have a Boon on checks to find food in the wilderness.
-
-## Speak with Pet
-
-You can't actually speak with your pet, but you can communicate better than any normal human-pet combination would. 
 
 # Example Abilities available for creating a new Thief Art
 
