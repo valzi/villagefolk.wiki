@@ -8,7 +8,7 @@ Starting Skill: see below. You also gain the Locksmith and Pickpocket skills whe
 
 **B: Contacts, Limber**
 
-**C: Watchful**
+**C: Watchful, Urchin**
 
 **D:**
 
@@ -38,5 +38,15 @@ You can bend your body to fit into tight spaces, allowing you to go where others
 
 Will notice anyone sneaking or hiding if at all possible. Enemies may not surprise the party.
 
+## Urchin
 
+A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn't trust you. The urchin does not count toward your Minion Cap.
+
+Urchins are willing to a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
+
+1HP. Street smart.
+
+Give your urchin an equal share of your own treasure and XP when you think it's time to grow up.
+
+Anytime you don't have an urchin, you may recruit another, wherever urchins are plentiful.
 
