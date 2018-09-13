@@ -6,7 +6,7 @@ Starting Skill: see below. You also gain the Locksmith and Pickpocket skills whe
 
 **A: Fence, Sleight of Hand**
 
-**B: Quick Fingers Urchin**
+**B: Quick Fingers, Urchin**
 
 **C: Code Language, Forgery**
 
