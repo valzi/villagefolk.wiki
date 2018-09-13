@@ -32,8 +32,7 @@ Urchins are willing to a bit more than a Hired Hand, so long as they're learning
 
 1HP. Street smart.
 
-Give your urchin an equal share of your own treasure and XP when you think it's time to grow up.
-
+Give your urchin an equal share of your own treasure and XP if you'd like a backup character.
 Anytime you don't have an urchin, you may recruit another, wherever urchins are plentiful.
 
 ## Code Language
