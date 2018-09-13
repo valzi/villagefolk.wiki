@@ -1,10 +1,10 @@
-# Pilferer
+# Art of Pilfery
 
-Starting Equipment: leather armor, lockpicks, dagger
+Starting Equipment: *see the Thief Class*.
 
-You gain the Sneaky Fingers Skill when you take your first Thief template.
+You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
-**A: Fence**
+**A: Fence, Silent Movement**
 
 **B: Quick Fingers, Urchin**
 

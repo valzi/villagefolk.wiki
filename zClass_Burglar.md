@@ -1,8 +1,8 @@
-# Burglar
+# Art of Burglary
 
-Starting Equipment: leather armor, lockpicks, dagger
+Starting Equipment: *see the Thief Class*.
 
-Starting Skill: see below. You gain the Locksmith skill when you take your first Burglar template.
+You gain the Locksmith skill when you take your first Burglary template.
 
 **A: Fence, Silent Movement, Spider**
 
