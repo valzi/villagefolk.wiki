@@ -6,22 +6,25 @@ Starting Skill: see below. You also gain the Locksmith and Pickpocket skills whe
 
 **B: **
 
-**C: Opportunist**
+**C: **
 
-**D: Great Escape**
+**D: **
 
 You gain +1 Stealth for each Thief template you possess.
 
-## Quick Fingers
-Gain a boon when pickpocketing if the target isn’t holding the item. Otherwise, roll normally, so long as you can create a minor distraction.
+## Sleight of Hand
 
+Your're good at manipulating small objects unnoticed.
+
+Gain a Boon when pickpocketing if the target isn’t holding the item. Otherwise, roll normally, so long as you can create a minor distraction.
+
+## Quick Fingers
 Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
 
-## Spider
-You may climb a somewhat sheer surface. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.
+Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
 
-## Opportunist
-Whenever you get a situational bonus to an Attack roll (surprise, elevation, etc) you deal an additional +1d6 Damage.
+## Spider
+You may climb a  sheer surface. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.
 
 ## Urchin
 A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn't trust you.
@@ -36,8 +39,13 @@ Anytime you don't have an urchin, you may recruit another, wherever urchins are 
 
 ## Contacts
 
+You know people who know the Right People. In populous areas, you can arrange for various sorts of criminal activity to occur without having to actually join a local criminal organization. You will, however, owe your contact a favor, if their reaction roll is less than Neutral.
 
 ## Code Language
+
+You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to. 
+
+This may offend those who have a sense of what is happening, of course.
 
 ## Limber
 You can bend your body to fit into tight spaces, allowing you to go where others cannot and to easily escape when tied up.
