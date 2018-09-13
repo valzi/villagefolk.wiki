@@ -10,7 +10,7 @@ You gain the Locksmith skill when you take your first Burglar template.
 
 **C: Watchful, Forgery**
 
-**D: **
+
 
 ## Fence
 

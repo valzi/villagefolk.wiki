@@ -8,9 +8,9 @@ You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
 **B: Quick Fingers, Urchin**
 
-**C: Code Language, Forgery**
+**C: Code Language, **
 
-**D:**
+
 
 ## Fence
 
@@ -40,6 +40,4 @@ You can teach the party to speak Oppen Gloppish or some other dialect of the com
 
 This may offend those who have a sense of what is happening, of course.
 
-## Forgery
-
-Forge objects at 1/10 the cost of the value on a successful INT roll.
+## 
