@@ -8,12 +8,9 @@ Please note: any section that begins with a "z" is not ready yet.
 
 GLOG-compatible, but with inspiration from:
 
-Knave
-
-Into the Odd
-
+Ben Milton
+Chris McDowall
 James Young
-
 Courtney Campbell
-
 Chris Kutalik
+Type1Ninja
