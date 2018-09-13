@@ -36,7 +36,7 @@ You can collect trophies from corpses and wear them. Each uses an inventory slot
 
 ## Bait
 
-You can automatically trigger an encounter with the local wildlife by putting out bait and waiting one turn.
+You can trigger an encounter with the local wildlife by putting out bait and waiting one turn. 4 in 6 chance that it goes for the bait before noticing you.
 
 ## Advantageous Terrain
 
