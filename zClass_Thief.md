@@ -10,7 +10,7 @@ Starting Skill: see below. You also gain the Locksmith and Pickpocket skills whe
 
 **C: Code Language, Forgery**
 
-**D: **
+**D:**
 
 You gain +1 Stealth for each Thief template you possess.
 

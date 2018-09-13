@@ -4,13 +4,13 @@ Starting Equipment: leather armor, lockpicks, dagger
 
 Starting Skill: see below. You also gain the Locksmith and Pickpocket skills when you take your first Thief template.
 
-**A: Fence, Silent Movement, Spider **
+**A: Fence, Silent Movement, Spider**
 
 **B: Contacts, Limber**
 
 **C: Watchful**
 
-**D: **
+**D:**
 
 You gain +1 Stealth for each Thief template you possess.
 
