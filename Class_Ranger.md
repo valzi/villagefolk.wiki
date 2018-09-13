@@ -40,7 +40,7 @@ You can trigger an encounter with the local wildlife by putting out bait and wai
 
 ## Advantageous Terrain
 
-When a random encounter occurs outside, can view the terrain map and choose starting positions from choices the GM will offer. 
+When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer. 
 
 You have a Boon on checks to find food in the wilderness.
 
