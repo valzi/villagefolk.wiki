@@ -6,16 +6,6 @@ You gain +1 Stealth for each Thief template you possess.
 
 You may take a Template of your level or lower from any Thief Art.
 
-
-
-
-
-
-
-
-
-
-
 # Art of Pilfery
 
 Starting Equipment: *see the Thief Class* and noisy firecrackers.
@@ -27,8 +17,6 @@ You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 **B: Quick Fingers, Urchin**
 
 **C: Code Language,**
-
-
 
 ## Fence
 
@@ -58,8 +46,6 @@ You can teach the party to speak Oppen Gloppish or some other dialect of the com
 
 This may offend those who have a sense of what is happening, of course.
 
-
-
 # Art of Burglary
 
 Starting Equipment: *see the Thief Class* and lockpicks.
@@ -71,8 +57,6 @@ You gain the Locksmith skill when you take your first Burglar template.
 **B: Contacts, Limber**
 
 **C: Watchful, Forgery**
-
-
 
 ## Fence
 
@@ -106,8 +90,6 @@ Will notice anyone sneaking or hiding if at all possible. Enemies may not surpri
 ## Forgery
 
 Pay 1/10 of a real object's value, then forge it on a successful INT roll. This requires access to the object or detailed information about it.
-
-
 
 # Art of Assassination
 
@@ -155,17 +137,15 @@ With 6 facts, a sample of blood or hair from a target, and 80 sp of ingredients 
 
 The damage from your Opportunist ability increases to +2d6 total.
 
-
-
 # Art of Acrobatics
 
 Acrobat abilities only work in light armor.
 
 **A: Dodgy, Tricky, Cat Feet**
 
-**B:Acrobatics, Redirect**
+**B: Acrobatics, Redirect**
 
-**C:Tricky Tricky**
+**C: Sprint, Tricky Tricky**
 
 ## Dodgy
 
@@ -187,11 +167,15 @@ You can jump 2x as far.
 
 When an enemy misses you with a melee attack, you may force them to make another attack against another target within range. This attack is made with a Bane against an adjacent target of your choice.
 
+## Sprint
+
+Gain an extra Move action in combat.
+
 ## Tricky Tricky
 
-When rolling a 1-4 on an ATK roll, get a free Combat Maneuver attempt.
+When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
-# Skills for creating new Thief Arts
+# Skills available for creating new Thief Arts
 
 ## Boon to trip manuevers
 
@@ -220,10 +204,6 @@ When you hit someone in melee, you may make a Check to attempt to steal somethin
 ## Mugger 2
 
 For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
-
-## Adrenaline Speed
-
-Gain an extra Move action in combat.
 
 ## Con-artist
 
