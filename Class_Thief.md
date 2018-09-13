@@ -175,7 +175,7 @@ Gain an extra Move action in combat.
 
 When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
-# Art of Wilderness
+# Art of Ranging
 
 **A: Animal Companion, Tracking**
 
@@ -223,7 +223,7 @@ You have a Boon on checks to find food in the wilderness.
 
 You can't actually speak with your pet, but you can communicate better than any normal human-pet combination would. 
 
-# Skills available for creating new Thief Arts
+# Example Abilities available for creating a new Thief Art
 
 ## Boon to trip manuevers
 
