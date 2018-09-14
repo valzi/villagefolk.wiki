@@ -44,12 +44,12 @@ When you are taken to 0 HP or below, you get a **Scar**. (Scars only occur in de
 
 Roll 1d4 when appropriate. Reroll if the result does not fit the situation.
 
-| **Roll** | **Effect**                                                   |
-| -------- | ------------------------------------------------------------ |
-| 1        | Head (D8: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blind 7-8 Disfigured) |
-| 2        | Torso/Groin (Constitution)                                   |
-| 3        | Arm (Strength)                                               |
-| 4        | Hand (Dexterity)                                             |
+| **Roll** | **Effect**  | Optional Attribute Loss                                      |
+| -------- | ----------- | ------------------------------------------------------------ |
+| 1        | Head        | D8: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blind 7-8 Disfigured |
+| 2        | Torso/Groin | Constitution                                                 |
+| 3        | Arm         | Strength                                                     |
+| 4        | Hand        | Dexterity                                                    |
 
 ### Brain Damage
 
