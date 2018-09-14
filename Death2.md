@@ -18,7 +18,7 @@ A character that takes *Critical Damage* is unable to take further action until 
 
 Roll 1d4. Reroll if the result does not fit the situation.
 
-Any Attribute lost is equal to the damage rolled (in ADDITION to the STR loss that occurred from the damage roll.)
+Any Attribute loss is equal to the damage rolled (in ADDITION to the STR loss that occurred from the damage roll.)
 
 | **Roll** | Anatomy     | Effect                                                       |
 | -------- | ----------- | ------------------------------------------------------------ |
