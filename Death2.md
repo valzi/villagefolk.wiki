@@ -20,7 +20,7 @@ Roll 1d4. Reroll if the result does not fit the situation.
 
 | **Roll** | **Effect**  | Damage is converted to:                                      |
 | -------- | ----------- | ------------------------------------------------------------ |
-| 1        | Head        | D8: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blindness 7-8 Disfigurement |
+| 1        | Head        | D8: 1-2 Intelligence loss 3 Wisdom loss 4-5 Charisma loss 6 Blindness 7-8 Disfigurement |
 | 2        | Torso/Groin | D6: 1-3 CON loss. 4: Internal bleeding 5-6: Death.           |
 | 3        | Arm/Hand    | D6: 1-3 STR loss. 4: Broken arm. 5-6 Maimed arm.             |
 | 4        | Legs        | D6: 1-3 DEX loss. 5. Broken leg 5-6 Maimed leg.              |
