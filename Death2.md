@@ -16,7 +16,7 @@ A character that takes *Critical Damage* is unable to take further action until 
 
 ## Wounds
 
-Roll 1d6. Reroll if the result does not fit the situation.
+Roll 1d4. Reroll if the result does not fit the situation.
 
 | **Roll** | **Effect**  | Damage is converted to:                                      |
 | -------- | ----------- | ------------------------------------------------------------ |
