@@ -6,7 +6,7 @@ You gain the *[something] Skill* when you take your first Scout template.
 
 2: Cat Feet, Cat Eyes
 
-3: Cat Brain, Worm Body, 
+3: Cat Brain, Worm Body
 
 Starting Equipment: *see the Thief Class* and [something].
 
@@ -21,6 +21,10 @@ Climbing with tools allows you to climb silently.
 ## Frog Legs
 
 You can jump twice as far as one would expect, sometimes even farther.
+
+## Cat Instincts
+
++2 AC when wearing no armor.
 
 ## Cat Feet
 
@@ -37,4 +41,3 @@ You instantaneously see the best way to move across gaps/obstacles.
 ## Worm Body
 
 You can maneuver your body to seem larger than it is and to fit into tight spaces. This allows you to go where others cannot, to make a rope loosely bound around you to seem tight, etc.
-
