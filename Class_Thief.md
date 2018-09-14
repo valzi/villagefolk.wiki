@@ -227,8 +227,6 @@ Once per session:
 
 Useful lore about a treasure or magic item
 
-Embarrassing fact about an NPC
-
 ## City Tricks
 
 Any successful Attack with a
