@@ -181,17 +181,13 @@ When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
 **B:Animal Companion ,  Bait**
 
-**C: Tracking, Advantageous Terrain**
+**C: Advantageous Terrain, Tracking**
 
 Starting Equipment: See the *Thief Class* and Shortbow
 
-## Animal Companion
+## Trophies
 
-You can train a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. It also understands slightly more complicated commands than the average pet would.
-
-## Tracking
-
-“Monster Omens” on wandering monster checks come up twice as often. When tracking something, you can glean details about it.
+You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual.
 
 ## Monster Slayer
 
@@ -199,9 +195,9 @@ Keep track of the number of HD of the largest monster your party has ever killed
 
 You can declare this ability after you hit.
 
-## Trophies
+## Animal Companion
 
-You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual.
+You can train a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. It also understands slightly more complicated commands than the average pet would.
 
 ## Bait
 
@@ -212,6 +208,10 @@ You can trigger an encounter with the local wildlife by putting out bait and wai
 When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer.
 
 You have a Boon on checks to find food in the wilderness.
+
+## Tracking
+
+“Monster Omens” on wandering monster checks come up twice as often. When tracking something, you can glean useful details about it.
 
 # Example Abilities available for creating a new Thief Art
 
