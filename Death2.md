@@ -18,6 +18,8 @@ A character that takes *Critical Damage* is unable to take further action until 
 
 Roll 1d4. Reroll if the result does not fit the situation.
 
+Any Attribute lost is equal to the damage rolled (in ADDITION to the STR loss that occurred from the damage roll.)
+
 | **Roll** | Anatomy     | Effect                                                       |
 | -------- | ----------- | ------------------------------------------------------------ |
 | 1        | Head        | D8: 1-2 Intelligence loss 3 Wisdom loss 4-5 Charisma loss 6 Blindness 7-8 Disfigurement |
