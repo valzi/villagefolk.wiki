@@ -56,8 +56,6 @@ When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
 # Art of Assassination
 
-For every Assassin template you have, gain +1 Stealth. 
-
 **1: Assassinate, Poison**
 
 **2: Embarrassing Secret, Paralyzing Poison**
@@ -191,7 +189,7 @@ For every combat round in which you do nothing other than watch someone, get two
 
 **A: Trophies, Monster Slayer **
 
-**B:Animal Companion ,  Bait**
+**B: Animal Companion, Bait**
 
 **C: Advantageous Terrain, Tracking**
 
