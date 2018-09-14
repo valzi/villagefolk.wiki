@@ -12,15 +12,15 @@ Starting Equipment: *see the Thief Class* and noisy firecrackers.
 
 You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
-**A: Fence, Silent Movement**
+**1: Mugger 1, Silent Movement**
 
-**B: Quick Fingers, Urchin**
+**2: Quick Fingers, Urchin**
 
-**C: Code Language,**
+**3: Code Language, Mugger 2**
 
-## Fence
+## Mugger 1
 
-Check INT to appraise art and antiques, gaining some knowledge of their history.
+When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.
 
 ## Quick Hands
 
@@ -46,17 +46,21 @@ You can teach the party to speak Oppen Gloppish or some other dialect of the com
 
 This may offend those who have a sense of what is happening, of course.
 
+## Mugger 2
+
+For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
+
 # Art of Burglary
 
 Starting Equipment: *see the Thief Class* and lockpicks.
 
 You gain the Locksmith skill when you take your first Burglar template.
 
-**A: Fence, Silent Movement, Spider**
+**1: Fence, Silent Movement, Spider**
 
-**B: Contacts, Limber**
+**2: Contacts, Limber**
 
-**C: Watchful, Forgery**
+**3: Watchful, Forgery**
 
 ## Fence
 
@@ -95,23 +99,23 @@ Pay 1/10 of a real object's value, then forge it on a successful INT roll. This 
 
 For every Assassin template you have, gain +1 Stealth. 
 
-**A: Assassinate, Poison**
+**1: Assassinate, Poison**
 
-**B: Opportunist, Paralyzing Poison**
+**2: Opportunist, Paralyzing Poison**
 
-**C: Infiltration, Draining Poison**
+**3: Infiltration, Draining Poison**
 
-**D: Deadly Opportunist, Artisanal Poison**
+**4: Deadly Opportunist, Artisanal Poison**
 
 Starting Equipment: dagger, gambeson, black hood.
 
 ## Assassinate
 
-For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat. 
+For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
 
 ## Poison
 
-Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage. 
+Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
 
 ## Opportunist
 
@@ -131,7 +135,7 @@ Using 80 sp of ingredients purchased from criminal contacts, you can create drai
 
 ## Artisanal Poison
 
-With 6 facts, a sample of blood or hair from a target, and 80 sp of ingredients purchased from criminal contacts, you can make a poison that is A) lethal after 1d6 minutes, B) permanently paralytic, or C) deals 2d6 permanent damage to an ability score of your choice, but only for the specific target whose facts and blood or hair you have. No effect on other targets. 
+With 6 facts, a sample of blood or hair from a target, and 80 sp of ingredients purchased from criminal contacts, you can make a poison that is A) lethal after 1d6 minutes, B) permanently paralytic, or C) deals 2d6 permanent damage to an ability score of your choice, but only for the specific target whose facts and blood or hair you have. No effect on other targets.
 
 ## Deadly Opportunist
 
@@ -239,13 +243,7 @@ Any successful Attack with a
 - Whip or flail causes a limb to be entangled.
 - Caltrops or marbles causes them to fall.
 
-## Mugger 1
 
-When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.
-
-## Mugger 2
-
-For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
 
 ## Con-artist
 
