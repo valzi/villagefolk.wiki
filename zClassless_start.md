@@ -1,5 +1,5 @@
 # Premise 
-Everyone is a Failed Professional until another class has been unlocked.
+Everyone is a Jack until another class has been unlocked.
 
 Once a major feat is accomplished, a relevant class is unlocked.
 

@@ -10,29 +10,25 @@ When a character's HP is reduced to exactly 0, gain a Scar.
 
 If an Attribute drops to 0, the character dies.
 
-### Stress
-
-As Damage, but replace STR with WIL. Utterly incapacitated at WIL 0.
-
-### Strain
-
-As Damage, but replace STR with DEX. Utterly incapacitated at DEX 0.
-
 ## Critical Damage
 
 A character that takes *Critical Damage* is unable to take further action until they are tended to by an ally and have a *Rest.* If they are left untended for an hour, they die.
 
 ## Wounds
 
-When taking a scar, roll 1d4 when appropriate. Reroll if the result does not fit the situation.
+Roll 1d6. Reroll if the result does not fit the situation.
 
-| **Roll** | **Effect**  | Optional Attribute Loss                                      |
+| **Roll** | **Effect**  | Damage is converted to:                                      |
 | -------- | ----------- | ------------------------------------------------------------ |
-| 1        | Head        | D8: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blind 7-8 Disfigured |
-| 2        | Torso/Groin | Constitution                                                 |
-| 3        | Arm         | Strength                                                     |
-| 4        | Hand        | Dexterity                                                    |
+| 1        | Head        | D8: 1-2 Intelligence 3 Wisdom 4-5 Charisma 6 Blindness 7-8 Disfigurement |
+| 2        | Torso/Groin | D6: 1-3 CON loss. 4: Internal bleeding 5-6: Death.           |
+| 3        | Arm/Hand    | D6: 1-3 STR loss. 4: Broken arm. 5-6 Maimed arm.             |
+| 4        | Legs        | D6: 1-3 DEX loss. 5. Broken leg 5-6 Maimed leg.              |
 
 ## Death
 
 When a character dies, the player creates a new character takes control of a Henchman or an unleveled ally or neutral character.
+
+## Scar
+
+[Nothing here yet.]

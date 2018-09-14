@@ -7,7 +7,7 @@ Death and dismemberment alternative : every negative hp point reduces every abil
 0 WIS: The character becomes disconnected from reality, but is otherwise capable.
 0 CHA: The character falls into a soulless stupor and is vulnerable to magic.
 
- modifiers are - 5 
+modifiers are - 5 
 
 
 
