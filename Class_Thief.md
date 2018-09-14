@@ -6,49 +6,85 @@ You gain +1 Stealth for each Thief template you possess.
 
 You may take a Template of your level or lower from any Thief Art.
 
-# Art of Pilfery
+# Art of Acrobatics
 
-You gain the Sneaky Fingers Skill when you take your first Pilfery template.
+Acrobat abilities only work in light armor.
 
-**1: Mugger 1, Silent Movement**
+**A: Dodgy, Tricky, Cat Feet**
 
-**2: Quick Fingers, Urchin**
+**B: Acrobatics, Redirect**
 
-**3: Code Language, Mugger 2**
+**C: Sprint, Tricky Tricky**
 
-Starting Equipment: *see the Thief Class* and noisy firecrackers.
+Starting Equipment: *see the Thief Class* and throwing knives.
 
-## Mugger 1
+## Dodgy
 
-When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.
+Gain +1 Defense while unarmored per Acrobatics Template.
 
-## Quick Hands
+## Tricky
 
-Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
+Boon to Combat Maneuver rolls. When rolling a 1 on an ATK roll, get a free Combat Maneuver attempt.
 
-Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
+## Cat Feet
 
-## Urchin
+Treat your falls as if they were 20' shorter.
 
-A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn't trust you. The urchin does not count toward your Minion Cap.
+## Acrobatics
 
-Urchins are willing to a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
+You can jump 2x as far.
 
-1HP. Street smart.
+## Redirect
 
-Give your urchin an equal share of your treasure (and therefore your XP) if you'd like a backup character.
+When an enemy misses you with a melee attack, you may force them to make another attack against another target within range. This attack is made with a Bane against an adjacent target of your choice.
 
-Anytime you don't have an urchin, you may attempt to recruit another, wherever urchins are plentiful. Use standard hiring rules, but they don't require pay. If you have a reputation for getting urchins killed, of course, it will be difficult to hire more.
+## Sprint
 
-## Code Language
+Gain an extra Move action in combat.
 
-You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to.
+## Tricky Tricky
 
-This may offend those who have a sense of what is happening, of course.
+When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
-## Mugger 2
+# Art of Assassination
 
-For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
+For every Assassin template you have, gain +1 Stealth. 
+
+**1: Assassinate, Poison**
+
+**2: Embarrassing Secret, Paralyzing Poison**
+
+**3: Infiltration, Draining Poison**
+
+Starting Equipment: *see the Thief Class* and a dark brown hood.
+
+## Assassinate
+
+For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
+
+## Poison
+
+Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+
+## Embarrassing Secret
+
+Once per session, recall learning of an embarrassing secret about an NPC. The Referee will describe it to you.
+
+## Paralyzing Poison
+
+Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
+
+## Infiltration
+
+You may declare that you are leaving the area then later declare yourself to have been one of the minor NPCs present all along, friend or enemy. You can also just walk back in undisguised.
+
+## Draining Poison
+
+Roll 1d4 to learn which 2 ability scores your poisons can drain.
+
+1\.STR 2. DEX 3. CON 4. INT
+
+Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to whichever ability score you choose (from the two options that you have) for 1d6 hours.
 
 # Art of Burglary
 
@@ -95,85 +131,49 @@ Will notice anyone sneaking or hiding if at all possible. Enemies may not surpri
 
 Pay 1/10 of a real object's value, then forge it on a successful INT roll. This requires access to the object or detailed information about it.
 
-# Art of Assassination
+# Art of Pilfery
 
-For every Assassin template you have, gain +1 Stealth. 
+You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
-**1: Assassinate, Poison**
+**1: Mugger 1, Silent Movement**
 
-**2: Embarrassing Secret, Paralyzing Poison**
+**2: Quick Fingers, Urchin**
 
-**3: Infiltration, Draining Poison**
+**3: Code Language, Mugger 2**
 
-Starting Equipment: *see the Thief Class* and a dark brown hood.
+Starting Equipment: *see the Thief Class* and noisy firecrackers.
 
-## Assassinate
+## Mugger 1
 
-For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
+When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.
 
-## Poison
+## Quick Hands
 
-Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
 
-## Embarrassing Secret
+Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
 
-Once per session, recall learning of an embarrassing secret about an NPC. The Referee will describe it to you.
+## Urchin
 
-## Paralyzing Poison
+A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn't trust you. The urchin does not count toward your Minion Cap.
 
-Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
+Urchins are willing to a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
 
-## Infiltration
+1HP. Street smart.
 
-You may declare that you are leaving the area then later declare yourself to have been one of the minor NPCs present all along, friend or enemy. You can also just walk back in undisguised.
+Give your urchin an equal share of your treasure (and therefore your XP) if you'd like a backup character.
 
-## Draining Poison
+Anytime you don't have an urchin, you may attempt to recruit another, wherever urchins are plentiful. Use standard hiring rules, but they don't require pay. If you have a reputation for getting urchins killed, of course, it will be difficult to hire more.
 
-Roll 1d4 to learn which 2 ability scores your poisons can drain.
+## Code Language
 
-1\.STR 2. DEX 3. CON 4. INT
+You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to.
 
-Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to whichever ability score you choose (from the two options that you have) for 1d6 hours.
+This may offend those who have a sense of what is happening, of course.
 
-# Art of Acrobatics
+## Mugger 2
 
-Acrobat abilities only work in light armor.
-
-**A: Dodgy, Tricky, Cat Feet**
-
-**B: Acrobatics, Redirect**
-
-**C: Sprint, Tricky Tricky**
-
-Starting Equipment: *see the Thief Class* and throwing knives.
-
-## Dodgy
-
-Gain +1 Defense while unarmored per Acrobatics Template.
-
-## Tricky
-
-Boon to Combat Maneuver rolls. When rolling a 1 on an ATK roll, get a free Combat Maneuver attempt.
-
-## Cat Feet
-
-Treat your falls as if they were 20' shorter.
-
-## Acrobatics
-
-You can jump 2x as far.
-
-## Redirect
-
-When an enemy misses you with a melee attack, you may force them to make another attack against another target within range. This attack is made with a Bane against an adjacent target of your choice.
-
-## Sprint
-
-Gain an extra Move action in combat.
-
-## Tricky Tricky
-
-When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
+For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
 
 # Art of Ranging
 
@@ -244,3 +244,5 @@ Dimness allows normal vision for you (though colors are as grey for you as for a
 ## Immune to insanity, confusion
 
 But not fear.
+
+## Weather prediction
