@@ -10,9 +10,7 @@ You gain +1 Stealth for each Thief template you possess.
 
 **C: Take an A, B, or C template from any Art.**
 
-**D: Take an A, B, or C template from any Art. Also, **
-
-You may take a Template of your level or lower from any Thief Art.
+**D: Take an A, B, or C template from any Art.**
 
 # Art of Acrobatics
 
@@ -114,14 +112,13 @@ Stealth checks that attempt to do no more than move silently usually succeed wit
 
 ## Spider
 
-You may climb a  sheer surface. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.
+You may climb a sheer surface with a Check. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.
 
 ## Contacts
 
 You, personally, know people who know the Right People. You know one semi-allied member of a criminal organization per Level. Negotiate where they live with the Referee. Write all of this on your sheet.
 
-These low-class, unleveled thugs, mountebanks and pickpockets
-have information but are not adventurers or servants.
+These low-class, unleveled thugs, mountebanks and pickpockets have information but are not adventurers or servants.
 
 You will, however each contact a favor, if their reaction roll is less than Neutral.
 
@@ -131,7 +128,7 @@ You can bend your body to fit into tight spaces, allowing you to go where others
 
 ## Watchful
 
-Will notice anyone sneaking or hiding if at all possible. Enemies may not surprise the party.
+Will notice anyone sneaking or hiding if at all possible. Enemies usually may not surprise the party.
 
 ## Accustomed to Darkness
 
@@ -159,7 +156,7 @@ When you hit someone in melee, you may make a Check to attempt to steal somethin
 
 ## Quick Hands
 
-Gain an extra Quick Slot (total of 4.) Draw items instantly, as a free action.
+You now have Quick Slots equal to half of your total slots.
 
 Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
 
@@ -167,7 +164,7 @@ Throwing a small item (such as a dagger or machete) as an attack grants a Boon t
 
 A street rat has heard of you and demands to serve and learn. The kid respects you, but probably doesn't trust you. The urchin does not count toward your Minion Cap.
 
-Urchins are willing to a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
+Urchins are willing to do a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
 
 1HP. Street smart.
 
