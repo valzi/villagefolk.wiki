@@ -8,8 +8,6 @@ You may take a Template of your level or lower from any Thief Art.
 
 # Art of Pilfery
 
-Starting Equipment: *see the Thief Class* and noisy firecrackers.
-
 You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 
 **1: Mugger 1, Silent Movement**
@@ -17,6 +15,8 @@ You gain the Sneaky Fingers Skill when you take your first Pilfery template.
 **2: Quick Fingers, Urchin**
 
 **3: Code Language, Mugger 2**
+
+Starting Equipment: *see the Thief Class* and noisy firecrackers.
 
 ## Mugger 1
 
@@ -52,8 +52,6 @@ For every combat round in which you do nothing other than watch someone, get two
 
 # Art of Burglary
 
-Starting Equipment: *see the Thief Class* and lockpicks.
-
 You gain the Locksmith skill when you take your first Burglar template.
 
 **1: Fence, Silent Movement, Spider**
@@ -61,6 +59,8 @@ You gain the Locksmith skill when you take your first Burglar template.
 **2: Contacts, Limber**
 
 **3: Watchful, Forgery**
+
+Starting Equipment: *see the Thief Class* and lockpicks.
 
 ## Fence
 
@@ -105,7 +105,7 @@ For every Assassin template you have, gain +1 Stealth.
 
 **3: Infiltration, Draining Poison**
 
-Starting Equipment: dagger, gambeson, black hood.
+Starting Equipment: *see the Thief Class* and a dark brown hood.
 
 ## Assassinate
 
@@ -135,8 +135,6 @@ Roll 1d4 to learn which 2 ability scores your poisons can drain.
 
 Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to whichever ability score you choose (from the two options that you have) for 1d6 hours.
 
-
-
 # Art of Acrobatics
 
 Acrobat abilities only work in light armor.
@@ -146,6 +144,8 @@ Acrobat abilities only work in light armor.
 **B: Acrobatics, Redirect**
 
 **C: Sprint, Tricky Tricky**
+
+Starting Equipment: *see the Thief Class* and throwing knives.
 
 ## Dodgy
 
@@ -183,7 +183,7 @@ When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
 
 **C: Tracking, Advantageous Terrain**
 
-Starting Equipment: Animal Companion, Shortbow
+Starting Equipment: See the *Thief Class* and Shortbow
 
 ## Animal Companion
 
@@ -198,10 +198,6 @@ You can train a mundane animal that is horse-sized or smaller. Unlike other pet-
 Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD. 
 
 You can declare this ability after you hit.
-
-## Weather Expert
-
-Roll under your Intelligence, with a Bane added for each successful weather prediction made in the past week. If you succeed, the GM will inform you of the weather.
 
 ## Trophies
 
