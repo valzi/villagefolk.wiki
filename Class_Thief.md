@@ -101,11 +101,9 @@ For every Assassin template you have, gain +1 Stealth.
 
 **1: Assassinate, Poison**
 
-**2: Opportunist, Paralyzing Poison**
+**2: Embarrassing Secret, Paralyzing Poison**
 
 **3: Infiltration, Draining Poison**
-
-**4: Deadly Opportunist, Artisanal Poison**
 
 Starting Equipment: dagger, gambeson, black hood.
 
@@ -117,9 +115,9 @@ For every non-trivial fact (something you can't learn from glancing around) you 
 
 Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
 
-## Opportunist
+## Embarrassing Secret
 
-Whenever you get a situational bonus to an Attack roll (surprise, elevation, etc) you deal an additional +1d6 damage.
+Once per session, recall learning of an embarrassing secret about an NPC. The Referee will describe it to you.
 
 ## Paralyzing Poison
 
@@ -131,15 +129,13 @@ You may declare that you are leaving the area then later declare yourself to hav
 
 ## Draining Poison
 
-Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to an ability score of your choice for 1d6 hours.
+Roll 1d4 to learn which 2 ability scores your poisons can drain.
 
-## Artisanal Poison
+1\.STR 2. DEX 3. CON 4. INT
 
-With 6 facts, a sample of blood or hair from a target, and 80 sp of ingredients purchased from criminal contacts, you can make a poison that is A) lethal after 1d6 minutes, B) permanently paralytic, or C) deals 2d6 permanent damage to an ability score of your choice, but only for the specific target whose facts and blood or hair you have. No effect on other targets.
+Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to whichever ability score you choose (from the two options that you have) for 1d6 hours.
 
-## Deadly Opportunist
 
-The damage from your Opportunist ability increases to +2d6 total.
 
 # Art of Acrobatics
 
@@ -201,7 +197,7 @@ You can train a mundane animal that is horse-sized or smaller. Unlike other pet-
 
 Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD. 
 
-You can declare this ability after you hit. 
+You can declare this ability after you hit.
 
 ## Weather Expert
 
@@ -209,7 +205,7 @@ Roll under your Intelligence, with a Bane added for each successful weather pred
 
 ## Trophies
 
-You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual. 
+You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual.
 
 ## Bait
 
@@ -217,7 +213,7 @@ You can trigger an encounter with the local wildlife by putting out bait and wai
 
 ## Advantageous Terrain
 
-When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer. 
+When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer.
 
 You have a Boon on checks to find food in the wilderness.
 
@@ -242,8 +238,6 @@ Any successful Attack with a
 - Bola causes them to fall.
 - Whip or flail causes a limb to be entangled.
 - Caltrops or marbles causes them to fall.
-
-
 
 ## Con-artist
 
