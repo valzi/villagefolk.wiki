@@ -6,7 +6,7 @@ You gain the *[something] Skill* when you take your first Scout template.
 
 2: Cat Feet, Cat Eyes
 
-3: Worm Body
+3: Cat Brain, Worm Body, 
 
 Starting Equipment: *see the Thief Class* and [something].
 
@@ -22,8 +22,6 @@ Climbing with tools allows you to climb silently.
 
 You can jump twice as far as one would expect, sometimes even farther.
 
-You instantaneously see the best way to move across gaps/obstacles.
-
 ## Cat Feet
 
 Treat your falls as if they were 20' shorter.
@@ -32,6 +30,11 @@ Treat your falls as if they were 20' shorter.
 
 Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
 
+## Cat Brain
+
+You instantaneously see the best way to move across gaps/obstacles.
+
 ## Worm Body
 
 You can maneuver your body to seem larger than it is and to fit into tight spaces. This allows you to go where others cannot, to make a rope loosely bound around you to seem tight, etc.
+
