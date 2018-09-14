@@ -187,7 +187,7 @@ Starting Equipment: Animal Companion, Shortbow
 
 ## Animal Companion
 
-You can train a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. 
+You can train a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. It also understands slightly more complicated commands than the average pet would.
 
 ## Tracking
 
