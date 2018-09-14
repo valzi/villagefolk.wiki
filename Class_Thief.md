@@ -4,6 +4,14 @@ Starting Equipment: leather armor, lockpicks, dagger
 
 You gain +1 Stealth for each Thief template you possess.
 
+**A: Take an A template from any Art.**
+
+**B: Take an A or B template from any Art.**
+
+**C: Take an A, B, or C template from any Art.**
+
+**D: Take an A, B, or C template from any Art. Also, **
+
 You may take a Template of your level or lower from any Thief Art.
 
 # Art of Acrobatics
@@ -94,7 +102,7 @@ You gain the Locksmith skill when you take your first Burglar template.
 
 **2: Contacts, Limber**
 
-**3: Watchful, Forgery**
+**3: Watchful, Forgery, Accustomed to Darkness**
 
 Starting Equipment: *see the Thief Class* and lockpicks.
 
@@ -126,6 +134,10 @@ You can bend your body to fit into tight spaces, allowing you to go where others
 ## Watchful
 
 Will notice anyone sneaking or hiding if at all possible. Enemies may not surprise the party.
+
+## Accustomed to Darkness
+
+Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
 
 ## Forgery
 
@@ -227,19 +239,12 @@ Useful lore about a treasure or magic item
 
 Any successful Attack with a
 
-- garrote causes loss of a turn.
-
-- Bola causes them to fall.
+- Caltrops or marbles or bola causes a fall.
 - Whip or flail causes a limb to be entangled.
-- Caltrops or marbles causes them to fall.
 
 ## Con-artist
 
 Add +1 to lying attempts if you're using Reaction Rolls for conversation. Add a Boon if you're using Attribute checks.
-
-## Accustomed to Darkness
-
-Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
 
 ## Immune to insanity, confusion
 
