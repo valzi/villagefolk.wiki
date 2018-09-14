@@ -2,7 +2,7 @@
 
 ## Damage
 
-When an individual takes *Damage,* they lose that much *HP.* If they have no *HP* left, they are wounded, and any remaining *Damage* is removed from their STR score. When any STR is lost, they must then pass a STR save to avoid *Critical Damage.*
+When an individual takes *Damage,* they lose that much *HP.* If they have no *HP* left, they gain a Wound, and any remaining *Damage* is removed from their STR score. When any STR is lost, they must then pass a STR save to avoid *Critical Damage.*
 
 ## Death
 
@@ -18,7 +18,7 @@ A character that takes *Critical Damage* is unable to take further action until 
 
 Roll 1d4. Reroll if the result does not fit the situation.
 
-| **Roll** | **Effect**  | Damage is converted to:                                      |
+| **Roll** | Anatomy     | Effect                                                       |
 | -------- | ----------- | ------------------------------------------------------------ |
 | 1        | Head        | D8: 1-2 Intelligence loss 3 Wisdom loss 4-5 Charisma loss 6 Blindness 7-8 Disfigurement |
 | 2        | Torso/Groin | D6: 1-3 CON loss. 4: Internal bleeding 5-6: Death.           |
