@@ -6,7 +6,7 @@ When an individual takes *Damage,* they lose that much *HP.* If they have no *HP
 
 ## Death
 
-When a character's HP is reduced to exactly 0, gain a Scar.
+When a character's HP is reduced to exactly 0, gain a *Scar*.
 
 If an Attribute drops to 0, the character dies.
 
