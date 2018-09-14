@@ -37,3 +37,7 @@ Gain an extra Move action in combat.
 ## Tricky Tricky
 
 When rolling a 1-2 on an ATK roll, get a free Combat Maneuver attempt.
+
+## Climb
+
+You may climb a sheer surface with a Check. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.

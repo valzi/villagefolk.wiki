@@ -60,21 +60,19 @@ Using 80 sp of ingredients purchased from criminal contacts, you can create drai
 
 You gain the *Locksmith* skill when you take your first Burglar template.
 
-**1: Fence, Spider**
+**1: Fence, Contacts**
 
-**2: Contacts, Limber**
+**2: Watchful, Forgery**
 
-**3: Watchful, Forgery, Accustomed to Darkness**
+**3: Case**
+
+
 
 Starting Equipment: *see the Thief Class* and lockpicks.
 
 ## Fence
 
 Check INT to appraise art and antiques, gaining some knowledge of their history.
-
-## Spider
-
-You may climb a sheer surface with a Check. Climbing something that anyone could climb is done with a Boon, even without tools. Climbing with tools allows you to climb silently.
 
 ## Contacts
 
@@ -84,17 +82,9 @@ These low-class, unleveled thugs, mountebanks and pickpockets have information b
 
 You will, however each contact a favor, if their reaction roll is less than Neutral.
 
-## Limber
-
-You can bend your body to fit into tight spaces, allowing you to go where others cannot and to easily escape when tied up.
-
 ## Watchful
 
 Will notice anyone sneaking or hiding if at all possible. Enemies usually may not surprise the party.
-
-## Accustomed to Darkness
-
-Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
 
 ## Forgery
 
