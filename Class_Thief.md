@@ -2,17 +2,23 @@
 
 Starting Equipment: leather armor, lockpicks, dagger
 
-You gain +1 Stealth for each Thief template you possess.
+You gain +1 Stealth for each Art of Thievery template you possess.
 
-**A: Take an A template from any Art.**
+**A: Take an A template from any Art** and gain **Silent Movement**.
 
-**B: Take an A or B template from any Art.**
+**B: Take an A or B template from any Art**.
 
-**C: Take an A, B, or C template from any Art.**
+**C: Take an A, B, or C template from any Art**.
 
-**D: Take an A, B, or C template from any Art.**
+**D: Take an A, B, or C template from any Art**.
+
+## Silent Movement
+
+Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
 # Art of Assassination
+
+You gain the *Read Mood* skill when you take your first *Assassination* template.
 
 **1: Assassinate, Poison**
 
@@ -52,9 +58,9 @@ Using 80 sp of ingredients purchased from criminal contacts, you can create drai
 
 # Art of Burglary
 
-You gain the Locksmith skill when you take your first Burglar template.
+You gain the *Locksmith* skill when you take your first Burglar template.
 
-**1: Fence, Silent Movement, Spider**
+**1: Fence, Spider**
 
 **2: Contacts, Limber**
 
@@ -65,10 +71,6 @@ Starting Equipment: *see the Thief Class* and lockpicks.
 ## Fence
 
 Check INT to appraise art and antiques, gaining some knowledge of their history.
-
-## Silent Movement
-
-Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
 ## Spider
 
@@ -100,25 +102,21 @@ Pay 1/10 of a real object's value, then forge it on a successful INT roll. This 
 
 # Art of Pilfery
 
-You gain the Sneaky Fingers Skill when you take your first Pilfery template.
+You gain the *Sneaky Fingers Skill* when you take your first Pilfery template.
 
-**1: Mugger 1, Silent Movement**
+**1: Code Language, Urchin**
 
-**2: Quick Fingers, Urchin**
+**2: Mugger 1, Quick Hands**
 
-**3: Code Language, Mugger 2**
+**3: Mugger 2**
 
 Starting Equipment: *see the Thief Class* and noisy firecrackers.
 
-## Mugger 1
+## Code Language
 
-When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.
+You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to.
 
-## Quick Hands
-
-You now have Quick Slots equal to half of your total slots.
-
-Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
+This may offend those who have a sense of what is happening, of course.
 
 ## Urchin
 
@@ -132,53 +130,19 @@ Give your urchin an equal share of your treasure (and therefore your XP) if you'
 
 Anytime you don't have an urchin, you may attempt to recruit another, wherever urchins are plentiful. Use standard hiring rules, but they don't require pay. If you have a reputation for getting urchins killed, of course, it will be difficult to hire more.
 
-## Code Language
+## Mugger 1
 
-You can teach the party to speak Oppen Gloppish or some other dialect of the common language a bit more encoded than Pig Latin. This will allow you to speak privately as loudly as you need to, in front of whoever you need to.
+When you hit someone in melee, you may make a Check to attempt to steal something they are not holding.
 
-This may offend those who have a sense of what is happening, of course.
+## Quick Hands
+
+You now have Quick Slots equal to half of your total slots.
+
+Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
 
 ## Mugger 2
 
 For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
-
-# Art of Ranging
-
-**A: Trophies, Monster Slayer **
-
-**B: Animal Companion, Bait**
-
-**C: Advantageous Terrain, Tracking**
-
-Starting Equipment: See the *Thief Class* and Shortbow
-
-## Trophies
-
-You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual.
-
-## Monster Slayer
-
-Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD. 
-
-You can declare this ability after you hit.
-
-## Animal Companion
-
-You can train a mundane animal that is horse-sized or smaller. Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. It also understands slightly more complicated commands than the average pet would.
-
-## Bait
-
-You can trigger an encounter with the local wildlife by putting out bait and waiting one turn. 4 in 6 chance that it goes for the bait before noticing you.
-
-## Advantageous Terrain
-
-When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer.
-
-You have a Boon on checks to find food in the wilderness.
-
-## Tracking
-
-“Monster Omens” on wandering monster checks come up twice as often. When tracking something, you can glean useful details about it.
 
 # Example Abilities available for creating a new Thief Art
 
