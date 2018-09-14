@@ -20,12 +20,12 @@ Roll 1d4. Reroll if the result does not fit the situation.
 
 Any Attribute loss is equal to the damage rolled (in ADDITION to the STR loss that occurred from the damage roll.)
 
-| **Roll** | Anatomy     | Effect                                                       |
-| -------- | ----------- | ------------------------------------------------------------ |
-| 1        | Head        | D8: 1-2 INT loss 3 WIS loss 4-5 CHA loss 6 Blindness 7-8 Disfigurement |
-| 2        | Torso/Groin | D6: 1-3 CON loss. 4: Internal bleeding 5-6: Death.           |
-| 3        | Arm/Hand    | D6: 1-3 STR loss. 4: Broken arm. 5-6 Maimed arm.             |
-| 4        | Legs        | D6: 1-3 DEX loss. 5. Broken leg 5-6 Maimed leg.              |
+| Roll | Anatomy     | Effect                                                       |
+| ---- | ----------- | ------------------------------------------------------------ |
+| 1    | Head        | D8: 1-2 INT loss 3 WIS loss 4-5 CHA loss 6 Blindness 7-8 Disfigurement |
+| 2    | Torso/Groin | D6: 1-3 CON loss. 4: Internal bleeding 5-6: Death.           |
+| 3    | Arm/Hand    | D6: 1-3 STR loss. 4: Broken arm. 5-6 Maimed arm.             |
+| 4    | Legs        | D6: 1-3 DEX loss. 5. Broken leg 5-6 Maimed leg.              |
 
 ## Death
 
