@@ -18,7 +18,7 @@ Gain an instance of the item. Name it and describe its appearance, if you like. 
 
 Once per day you may automatically succeed at doing something beyond what a normal adventurer would be able to do with the Signature Item. It must be something that, however, could be done by the world's foremost expert on the use of that object. Your ability is *not* magical. Your ability *cannot* be used to generate extra damage in combat.
 
-**Example Signature items**
+**Example Bonded items**
 
 1. Whip. Swing from a chandelier. Yoink a little golden statue.
 2. Hammer and Chisel. Create beautiful works of art. Provide components for contraptions. Alter architecture. Shape bone to make prosthetics, false teeth (with a capsule inside.) Perfectly imitate the ancient reliefs in the dungeon.
