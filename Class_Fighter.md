@@ -37,3 +37,6 @@ Whenever you win a fight against challenging foes, people who don't like you mak
 ## **Parry**
 
 Once per day you can reduce incoming damage by 1d12 points.
+
+
+

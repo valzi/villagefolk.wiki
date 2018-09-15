@@ -32,3 +32,6 @@ The Duelist can use Duelist skills even when fighting up to 2 + DEX MOD opponent
 
 ## Mechanical Notes
 Ensuring that the duelist is in a small space with an enemy is essential. Two people can stand side by side in a 10'x10' area, so pushing fights into corridors, stairwells, alongside furniture, etc will become important. Attention to spacial details will become secondhand to a successful player of a Duelist. Flanking is even more important than before, even in a bigger battle.
+
+
+

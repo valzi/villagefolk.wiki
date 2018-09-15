@@ -21,3 +21,6 @@ Slow movement indicates an obstacle or problem of some sort.
 | 4        | Unarmored/Unarmed   |
 | 5        | Cheetah             |
 | 6        | Ghost               |
+
+
+

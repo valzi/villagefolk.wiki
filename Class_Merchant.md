@@ -32,3 +32,6 @@ As long as no bloodshed has taken place and you are the one doing the talking, y
 
 ## Forge
 You can spend 20sp to create a replica of any item smaller than a horse. If the item is mundane, it will pass inspection for 1d6 hours. If the item is supernatural, your forgery will only pass inspection for 1d6 minutes.
+
+
+

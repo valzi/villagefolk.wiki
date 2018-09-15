@@ -33,3 +33,5 @@
 
 9. Ask the Referee about your Rival. The Referee has rolled or will roll a rival character who is also leading expeditions for treasure.
 
+
+
