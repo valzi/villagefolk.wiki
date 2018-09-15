@@ -71,3 +71,6 @@ Become unconscious, then save vs Constitution to prevent permanence. (D4 for min
 ## Death
 
 When a character dies, the player creates a new character takes control of a Henchman or an unleveled ally or neutral character.
+
+
+

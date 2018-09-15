@@ -41,3 +41,6 @@ Random Profession + associated gear and weapon.
 | 2       | Accept, impressed** |
 
 *Insulted: Reactions of other potential employees in area penalized by 1. **Employee's morale gets +1 bonus.
+
+
+

@@ -18,3 +18,6 @@ A **Local Turn** (about ten minutes) is used in dungeons, cities, buildings, and
 Ignore results that do not make sense, such as two torches being depleted within 3 turns.
 
 When the party is noisy, roll an additional time but only apply if an encounter result is rolled.
+
+
+

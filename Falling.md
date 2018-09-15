@@ -7,3 +7,6 @@ Hanging from a ledge reduces the calculated fall distance by 10 feet. Intentiona
 ## Breakage
 
 When falling more than 10' see *Breakage Check*.
+
+
+

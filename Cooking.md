@@ -34,3 +34,6 @@ For normal meat, roll 1d6. Add +1 if the food was properly cooked and prepared, 
 - 6: Heal 1 additional HP. 
 
 Consult [Monster Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html) for other properties.
+
+
+

@@ -15,7 +15,8 @@ In the dark, Retainers must make a loyalty check every turn.
 Monsters and NPCs can be surprised with a 2 in 6 chance if all members of the party are in dim light (monsters may also surprise PCs with the same chance.)
 
 All rolls, including defense rolls, have one bane.
-
+
+
 Retainers suffer a Bane to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
 
 | Light Condition | Penalties                |
@@ -25,3 +26,6 @@ Retainers suffer a Bane to all loyalty or morale checks when in dim light, unles
 | Light           | --                       |
 
 A stealthy character (Stealth 6 or better) suffers no Banes from dimness and gains a Boon to stealthy actions.
+
+
+

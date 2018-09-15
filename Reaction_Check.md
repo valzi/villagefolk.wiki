@@ -25,3 +25,6 @@ These ARE general feelings, not a concrete, defined response.
 ## Modifying the Reaction Check
 
 The Reaction check is modified by the party's Reputation, by the immediate context (did the party just come from a house full of screams? Are they dressed well?), or by larger context (has the party spent huge amounts of money locally?)
+
+
+

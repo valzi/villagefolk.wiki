@@ -17,3 +17,6 @@ INT = 0 basically means you act as an animal, only able to use your hands and te
 WIS = 0 just means you're surprised all the time, can't get anything done by yourself, have to make INT tests to correctly target things and are subject to dream logic.
 
 The reasoning behind CHA is the same reason CHA modifies your Save stat in the GLoG
+
+
+

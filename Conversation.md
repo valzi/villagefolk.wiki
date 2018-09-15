@@ -77,3 +77,6 @@ The baseline acceptable bribe for an NPC is equal to 250GP*level. (Level 0 NPCs 
 A successful **Taking** action is required before an NPC will accept a bribe. Increasing or decreasing this amount by 50% will modify the **Taking** result for the bribe by +/- 2.
 
 Example: for a level 2 character, the baseline bribe is 500 gp. Increasing or decreasing this amount by 50% (750 gp or 250 gp) will modify the *Taking* result by +/- 2.
+
+
+

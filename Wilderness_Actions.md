@@ -35,3 +35,6 @@ A party may spend half the hours required to enter the hex to search for a defen
 ## Travel
 
 See *Wilderness Travel*
+
+
+

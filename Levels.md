@@ -19,3 +19,6 @@ Whenever gaining a Level, gain a new Class Template (up to a max of 4.) Attack a
 | 9         | Con  + 9        | No                       | 15         | 26,000             |
 | 10        | Con  + 10       | No                       | 15         | 30,000             |
 | +1        | +1              | No                       | 15         | +5,000             |
+
+
+

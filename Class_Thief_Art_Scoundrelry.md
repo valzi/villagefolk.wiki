@@ -54,3 +54,6 @@ Once per day, you can re-roll a failed roll. Explain how things somehow went you
 ## Watchful
 
 Will notice anyone sneaking or hiding if at all possible. Enemies usually may not surprise the party.
+
+
+

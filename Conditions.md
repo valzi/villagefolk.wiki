@@ -30,3 +30,6 @@ One Stress can be removed by sharing a single ration amongst the party as a snac
 > The GM should describe each fatigue point as clearly as damage is described in combat.
 
 **Nervous** adds a Bane. It may be removed by eating a complete meal or ration.
+
+
+

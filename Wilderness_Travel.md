@@ -63,3 +63,6 @@ Summer - 14 hours of light
 Characters can usually see for three miles around them, in open terrain. 
 
 This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
+
+
+

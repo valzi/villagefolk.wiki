@@ -21,3 +21,6 @@ Inventory, light, food, and even HP aren't worth tracking if time isn't tracked.
 7 Days = 1 Week
 4 Weeks = 1 Month (28 Days) = 1 **Haven Turn**
 12 Months = 1 Year (336 days) 
+
+
+

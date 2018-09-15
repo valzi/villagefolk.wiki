@@ -25,3 +25,6 @@ If there is a chance that either party is surprised, roll 1D6.
 > Make sure your players understand how a stealthy character in dim light could scout ahead to prevent surprise.
 
 Instead of attacking HP on a surprise round, monsters should do other things.  They should either (a) change the battlefield (throwing nets, springing traps, setting fire to furniture) (b) deprive the characters of a resource (smash backpacks, extinguish torches, etc), or (c) create a new risk or reward (they begin destruction of treasure, they send one to set off an alarm, they have their weapons ready and the party doesn't. ) 
+
+
+

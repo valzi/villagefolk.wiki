@@ -27,3 +27,6 @@ Small items of the same kind may be bundled (3 scrolls , 3 bottles, 5 torches, 6
 ## Bulky Items
 
 Large Items such as statue chunks, rolled up carpets or furniture will take up multiple slots even immediately cause encumbrance regardless of free slots.
+
+
+

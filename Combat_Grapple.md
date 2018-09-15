@@ -7,3 +7,6 @@ If the defender wins, the attacker is stunned for the rest of the round.
 If the attacker wins, the defender is pinned and disarmed.
 
 Each combat round, a defender may attempt to escape a grapple by rolling equal to or under half of the defender's Strength score.
+
+
+

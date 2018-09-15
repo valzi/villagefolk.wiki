@@ -142,3 +142,6 @@ If an Enterprise ends a month with Profit, its Income and Threat dice both move 
 
 If you want to get your money out you can withdraw an investment or liquidate a
 business at the time of the monthly income.
+
+
+

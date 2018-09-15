@@ -41,3 +41,6 @@ Throwing a small item (such as a dagger or machete) as an attack grants a Boon t
 ## Mugger 2
 
 For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
+
+
+

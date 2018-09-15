@@ -11,3 +11,6 @@ Doors have a 2 in 6 chance of being stuck. A stuck door will noisily open on a s
 ## Wedging Doors
 
 Doors may be held open or held closed by iron spikes or other wedges. 
+
+
+

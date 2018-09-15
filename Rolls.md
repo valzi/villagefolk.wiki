@@ -17,3 +17,6 @@ Banes and Boons cancel each other, so only Banes or only Boons will be added to 
 ## Rounding
 
 Some roll results are fractional and must be rounded. When rounding *anything*, round down.
+
+
+

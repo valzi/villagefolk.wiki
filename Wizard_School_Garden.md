@@ -92,3 +92,5 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 9. Your memory fades. You cannot memorize spells. Save every hour or forget every detail of the previous few hours. 
    This doom can be averted by planting 10,000 trees by hand, and tending them as they grow to maturity. You may also journey to the Heart of the Forest, and battle the wild spirits within.
 
+
+

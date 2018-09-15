@@ -73,3 +73,6 @@ Learn up to 6 spells from your school’s spell list.
 **Breeding**. Your spell has just given birth. This newborn spell is a weaker version of its parent, but after being cast 5 times it will have grown to adulthood. Roll a d100 to see if it has mutated from it's parent breed (the same as encountering a new spell in the wild.)
 
 **Spell Fusion**. Your spell has fused with another spell in your head, rolled at random. Fireball + cure light wounds becomes cureball. Charm person + heat metal becomes charm fire (and once you befriend a fire, it will do favors for you). Cure wounds + cause wounds becomes summon miniature black hole (because that's like dividing by zero or something). If there is no other spell in your head to fuse with, your spell dies of loneliness.
+
+
+

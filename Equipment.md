@@ -375,3 +375,6 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 ## Notes
 
 What would this rule break? Any item that may be bundled allows 4 items to share a slot. This means no item fits 2 items in a slot or 5 items in a slot.
+
+
+

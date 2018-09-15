@@ -29,3 +29,6 @@ A non-player character or monster has a default ability score equal to 10 + HD w
 A monster with 3 HD usually has 13 Strength, 13 Dexterity, 13 Intelligence, etc.
 
 Modify ability scores as needed, when appropriate. A gigantic, rampaging hippo with 2 HD probably doesn't have an intelligence as high as 12, for example.
+
+
+
