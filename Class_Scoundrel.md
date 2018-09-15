@@ -16,7 +16,7 @@ Propose an item to your GM or roll a D8 on the table below.
 
 Gain an instance of the item. Name it and describe its appearance, if you like. It's an extension of yourself. It may, however, be replaced by another object of the same kind if you lose or destroy it.
 
-Gain a skill named after the item. If your item is a whip, gain the *Whip* skill.
+Gain a skill named after the item. Example: if your item is a whip, gain the *Whip* skill.
 
 Once per day you may automatically succeed at doing something beyond what a normal adventurer would be able to do with the Signature Item. It must be something that, however, could be done by the world's foremost expert on the use of that object. Your ability is *not* magical. Your ability *cannot* be used to generate extra damage in combat.
 
