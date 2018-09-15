@@ -1,4 +1,4 @@
-# Scout
+# Art of Scouting
 
 You gain the *[something] Skill* when you take your first Scout template.
 
