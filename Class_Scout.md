@@ -22,7 +22,7 @@ You can jump twice as far as one would expect, sometimes even farther.
 
 ## Cat Instincts
 
-+2 Defense when wearing no armor.
++2 DEF when wearing no armor.
 
 ## Cat Legs
 
