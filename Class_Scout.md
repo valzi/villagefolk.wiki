@@ -2,21 +2,19 @@
 
 You gain the *[something] Skill* when you take your first Scout template.
 
-1: Spider Legs, Frog Legs
+1: Monkey Digits, Frog Legs, Cat Instincts
 
-2: Cat Feet, Cat Eyes
+2: Cat Legs, Cat Feet, Cat Eyes
 
-3: Cat Brain, Worm Body
+3: Cat Brain, Worm Body, Spider Legs
 
 Starting Equipment: *see the Thief Class* and [something].
 
-## Spider Legs
-
-You may climb a sheer surface with a Check.
+## Monkey Digits
 
 Climbing something that anyone could climb is done with a Boon, even without tools.
 
-Climbing with tools allows you to climb silently.
+Climbing with tools allows you to climb silently and grants a second Boon.
 
 ## Frog Legs
 
@@ -24,7 +22,11 @@ You can jump twice as far as one would expect, sometimes even farther.
 
 ## Cat Instincts
 
-+2 AC when wearing no armor.
++2 Defense when wearing no armor.
+
+## Cat Legs
+
+Gain a Boon when making acrobatic Combat Maneuver rolls.
 
 ## Cat Feet
 
@@ -41,3 +43,9 @@ You instantaneously see the best way to move across gaps/obstacles.
 ## Worm Body
 
 You can maneuver your body to seem larger than it is and to fit into tight spaces. This allows you to go where others cannot, to make a rope loosely bound around you to seem tight, etc.
+
+## Spider Legs
+
+You may climb a sheer surface with a successful Check, even without tools.
+
+

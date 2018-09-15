@@ -12,7 +12,9 @@ The first three slots may be instantly accessed without searching the character'
 
 ## Encumbrance
 
-A PC may carry items into up to 4 additional encumbered slots. This causes all rolls made by and against the PC to be made with one Bane. When encumbered, dropping all encumbering items spends one Combat Action.
+A PC may carry items into up to 4 additional encumbered slots (STR + 6 slots total). This causes all rolls made by and against the PC to be made with one Bane. When encumbered, dropping all encumbering items spends one Combat Action. 
+
+Using STR +  7 Slots is impossible.
 
 ## Insignificant Items
 

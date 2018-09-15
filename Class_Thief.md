@@ -92,7 +92,7 @@ Pay 1/10 of a real object's value, then forge it on a successful INT roll. This 
 
 # Art of Pilfery
 
-You gain the *Sneaky Fingers Skill* when you take your first Pilfery template.
+You gain the *Pickpocket* skill when you take your first Pilfery template.
 
 **1: Code Language, Urchin**
 
