@@ -35,3 +35,7 @@ You have a Boon on checks to find food in the wilderness.
 ## Tracking
 
 “Monster Omens” on wandering monster checks come up twice as often. When tracking something, you can glean useful details about it.
+
+## Beast Taming
+
+Handle strange and unusual beast that have been subdued – Beasts must have less HD than handler and handler must take 1 week per HD of the beast and pass a Wisdom check in order to successfully tame a beast, even after it is subdued.

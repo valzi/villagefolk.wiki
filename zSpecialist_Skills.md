@@ -69,48 +69,16 @@ Many Specialists find stealth important to survival. If the goal is to find and 
 | *Explosives/Arcane Tinker* – Through long study and practice the Specialist has learned to apply his skills to magical locks and traps and now has the ability to open simple locks 4 out of 6 times. Additionally the Specialist understands explosives and may set up demolitions and safely build bombs using his Tinkering skill. |
 | *Engineer* – At this point the Specialist is a highly trained engineer, capable of finding and disarming simple traps simple mechanical locks with ease, 5 out of 6 times and is capable detecting the age and nature machines with a simple Wisdom check. |
 
-## Sleight of Hand
+# Example Abilities available for creating a new Thief Art
 
-– A general skill involving manual dexterity. Useful for stealing small objects, picking pockets and magic tricks.
+## Boon to trip manuevers
 
-| **Sleight of Hand**                                          |
-| ------------------------------------------------------------ |
-| *Sleight of Hand* – The specialist knows the basics of manipulating small objects in a way that cannot be scene or misdirects the view. The Specialist has a 1 in 6 chance of manipulating small objects undetected. |
-| *Trickster* – Chance to manipulate objects undetected increases to 2 in 6. |
-| *Legerdemain* - Chance to manipulate objects undetected increases to 3 in 6. |
-| *Quick Fingers -* Chance to manipulate objects undetected increases to 4 in 6. Additionally, the Specialist’s skill at Sleight of hand allows him to Rapidly draw or change weapons. |
-| *Dexterous* – Practice at Sleight of hand has increased the Specialist's dexterity by 1 point. |
-| *Master Trickster –* The Specialist’s object manipulation skills are unrivaled and in addition to a 5 in 6 chance of success the Specialist gains +1 hit with thrown weapons or objects. |
+Boon to trip manuevers
 
-## Poisoncraft
+## Con-artist
 
-– A favorite tool of assassins and hunters is poison, and with the Poisoncrafting skill a Specialist may learn to prepare poison to apply to his or her weapons.
+Add +1 to lying attempts if you're using Reaction Rolls for conversation. Add a Boon if you're using Attribute checks.
 
-| **Poisoncraft**                                              |
-| ------------------------------------------------------------ |
-| *Poison Brewing* – The Specialist has learned the basics of preparing poison. The novice poison crafter can make 1D4 doses of poison for 100SP in materials and will succeed on a 1 in 6. The poison is weak and does 1D6 points of damage on a failed save. |
-| *Poison Identification* – The Poisoner has the ability to identify a type of poison used or discovered on a successful poison check and their own poison crafting skill increases to 2 in 6, doing 2D6 points of damage. |
-| *Toxicology* – The Specialist has worked with poison long enough to understand the basics of antidote preparation and may provide any person a 2nd save vs. poison if they spend the rest of the encounter working on the poisoning victim. The save will be rolled at the end of the encounter. |
-| *Monstrous Poison* – The Toxicologist has learned to make poison that is instantly deadly on ingestion, injection or is applied to weapons. This poison may only be obtained from monsters with equally deadly poison and generally in the amount of 1 dose per HD of monster. To make the poison a Poisoncraft check at disadvantage is required. Poisoncraft Skill increases to 3 in 6 (3D6 damage). |
-| *Poison Mastery* - The Specialist has mastered the dangerous art of poison-crafting and may now make poison successfully 4 in 6 times. The Specialist's poison does 4D6 points of damage. |
-| *Poison Immunity* – The Poison craftsmen has been exposed to so many toxins over the years that they are immune to natural poisons. Magical poisons will still effect them. Their poisons skill also increases to 5 in 6 and poison they create does 5D6 points of damage. |
+## Immune to insanity, confusion
 
-
-
-## Medicine 
-
-The specialist has learned the skill of medicine or other non-magical healing and aid. With this skill a Specialist will often increase their value to their fellows dramatically as they are able to save them from injury and harm.
-
-| **Medicine**                                                 |
-| ------------------------------------------------------------ |
-| *First Aid* - The specialist has learned enough about health and injury to be more effective at rendering first aid. When the Specialist attempts to aid others her attempts to do so provide 1D6 points of healing rather than 1D4. |
-| *Medical Knowledge –* The Doctor may on a successful medical check diagnose the negative effects, cures and likely course of serious injuries, diseases and poisons. This may help in finding antidotes and the like. |
-| *Surgery* – Through battlefield Surgery a Doctor may prevent death, and on a successful roll (given the rest of the encounter and 1D6 turns afterward to operate) restore a party member who is at negative HP (but not dead) to 0 HP |
-| *Toxicology* – The Specialist is now skilled enough to attempt to arrest the effect of poison. If the Specialist works on a poisoned individual for the rest of the encounter after they have failed a save, the victim may make another saving throw to only be rendered unconscious. |
-| *Anatomy* – Knowledge of the body's systems and anatomy allow the specialist to strike vital areas more effectively. Critical hits are now achieved on a natural 19 or 20. |
-| *Epidemiology –* The Doctor has an understanding of disease and may attempt to cure disease on a successful Intelligence check. If the check is successful the victim receives |
-
-
-
-
-
+Immune to insanity, confusion, but not fear.
