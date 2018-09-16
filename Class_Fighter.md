@@ -28,7 +28,7 @@ You get a Boon whenever rolling a combat maneuver.
 
 ## **Cleave**
 
-When you roll a crit or reduce a creature to 0 HP with an attack, you can make another attack against a target adjacent to the first.
+When your attack roll is a 1, reduce a creature to 0 HP with an attack, you can make another attack against a target adjacent to the first.
 
 ## **Impress**
 

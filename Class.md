@@ -6,5 +6,3 @@ All classes have 4 templates (A, B, C, and D.) You get one per level for the fir
 
 Players must justify multiclassing with an in-character reason, opportunity, and plan, not for sheerly mechanical reasons.
 
-
-

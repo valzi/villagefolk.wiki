@@ -13,7 +13,7 @@ You gain +1 Inventory Slot for each Merchant template you possess.
 Starting Items: Iron dagger, traveling robes, 10sp.
 
 ## Evaluate
-You know the market value of any mundane item. Unique items may require an intelligence test to evaluate.
+You know the value of any mundane item. Unique items may require an intelligence test to evaluate.
 
 ## Market Protection
 You are immune to the effects of any cursed or supernatural items you carry as long as you intend to sell them. If you use the item or gain any benefit from it, you suffer the negative effects.

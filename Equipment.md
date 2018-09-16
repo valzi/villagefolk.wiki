@@ -1,87 +1,86 @@
 # Market
 
 * Prices are in silver pennies. 
-* Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.*
+* Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
+* Bundleable items can fit 3 instances of the item in one Inventory Slot.
 
 ## Tools & Gear
 
-| Item                                        | SP   | Bundle Amount |
-| ------------------------------------------- | ---- | ------------- |
-| Air Bladder                                 | 5    |               |
-| Bear Trap                                   | 20   |               |
-| Backpack                                    | 10   |               |
-| Bedroll                                     | 10   |               |
-| Bell                                        | 2    |               |
-| Bellows                                     | 10   |               |
-| Black Grease                                | 1    |               |
-| Block and Tackle                            | 30   |               |
-| Book (Blank)                                | 300  |               |
-| Book (Reading)                              | 600  |               |
-| Bottle/Vial (8 oz)                          | 1    |               |
-| Brush                                       | 5    |               |
-| Bucket                                      | 5    |               |
-| Caltrops (bag)                              | 10   |               |
-| Case, Leather for Scroll/Map                | 50   |               |
-| Case, Leather, Waterproofed, for Scroll/Map | 70   |               |
-| Playing cards                               | 3    |               |
-| Chain (10 ft)                               | 40   |               |
-| Chalk (10 pieces)                           | 1    |               |
-| Chisel                                      | 5    |               |
-| Compass                                     | 30   |               |
-| Cookpots                                    | 10   |               |
-| Cowbell                                     | 2    |               |
-| Crowbar                                     | 10   |               |
-| Drill                                       | 10   |               |
-| Face Paint/Makeup                           | 10   |               |
-| Fishing Rod/Tackle                          | 10   |               |
-| Glass Marbles (bag)                         | 5    |               |
-| Glue (bottle)                               | 1    |               |
-| Grappling Hook                              | 10   |               |
-| Hammer                                      | 10   |               |
-| Horn                                        | 10   |               |
-| Hourglass                                   | 300  |               |
-| Incense (packet)                            | 10   |               |
-| Iron Tongs                                  | 10   |               |
-| Ladder (10')                                | 10   |               |
-| Ladder, Folding (10')                       | 50   |               |
-| Large Sponge                                | 5    |               |
-| Lens                                        | 100  |               |
-| Lockpicks                                   | 100  |               |
-| Manacles                                    | 10   |               |
-| Metal File                                  | 5    |               |
-| Mirror (small, silver)                      | 200  |               |
-| Musical Instrument                          | 200  |               |
-| Nails (12)                                  | 5    |               |
-| Net                                         | 10   |               |
-| Oilskin Bag                                 | 5    |               |
-| Oilskin Trousers                            | 10   |               |
-| Padlock and Key                             | 20   |               |
-| Perfume                                     | 50   |               |
-| Pick                                        | 10   |               |
-| Pole (10'), Collapsible                     | -    | Bulky         |
-| Pole (10'), Collapsible                     | 250  |               |
-| Quill and Ink                               | 1    |               |
-| Rope, Hemp (50')                            | 10   | Bulky         |
-| Rope, Silk (50')                            | 250  |               |
-| Sack                                        | 1    |               |
-| Saw                                         | 10   |               |
-| Shovel                                      | 10   |               |
-| Small Bell                                  | 20   |               |
-| Soap                                        | 1    |               |
-| Spike (iron)                                | 5    |               |
-| Spiked boots                                | 5    |               |
-| Spyglass                                    | 1000 |               |
-| Tar (Pot)                                   | 10   |               |
-| Tent (3 man)                                | 100  |               |
-| Tent (personal)                             | 50   |               |
-| Thief's tools                               | 200  |               |
-| Tongs                                       | 10   |               |
-| Trowel                                      | 10   |               |
-| Twine (300')                                | 5    |               |
-| Waterskin                                   | 5    |               |
-| Whip, 3', 1 DMG                             | 10   |               |
-| Whistle                                     | 5    |               |
-| Whistle, Bird                               | 20   |               |
+| Item                                        | SP   |       |
+| ------------------------------------------- | ---- | ----- |
+| Air Bladder                                 | 5    |       |
+| Bear Trap                                   | 20   |       |
+| Backpack                                    | 10   |       |
+| Bedroll                                     | 10   |       |
+| Bell, small                                 | 20   |       |
+| Bellows                                     | 10   |       |
+| Black Grease                                | 1    |       |
+| Block and Tackle                            | 30   |       |
+| Book (Blank)                                | 300  |       |
+| Book (Reading)                              | 600  |       |
+| Bottle/Vial (8 oz), bag of 3                | 1    |       |
+| Brush                                       | 5    |       |
+| Bucket                                      | 5    |       |
+| Caltrops (bag)                              | 10   |       |
+| Case, Leather for Scroll/Map                | 50   |       |
+| Case, Leather, Waterproofed, for Scroll/Map | 70   |       |
+| Playing cards                               | 3    |       |
+| Chain (10 ft)                               | 40   |       |
+| Chalk, bag of 10                            | 1    |       |
+| Chisel                                      | 5    |       |
+| Compass                                     | 30   |       |
+| Cookpots                                    | 10   |       |
+| Cowbell                                     | 2    |       |
+| Crowbar                                     | 10   |       |
+| Drill                                       | 10   |       |
+| Face Paint/Makeup                           | 10   |       |
+| Fishing Rod/Tackle                          | 10   |       |
+| Glass Marbles (bag)                         | 5    |       |
+| Glue (bottle)                               | 1    |       |
+| Grappling Hook                              | 10   |       |
+| Hammer                                      | 10   |       |
+| Horn                                        | 10   |       |
+| Hourglass                                   | 300  |       |
+| Incense (packet)                            | 10   |       |
+| Iron Tongs                                  | 10   |       |
+| Ladder (10')                                | 10   | Bulky |
+| Ladder, Folding (10')                       | 50   |       |
+| Large Sponge                                | 5    |       |
+| Lens                                        | 100  |       |
+| Manacles                                    | 10   |       |
+| Metal File                                  | 5    |       |
+| Mirror (small, silver)                      | 200  |       |
+| Musical Instrument                          | 200  |       |
+| Nails, bag of 12                            | 5    |       |
+| Net                                         | 10   |       |
+| Oilskin Bag                                 | 5    |       |
+| Oilskin Trousers                            | 10   |       |
+| Padlock and Key                             | 20   |       |
+| Perfume                                     | 50   |       |
+| Pick                                        | 10   |       |
+| Pole (10')                                  | -    | Bulky |
+| Pole (10'), Collapsible                     | 250  |       |
+| Quill and Ink                               | 1    |       |
+| Rope, Hemp (30')                            | 10   | Bulky |
+| Rope, Silk (30')                            | 250  |       |
+| Sack                                        | 1    |       |
+| Saw                                         | 10   |       |
+| Shovel                                      | 10   |       |
+| Soap                                        | 1    |       |
+| Spike (iron)                                | 5    |       |
+| Spiked boots                                | 5    |       |
+| Spyglass                                    | 1000 |       |
+| Tar (Pot)                                   | 10   |       |
+| Tent (3 man)                                | 100  |       |
+| Tent (personal)                             | 50   |       |
+| Thief's tools                               | 200  |       |
+| Tongs                                       | 10   |       |
+| Trowel                                      | 10   |       |
+| Twine (300')                                | 5    |       |
+| Waterskin                                   | 5    |       |
+| Whip, 3', 1 DMG                             | 10   |       |
+| Whistle                                     | 5    |       |
+| Whistle, Bird                               | 20   |       |
 
 A **spade** can dig a six cubic foot hole in an hour.
 
@@ -90,19 +89,30 @@ A **spade** can dig a six cubic foot hole in an hour.
 | Fake Jewels                     | 50   |
 | ------------------------------- | ---- |
 | Playing cards with an extra ace | 5    |
+| Specialist's Tools              | 100  |
 | Set of Loaded Dice              | 5    |
-|                                 |      |
 
-Specialist’s Tools – Kits of Specialist Tools (alchemist’s kits, doctor’s bags, thieves tools and engineer’s kits) take up a single significant item slot and are useful because they contain many small useful items.  If a player searches their specialist’s equipment for a specific item they will likely find it if it is something fairly commonplace and reasonable for the profession or specialty to possesses.  A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require a Wisdom check and ultimately GM approval.  These items are available in a limited number, and for each item taken out and used the kit will be diminished by one point (all kits start with 10 points) which can be replenished for 10GP in a civilized area. Secondly, a specialist’s kit does not contain extraordinary amounts of these items, for example, an Engineer’s toolbox, will certainly have an oilcan and enough oil to grease the hinges on a near infinite number of doors, it is unlikely to contain enough oil to cover more then a single 10’ x 10’ area with slippery grease.
+## Specialist’s Tools
+
+Kits of Specialist Tools (alchemist’s kits, doctor’s bags, thieves tools and engineer’s kits) contain many small items.
+
+If a player searches their specialist’s equipment for a specific item they will likely find it if it is something fairly commonplace and reasonable for the profession or specialty to possesses.
+
+A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require a Wisdom check and GM approval.
+
+These items are available in a limited number, and for each item taken out and used the kit will be diminished by one point (all kits start with 5 points) which can be replenished for 10SP in a civilized area.
+
+Secondly, a specialist’s kit does not contain extraordinary amounts of these items, for example, an Engineer’s toolbox, will certainly have an oilcan and enough oil to grease the hinges on a near infinite number of doors, it is unlikely to contain enough oil to cover more then a single 10’ x 10’ area with slippery grease.
 
 ## Light
 
-| Candle            | 1    |
-| ----------------- | ---- |
-| Lantern           | 30   |
-| Lamp Oil          | 5    |
-| Tinderbox         | 10   |
-| Torch             | 1    |
+| Item      | Cost |            |
+| --------- | ---- | ---------- |
+| Candle    | 1    | 6 per slot |
+| Lantern   | 30   | 1 per slot |
+| Lamp Oil  | 5    | 1 per slot |
+| Tinderbox | 10   | 1 per slot |
+| Torch     | 1    | 4 per slot |
 
 A Light Source depletes according to *Overloaded Encounter Die* rolls and illuminates an area.
 
@@ -197,7 +207,7 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 | Cart     | 50   |
 | Wagon    | 120  |
 
-## Henchmen
+## Hired Hands
 
 *Wages are per day, not including food, supplies, shelter, etc.*
 
@@ -205,14 +215,19 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 | --------------------- | ---- |
 | Crier                 | 1    |
 | Scribe                | 2    |
-| Archer                | 3    |
 | Mason                 | 4    |
-| Man-at-arms, on foot  | 6    |
 | Armorer or Blacksmith | 8    |
-| Man-at-arms, mounted  | 12   |
 | Master Builder        | 15   |
 | Barber-Surgeon        | 25   |
-| Knight                | 25   |
+
+## Henchmen
+
+*Wages are per day, not including food, supplies, shelter, etc.*
+
+| Archer               | 3    |
+| -------------------- | ---- |
+| Man-at-arms, on foot | 6    |
+| Man-at-arms, mounted | 12   |
 
 ## Buildings
 
@@ -231,51 +246,35 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 
 ## Armor
 
-| **Shield**   *(Defense +1, 1   slot, 1 quality)*         | 40   |
-| -------------------------------------------------------- | ---- |
-| **Helmet**   *(Defense +1, 1 slot*)                      | 100  |
-| **Helmet with Chain Veil**   *(Defense +1, 1 slot*)      | 150  |
-| **Padded (Gambeson)**   *(Defense 2, 3 slots)*           | 100  |
-| **Leather**    *(Defense 2, 1 slots)*                    | 500  |
-| **Chain**    *(Defense 4, 3 slots)*                      | 1200 |
-| **Half Plate**    *(Defense 5, 4 slots)* Bane to Stealth | 4000 |
-| **Full Plate**    *(Defense 6, 5 slots)* Bane to Stealth | 8000 |
+Maximum Defense is 18, regardless of armor.
 
-Maximum Defense is 8, regardless of armor.
+Armor beyond light is usually funded or partially funded by a faction and marked by their logo. Wearing faction armor can have dangerous social consequences, especially if it's acquired unofficially.
 
-Armor beyond light is usually funded and marked by factions. Wearing faction armor can have dangerous social consequences, especially if it's acquired unofficially.
+### Armor Types
 
-### Armor Materials
-
-Bone and wood
-
-Wood
-
-Hide
-
-Padded Cloth
-
-Plate
+| Class   | Defense | Slots | Note                                 | Cost |
+| ------- | ------- | ----- | ------------------------------------ | ---- |
+| Shield  | +1      | 1     |                                      | 40   |
+| Padding | +1      | 3     |                                      | 100  |
+| Light   | +3      | 1     |                                      | 500  |
+| Medium  | +5      | 2     | Bane to STEALTH and swimming         | 1200 |
+| Heavy   | +6      | 4     | Bane to DEX and STEALTH and swimming | 5000 |
 
 ### Penalties for Untrained Armor Use
 
-| Type   | Defense | DEX     | Initiative |
-| ------ | ------- | ------- | ---------- |
-| Light  | 2       | 1 Bane  | -1         |
-| Medium | 4       | 2 Banes | -3         |
-| Heavy  | 5       | 2 Banes | -5         |
+| Type   | Defense | Slots | DEX     | Initiative |
+| ------ | ------- | ----- | ------- | ---------- |
+| Light  | -1      | +1    | 1 Bane  | -1         |
+| Medium | -1      | +1    | 2 Banes | -3         |
+| Heavy  | -1      | +1    | 2 Banes | -5         |
 
 ## Weapons
 
 **Dual Wielding**
 
-Each round, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
+Each round when Dual Wielding, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
 
 **Silver** weapons cost 10x the normal price and are Fragile.
-
-
-
-
 
 ### Melee Weapons
 
@@ -307,7 +306,7 @@ On a successful hit, ranged weapons cause 1d6 damage.
 
 Ranged weapons may  be shot up to double their range, but a Bane is gained.
 
-Crossbow notes: Reload costs 1 Local Turn. Ownership incurs the death penalty under most governments. 
+Crossbow notes: Reload costs 1 Local Turn.
 
 | Name                                             | Traits                     | Range | Cost |
 | ------------------------------------------------ | -------------------------- | ----- | ---- |
@@ -328,21 +327,21 @@ Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damag
 
 **Reach**
 
-Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker. 
+Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker.
 
 **Close**
 
 Close weapons allow use while grappling or partially restrained.
 
-**Reactive** 
+**Reactive**
 
 When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can  complete their own attack. 
 
 **Finesse** - Finesse weapons allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
 
-**Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent. 
+**Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent.
 
-**Crushing** - Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF. 
+**Crushing** - Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF.
 
 **Entangling** - Grant a +1 bonus to initiative.
 
@@ -372,9 +371,20 @@ Don't track plentiful **ammo**, only rare stuff. However, if something happens t
 
 Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
 
-## Notes
+### High-tech Weapons
 
-What would this rule break? Any item that may be bundled allows 4 items to share a slot. This means no item fits 2 items in a slot or 5 items in a slot.
+Laser pistol: DMG 2d10+, long range, 30 shots max. 
 
+Laser rifle: DMG 3d10+, long range, 30 shots max (consumes stores at a 3/2 rate) 
 
+#### Lasers
 
+A character who concentrates on moving unpredictably can avoid beams by making a save versus Dexterity. No other action can be taken during that round. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
+
+If a “0” is rolled on any dice of damage, it is counted as 10 and an additional dice may be rolled.
+
+Characters who attempt to employ lasers but are untrained in their use need to learn by practice. They roll ATK with a Bane until three battles in which the character successfully uses a laser.
+
+An ATK roll of 1 depletes all charges in one burst.
+
+A cartridge holds 5 shots.
