@@ -8,21 +8,25 @@ A patron may be a human of some meaningful influence (like a mafia boss, a king,
 
 If the players meet a patron, they may attempt to learn what the Patron desires and make a pact.
 
-A human Patron takes 5% of gained gold and XP per Bond level.
+A human Patron takes 5% of gained gold and XP per Patronage Bond level.
 
-A supernatural Patron usually only takes 5% of gained XP per Bond level.
+A supernatural Patron usually only takes 5% of gained XP per Patronage Bond level.
 
-After each encounter with a Patron, the Bond is checked by a Bond roll (2d6.) If the result is higher than the current Bond, then the Bond increases by 1.
+After each encounter with a Patron, the Bond is checked by a Bond roll (2d6.) If the result is higher than the current Patronage Bond, then the Patronage Bond increases by 1.
 
 Patrons take great offense at being sought without offer of significant reward.
 
 Human Patrons often wait near an adventure location to collect their reward. Supernatural Patrons, however, might be capable of appearing whenever they wish and may wait to arrive until the adventurer location is left.
 
-If your Bond level drops below 2, you have an enmity Bond of 2 with the Patron instead.
+**Breaking a taboo** immediately reduces a Bond by 1.
 
-**Taboos** immediately reduce Bond by 1.
+**Behaviors** modify the Bond roll at the end of an adventure.
 
-**Observances** modify the Bond roll at the end of an adventure.
+## Enmity Bonds
+
+If your Patronage Bond level drops below 2, you have an enmity Bond of 2 with the Patron instead.
+
+Once gained, an **Enmity Bond** increases when a bond roll is failed or when a Taboo is broken within the domain/knowledge of the Patron.
 
 ## Pact Effects
 
@@ -40,7 +44,7 @@ The following taboos and observances only matter when Robin Hood knows of them a
 - Stealing from anyone who is not voluntarily in the merchant's service.
 - Own land or rent a room or land within the Merchant's region.
 
-**Observances** (modify the Bond roll at the end of an adventure)
+**Behaviors** (modify the Bond roll at the end of an adventure)
 
 - Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip. (+1, or +2 if it will really upset the merchant.)
 - Give to the merchant's subjects (but not those who willingly serve.) (+1 or +2 depending on the amount of generosity.)
