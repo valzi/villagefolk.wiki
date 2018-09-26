@@ -93,7 +93,7 @@ The following effects only occur when possible. For example, merry men won't sho
 
 >
 >
-> Electric Bastionland ideas for inspiration/adaptation:
+> ## Electric Bastionland ideas for inspiration/adaptation
 > Brand new members take the **Pledge** in italics, and are given the Order's **Paraphernalia** to show their allegiance. Breaking the Pledge requires atonement, or in more serious cases, expulsion.
 >
 > Each time the character returns from an Expedition, if they can explain what they have achieved or learned in relation to the Order's philosophy, they are taught a new **Secret**.
