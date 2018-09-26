@@ -30,16 +30,16 @@ Gain abilities per bond level (max bond level: 12)
 
 - Provide money to the merchant who rules this city state and the surrounding region, in any way (including tax payment.)
 - Stealing from anyone who is not voluntarily in the merchant's service.
-- Ignoring a ready opportunity to rob those who serve the merchant.
 - Own land or rent a room or land within the Merchant's region.
-- Murder anyone who doesn't fully deserve it
 
 **Observances** (modify the bond roll at the end of an adventure)
 
-- Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip.
-- Give to the merchant's subjects (but not those who willingly serve.)
-- Live off of the land.
-- Beat up servants of the merchant
+- Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip. (+1, or +2 if it will really upset the merchant.)
+- Give to the merchant's subjects (but not those who willingly serve.) (+1 or +2 depending on the amount of generosity.)
+- Live off of the land. (+1)
+- Beat up servants of the merchant (+1)
+- Ignoring a ready opportunity to rob those who serve the merchant. (-1)
+- Murder anyone who doesn't fully deserve it (-1)
 
 **Robin Hood**
 
