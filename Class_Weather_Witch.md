@@ -1,6 +1,6 @@
 # Weather Witch
 
-You might have a leather case with barometers and charts. You might have sticks in your hair and hallucinogenic plants in a pouch. You might  have a white collar and a black book. . You might be a wise woman from the wind-swept heath, a radical doctor from a grand city, or the inheritor of an ancient tradition. Whatever you do, you do it well, but you're not a reliable wizard. 
+You might have a leather case with barometers and charts. You might have sticks in your hair and hallucinogenic plants in a pouch. You might  have a white collar and a black book. You might be a wise woman from the wind-swept heath, a radical doctor from a grand city, or the inheritor of an ancient tradition. Whatever you do, you do it well, but you're not a reliable wizard. 
 
 Starting Equipment: Ritual Implements (1 inventory slot), dagger.
 
@@ -53,7 +53,7 @@ Cost: lose 1d6 HP
 
 Effect: reroll the weather. You must accept the new result, even if it's identical to the old result. The weather changes in 1d6 hours. You can only attempt to change the weather once per day.
 
-\4. The Ague
+**4. The Ague**
 
 Chance to Work: 50% + 10% per Weather Witch template
 Time to Cast: 1 round
@@ -71,7 +71,7 @@ Cost: lose 1 HP
 
 Effect: you disappear. You can only do this if no one is paying attention to you and you have both feet on the ground. People can be looking near you, but they can't be watching you. You must reappear within 1 minute in any place you could have plausibly walked or run to. You can't fit through the bars of a jail cell, but you could walk through the open cell door, under the eyes of the guards, even if someone is blocking the way. You can use this ability any number of times per day.
 
-\6. Blight
+**6. Blight**
 
 Chance to Work: 60% + 10% per Weather Witch template
 
@@ -93,7 +93,7 @@ Effect: only works in a storm where lightning is visible. Target creature or obj
 
 
 
-\8. Kindle Flame
+**8. Kindle Flame**
 
 Chance to Work: 60% + 10% per Weather Witch template
 Time to Cast: 1 round
@@ -123,7 +123,7 @@ Roll 1d10.
 
 10 Cure is instant but the target will die in 1d6 days. You can choose to offer the target a choice.
 
-10. Coincidence
+**10. Coincidence**
 
 Chance to Work: 100%
 
@@ -133,7 +133,7 @@ Cost: you are reduced to 0 HP. If you were at or below 0 HP,  you gain a Fatal W
 
 Effect: you work a miracle of fate. You can only do this once, *ever*. Example coincidences: stop someone from dying when there is no hope of their survival, dissipate a hurricane just before it strikes, have someone a thousand miles away experience a fatal accident, have an entire firing line of soldiers miss every shot. It must be *possible* for the event to occur purely by chance, even if the chance is a billion to one. Witnesses will usually find some way to explain it to fit their worldview.
 
-\11. Pariah
+**11. Pariah**
 
 Chance to Work: 100%
 
@@ -145,7 +145,7 @@ Effect: you have to dislike the target and you can only target a person without 
 
 
 
-\12. Fascinate
+**12. Fascinate**
 
 Chance to Work: 100%
 
@@ -157,7 +157,7 @@ Effect: you perform fascinating actions with your hands: card tricks, strange ge
 
 
 
-\13. Mancy
+**13. Mancy**
 
 Chance to Work: 100%, see below
 
@@ -165,35 +165,29 @@ Time to Cast: 1hr
 
 Cost: lose HP equal to Divination Dice roll + bonuses.
 
-Effect: Stolen from [here](http://hmmmarquis.blogspot.com/2018/07/mancy-or-why-divination-is-cool.html). You can divine the future. Choose one method from the following list. Roll randomly to gain a new one each time you gain a Weather Witch template. The methods convey specific types of information. Most people won't believe you if you tell them the answers you've divined.
+Effect: You can divine the future. Choose one method from the following list. Roll randomly to gain a new one each time you gain a Weather Witch template. The methods convey specific types of information. Most people won't believe you if you tell them the answers you've divined.
 
 
 
-\1. Anthropomancy, or divination by entrails. Produces strange visions, encoded in shadowed symbols, that show a possible future or past for a question asked.
+1. Anthropomancy, or divination by entrails. Produces strange visions, encoded in shadowed symbols, that show a possible future or past for a question asked.
 
-\2. Asterimancy, or divination through stars. The sky, star maps, globes and pools that reflect the heavens. Reveals what sort of dire events - weather, war, murder, curses, and ghosts - are quickly approaching.
+2. Asterimancy, or divination through stars. The sky, star maps, globes and pools that reflect the heavens. Reveals what sort of dire events - weather, war, murder, curses, and ghosts - are quickly approaching.
 
-\3. Geomancy, or divination by earth. Break rocks, listen to how soil slides through the hand, hear the vibrations of trees, and then you will know what has happened recently in your area.
+3. Geomancy, or divination by earth. Break rocks, listen to how soil slides through the hand, hear the vibrations of trees, and then you will know what has happened recently in your area.
 
-\4. Necromancy, or divination through the dead. Take a skull, paint it, lavish it with oils, and then place it on a table in a dark room. Ask it three questions, and it will answer truthfully with the knowledge of the dead, though the answers will often bring you suffering.
+4. Necromancy, or divination through the dead. Take a skull, paint it, lavish it with oils, and then place it on a table in a dark room. Ask it three questions, and it will answer truthfully with the knowledge of the dead, though the answers will often bring you suffering.
 
-\5. Oionomancy, or divination by symbol. Watch the flights of birds, see what strange colors appear on someone's back, study how many crosses sit atop buildings around you. These will tell you when something dangerous, supernatural, or determined is nearby.
+5. Oionomancy, or divination by symbol. Watch the flights of birds, see what strange colors appear on someone's back, study how many crosses sit atop buildings around you. These will tell you when something dangerous, supernatural, or determined is nearby.
 
-\6. Pyromancy, or divination through flame. Light a flame, stare in it, use bones or aromatic wood instead of coal. In the fires you will see a series of images that tell you of dangers to come before the next sunrise.
-
-
+6. Pyromancy, or divination through flame. Light a flame, stare in it, use bones or aromatic wood instead of coal. In the fires you will see a series of images that tell you of dangers to come before the next sunrise.
 
 You have a d6. This is your Divination Die. Roll it when you go to perform your mancy. 
-
-
 
 Gain +1 to your roll if you are under no pressure.
 
 Gain +1 to your roll if you are unharmed and under no curses or other supernatural effects.
 
 Gain +1 to your roll if you have copious amounts of your chosen divination medium.
-
-
 
 The following chart shows how exact of an answer should be given by the Referee.
 
@@ -204,8 +198,6 @@ The following chart shows how exact of an answer should be given by the Referee.
 5-6: Clear answer, obvious people or creatures, no real trickery, still somewhat encoded.
 
 7+: Exact answer, no room for interpretation.
-
-
 
 Every time you perform your mancy, the maximum X-in-6 chance you have goes down. On your second try, any roll of 6 becomes 5. On your third try, any roll of 6 or 5 becomes 4, etc. The chance resets each morning.
 
@@ -241,11 +233,9 @@ Time to Cast: 1hr
 Cost: a rare root. You can find them in most forests or jungles, given 1 hr. 
 Effect: you prepare a dried root on a string. It smells strange. You can't use it, but anyone who wears it may "burn" its power to gain +4 to any one roll where gambling, luck, or seduction are the main factors. 
 
-If you want more root doctoring, [Lawful Neutral](http://unlawfulgames.blogspot.com/) has a [full class here](http://unlawfulgames.blogspot.com/2018/08/osr-root-doctor.html) and it's excellent.
 
 
-
-\17. Eyemark Charm
+**17. Eyemark Charm**
 
 Base Chance to Work: 100%
 
@@ -257,7 +247,7 @@ Effect: you can meditate for 10 minutes to see from an Eyemark Charm, no matter 
 
 
 
-\18. Wax Charm
+**18. Wax Charm**
 
 Base Chance to Work: 100%
 
@@ -267,25 +257,16 @@ Cost: a candle
 
 Effect: you can set one of the following effects to occur when the candle burns out (up to 1hr,  you set the precise duration). The effect does not occur if the candle is extinguished.
 
-
-
 Possible effects:
 
-\1. The candle flares as brightly as a torch for 1 round.
+1. The candle flares as brightly as a torch for 1 round.
+2. The candle sputters and fills a 10' cube with thick grey smoke.
+3. The candle falls over. It can pull on a string or gently strike something.
+4. The candle "speaks" one word.
+5. The candle suddenly melts to cover a 2' square with warm wax.
+6. The candle suddenly melts to spell out a single word of 10 letters or fewer in warm wax.
 
-\2. The candle sputters and fills a 10' cube with thick grey smoke.
-
-\3. The candle falls over. It can pull on a string or gently strike something.
-
-\4. The candle "speaks" one word.
-
-\5. The candle suddenly melts to cover a 2' square with warm wax.
-
-\6. The candle suddenly melts to spell out a single word of 10 letters or fewer in warm wax.
-
-
-
-\19. Deflection Charm
+**19. Deflection Charm**
 
 Base Chance to Work: 20% + 10% per Weather Witch template 
 

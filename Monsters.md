@@ -1,6 +1,6 @@
 # Monsters
 
-Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but making up a brand new creature is the best option of all.
+Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but making up a brand new creature is better.
 
 ## Monster Template
 
@@ -16,7 +16,7 @@ Description.
 
 **ML:** Morale rating.
 
-Special attacks and other information is listed in bullet points under the monster.
+Special attacks and other points of information are listed under the monster.
 
 ## Example monster
 

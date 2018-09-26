@@ -1,19 +1,12 @@
-# Inventor Necromancer
-
-Necromancy is a dangerous art. Loading deaths-spells into a living brain is often fatal. Many apprentice necromancers are disassembled and reused by their more cautious masters. 
-
-Some [necromancer ](https://coinsandscrolls.blogspot.ca/2017/11/osr-necromancers.html)chart a safer path to power. They invest in enchantments, potions, and mechanisms. Working by the light of human fat candles they push the frontiers of human - and inhuman - knowledge. Necromancers are hunted outlaws; Necromancer Inventors are rarer still. They hide among alchemists, tannery workers, butchers, monks, and scholars. Some have extended their lives for centuries, hopping from body to body, one step ahead of authorities and suspicious villagers. Others, inflamed with ideas from Foreign Parts or ancient texts, pour their lives (and the lives of others) into their work.
-
-
+# Inventor Necromancer 
 
 Starting Equipment: spellbook, ink, quill, dagger, Inventor Necromancer Components (see below).
 
-Starting Skill: History. Roll on the [Outlaw Wizard background table](https://coinsandscrolls.blogspot.ca/2017/07/osr-class-wizards.html).
+Starting Skill: History.
 
 A: +1 Masterwork Invention, Emergency Invention
 B: +1 Masterwork Invention
 C: +1 Masterwork Invention
-
 D: +1 Masterwork Invention *or* Masterwork Upgrade
 
 Your Inventor Necromancer Components take up two inventory slots. They can be replenished in any town for 10gp (or, if suitable conditions exist, scrounged in the field. Ask your GM). Bits of wire, string, glass vials full of strange fluids, sharp serrated blades, dead flesh in leather wrappings, salt, pickled eyeballs; all are useful to an Inventor Necromancer.
@@ -34,7 +27,7 @@ You can create a device to solve one particular problem. It uses up both your In
 
 ## Masterwork Inventions
 
-The devices below are unique. Your Inventor Necromancer created them and only they can use them. If damage or destroyed, the invention can be rebuilt with 100gp in components, at least one corpse, and 24 hrs of work (spread over several days if necessary).  
+The devices below are unique. Your Inventor Necromancer created them and only they can use them. If damaged or destroyed, the invention can be rebuilt with 100gp in components, at least one corpse, and 24 hrs of work (spread over several days if necessary).  
 
 If you work on a specific project, you can either deliberately create one of the inventions below when you level, or work with your GM to build something new. Items, tools, and corpses you find in your travels may provide useful inspiration and components. Want goggles that use wizard eyes to see 360 degrees (and in several new colours)? Sure! Use the items below to calibrate your invention's power and utility. If you don't have a specific project when you level up, roll randomly. 
 
@@ -68,7 +61,7 @@ A gold insect with hooked limbs. You can create up to [# of Inventor Necromancer
 
 **5. Flesh Sculpting Ray**
 
-A metal box full of gears, wires, and bubbling alchemical flasks. Insert a scrap of flesh, fresh or ancient, then aim the box at a living creature. The target must be restrained,  helpless, or unconscious. The box will reshape the target's body to match the scrap of flesh. Ideally, you should target the same species. You can bring back dead friends (in the flesh only; the mind will not change) or the bloodline of ancient kings. If used on two creatures of different species, monsters, deformed abominations, and messy explosions of steaming blood and flesh may result. The process takes 1 hour and is agonizing beyond belief. If the target is conscious they permanently lose 1d6 Wisdom
+A metal box full of gears, wires, and bubbling alchemical flasks. Insert a scrap of flesh, fresh or ancient, then aim the box at a living creature. The target must be restrained, helpless, or unconscious. The box will reshape the target's body to match the scrap of flesh. Ideally, you should target the same species. You can bring back dead friends (in the flesh only; the mind will not change) or the bloodline of ancient kings. If used on two creatures of different species, monsters, deformed abominations, and messy explosions of steaming blood and flesh may result. The process takes 1 hour and is agonizing beyond belief. If the target is conscious they permanently lose 1d6 Wisdom
 
 **6. Soul Transfer Helmets**
 
@@ -98,7 +91,7 @@ Morale: 12
 
 Damage: 1d6 (if Warrior servants), 0 otherwise.
 
-10. Unnatural Healing Oils**
+**10. Unnatural Healing Oils**
 
 Made from essential salts, vital fluids, alchemically reduced marrow and powdered memories. You can create 3 doses from a humanoid corpse and can only carry 3 doses at any given time. Each dose heals [# of Inventor Necromancer templates]x1d4 HP. Flesh healed appears grey and bloodless. Wounds are sealed with wire and crude staples. Healing by this method does not make a creature undead, but it does make them something close to it. 
 

@@ -50,7 +50,7 @@ Other things that might show up, if you have a class that fits:
 
 - Crafters (such as alchemists) can craft.
 - Those who know how to repair something can repair it.
-- Players can recover from debilitating injuries such as broken legs., L pm
+- Players can recover from debilitating injuries such as broken legs. 
 
 ### Haven Training
 
@@ -71,8 +71,6 @@ For each level of expertise, a character receives a +1 bonus to attack rolls for
 An Expert in a weapon type gains Boon when using it to accomplish maneuvers.
 
 #### Armor Training
-
-This is only available for one category of armor per PC.
 
 A trained character gains +1 Defense when wearing a matching armor type.
 
@@ -95,8 +93,6 @@ If a talent is taken multiple times, the training time remains the same, but the
 
 #### Carousing
 
-
-
 Eat a scone 
 
 Drink gourmet coffee
@@ -116,9 +112,7 @@ Good Person table. Charisma modifier applies.
 
 #### Banking
 
-You can put your money in the bank for safe keeping. Banks give a 2% p.a interest rate
-
-compounded monthly and allow you to withdraw cash in any major city. In the event of your death a 10%
+You can put your money in the bank for safe keeping. Banks give a 2% p.a interest rate compounded monthly and allow you to withdraw cash in any major city. In the event of your death a 10%
 death tax is enacted on your savings, but your money may be withdrawn by anyone you choose such as
 other party members or your successor character. Safest option, but a large penalty for dying.
 

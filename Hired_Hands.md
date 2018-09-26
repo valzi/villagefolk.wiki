@@ -1,6 +1,6 @@
 # Hired Hands and Henchmen
 
-# Hired Hands
+## Hired Hands
 
 Hired Hands are level 0 and will usually stay out of a fight altogether. If forced to do anything dangerous, check morale. Regardless of success, remove one morale point afterward.
 
@@ -8,22 +8,24 @@ A Hired Hand is an incompetent outcast, such as a street urchin, addict, or addl
 
 Standard wage: 5GP per day.
 
-## Default Hired Hand
+### Default Hired Hand
 
 HD0 5HP ATK 10 DEF 10
 Move 12 Morale 6
 ATR 10 All
 Random Profession + associated gear and dagger, club, or other minor implement of self-defense.
 
-# Henchmen
+## Henchmen
 
-Henchmen require one half of their employer's share of loot and XP. They only apply half of the XP that they earn. A Henchman can replace their dead employer as a player's character.
+You may have as many Henchmen as your CHA modifier.
+
+Henchmen require one full share of their employer's loot and XP. They only apply half of the XP that they earn. A Henchman can replace their dead employer as a player's character.
 
 They obey fair orders and act at the same time as their employer. They are bound to their employer and will not leave them to complete long-term plans. Morale must be checked when the situation worsens in a  way that might not be tolerable.
 
 A Henchman is generally hired from a faction, perhaps a guild.
 
-## Default Henchman
+### Default Henchman
 
 HD1 5HP ATK 10 DEF 10
 Move 12 Morale 8

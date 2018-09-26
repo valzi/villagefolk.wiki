@@ -24,7 +24,8 @@ These ARE general feelings, not a concrete, defined response.
 
 ## Modifying the Reaction Check
 
-The Reaction check is modified by the party's Reputation, by the immediate context (did the party just come from a house full of screams? Are they dressed well?), or by larger context (has the party spent huge amounts of money locally?)
+The Reaction check is modified by the party's Reputation, by the immediate context (did the party just come from a house full of screams? -1. Are they dressed well? +1.), or by larger context (has the party spent huge amounts of money locally? +1.)
 
+The referee should not award more than +1 or -1 for any single factor. 
 
 

@@ -1,4 +1,4 @@
-# Market
+# Equipment
 
 * Prices are in silver pennies. 
 * Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
@@ -61,8 +61,8 @@
 | Pole (10')                                  | -    | Bulky |
 | Pole (10'), Collapsible                     | 250  |       |
 | Quill and Ink                               | 1    |       |
-| Rope, Hemp (30')                            | 10   | Bulky |
-| Rope, Silk (30')                            | 250  |       |
+| Rope, Hemp (50')                            | 10   | Bulky |
+| Rope, Silk (50')                            | 250  |       |
 | Sack                                        | 1    |       |
 | Saw                                         | 10   |       |
 | Shovel                                      | 10   |       |
@@ -209,6 +209,8 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 
 ## Hired Hands
 
+### Daily
+
 *Wages are per day, not including food, supplies, shelter, etc.*
 
 | Laborer               | 1    |
@@ -217,17 +219,31 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 | Scribe                | 2    |
 | Mason                 | 4    |
 | Armorer or Blacksmith | 8    |
-| Master Builder        | 15   |
+| Builder               | 15   |
 | Barber-Surgeon        | 25   |
 
-## Henchmen
+### Other
+
+| Criminal, petty   | 100/job  |
+| ----------------- | -------- |
+| Guard, stationary | 30/month |
+| Driver            | 3/mile   |
+|                   |          |
+|                   |          |
+|                   |          |
+|                   |          |
+
+### Mercenaries
 
 *Wages are per day, not including food, supplies, shelter, etc.*
 
-| Archer               | 3    |
-| -------------------- | ---- |
-| Man-at-arms, on foot | 6    |
-| Man-at-arms, mounted | 12   |
+Mercenaries engage in warfare, not adventure expeditions.
+
+| Archer                                        | 3    |
+| --------------------------------------------- | ---- |
+| Mercenary, on foot                            | 6    |
+| Mercenary, mounted                            | 12   |
+| Mercenary, commander (required: 1 per 30 men) | 24   |
 
 ## Buildings
 
@@ -373,18 +389,23 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 
 ### High-tech Weapons
 
-Laser pistol: DMG 2d10+, long range, 30 shots max. 
+Laser pistol: DMG 2d6 (exploding dice), long range, 30 shots max. 
 
-Laser rifle: DMG 3d10+, long range, 30 shots max (consumes stores at a 3/2 rate) 
+Laser rifle: DMG 3d6 (exploding dice), long range, 30 shots max (Consumes 3 shots.)
 
 #### Lasers
 
+A cartridge holds 6 shots.
+
 A character who concentrates on moving unpredictably can avoid beams by making a save versus Dexterity. No other action can be taken during that round. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
 
-If a “0” is rolled on any dice of damage, it is counted as 10 and an additional dice may be rolled.
+If a “0” is rolled on any damage dice, it is counted as 10 and an additional dice may be rolled.
 
 Characters who attempt to employ lasers but are untrained in their use need to learn by practice. They roll ATK with a Bane until three battles in which the character successfully uses a laser.
 
 An ATK roll of 1 depletes all charges in one burst.
 
-A cartridge holds 5 shots.
+
+
+
+

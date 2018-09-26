@@ -1,0 +1,68 @@
+# Patronage
+
+## Pacts
+
+If the players meet a patron, they may attempt to learn what it desires and make a pact.
+
+A human patron takes 5% of gained gold and XP per bond level.
+
+A supernatural patron usually only takes 5% of gained XP per bond level.
+
+After each encounter with a patron, the bond is checked by a bond roll (2d6.) If the result is higher than the current bond, then the bond increases by 1.
+
+Patrons take great offense at being sought without offer of significant reward.
+
+Human patrons often wait near an adventure location to collect their reward. Supernatural patrons, however, might be capable of appearing whenever they wish and may wait to arrive until the adventurer location is left.
+
+If your bond level drops below 2, you have an enmity bond of 2 with the patron instead.
+
+**Taboos** (immediately reduce bond by 1)
+
+* Provide money to the merchant who rules this city state and the surrounding region, in any way (including tax payment.)
+* Stealing from anyone who is not voluntarily in the merchant's service.
+* Ignoring a ready opportunity to rob those who serve the merchant.
+* Own land or rent a room or land within the Merchant's region.
+* Murder anyone who doesn't fully deserve it
+
+**Observances** (modify the bond roll at the end of an adventure)
+
+* Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip.
+* Give to the merchant's subjects (but not those who willingly serve.)
+* Live off of the land.
+* Beat up servants of the merchant
+
+## Patron Effects
+
+Gain abilities per bond level (max bond level: 12)
+
+## Example Patron
+
+**Robin Hood**
+
+| Pact Bond | Ability                                                      |
+| --------- | ------------------------------------------------------------ |
+| 2         | Once per day, you can call out to request a rescue attempt. 2 in 6 chance of 1d6 merry men. |
+| 3         |                                                              |
+| 4         | You can mark your enemy's homes for harassment by the merry men |
+| 5         |                                                              |
+| 6         | You can rouse d6 merry men to aid in non-violent crimes      |
+| 7         |                                                              |
+| 8         | +4 to all fear checks.                                       |
+| 9         |                                                              |
+| 10        |                                                              |
+| 11        |                                                              |
+| 12        |                                                              |
+
+| Enmity Bond | Effect                                                       |
+| ----------- | ------------------------------------------------------------ |
+| 2           |                                                              |
+| 3           | When rolling encounters, a 2 causes 1d6 merry men to attempt a robbery. They'll attempt stealth before confrontation. |
+| 4           |                                                              |
+| 5           |                                                              |
+| 6           |                                                              |
+| 7           |                                                              |
+| 8           |                                                              |
+| 9           |                                                              |
+| 10          |                                                              |
+| 11          |                                                              |
+| 12          |                                                              |

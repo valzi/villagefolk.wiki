@@ -1,10 +1,44 @@
-# Wilderness Travel
+# Wilderness actions
+
+## Explore
+
+| **Choose one of the below:** | Obvious   | Not Obvious | Hidden | Well-hidden |
+| ---------------------------- | --------- | ----------- | ------ | ----------- |
+| **D6 result**                | [No Roll] | 1-3         | 1-2    | 1           |
+
+Obvious features are discovered upon moving into a hex.
+
+To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Overland Travel Chart.) Then roll 1d6 to determine if unnoticed features of interest are discovered. (Give a bonus to this roll equal to the Wisdom modifier of a party member who has knowledge of this kind of terrain.) A second exploration reveals everything but the most carefully hidden features, without need to make a roll.
+
+## Forage for Food
+
+Foraging requires every party member to search together. Roll under half the Wisdom of one party member to gain d3 rations for the party.
+
+Foraging does not take extra time or slow travel, but it may only be done once per 6 miles per day. 
+
+## Forage for Herbs
+
+See *Herbs*.
+
+## Hunt
+
+A party may hunt when in a wilderness environment. It requires three hours of travel time (decreasing the time that may be traveled that day) and causes two encounter checks. Roll under half of a party member's Wisdom and decrease arrows twice. Hunting results in 1d6 rations.
+
+## Scout
+
+A party may spend half the hours required to enter the hex to search for a defensible or hidden location.
+
+## Track
+
+1d6 turns to find the source of tracks.
+
+## Travel
 
 > For compatibility, note that the following rules work as if assuming that Player Characters have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, it is as if every player character has a MOVE score of 12.
 >
 > Also, you may need to make adjustments to your hexes or to these rules if you're not using a 6 mile hex.
 
-## Navigation
+### Navigation
 
 To navigate accurately (without getting lost,) roll 1d6. A player character with relevant (usually local) knowledge may improve the roll by 1.
 
@@ -17,7 +51,7 @@ Keeping a large landmark in sight ensures accurate navigation.
 | Mountain, Hill, Forest | 2 in 6                     |
 | Desert, Jungle, Swamp  | 3 in 6                     |
 
-### Getting Lost
+#### Getting Lost
 
 When lost, the party randomly moves to a different hex adjacent to the one intended. Roll 1d6 to determine which.
 
@@ -25,7 +59,7 @@ When lost, the party randomly moves to a different hex adjacent to the one inten
 | ---- | ----------------------- |
 | 4-6  | The party wanders right |
 
-## Travel Time Per Day
+### Travel Time Per Day
 
 A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
 
@@ -33,7 +67,7 @@ They may travel up to 12 hours.
 
 They may push it and travel up to 16 hours. If they do, they gain Fatigue and may only travel 6 hours the next day.
 
-## Travel Chart
+### Travel Chart
 
 Hours to move 6 miles (the size of a standard hex.)
 
@@ -48,7 +82,7 @@ Hours to move 6 miles (the size of a standard hex.)
 | **Swamp**    | 6                  | 12          | 2                   | 3 in 6                     |
 | **Mountain** | 7                  | 6           | 1                   | 2 in 6                     |
 
-## Daylight
+### Daylight
 
 Traveling at night is nearly impossible without a road. (You might choose to make an exception for a full moon.) 
 
@@ -58,11 +92,15 @@ Winter - 8 hours of light
 Spring/Fall - 11 hours of light
 Summer - 14 hours of light
 
-## Overland Sight
+### Overland Sight
 
 Characters can usually see for three miles around them, in open terrain. 
 
 This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
+
+
+
+
 
 
 

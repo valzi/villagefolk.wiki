@@ -2,13 +2,13 @@
 
 For every Fighter template you have, increase your HP by 1.
 
-**A: Notches**
+**A: Notches, Parry**
 
 **B: +1 Attack per Round, Tricky**
 
 **C: Cleave, +2 Attack Stat**
 
-**D: Impress, Parry**
+**D: Impress**
 
 Starting Equipment: Medium Weapon (melee or ranged), Light Weapon (melee or ranged), ammo for chosen weapons, Leather Armor
 
@@ -22,6 +22,11 @@ Each time you attain a total of 10, 20, 30, and 50 kills with a weapon type (suc
 
 > A Fighter with 50 flail kills (4 notches) could have +1 damage, the ability to stun an opponent for one round on full damage, and carries the flail with one less Slot used.
 
+## Parry
+
+Once per day you can reduce incoming damage by 1d12 points.
+
+
 ## **Tricky**
 
 You get a Boon whenever rolling a combat maneuver.
@@ -34,9 +39,7 @@ When your attack roll is a 1, reduce a creature to 0 HP with an attack, you can 
 
 Whenever you win a fight against challenging foes, people who don't like you make a new reaction roll with a +4 bonus. This even works on people you just defeated in combat, unless you caused them undeserved or disproportionate harm. Hirelings get +2 to Morale.
 
-## **Parry**
 
-Once per day you can reduce incoming damage by 1d12 points.
 
 
 
