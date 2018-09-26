@@ -1,38 +1,46 @@
 # Patronage
 
+# Patrons
+
+A patron may be a human of some meaningful influence (like a mafia boss, a king, or Robin Hood) or a petty god (like the God of Flowering Weeds) or any other supernatural creature of meaningful influence.
+
 ## Pacts
 
-If the players meet a patron, they may attempt to learn what it desires and make a pact.
+If the players meet a patron, they may attempt to learn what the Patron desires and make a pact.
 
-A human patron takes 5% of gained gold and XP per bond level.
+A human Patron takes 5% of gained gold and XP per Bond level.
 
-A supernatural patron usually only takes 5% of gained XP per bond level.
+A supernatural Patron usually only takes 5% of gained XP per Bond level.
 
-After each encounter with a patron, the bond is checked by a bond roll (2d6.) If the result is higher than the current bond, then the bond increases by 1.
+After each encounter with a Patron, the Bond is checked by a Bond roll (2d6.) If the result is higher than the current Bond, then the Bond increases by 1.
 
 Patrons take great offense at being sought without offer of significant reward.
 
-Human patrons often wait near an adventure location to collect their reward. Supernatural patrons, however, might be capable of appearing whenever they wish and may wait to arrive until the adventurer location is left.
+Human Patrons often wait near an adventure location to collect their reward. Supernatural Patrons, however, might be capable of appearing whenever they wish and may wait to arrive until the adventurer location is left.
 
-If your bond level drops below 2, you have an enmity bond of 2 with the patron instead.
+If your Bond level drops below 2, you have an enmity Bond of 2 with the Patron instead.
 
-**Taboos** immediately reduce bond by 1.
+**Taboos** immediately reduce Bond by 1.
 
-**Observances** modify the bond roll at the end of an adventure.
+**Observances** modify the Bond roll at the end of an adventure.
 
-## Patron Effects
+## Pact Effects
 
-Gain abilities per bond level (max bond level: 12)
+Gain abilities per Bond level (max Bond level: 12)
 
 ## Example Patron
 
-**Taboos** (immediately reduce bond by 1)
+**Robin Hood**
+
+The following taboos and observances only matter when Robin Hood knows of them and believes them to be true. He has spies everywhere in the region he protects.
+
+**Taboos** (immediately reduce Bond by 1)
 
 - Provide money to the merchant who rules this city state and the surrounding region, in any way (including tax payment.)
 - Stealing from anyone who is not voluntarily in the merchant's service.
 - Own land or rent a room or land within the Merchant's region.
 
-**Observances** (modify the bond roll at the end of an adventure)
+**Observances** (modify the Bond roll at the end of an adventure)
 
 - Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip. (+1, or +2 if it will really upset the merchant.)
 - Give to the merchant's subjects (but not those who willingly serve.) (+1 or +2 depending on the amount of generosity.)
@@ -41,7 +49,7 @@ Gain abilities per bond level (max bond level: 12)
 - Ignoring a ready opportunity to rob those who serve the merchant. (-1)
 - Murder anyone who doesn't fully deserve it (-1)
 
-**Robin Hood**
+The following effects only occur when possible. For example, merry men won't show up outside of their domain (the city state and the forest nearby) unless there is a very good reason for them to be there.
 
 | Pact Bond | Ability                                                      |
 | --------- | ------------------------------------------------------------ |
@@ -63,10 +71,10 @@ Gain abilities per bond level (max bond level: 12)
 | 3           |                                                              |
 | 4           | On a 2 encounter roll, the merry men will attempt to surround the party and ambush from the best tactical ground if the stealth attempt is failed. They will still avoid confrontation and accept payment to leave. |
 | 5           |                                                              |
-| 6           |                                                              |
+| 6           | The merry men will attempt to loot the same adventure location that the party is interested in. |
 | 7           |                                                              |
-| 8           |                                                              |
+| 8           | Robin Hood (level 10 Thief) will join the merry men whenever 6 or more are harassing the party. |
 | 9           |                                                              |
-| 10          |                                                              |
+| 10          | Robin Hood will begin attempting to assassinate you.         |
 | 11          |                                                              |
-| 12          |                                                              |
+| 12          | 1d6 merry men will begin stalking you when a 3 is rolled on the encounter die. |
