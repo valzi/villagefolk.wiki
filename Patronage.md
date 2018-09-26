@@ -59,9 +59,9 @@ Gain abilities per bond level (max bond level: 12)
 
 | Enmity Bond | Effect                                                       |
 | ----------- | ------------------------------------------------------------ |
-| 2           |                                                              |
-| 3           | When rolling encounters, a 2 causes 1d6 merry men to attempt a robbery. They'll attempt stealth before confrontation. |
-| 4           |                                                              |
+| 2           | When rolling encounters, a 2 causes 1d6 merry men to attempt to pickpocket. They'll attempt stealth and flee from confrontation. |
+| 3           |                                                              |
+| 4           | On a 2 encounter roll, the merry men will attempt to surround the party and ambush from the best tactical ground if the stealth attempt is failed. They will still avoid confrontation and accept payment to leave. |
 | 5           |                                                              |
 | 6           |                                                              |
 | 7           |                                                              |
