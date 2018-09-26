@@ -16,26 +16,30 @@ Human patrons often wait near an adventure location to collect their reward. Sup
 
 If your bond level drops below 2, you have an enmity bond of 2 with the patron instead.
 
-**Taboos** (immediately reduce bond by 1)
+**Taboos** immediately reduce bond by 1.
 
-* Provide money to the merchant who rules this city state and the surrounding region, in any way (including tax payment.)
-* Stealing from anyone who is not voluntarily in the merchant's service.
-* Ignoring a ready opportunity to rob those who serve the merchant.
-* Own land or rent a room or land within the Merchant's region.
-* Murder anyone who doesn't fully deserve it
-
-**Observances** (modify the bond roll at the end of an adventure)
-
-* Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip.
-* Give to the merchant's subjects (but not those who willingly serve.)
-* Live off of the land.
-* Beat up servants of the merchant
+**Observances** modify the bond roll at the end of an adventure.
 
 ## Patron Effects
 
 Gain abilities per bond level (max bond level: 12)
 
 ## Example Patron
+
+**Taboos** (immediately reduce bond by 1)
+
+- Provide money to the merchant who rules this city state and the surrounding region, in any way (including tax payment.)
+- Stealing from anyone who is not voluntarily in the merchant's service.
+- Ignoring a ready opportunity to rob those who serve the merchant.
+- Own land or rent a room or land within the Merchant's region.
+- Murder anyone who doesn't fully deserve it
+
+**Observances** (modify the bond roll at the end of an adventure)
+
+- Speak against the merchant publicly or allow your anti-merchant opinions to be spread by gossip.
+- Give to the merchant's subjects (but not those who willingly serve.)
+- Live off of the land.
+- Beat up servants of the merchant
 
 **Robin Hood**
 
