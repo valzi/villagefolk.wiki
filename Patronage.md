@@ -57,6 +57,7 @@ The following taboos and observances only matter when Robin Hood knows of them a
 - Give to the merchant's subjects (but not those who willingly serve.) (+1 or +2 depending on the amount of generosity.)
 - Live off of the land. (+1)
 - Beat up servants of the merchant (+1)
+- Wear only shades of green except when serving the common people in disguise.
 - Ignoring a ready opportunity to rob those who serve the merchant. (-1)
 - Murder anyone who doesn't fully deserve it (-1)
 
