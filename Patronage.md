@@ -53,9 +53,9 @@ Gain abilities per bond level (max bond level: 12)
 | 7         |                                                              |
 | 8         | +4 to all fear checks.                                       |
 | 9         |                                                              |
-| 10        |                                                              |
+| 10        | Rouse d6 expert merry men to aid in non-violent crimes       |
 | 11        |                                                              |
-| 12        |                                                              |
+| 12        | You may challenge Robin Hood for leadership of the merry men. |
 
 | Enmity Bond | Effect                                                       |
 | ----------- | ------------------------------------------------------------ |
