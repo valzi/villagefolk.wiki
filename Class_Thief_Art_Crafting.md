@@ -108,3 +108,6 @@ Object: Disease/Spoilage
 A plan to build a glove that extracts contaminants from the blood of the hand of the wearer into a 10ml vial. The glove reduces the effect of any poison the wearer suffers by 1/2 when it's in use.
 
 Components might include bits of plants or preserved animal bits that can suck, leech, or absorb liquid, piercing objects that might be formed into a syringe or needle, a vial or something similar, a glove, leather, fabric, metal, etc.
+
+
+

@@ -1,6 +1,6 @@
 # Inventor Necromancer 
 
-Starting Equipment: spellbook, ink, quill, dagger, Inventor Necromancer Components (see below).
+Starting Equipment: Necro-engineering notebook, ink, quill, Inventor Necromancer Components (see below).
 
 Starting Skill: History.
 
@@ -9,9 +9,7 @@ B: +1 Masterwork Invention
 C: +1 Masterwork Invention
 D: +1 Masterwork Invention *or* Masterwork Upgrade
 
-Your Inventor Necromancer Components take up two inventory slots. They can be replenished in any town for 10gp (or, if suitable conditions exist, scrounged in the field. Ask your GM). Bits of wire, string, glass vials full of strange fluids, sharp serrated blades, dead flesh in leather wrappings, salt, pickled eyeballs; all are useful to an Inventor Necromancer.
-
-You are technically a spellcaster, but your spells are slow, fiddly, and obscure. You never cast them during combat. Unless you multiclass, you have no spell slots or magic dice. Your spellbook is a combination notebook, recipe book, and engineering reference manual. You are probably a little bit mad and entirely self-confident. 
+Your Inventor Necromancer Components take up two inventory slots. They can be replenished in any town for 100sp (or, if suitable conditions exist, scrounged in the field. Ask your GM). Bits of wire, string, glass vials full of strange fluids, sharp serrated blades, dead flesh in leather wrappings, salt, pickled eyeballs.
 
 ## **Emergency Invention**
 
@@ -27,7 +25,7 @@ You can create a device to solve one particular problem. It uses up both your In
 
 ## Masterwork Inventions
 
-The devices below are unique. Your Inventor Necromancer created them and only they can use them. If damaged or destroyed, the invention can be rebuilt with 100gp in components, at least one corpse, and 24 hrs of work (spread over several days if necessary).  
+The devices below are unique. Your Inventor Necromancer created them and only they can use them. If damaged or destroyed, the invention can be rebuilt with 1000sp in components, at least one corpse, and 24 hrs of work (spread over several days if necessary.)
 
 If you work on a specific project, you can either deliberately create one of the inventions below when you level, or work with your GM to build something new. Items, tools, and corpses you find in your travels may provide useful inspiration and components. Want goggles that use wizard eyes to see 360 degrees (and in several new colours)? Sure! Use the items below to calibrate your invention's power and utility. If you don't have a specific project when you level up, roll randomly. 
 
