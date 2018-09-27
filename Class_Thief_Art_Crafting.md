@@ -2,41 +2,35 @@
 
 Engineers are crafters of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers, some chemists. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
 
-You gain 1 blueprint for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
+You gain 1 blueprint (see below) for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
 
-**1: Craft, Traps**
+**1: Craft**
 
 **2: Repair, Salvage**
 
-**3: Modify, Improve**
+**3: Improve, Modify**
 
 Starting Equipment: *see the Thief Class*, and screwdriver.
 
-**Craft**
+## **Craft**
 
-When you have access to a market that meets your needs, you may spend 3dx*100 SP (x = expense as determined by the referee) to buy whatever parts are missing, if they're available. 
+When you have access to a market that meets your needs, you may spend 3dx100 SP (x = expense as determined by the referee) to buy whatever parts are missing, if they're available. Then craft your object.
 
-**Salvage**
-
-You can deconstruct objects for materials and components. Check INT to avoid breaking half of what you take from an unfamiliar object. 
-
-**Repair**
+## **Repair**
 
 You may spend 3dx*100 SP (x = expense as determined by the referee) to repair an item.
 
 There is a 1-in-6 chance of finding a repairable broken item when searching an area that the referee believes might contain such a thing.
 
-**Improve**
+## **Salvage**
 
-Improve any item by one point (only once per item) by paying 200% of the market value of the item. For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 400SP. 
+You can deconstruct objects for materials and components. Check INT to avoid breaking half of what you take from an unfamiliar object. 
 
-Any weapon improved in this way also improves its breakage rating by one. For example, a fragile weapon would become a standard weapon and a standard weapon would become a masterwork weapon.
+## **Improve**
 
-**Traps**
+Improve any item by one point (only once per item) by paying 200% of the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 400SP.) 
 
-If it's at all reasonable that a genius engineer could combine the components and items you have into a trap, you can do it. You may spend 3dx*100 SP (x = expense as determined by the referee) to buy any missing parts.
-
-**Modify**
+## **Modify**
 
 Alter items you own if you have learned a way to do so. Blueprints often provide access to a process for modifying items.
 
@@ -51,7 +45,7 @@ Blueprint modifications are different. They provide ways to do things that only 
 1. Roll a blueprint verb
 2. Roll a blueprint object
 3. Describe an item that fits the above results.
-4. Start over if the result isn’t interesting or if it seems impossible to craft. The referee will describe the blueprint if the player chooses not to. Weird is good. Don't give up too easily. 
+4. The referee will describe the blueprint if the player chooses not to. (Weird is good. Don't give up too easily.) Add a second verb or object or start over if the result isn’t interesting or if it seems impossible to craft. 
 
 The player character should now be on the watch for items and components that might be used to create something resembling the blueprint. The referee should be somewhat lenient in deciding whether a combination of parts will work. Engineers are brilliant at makeshift, piecemeal invention. 
 
