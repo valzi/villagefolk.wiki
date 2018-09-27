@@ -1,6 +1,6 @@
-# Art of Tinkering
+# Art of Crafting
 
-Engineers are crafters of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
+Engineers are crafters of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers, some chemists. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
 
 You gain 1 blueprint for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
 
@@ -58,45 +58,28 @@ The player character should now be on the watch for items and components that mi
 
 If the engineer doesn’t have relevant magical knowledge, their craftsmanship will not make use of magic. Use mechanical and physical knowledge instead. If an item seems impossible to craft, roll a different item.
 
-|   D4 | Item Type                                            |
-| ---: | ---------------------------------------------------- |
-|    1 | Accessory                                            |
-|    2 | Clothing/Armor                                       |
-|    3 | Weapon                                               |
-|    4 | Other (a disc, free-standing machine, orb, box, etc) |
-
-|  D30 | Verb                                                         |
-| ---: | ------------------------------------------------------------ |
-|    1 | Create                                                       |
-|    2 | Destroy                                                      |
-|    3 | Detect/Sense                                                 |
-|    4 | Obscure                                                      |
-|    5 | Defile                                                       |
-|    6 | Neutralize                                                   |
-|    7 | Bend/Warp/Shape                                              |
-|    8 | Command/Geas/Charm                                           |
-|    9 | Push/Pull                                                    |
-|   10 | Move/Teleport                                                |
-|   11 | Gather                                                       |
-|   12 | Channel                                                      |
-|   13 | Condense                                                     |
-|   14 | Automate                                                     |
-|   15 | Divide/Open/Split/Separate (second roll on object table optional) |
-|   16 | Preserve                                                     |
-|   17 | Reposition                                                   |
-|   18 | Speak with                                                   |
-|   19 | Increase/Amplify                                             |
-|   20 | Decrease                                                     |
-|   21 | Destabilize                                                  |
-|   22 | Delay                                                        |
-|   23 | Hasten                                                       |
-|   24 | Hold                                                         |
-|   25 | See                                                          |
-|   26 | Open                                                         |
-|   27 | Close                                                        |
-|   28 | Endure                                                       |
-|   29 | Convert (roll object) to (roll object)                       |
-|   30 | Infect (roll object) with (roll object)                      |
+|  D30 | Verb                       |
+| ---: | -------------------------- |
+|    1 | Create                     |
+|    2 | Destroy                    |
+|    3 | Detect/Sense               |
+|    4 | Obscure                    |
+|    5 | Neutralize                 |
+|    6 | Bend/Warp/Shape            |
+|    7 | Push/Pull                  |
+|    8 | Gather                     |
+|    9 | Condense                   |
+|   10 | Divide/Open/Split/Separate |
+|   11 | Preserve                   |
+|   12 | Insert                     |
+|   13 | Increase/Amplify           |
+|   14 | Decrease\quiet             |
+|   15 | Destabilize\stabilize      |
+|   16 | Delay                      |
+|   17 | Hasten                     |
+|   18 | Hold                       |
+|   19 | See                        |
+|   20 | Close                      |
 
 |  D30 | Object                                         |
 | ---: | ---------------------------------------------- |
