@@ -6,8 +6,10 @@ Please note: any section that begins with a "z" is not ready yet.
 
 
 
-GLOG-compatible, but with inspiration from:
+GLOG-compatible with inspiration from:
 
+* Arnold K. 
+* Skerples
 * Ben Milton
 * Chris McDowall
 * James Young

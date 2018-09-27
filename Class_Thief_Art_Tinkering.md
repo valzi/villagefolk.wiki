@@ -1,73 +1,50 @@
-
-# Engineer
+# Art of Tinkering
 
 Engineers are crafters of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
 
-Starting Equipment: leather armor, hammer, scissors, dagger
-Starting Skill: see profession below. You also gain the engineer skill when you take your first Engineer template.
-
-**A: Craft, Identify, Salvage**
-
-**B: Repair, Improve**
-
-**C: Traps**
-
-**D: Modify**
-
 You gain 1 blueprint for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
 
-**Templates**
+**1: Craft, Traps**
 
-**A:**
+**2: Repair, Salvage**
+
+**3: Modify, Improve**
+
+Starting Equipment: *see the Thief Class*, and screwdriver.
+
 **Craft**
 
-When you have access to a market that meets your needs, you may spend 3dx*10 GP (x = expense as determined by the referee) to fill in the gaps in whatever you are trying to build. (Change to 3dx*100 if you hand out gold at a more traditional rate than I do. I use [Skerples' currency](https://coinsandscrolls.blogspot.com/2017/09/osr-medieval-price-list.html).)
-
-**Identify**
-
-Identify any non-magical item by examining it for 10 minutes. You can get an inkling of the item's magical purpose if you roll a 1 on a d6 after 10 minutes of examination. (This doesn't apply to purely magical things like spell scrolls, potions, wands, etc.)
+When you have access to a market that meets your needs, you may spend 3dx*100 SP (x = expense as determined by the referee) to buy whatever parts are missing, if they're available. 
 
 **Salvage**
 
-You can deconstruct objects for materials and components. Most materials and components do not use inventory slots. 
+You can deconstruct objects for materials and components. Check INT to avoid breaking half of what you take from an unfamiliar object. 
 
-**B:**
 **Repair**
 
-You may spend 3dx*10 GP (x = expense as determined by the referee) to repair an item. The next two salvage actions gain a broken item generated in the same way as a blueprint. The GM should make sure the item suits the salvage.
+You may spend 3dx*100 SP (x = expense as determined by the referee) to repair an item.
 
 There is a 1-in-6 chance of finding a repairable broken item when searching an area that the referee believes might contain such a thing.
 
 **Improve**
 
-Improve any item by one point (only once per item) by paying 50% of the market value of the item. For example, a sword that would sell for 20GP can increase its damage by +1 by paying a cost of 10GP. 
+Improve any item by one point (only once per item) by paying 200% of the market value of the item. For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 400SP. 
 
 Any weapon improved in this way also improves its breakage rating by one. For example, a fragile weapon would become a standard weapon and a standard weapon would become a masterwork weapon.
 
-**C:**
 **Traps**
 
-If it's at all reasonable that a genius engineer could combine the components and items you have into a trap, you can do it. You may spend 3dx*10 GP (x = expense as determined by the referee) to fill in the gaps.
+If it's at all reasonable that a genius engineer could combine the components and items you have into a trap, you can do it. You may spend 3dx*100 SP (x = expense as determined by the referee) to buy any missing parts.
 
-**D:**
 **Modify**
 
 Alter items you own if you have learned a way to do so. Blueprints often provide access to a process for modifying items.
 
-If you can explain how you use materials to modify an item in detail and it makes sense, you've modified an item. Anyone can do this, not just engineers. For example: "I'm going to use my glue to attach my string to my pole" results in a string on the end of a pole.
+If you can reasonably detail how you use materials to modify an item, you've modified an item. Anyone can do this, not just engineers. For example: "I'm going to use my glue to attach my string to my pole" results in a string on the end of a pole.
 
- Blueprint modifications are different. They provide ways to do things that only an expert engineer would understand.
+Blueprint modifications are different. They provide ways to do things that only an expert engineer would understand.
 
-### Professions
-
-|   D4 | Skill         | Additional starting items      |
-| ---: | ------------- | ------------------------------ |
-|    1 | Architect     | Blank book, ink, quill         |
-|    2 | Smith         | Hammer, tongs                  |
-|    3 | Carpenter     | Handsaw, hammer, nails         |
-|    4 | Leatherworker | Needle, spool of thread, knife |
-
-### Blueprint Generation
+## Blueprint Generation
 
 **Process**
 
@@ -75,42 +52,11 @@ If you can explain how you use materials to modify an item in detail and it make
 2. Roll a blueprint verb
 3. Roll a blueprint object
 4. Describe an item that fits the above results.
-5. Start over if the result isn’t interesting or seems impossible to craft. Weird is good. Don’t reroll when it’s weird.
+5. Start over if the result isn’t interesting or if it seems impossible to craft. The referee will describe the blueprint if the player chooses not to. Weird is good. Don't give up too easily. 
 
-The player character should now be on the watch for items and components that might be used to create something resembling the blueprint. The referee should be somewhat lenient in deciding whether a combination of parts will work. Engineers are brilliant at makeshift, piecemeal improvisation.
+The player character should now be on the watch for items and components that might be used to create something resembling the blueprint. The referee should be somewhat lenient in deciding whether a combination of parts will work. Engineers are brilliant at makeshift, piecemeal invention. 
 
-If the engineer doesn’t have relevant magical knowledge, their craftsmanship will not apply magic. Use mechanical and physical knowledge instead. They might be able to think of a way to use a magical artifact in the creation of an item, however. If an item seems impossible to craft, roll a different item.
-
-------
-
-**Example 1**
-
-Type: clothing/armor
-
-Verb: gather
-
-Object: poison
-
-A plan to build a glove that extracts poison from the hand of the wearer into a 10ml vial. This glove also reduces the effect of any poison the wearer suffers by 1/2.
-
-Components could include bits of plants or preserved animal bits that can suck, leech, or absorb liquid, piercing objects that might be formed into a syringe or needle, a vial or something similar, a glove, leather, fabric, metal, etc.
-
-The plan doesn’t have to be built exactly to specifications. The player might think of some other way to build something nearly the same as this glove yet different in some way. Don’t spoil that creativity.
-
-**Example 2**
-
-Type: clothing/armor
-
-Verb: defile
-
-Object: thought
-
-A hat that invades the wearer's mind with horrible thoughts they wouldn't normally have.
-The engineer might sell the hat to an enemy who would then start having to deal with thoughts opposite to what they would normally think.
-
-An evil, selfish character might keep having great ideas about how to prevent world hunger. A humble priest who only serves the church might start thinking about stealing from the treasury or fantasize about how much fun it would be to claim to be an atheist.
-
-------
+If the engineer doesn’t have relevant magical knowledge, their craftsmanship will not make use of magic. Use mechanical and physical knowledge instead. If an item seems impossible to craft, roll a different item.
 
 |   D4 | Item Type                                            |
 | ---: | ---------------------------------------------------- |
@@ -201,4 +147,31 @@ An evil, selfish character might keep having great ideas about how to prevent wo
 |   11 | Confusion   |
 |   12 | Obsession   |
 
-**Credit**: Michael Bacon
+## Examples
+
+**Example 1**
+
+Type: clothing/armor
+
+Verb: gather
+
+Object: poison
+
+A plan to build a glove that extracts poison from the hand of the wearer into a 10ml vial. This glove also reduces the effect of any poison the wearer suffers by 1/2.
+
+Components could include bits of plants or preserved animal bits that can suck, leech, or absorb liquid, piercing objects that might be formed into a syringe or needle, a vial or something similar, a glove, leather, fabric, metal, etc.
+
+The plan doesn’t have to be built exactly to specifications. The player might think of some other way to build something nearly the same as this glove yet different in some way. Don’t spoil that creativity.
+
+**Example 2**
+
+Type: clothing/armor
+
+Verb: defile
+
+Object: thought
+
+A hat that invades the wearer's mind with horrible thoughts they wouldn't normally have.
+The engineer might sell the hat to an enemy who would then start having to deal with thoughts opposite to what they would normally think.
+
+An evil, selfish character might keep having great ideas about how to prevent world hunger. A humble priest who only serves the church might start thinking about stealing from the treasury or fantasize about how much fun it would be to claim to be an atheist.

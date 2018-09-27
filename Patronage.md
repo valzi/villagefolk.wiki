@@ -20,7 +20,7 @@ A supernatural Patron usually only takes 5% of gained XP per Patronage Bond leve
 
 Human Patrons often wait near an adventure location to collect their reward. Supernatural Patrons, however, might be capable of appearing whenever they wish and may wait to arrive until the adventurer location is left.
 
-After each encounter with a Patron, the Bond is checked by a Bond roll (2d6.) If the result is higher than the current Patronage Bond, then the Patronage Bond increases by 1.
+After each encounter with a Patron, the Patronage Bond is checked by a Bond roll (2d6.) If the result is higher than the current Patronage Bond, then the Patronage Bond increases by 1.
 
 * **Breaking a taboo** immediately reduces a Bond by 1.
 
@@ -37,7 +37,7 @@ Once gained, an **Enmity Bond** increases
 
 ## Pact Effects
 
-Gain abilities per Patronage Bond level as determined by the Patron's Pact Bond table (created by the GM)
+Gain abilities per Patronage Bond level as determined by the Patron's Pact Bond table (created by the GM.)
 
 ## Example Patron
 
