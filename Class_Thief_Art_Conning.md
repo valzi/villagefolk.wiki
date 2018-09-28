@@ -12,7 +12,7 @@ Starting Equipment: *see the Thief Class* and a fancy outfit.
 
 You know the market value of any mundane item. Unique items may require an intelligence test to evaluate.
 
-## *Winning Smile
+## Winning Smile
 
 As long as no bloodshed has taken place and you are the one doing the talking, you get a +1 bonus to all reaction rolls 
 
