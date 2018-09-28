@@ -2,9 +2,9 @@
 
 You gain the *Tongue* skill when you take your first Smooth Talker template.
 
-1: Evaluate, Winning Smile
-2: Fast Talk, Flighty
-3: Prominence, You Mean *This*?
+**1: Evaluate, Winning Smile**
+**2: Fast Talk, Flighty**
+**3: Prominence, You Mean *This*?**
 
 Starting Equipment: *see the Thief Class* and a fancy outfit.
 

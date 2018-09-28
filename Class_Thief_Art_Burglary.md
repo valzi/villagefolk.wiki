@@ -2,11 +2,11 @@
 
 You gain the *[something] Skill* when you take your first Scout template.
 
-1: Monkey Digits, Frog Legs, Cat Instincts
+**1: Monkey Digits, Frog Legs, Cat Instincts**
 
-2: Cat Legs, Cat Feet, Cat Eyes
+**2: Cat Legs, Cat Feet, Cat Eyes**
 
-3: Cat Brain, Worm Body, Spider Legs
+**3: Cat Brain, Worm Body, Spider Legs**
 
 Starting Equipment: *see the Thief Class* and [something].
 
