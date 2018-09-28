@@ -22,7 +22,7 @@ Human Patrons often wait near an adventure location to collect their reward. Sup
 
 After each encounter with a Patron, the Patronage Bond is checked by a Bond roll (2d6.) If the result is higher than the current Patronage Bond, then the Patronage Bond increases by 1.
 
-* **Breaking a taboo** immediately reduces a Bond by 1.
+* **Breaking a taboo** immediately reduces a Bond by 1 and may require atonement to prevent retaliation.
 
 * **Behaviors** modify the Bond roll at the end of an adventure.
 
@@ -91,44 +91,43 @@ The following effects only occur when possible. For example, merry men won't sho
 | 11          | Gain +1 STR                                                  |
 | 12          | 1d6 merry men will begin stalking you when a 3 is rolled on the encounter die. |
 
+## Electric Bastionland ideas for inspiration/adaptation
+
+>Brand new members take the **Pledge** in italics, and are given the Order's **Paraphernalia** to show their allegiance. Breaking the Pledge requires atonement, or in more serious cases, expulsion.
 >
+>Each time the character returns from an Expedition, if they can explain what they have achieved or learned in relation to the Order's philosophy, they are taught a new **Secret**.
 >
-> ## Electric Bastionland ideas for inspiration/adaptation
-> Brand new members take the **Pledge** in italics, and are given the Order's **Paraphernalia** to show their allegiance. Breaking the Pledge requires atonement, or in more serious cases, expulsion.
->
-> Each time the character returns from an Expedition, if they can explain what they have achieved or learned in relation to the Order's philosophy, they are taught a new **Secret**.
->
-> When a characters knows all of the secrets, the Order begins them on the path towards their **Destiny**, which requires a lengthy pilgrimage or ritual. Refusing this is considered the ultimate heresy against an Order.
+>When a characters knows all of the secrets, the Order begins them on the path towards their **Destiny**, which requires a lengthy pilgrimage or ritual. Refusing this is considered the ultimate heresy against an Order.
 >
 > # Starting Orders
 >
-> Brand new members take the **Pledge** in italics, and are given the Order's **Paraphernalia** to show their allegiance. Breaking the Pledge requires atonement, or in more serious cases, expulsion.
+>Brand new members take the **Pledge** in italics, and are given the Order's **Paraphernalia** to show their allegiance. Breaking the Pledge requires atonement, or in more serious cases, expulsion.
 >
-> Each time the character returns from an Expedition, if they can explain what they have achieved or learned in relation to the Order's philosophy, they are taught a new **Secret**.
+>Each time the character returns from an Expedition, if they can explain what they have achieved or learned in relation to the Order's philosophy, they are taught a new **Secret**.
 >
-> When a characters knows all of the secrets, the Order begins them on the path towards their **Destiny**, which requires a lengthy pilgrimage or ritual. Refusing this is considered the ultimate heresy against an Order.
+>When a characters knows all of the secrets, the Order begins them on the path towards their **Destiny**, which requires a lengthy pilgrimage or ritual. Refusing this is considered the ultimate heresy against an Order.
 >
-> Starting characters may **roll d10** to start as an Order's brand new member.
+>Starting characters may **roll d10** to start as an Order's brand new member.
 >
 > ## **1: Populads**
 >
 > *We're all insignificant together.*
 > **Paraphernalia:** Dark grey clothes and skin-paint.
 > **Secrets**
-> Faceless: Nobody can describe you, or recognise you from even moments ago.
-> Selfless: When it suits you, you do not count as a living being.
-> Shadowless: You leave no mark on the world around you. Things just fall back into a natural place and nobody will know you were here.
-> **Destiny:** Become invisible to all except those who share this destiny.
+>Faceless: Nobody can describe you, or recognise you from even moments ago.
+>Selfless: When it suits you, you do not count as a living being.
+>Shadowless: You leave no mark on the world around you. Things just fall back into a natural place and nobody will know you were here.
+>**Destiny:** Become invisible to all except those who share this destiny.
 >
-> ## **2: Horrorists** 
+>## **2: Horrorists**
 >
-> *Present a horrible visage to keep the real terrors at bay.*
-> **Paraphernalia:** Horrible masks and hairy suits.
-> **Secrets**
-> Shock: Anyone you surprise must pass a CHA Save or blurt out a secret. If they don't have any secrets, their imagination creates one.
-> Disgust: Anyone watching you eat must pass a CHA Save or vomit.
-> Fear: Anyone that locks eyes with you must pass a CHA Save or reveal something they fear.
-> **Destiny:** Transform into a true monster and lose all humanity.
+>*Present a horrible visage to keep the real terrors at bay.*
+>**Paraphernalia:** Horrible masks and hairy suits.
+>**Secrets**
+>Shock: Anyone you surprise must pass a CHA Save or blurt out a secret. If they don't have any secrets, their imagination creates one.
+>Disgust: Anyone watching you eat must pass a CHA Save or vomit.
+>Fear: Anyone that locks eyes with you must pass a CHA Save or reveal something they fear.
+>**Destiny:** Transform into a true monster and lose all humanity.
 >
 > ## **3: Arcphagers**
 >
