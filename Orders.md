@@ -8,13 +8,15 @@ Each time the character returns from an Expedition, if they can explain what the
 
 When a character knows all of the secrets, the Order begins them on the path towards their **Destiny**, which requires a lengthy pilgrimage or ritual. Refusing this is considered the ultimate heresy against an Order.
 
-## **1: Populads**
+## Example Orders
+
+### **1: Populads**
 
 **Pledge**: *We're all insignificant together.*
 
 **Paraphernalia:** Dark grey clothes and skin-paint.
 
-### **Secrets**
+#### **Secrets**
 
 Faceless: Nobody can describe you, or recognise you from even moments ago.
 
@@ -24,13 +26,13 @@ Shadowless: You leave no mark on the world around you. Things just fall back int
 
 **Destiny:** Become invisible to all except those who share this destiny.
 
-## **2: Horrorists**
+### **2: Horrorists**
 
 **Pledge**: *Present a horrible visage to keep the real terrors at bay.*
 
 **Paraphernalia:** Horrible masks and hairy suits.
 
-### **Secrets**
+#### **Secrets**
 
 Shock: Anyone you surprise must pass a CHA Save or blurt out a secret. If they don't have any secrets, their imagination creates one.
 
