@@ -4,13 +4,13 @@ Starting Equipment: leather armor, lockpicks, dagger
 
 You gain +1 Stealth for each Art of Thievery template you possess.
 
-**A: Take an A template from any Art** and gain **Silent Movement**.
+**A: Take a 1 template from any Art** and gain **Silent Movement**.
 
-**B: Take an A or B template from any Art**.
+**B: Take a 1 or 2 template from any Art**.
 
-**C: Take an A, B, or C template from any Art**.
+**C: Take a 1, 2, or 3 template from any Art**.
 
-**D: Take an A, B, or C template from any Art**.
+**D: Take a 1, 2, or 3 template from any Art**.
 
 ## Silent Movement
 
