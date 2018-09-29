@@ -1,5 +1,4 @@
-Vermin Master 
---------------
+# Vermin Master
 
 For every Vermin Master template you have, you can call five vermin per
 day. Each vermin has HP 1, Defense 0, Movement 5.
@@ -32,7 +31,7 @@ You take on some aspect of your vermin (rat agility, spiderclimb, snake venom, b
 
 **Summon Dire Vermin**
 
-Summon a dog-sized version of your vermin. It counts for 5 vermin against your cap. It has 1 HD and Defense 2, and deals 1d6 damage.
+Summon a dog-sized version of your vermin. It counts for 5 vermin against your cap. It has 1 HD and Defense 12, and deals 1d6 damage.
 
 **Transfer Affliction**
 
@@ -44,4 +43,4 @@ Once per day, you can transform partially or fully into a person-sized form of y
 
 **+20 Vermin Cap**
 
-Your Vermin Cap increases by an extra 20 this level, for a total of 40.
+Your Vermin Cap increases by an extra 20. The total is now 40.

@@ -1,6 +1,6 @@
-# Art of Crafting
+# Art of Rigging
 
-Engineers are crafters of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers, some chemists. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
+Riggers are crafters and modifiers of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers, some chemists. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
 
 You gain 1 blueprint (see below) for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
 

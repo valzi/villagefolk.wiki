@@ -79,7 +79,7 @@ Special - SV no
 
 Warded character can’t attack or cast offensive spells or ends. Attackers must make Wis save or can’t attack warded char.
 
-### 9. 0 - Turn Undead - Salt
+### 9. 0 - Turn Undead
 
 Perm - SV no 
 

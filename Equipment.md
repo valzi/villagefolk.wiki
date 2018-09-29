@@ -351,7 +351,7 @@ Close weapons allow use while grappling or partially restrained.
 
 **Reactive**
 
-When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can  complete their own attack. 
+When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
 
 **Finesse** - Finesse weapons allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
 
@@ -382,6 +382,8 @@ Don't track plentiful **ammo**, only rare stuff. However, if something happens t
 **Muskets -** 2-handed. 3 rounds to reload. A **Bayonet** turns a musket into a spear. An attached bayonet causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
 
 **Blunderbuss** – very short range. Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage and failure is 1D6/2 damage.
+
+> consider making ammo charges (combined shot and powder.)
 
 ### Grenades
 

@@ -6,7 +6,7 @@ For every Fighter template you have, increase your HP by 1.
 
 **B: +1 Attack per Round, Tricky**
 
-**C: Cleave, +2 Attack Stat**
+**C: Cleave, +2 ATK Stat**
 
 **D: Impress**
 
@@ -33,7 +33,7 @@ You get a Boon whenever rolling a combat maneuver.
 
 ## **Cleave**
 
-When your attack roll is a 1, reduce a creature to 0 HP with an attack, you can make another attack against a target adjacent to the first.
+When you reduce a creature to 0 HP with an attack, you may make another (free) attack against a target adjacent to the first.
 
 ## **Impress**
 

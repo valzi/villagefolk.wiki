@@ -83,10 +83,10 @@ Yes. Lots of them. Most involve throwing things down to the Rot.
 Mostly traditional American comfort food. Not hot dogs and pizza, but peanut butter sandwiches, potatoes and heavy, steak, etc. 
 
 
-Any legendary lost treasures I could be looking for?
+*Any legendary lost treasures I could be looking for?*
 
 
-Where is the nearest dragon or other monster with Type H treasure?
+*Where is the nearest dragon or other monster with Type H treasure?*
 
 
 # City Questions

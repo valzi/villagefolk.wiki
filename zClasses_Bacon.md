@@ -1,18 +1,10 @@
 ## Hobo
 
-## Scrapper/Brawler.
-
-## Witch
-
-## Tinkerer
+## Scrapper/Brawler
 
 ## Survivalist
 
-## Showman (Goliard)
-
 ## Mountebank
-
-## Thief/Scoundrel 
 
 ## Illusionist
 

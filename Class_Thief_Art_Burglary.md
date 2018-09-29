@@ -1,6 +1,6 @@
 # Art of Burglary
 
-You gain the *[something] Skill* when you take your first Scout template.
+You gain the *Burglar Skill* when you take your first Burglary template.
 
 **1: Monkey Digits, Frog Legs, Cat Instincts**
 

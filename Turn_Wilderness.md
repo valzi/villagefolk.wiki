@@ -8,10 +8,9 @@ Wilderness turns are used when traveling over a distance.
 4. The referee rolls the Wilderness Encounter Die
 5. The referee describes terrain and locations as players move through, allowing players to react and describing the results. If an encounter with a possibly hostile creature or person occurs, follow the encounter procedure.
 
-
 ## Wilderness Encounters
 
-Encounters are checked once when the party is sleeping, once per hex moved through (or once per 6 miles), and whenever the party is loud.
+Encounters are checked once when the party is sleeping, once per hex moved through (or once per 6 miles if not using hexes), and whenever the party is loud.
 
 ## Wilderness Encounter Die
 
