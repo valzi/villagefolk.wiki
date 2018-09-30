@@ -28,7 +28,7 @@ Every communication is one of the following categories: Simple, Giving, Taking, 
 
 **Simple** communications use a conversation action, but don't require a roll. 
 
-**Giving** communications include telling a joke, offering compliments, giving gifts, listening attentively, etc. Success grants a bonus to further communication rolls during *this* conversation.
+**Giving** communications include telling a joke, offering compliments, giving gifts, listening attentively, etc. 
 
 **Taking** communications make a request or a demand for something the NPC may not want to give. Examples include negotiating, offering a bribe, asking questions the NPC may not be inclined to answer.
 
@@ -38,8 +38,8 @@ Every communication is one of the following categories: Simple, Giving, Taking, 
 | ----- | ------------------------------------------------------------ |
 | 0-4   | Reaction drops by 1 *category* or -1 to further communication rolls during *this* conversation. |
 | 4-6   | Uncooperative/uninterested/displeased.                       |
-| 7-9   | Meets halfway.                                               |
-| 10-11 | Cooperative/interested/pleased. +1 to further communication rolls during *this* conversation |
-| 12+   | Better than hoped for. +2 to further communication rolls during *this* conversation |
+| 7-9   | Neutral or meets halfway.                                    |
+| 10-11 | Cooperative/interested/pleased. +1 to next social action     |
+| 12+   | Better than hoped for. +1 to next social action and +1 to reaction. |
 
 Players who expect something in exchange for nothing have a -1; players who offer much in exchange for little have +1.
