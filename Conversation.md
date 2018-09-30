@@ -1,5 +1,9 @@
 # Conversation
 
+## Note
+
+Some would rather include no mechanics for conversation. Feel free to ignore everything in this section.
+
 The following is not the limit of a conversation. Other factors may also influence a conversation's results.
 
 ## Reaction
