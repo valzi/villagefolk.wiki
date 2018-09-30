@@ -114,7 +114,7 @@ Secondly, a specialist’s kit does not contain extraordinary amounts of these i
 | Tinderbox | 10   | 1 per slot |
 | Torch     | 1    | 4 per slot |
 
-A Light Source depletes according to *Overloaded Encounter Die* rolls and illuminates an area.
+A Light Source depletes according to *Encounter Die* rolls and illuminates an area.
 
 **Candle**: 20' dim light. 6 per 1 slot. May be worn on a hat brim.
 

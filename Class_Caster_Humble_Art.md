@@ -203,6 +203,6 @@ Failure through cowardice or other personal weakness creates an evil spirit, whi
 
 A character of level 7 or higher bequeaths some or all of their [dice] to another individual.  This does not compound across generations (ex: A has a +2, and gives it to B, who has +1. B now has +3, but would only be able to pass on +1 to C.)
 
-# Credit
+### Credit
 
 Dan D. http://throneofsalt.blogspot.com/2017/12/return-to-old-school.html
