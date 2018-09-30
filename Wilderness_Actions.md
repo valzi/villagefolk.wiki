@@ -1,4 +1,4 @@
-# Wilderness actions
+# Wilderness Actions
 
 ## Explore
 

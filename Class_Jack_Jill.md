@@ -16,3 +16,5 @@ Gain +1 to highest attribute and +1 to lowest attribute upon gaining a level. Wh
 
 You are an absolute expert at your random failed profession. You often bypass related rolls. When you don't, you roll with a Boon.
 
+
+
