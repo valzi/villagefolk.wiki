@@ -31,3 +31,5 @@ If there's a mutiny and you aren't part of the cause, you will be spared.
 
 Once per session, you can give a well-reasoned command to almost anyone and they must Save or obey.
 
+
+

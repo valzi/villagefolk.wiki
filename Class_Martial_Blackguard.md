@@ -1,4 +1,4 @@
-## Blackguard
+# Blackguard
 
 You get +3 Naked HP for every Blackguard template you possess. You get +1 Stealth for every two Blackguard templates you possess.
 
@@ -46,3 +46,6 @@ Whenever you reduce a creature to 0 HP with an attack, you can make another atta
 **Double Rage**
 
 While in a rage, you now have +2 Attack, +2 Damage, and are immune to pain and fear.
+
+
+

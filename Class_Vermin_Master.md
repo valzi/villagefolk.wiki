@@ -44,3 +44,6 @@ Once per day, you can transform partially or fully into a person-sized form of y
 **+20 Vermin Cap**
 
 Your Vermin Cap increases by an extra 20. The total is now 40.
+
+
+

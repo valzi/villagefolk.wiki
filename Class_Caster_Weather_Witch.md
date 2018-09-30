@@ -284,3 +284,6 @@ Time to Cast: 1hr
 Cost: a knotted mass of hair and bone, the semblance of a disguise 
 
 Effect: you disguise one creature or object as another thing with a similar form: a ship for a ship, a person for a person, a bird for a bird. The disguise will pass at a glance, but breaks the moment it is closely inspected. The most notorious criminal could wander through a crowd provided no one got a good look at them. A pile of stones could be mistaken for a heap of treasure until someone squints at it.
+
+
+

@@ -206,3 +206,6 @@ A character of level 7 or higher bequeaths some or all of their [dice] to anothe
 ### Credit
 
 Dan D. http://throneofsalt.blogspot.com/2017/12/return-to-old-school.html
+
+
+
