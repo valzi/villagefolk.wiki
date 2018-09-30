@@ -2,7 +2,7 @@
 
 ## Note
 
-Some would rather include no mechanics for conversation. Feel free to ignore everything in this section.
+Some would rather include no mechanics for conversation. Feel free to ignore everything in this section. It won't hurt the game at all. This is a procedure to ease the referee's task of running conversation interestingly, fairly, and without too much planning.
 
 The following is not the limit of a conversation. Other factors may also influence a conversation's results.
 
