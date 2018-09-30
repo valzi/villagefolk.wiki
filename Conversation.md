@@ -65,18 +65,3 @@ Telling a lie which the NPC has cause to doubt or making an argument against som
 | 14+   | Fully convinced.                    |
 
 Players who expect something in exchange for nothing have a Bane; players who offer much in exchange for little have a Boon.
-
-### Intimidation
-
-Modifies the result by the difference in average level between the two groups. Receive a bonus or penalty of 1 for each level.
-
-### Bribe
-
-The baseline acceptable bribe for an NPC is equal to 250GP*level. (Level 0 NPCs have a baseline bribe of 100GP.) For each social/wealth "level" an NPC has above "commoner," add a zero to the end of the number.
-
-A successful **Taking** action is required before an NPC will accept a bribe. Increasing or decreasing this amount by 50% will modify the **Taking** result for the bribe by +/- 2.
-
-Example: for a level 2 character, the baseline bribe is 500 gp. Increasing or decreasing this amount by 50% (750 gp or 250 gp) will modify the *Taking* result by +/- 2.
-
-
-

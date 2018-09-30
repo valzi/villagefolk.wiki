@@ -1,4 +1,5 @@
-# Premise 
+# Campaign
+
 Everyone is a Jack until another class has been unlocked.
 
 Once a major feat is accomplished, a relevant class is unlocked. Access to a wizard's library, cutting open a recently dead wizard's skull, or conniving a wizard into tutelage would unlock the Wizard class, for example. 
