@@ -18,17 +18,15 @@ The first PC to engage in conversation makes a reaction roll: 2d6+CHA MOD.
 
 ## Conversation Results
 
-Every communication is one of the following categories: Simple, Giving, Taking, or Convincing. 
+Every communication is one of the following categories: Simple, Giving, Taking. 
 
-Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often include a -1 or a Bane.
+Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often include a -1 or a Bane. This depends on their generosity or audacity.
 
 **Simple** communications use a conversation action, but don't require a roll. 
 
 **Giving** communications include telling a joke, offering compliments, giving gifts, listening attentively, etc. 
 
-**Taking** communications make a request or a demand for something the NPC may not want to give. Examples include negotiating, offering a bribe, asking questions the NPC may not be inclined to answer.
-
-**Convincing** communications include lies and attempts to persuade against previous beliefs.
+**Taking** communications make a request or a demand for something the NPC may not want to give. Examples include negotiating, offering a bribe, asking questions the NPC may not be inclined to answer,  lying and attempting to persuade.
 
 | 2d6   | Result                                                       |
 | ----- | ------------------------------------------------------------ |
@@ -37,5 +35,3 @@ Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often inc
 | 7-9   | Neutral or meets halfway.                                    |
 | 10-11 | Cooperative/interested/pleased. +1 to next social action     |
 | 12+   | Better than hoped for. +1 to next communication, +1 to reaction, and gain one |
-
-Players who expect something in exchange for nothing have a bane applied to their roll; players who offer much in exchange for little have a boon applied to their roll.
