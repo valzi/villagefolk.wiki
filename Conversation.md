@@ -20,6 +20,8 @@ The first PC to engage in conversation makes a reaction roll: 2d6+CHA MOD.
 
 Every communication is one of the following categories: Simple, Giving, Taking, or Convincing. 
 
+Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often include a -1 or a Bane.
+
 **Simple** communications use a conversation action, but don't require a roll. 
 
 **Giving** communications include telling a joke, offering compliments, giving gifts, listening attentively, etc. 
