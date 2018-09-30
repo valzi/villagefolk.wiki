@@ -66,8 +66,8 @@ If the engineer doesn’t have relevant magical knowledge, their craftsmanship w
 |   11 | Preserve                   |
 |   12 | Insert                     |
 |   13 | Increase/Amplify           |
-|   14 | Decrease\quiet             |
-|   15 | Destabilize\stabilize      |
+|   14 | Decrease/quiet             |
+|   15 | Destabilize/stabilize      |
 |   16 | Delay                      |
 |   17 | Hasten                     |
 |   18 | Hold                       |
