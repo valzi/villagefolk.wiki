@@ -12,11 +12,15 @@ D:
 
 Starting Equipment:  1 pistol, rifle or blunderbuss, 12 charges, dagger 
 
+## Your Gun
+
+Choose a type of gun that your party has observed or that is on the equipment list. Whenever you're using that gun type, 
+
 ## Marksmanship
 
-If you fire at a stationary target over 30' away and miss, your next ATK roll against the target gains a +4 bonus. This bonus does not stack.
+If you fire a gun at a stationary target over 30' away and miss, your next ATK roll against the target gains a Boon.
 
-+1 to hit.
+Treat your ATK 
 
 ## Quick Reload
 
@@ -32,7 +36,7 @@ When braced and spending 2 rounds to prepare, receive +1 damage per damage die f
 
 ## Quickdraw
 
-If no one is looking in your direction, you can draw your weapon and shoot it before they have a chance to react (granting you surprise.) This does not grant the party surprise.
+If no one is looking in your direction, you can draw your gun and shoot it before they have a chance to react (granting you surprise.) This does not grant the party surprise.
 
 ## Dead-Eye
 
@@ -42,4 +46,4 @@ An ATK roll of 1 with a firearm will do x3 damage.
 
 ## Bullet-terror
 
-If you make a charge attack with a gunpowder weapon (or any other sufficiently surprising attack), and kill your target, enemies who can see the attack must make a Morale test.
+If you make a charge attack with a gunpowder weapon (or any other sufficiently surprising attack), and kill your target, enemies who can see the attack must check Morale.
