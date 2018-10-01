@@ -320,7 +320,7 @@ Melee weapons cause 1d6 + STR mod damage.  Exceptions exist in the list below.
 
 On a successful hit, ranged weapons cause 1d6 damage.
 
-Ranged weapons may  be shot up to double their range, but a Bane is gained.
+Ranged weapons may  be shot up to double their range, but with a Bane to the ATK roll.
 
 Crossbow notes: Reload costs 1 Local Turn.
 
@@ -375,17 +375,16 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 3 rounds to **reload**.
 
-Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
+> Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
 
-**Pistol** attacks receive a Bane to hit beyond 30'. Reactive. 
+> Consider making ammo charges (combined shot and powder.)
 
-**Derringers** are pistols for melee only. 1d6 damage. Easily hidden. Reactive.
-
-**Muskets -** 2-handed. 3 rounds to reload. A **Bayonet** turns a musket into a spear. An attached bayonet causes Bane to ranged attacks. Fixing or removing a bayonet takes 1 round.
-
-**Blunderbuss** – very short range. Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage and failure is 1D6/2 damage.
-
-> consider making ammo charges (combined shot and powder.)
+| Name        | Traits                                                       | Range | Cost |
+| ----------- | ------------------------------------------------------------ | ----- | ---- |
+| Pistol      | Reactive.                                                    | 30'   | --   |
+| Derringer   | Easily hidden. Reactive.                                     | melee | --   |
+| Musket      | 2-handed.                                                    | 100'  | --   |
+| Blunderbuss | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage (applies to exploding dice) and failure is 1D6/2 damage. | melee | --   |
 
 ### Grenades
 
