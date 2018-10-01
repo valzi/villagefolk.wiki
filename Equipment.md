@@ -381,7 +381,7 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 | Name        | Traits                                                       | Range | Cost |
 | ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage (applies to exploding dice) and failure is 1D6/2 damage. | melee | --   |
+| Blunderbuss | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
 | Derringer   | Easily hidden. Reactive.                                     | melee | --   |
 | Musket      | 2-handed.                                                    | 100'  | --   |
 | Pistol      | Reactive.                                                    | 30'   | --   |
@@ -390,13 +390,18 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
 
-### Ancient High-tech Weapons
+### Ancient Lasers
 
-Laser pistol: DMG 2d6 (exploding dice), long range, 30 shots max. 
 
-Laser rifle: DMG 3d6 (exploding dice), long range, 30 shots max (Consumes 3 shots.)
 
-#### Lasers
+| Name         | Traits                                                       | Range | Cost |
+| ------------ | ------------------------------------------------------------ | ----- | ---- |
+| Blunderbuss  | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage (applies to exploding dice) and failure is 1D6/2 damage. | melee | --   |
+| Derringer    | Easily hidden. Reactive.                                     | melee | --   |
+| Laser Pistol | 2d6 DMG                                                      | 100'  |      |
+| Laser Rifle  | 3d6 DMG, consumes 3 cartridges                               | 100'  |      |
+
+**Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
 
 A cartridge holds 6 shots.
 
