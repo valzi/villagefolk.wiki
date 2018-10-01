@@ -10,5 +10,7 @@ DMG to Attributes heals at 1 point per week.
 ## Restful Lunch
 1. A Restful Lunch spends 1 hour (6 local turns if in a dangerous location) and requires water and a meal. It restores 1D6+Level HP.
 
+## Relaxing
 
+Restore 1 hit (2 in 6 chance) from comfort (drinking wine, cooking a meal instead of eating rations, listening to a minstrel, sleeping in a bed, etc.) 
 

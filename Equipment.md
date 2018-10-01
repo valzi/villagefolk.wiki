@@ -392,15 +392,6 @@ Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, 
 
 ### Ancient Lasers
 
-
-
-| Name         | Traits                                                       | Range | Cost |
-| ------------ | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss  | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage (applies to exploding dice) and failure is 1D6/2 damage. | melee | --   |
-| Derringer    | Easily hidden. Reactive.                                     | melee | --   |
-| Laser Pistol | 2d6 DMG                                                      | 100'  |      |
-| Laser Rifle  | 3d6 DMG, consumes 3 cartridges                               | 100'  |      |
-
 **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
 
 A cartridge holds 6 shots.
@@ -412,6 +403,13 @@ If a “0” is rolled on any damage dice, it is counted as 10 and an additional
 Characters who attempt to employ lasers but are untrained in their use need to learn by practice. They roll ATK with a Bane until three battles in which the character successfully uses a laser.
 
 An ATK roll of 1 depletes all charges in one burst.
+
+| Name         | Traits                         | Range | Cost |
+| ------------ | ------------------------------ | ----- | ---- |
+| Laser Pistol | 2d6 DMG                        | 100'  | --   |
+| Laser Rifle  | 3d6 DMG, consumes 3 cartridges | 100'  | --   |
+
+
 
 
 
