@@ -381,10 +381,10 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 | Name        | Traits                                                       | Range | Cost |
 | ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Pistol      | Reactive.                                                    | 30'   | --   |
+| Blunderbuss | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage (applies to exploding dice) and failure is 1D6/2 damage. | melee | --   |
 | Derringer   | Easily hidden. Reactive.                                     | melee | --   |
 | Musket      | 2-handed.                                                    | 100'  | --   |
-| Blunderbuss | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 damage (applies to exploding dice) and failure is 1D6/2 damage. | melee | --   |
+| Pistol      | Reactive.                                                    | 30'   | --   |
 
 ### Grenades
 
