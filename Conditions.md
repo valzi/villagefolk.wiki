@@ -27,9 +27,9 @@ When three points accrue the characters become Nervous.
 
 One Stress can be removed by sharing a single ration amongst the party as a snack. A full meal removes all stress.
 
-> The GM should describe each fatigue point as clearly as damage is described in combat.
+> The GM should describe each Stress point as clearly as damage is described in combat.
 
-**Nervous** adds a Bane. It may be removed by eating a complete meal or ration.
+**Nervous** adds a Bane to all rolls. It may be removed by eating a complete meal or ration.
 
 
 

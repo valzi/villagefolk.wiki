@@ -371,6 +371,8 @@ Require a powder horn or flask.
 
 **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
 
+When hit by a firearm, save or be stunned on your next turn.
+
 3 rounds to **reload**.
 
 Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
@@ -389,7 +391,7 @@ Don't track plentiful **ammo**, only rare stuff. However, if something happens t
 
 Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
 
-### High-tech Weapons
+### Ancient High-tech Weapons
 
 Laser pistol: DMG 2d6 (exploding dice), long range, 30 shots max. 
 
