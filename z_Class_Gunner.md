@@ -2,7 +2,7 @@
 
 For every Fighter template you have, increase your HP by 1.
 
-A: Markmanship, Quick Reload.
+A: Marksman, Quick Reload.
 
 B: Sniper, Quickdraw
 
@@ -16,7 +16,7 @@ Starting Equipment:  1 pistol, rifle or blunderbuss, 12 charges, dagger
 
 Choose a type of gun that your party has observed or that is on the equipment list. Whenever you're using that gun type, 
 
-## Marksmanship
+## Marksman
 
 If you fire a gun at a stationary target over 30' away and miss, your next ATK roll against the target gains a Boon.
 
