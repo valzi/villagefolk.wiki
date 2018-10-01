@@ -21,14 +21,6 @@ Fatigue can be caused by:
 
 **Thirst** Lose 1d6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source somewhere whenever outdoors unless the environment would indicate otherwise.
 
-**Stress** is rolled on the Encounter Die in certain adventure locations. When the party gains a stress point from the Encounter Die, mark it on the party sheet. It doesn't have any direct effect. 
-
-When three points accrue the characters become Nervous.
-
-One Stress can be removed by sharing a single ration amongst the party as a snack. A full meal removes all stress.
-
-> The GM should describe each Stress point as clearly as damage is described in combat.
-
 **Nervous** adds a Bane to all rolls. It may be removed by eating a complete meal or ration.
 
 

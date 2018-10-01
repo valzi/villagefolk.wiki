@@ -8,10 +8,10 @@ A **Local Turn** (about ten minutes) is used in dungeons, cities, buildings, and
 
 ## Adventure Location Encounter Die
 
-1. Nothing (or progression of local events, if relevant.)
-2. Nothing (or Encounter if location has a 2 in 6 chance of Encounters.)
-3. Stress (only in an especially fear-inducing location, such as a dungeon.)
-4. Torch/Candle depleted. Lantern 1/3rd depleted.
+1. Nothing.
+2. Nothing.
+3. Torch/Candle depleted. Lantern 1/3rd depleted.
+4. Nothing (or progression of local events, if relevant.)
 5. Environmental Encounter (Clues, Strange Occurrences, Wildlife.)
 6. Encounter.
 

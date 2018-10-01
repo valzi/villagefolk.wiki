@@ -20,17 +20,13 @@ Choose a type of gun that your party has observed or that is on the equipment li
 
 If you fire a gun at a stationary target over 30' away and miss, your next ATK roll against the target gains a Boon.
 
-Treat your ATK 
-
 ## Quick Reload
 
 Reloading a firearm only requires one round.
 
-+1 to initiative.
++1 to Initiative.
 
 ## Sniper
-
-+1 to hit. 
 
 When braced and spending 2 rounds to prepare, receive +1 damage per damage die for the first shot. (This counts toward exploding damage.)
 

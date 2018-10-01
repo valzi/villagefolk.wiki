@@ -371,7 +371,7 @@ Require a powder horn or flask.
 
 **Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
 
-When hit by a firearm, save or be stunned on your next turn.
+When hit by a firearm, save or lose your action(s) on your next combat round.
 
 3 rounds to **reload**.
 
