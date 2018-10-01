@@ -22,7 +22,7 @@ If you fire at a stationary target over 30' away and miss, your next ATK roll ag
 
 Reloading a firearm only requires one round.
 
-+1 to initiative
++1 to initiative.
 
 ## Sniper
 
@@ -32,7 +32,7 @@ When braced and spending 2 rounds to prepare, receive +1 damage per damage die f
 
 ## Quickdraw
 
-If you can distract someone in a social situation, you can draw your weapon before they have a chance to attack, granting you surprise. This does not grant the party surprise.
+If no one is looking in your direction, you can draw your weapon and shoot it before they have a chance to react (granting you surprise.) This does not grant the party surprise.
 
 ## Dead-Eye
 
