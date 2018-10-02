@@ -42,4 +42,4 @@ An ATK roll of 1 with a firearm will do x3 damage.
 
 ## Bullet-terror
 
-If you make a charge attack with a gunpowder weapon (or any other sufficiently surprising attack), and kill your target, enemies who can see the attack must check Morale.
+If you make a charge attack (or any other startling attack) with a gun, and kill your target, enemies who can see the attack must check Morale.
