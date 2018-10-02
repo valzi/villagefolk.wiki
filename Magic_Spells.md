@@ -1,6 +1,6 @@
 # Magic Spells
 
-When a wizard's mind expands (by gaining a class template), it provides more room for comprehending nearby spirits. When this happens, whatever spirit the wizard is nearest to and capable of understanding (determined by a roll on a wizard school's table) enters their skull. A spirit trapped in a skull is a spell.
+When a wizard's mind expands (by gaining a class template), it provides more room for nearby spirits. When this happens, whatever spirit the wizard is nearest to and capable of understanding (determined by a roll on a wizard school's table) enters their skull. A spirit trapped in a skull is a spell.
 
 Spells are creatures, not techniques.  You cannot prepare three copies of one spell unless you have three copies in your spellbook. You do not learn spells, they make nests in your skull. 
 
@@ -24,7 +24,7 @@ Spells may be gained if you:
 - Transfer spells out of a dead wizard's skull.
 - Steal a wizard's spellbook and scrolls.
 - Capture an escaped spell/spirit.
-- Spend  a *Haven Turn* taking hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. 4 in 6 chance that it will be from your wizard school. 1 in 6 chance to also lose 1 Intelligence permanently.
+- Spend a *Haven Turn* taking hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. 4 in 6 chance that it will be from your wizard school. 2 in 6 chance to also lose 1 Intelligence permanently.
 
 ## Spellcasting
 
