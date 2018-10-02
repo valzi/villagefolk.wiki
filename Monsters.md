@@ -6,11 +6,11 @@ Describe creatures, don't name them. The *details* of a goblin might be interest
 
 Description.
 
-**AC:** Armor Class.
+**DEF:** Defense. Most other works refer to this as AC (Armor Class.) See *Defense*. 
 
 **HD:** Hit Dice. See *Hit Dice*.
 
-**Att:** Attacks per round.
+**Att:** Number of attacks per round.
 
 **MV:** Base movement rate with encounter movement rate in parentheses.
 

@@ -23,5 +23,5 @@ Fatigue can be caused by:
 
 **Nervous** adds a Bane to all rolls. It may be removed by eating a complete meal or ration.
 
-
+**On fire** : X-in-6 chance to ignite flammable items, like bombs. X is the damage you just took. 
 

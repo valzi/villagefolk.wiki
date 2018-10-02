@@ -12,5 +12,5 @@ DMG to Attributes heals at 1 point per week.
 
 ## Relaxing
 
-Restore 1 hit (2 in 6 chance) from comfort (drinking wine, cooking a meal instead of eating rations, listening to a minstrel, sleeping in a bed, etc.) 
+Restore 1 hit (2 in 6 chance) from comfort (drinking wine, cooking a meal instead of eating rations, listening to music, sleeping in a bed, etc.) 
 

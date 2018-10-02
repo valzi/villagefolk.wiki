@@ -1,8 +1,10 @@
 # Patronage
 
+A patron aids Player Characters whom they've made a pact with. Each provides different sorts of aid. 
+
 ## Patrons
 
-A patron may be a human of some meaningful influence (like a mafia boss, a king, or Robin Hood) or a petty god (like the God of Flowering Weeds) or any other supernatural creature of meaningful influence.
+A Patron may be a human of some meaningful influence (like a mafia boss, a king, or Robin Hood) or a petty god (like the God of Flowering Weeds) or any other supernatural creature of meaningful influence.
 
 Patrons take great offense at being sought out without offer of significant reward (often a Pact or Tribute.)
 
@@ -14,7 +16,7 @@ If the players meet a patron, they may attempt to learn what the Patron desires 
 
 A human Patron takes 5% of gained gold and XP per Patronage Bond level.
 
-A supernatural Patron usually only takes 5% of gained XP per Patronage Bond level, leaving all gold to the PC.
+A supernatural Patron usually only takes 5% of gained XP per Patronage Bond level, leaving all gold to the PC, but an angered supernatural Patron is a more troublesome problem.
 
 ### Patronage Bonds
 
@@ -48,7 +50,7 @@ The following taboos and observances only matter when Robin Hood knows of them a
 **Taboos** (immediately reduce Bond by 1)
 
 - Provide money to the merchant who rules this city state and the surrounding region, in any way (including tax payment.)
-- Stealing from anyone who is not voluntarily in the merchant's service.
+- Steal from anyone who is not voluntarily in the merchant's service.
 - Own land or rent a room or land within the Merchant's region.
 
 **Behaviors** (modify the Bond roll at the end of an adventure)

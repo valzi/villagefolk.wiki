@@ -1,7 +1,7 @@
 
 # Movement
 
-## Adventure Location Movement
+## Adventure Movement
 
 The slow, careful, quiet exploration that usually happens in an adventure location allows most rooms or corridors to be moved through in one turn. Moving through larger areas will take 2 or more turns.
 
@@ -13,9 +13,9 @@ Moving at a fast pace prevents mapping.
 
 Movement in a combat round is usually about 40' per Combat Round.
 
-## Overland Movement
+## Wilderness Movement
 
-See *Overland Travel*.
+See *Wilderness Travel*.
 
 
 

@@ -16,7 +16,7 @@ When a monster or NPC is encountered, a reaction may be rolled.
 | 11   | Aggressive/Hostile  |
 | 12+  | Violent             |
 
-These ARE general feelings, not a concrete, defined response.
+These are general feelings, not a concrete, defined response.
 
 > A pack of hateful, hungry monsters that has a *genial* reaction may bare their teeth in warning rather than immediately going for the throat.
 
