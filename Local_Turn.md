@@ -6,7 +6,7 @@ A **Local Turn** (about ten minutes) is used in dungeons, cities, buildings, and
 2. Each PC describes their actions for one turn.
 3. The referee describes the results. If an encounter with a possibly hostile creature or person occurs, follow the encounter procedure.
 
-## Adventure Location Encounter Die
+## Local Encounter Die
 
 1. Nothing.
 2. Nothing.
@@ -17,7 +17,7 @@ A **Local Turn** (about ten minutes) is used in dungeons, cities, buildings, and
 
 Ignore results that do not make sense, such as two torches being depleted within 3 turns.
 
-When the party is noisy, roll an additional time but only apply if an encounter result is rolled.
+When the party is noisy, roll an additional time but only apply the second roll result if it is an encounter.
 
 
 
