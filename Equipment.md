@@ -130,6 +130,8 @@ Some lanterns have shutters to quickly close them, filters or screens to dim the
 
 Unless stated otherwise, characters set lanterns and torches down when starting a fight.
 
+**Fire bomb**: 40’ bright light for two rounds. Improvised firebombs do 1D6 damage the first round and 1D6 damage the second, effecting up to two targets each.
+
 ## Clothing
 
 | Poor     | 10   |
