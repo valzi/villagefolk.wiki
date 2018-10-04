@@ -322,7 +322,7 @@ On a successful hit, ranged weapons cause 1d6 damage.
 
 Ranged weapons may  be shot up to double their range, but with a Bane to the ATK roll.
 
-Crossbow notes: Reload costs 1 Local Turn.
+Crossbow notes: Reload costs 1 Standard Turn.
 
 | Name                                             | Traits                     | Range | Cost |
 | ------------------------------------------------ | -------------------------- | ----- | ---- |
