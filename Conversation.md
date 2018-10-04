@@ -1,12 +1,14 @@
 # Social
 
+## Player Talk
+
+When in the midst of a conversation, everything the players say can be heard by NPCs close enough to hear normal conversation. The players may whisper (or simply announce that their characters are whispering) to prevent NPCs from hearing them, but the NPCs will notice that the PCs are whispering together (unless they try to hide their behavior and the whispering PC with the lowest Stealth succeeds at a Stealth check.)
+
 ## Note
 
 Some would rather include no mechanics for conversation. Feel free to ignore everything in this section. It won't hurt the game at all. This is a procedure to ease the referee's task of running conversation interestingly, fairly, and without too much planning.
 
 The following is not the limit of a conversation. Other factors may also influence a conversation's results.
-
-## 
 
 ## Reaction
 
