@@ -36,7 +36,7 @@ Spells may be gained if you:
 
 1. Choose # [dice] to **invest**.
 2. **Roll** invested [dice].
-3. [Dice] that show **1-3 return** to casting pool.
+3. [Dice] that show **1-3 return** to the wizard.
 4. Spells return to their Wizard after a Long Rest. 
 
 ### Casting from a Scroll or Book

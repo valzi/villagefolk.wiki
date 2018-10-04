@@ -1,4 +1,8 @@
-# Encounter Sequence
+# Encounters
+
+Which creatures will be involved in the encounter will be determined by the location of the encounter. Most dungeons, for example, include an encounter table to roll on to determine what is encountered.
+
+## Encounter Sequence
 
 1. The referee may determine if either party is surprised by the other (see *Surprise*)
 2. The referee determines how far away the creatures or persons are from the party. (This is usually equal to visual range.) 

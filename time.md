@@ -13,7 +13,7 @@ Inventory, light, food, and even HP aren't worth tracking if time isn't tracked.
 
 6 Seconds = 1 **Combat Round**
 10 Combat Rounds = 1 Minute
-10 Minutes = 1 **Local Turn**
+10 Minutes = 1 **Adventure Turn**
 6 Local Turns = 1 Hour
 24 Hours = 1 Day
 7 Days = 1 Week

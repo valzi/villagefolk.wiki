@@ -1,13 +1,12 @@
 # Conditions
 
-**Fatigue, Soaked, Cold, Overheated, Starvation, Famishment, Nervous, and Thirst** use 1 Inventory slot each. **Stress** does not use an inventory slot.
+**Fatigue, Soaked, Cold, Overheated, Starvation, Famishment, and Thirst** use 1 Inventory slot each. **Aflame** does not. 
 
 **Fatigue** is gained as a result of exhausting activity. A character may have more than one Fatigue. 
 
 Fatigue applies a Bane to all rolls. (this effect does not stack.) A night's rest only removes one Fatigue.
 
 Fatigue can be caused by:
-* the local encounter die. 
 * getting less than 8 hours of sleep in a day.
 * traveling more than 12 hours in one day (+1 Fatigue per additional hour. A player character may check Constitution to resist gaining Fatigue from travel.) 
 
@@ -21,7 +20,5 @@ Fatigue can be caused by:
 
 **Thirst** Lose 1d6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source somewhere whenever outdoors unless the environment would indicate otherwise.
 
-**Nervous** adds a Bane to all rolls. It may be removed by eating a complete meal or ration.
-
-**Aflame**: d6 damage per round. Burns d6+1 round out until extinguished. X-in-6 chance to ignite flammable items, like bombs or scrolls. X is the damage just done by the fire.
+**Aflame**: d6 damage per round. Burns d6+1 rounds or until extinguished. X-in-6 chance to ignite each flammable item, like bombs or scrolls. X is the amount of damage just done by the fire.
 
