@@ -1,4 +1,4 @@
-# Carousing
+﻿# Carousing
 
 Eat a scone 
 
@@ -327,7 +327,7 @@ Carousing earns PCs experience equal to the amount paid in gp; that is, unless t
 
 losing your shit
 
-Sometimes an evening’s pleasures can prove to be more than an insufficiently-jaded celebrant can handle. If the die roll made to determine carousing cost is higher than the level of the PC, the carouser must save vs poison. Alternately, if the PC has insufficient funds to cover expenses, he or she loses all gp and automatically fails the saving throw. Success indicates that, while an unpleasant affair, the carouser suffers from no additional ill effects. If the saving throw is failed, however, the PC must consult the table for  the appropriate contrada below:
+Sometimes an evening’s pleasures can prove to be more than an insufficiently-jaded celebrant can handle. If the die roll made to determine carousing cost is higher than the level of the PC, the carouser must save vs poison. Alternately, if the PC has insufficient funds to cover expenses, he or she loses all gp and automatically fails the Saving Throw. Success indicates that, while an unpleasant affair, the carouser suffers from no additional ill effects. If the Saving Throw is failed, however, the PC must consult the table for  the appropriate contrada below:
 
 
 

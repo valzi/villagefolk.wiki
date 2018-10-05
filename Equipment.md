@@ -1,4 +1,4 @@
-# Equipment
+﻿# Equipment
 
 * Prices are in silver pennies. 
 * Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
@@ -363,7 +363,7 @@ When attacked while wielding a reactive weapon the defender will receive an auto
 
 **Entangling** - Grant a +1 bonus to initiative.
 
-**Shock:** On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a saving throw versus death to avoid being knocked out.
+**Shock:** On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a Saving Throw versus death to avoid being knocked out.
 
 **Subdual:** Does subdual damage.
 
@@ -390,7 +390,7 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 ### Grenades
 
-Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a saving throw.
+Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a Saving Throw.
 
 ### Ancient Lasers
 

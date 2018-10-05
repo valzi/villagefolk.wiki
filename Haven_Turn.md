@@ -1,17 +1,19 @@
 # Haven Turn
 
-A **Haven Turn** (4 weeks) may be spent on one action per player.
+A **Haven Turn** (4 weeks) may be spent, at a settlement, on one action per player. 
 
-They may only be taken to celebrate a safe return from an adventure.  Major expeditions may allow for 2 Haven Turns to be taken at once.
+Some actions may only be available in large cities. 
 
 Much will happen in the world during this time.
 
+## Procedure
+
 1. Roll the Haven Encounter Die.
-2. Roll 1d4 to see how many Potential Dramas advance. Choose which ones advance however you like. Each of these advances 4 times.
-3. Pay upkeep: accommodations, retainers, property, etc.
+2. Roll 1d6 for each Potential Drama to see how many times it advances.
+3. Pay for accommodations, retainers, property upkeep, etc.
 4. Rest. DMG to Attributes heals at 1 point per week. (See *Rest*.)
-5. Check Hired Hand loyalty.
-6. Each player decides on an action that does *not* replace regular play. (*Disallowed actions include things like robbing an adventure location, solving a mystery, etc.*)
+5. Check Hired Hand Morale. (Failure means they quit and aren't readily available for hire.)
+6. Each player decides on an action that does *not* replace regular play. (*Disallowed actions include things like robbing an adventure location, solving a mystery, etc. Characters should do things a player wouldn't normally roleplay.*)
 7. Referee describes rumors and news.
 
 ## Haven Encounter Die
@@ -21,11 +23,11 @@ Much will happen in the world during this time.
 3. Nothing.
 4. End of an ongoing circumstance (including possible removal of a Potential Drama.)
 5. Clue about next complication.
-6. Roll a Haven Complication
-
-
+6. Roll a Haven Complication. 
 
 ## Haven Complications
+
+These are abstract events (or failed events) in the region that the referee must interpret. 
 
 | D10  | COMPLICATION       |
 | ---- | ------------------ |
@@ -43,11 +45,8 @@ Much will happen in the world during this time.
 ## Haven Actions
 
 - Training.
-- Carousing. See *Carousing*.
-- A Wizard can take hallucinogenic drugs to expand the mind in a hurry, thereby gaining a random spell. There is a 4 in 6 chance that it will be from their wizard school. There is a 1 in 6 chance to also lose 1 Intelligence permanently after the spell is gained.
-
-Other things that might show up, if you have a class that fits:
-
+- Carousing.
+- A Wizard can experiment with hallucinogenic drugs to expand their mind in a hurry, thereby gaining a random spell. There is a 4 in 6 chance that it will be from their wizard school. There is a 2 in 6 chance to also lose 1 Intelligence permanently after the spell is gained.
 - Crafters (such as alchemists) can craft.
 - Those who know how to repair something can repair it.
 - Players can recover from debilitating injuries such as broken legs. 
@@ -56,40 +55,36 @@ Other things that might show up, if you have a class that fits:
 
 #### Skill Training
 
-A player character will permanently gain a Skill if he or she successfully practices or studies it for one haven turn. Cost: 1,000 for an easy skill and 4,000 for a difficult skill.
+A player character will permanently gain a Skill if he or she successfully practices or studies it for one Haven Turn. Cost: 1,000sp for an easy skill and 4,000sp for a difficult skill.
 
-A player character will Master a Skill if he or she practices or studies it for one haven turn. An improved Skill grants double Boon to related rolls. Cost 8,000 for an easy skill and 12,000 for a difficult skill.
+A player character will Master a Skill if he or she practices or studies it for two Haven Turns. An improved Skill grants two Boons to related rolls. Cost 8,000sp to master an easy skill and 12,000sp to master a difficult skill.
 
 #### Weapon Training
 
 This is only available for one category of weapon per PC.
 
-Every weapon category has three levels of expertise: Skilled, Expert, and Master.
+An expert (cost of 1,000 x market price of weapon type) receives a +1 bonus to ATK rolls for weapons of that category.
 
-For each level of expertise, a character receives a +1 bonus to attack rolls for weapons of that category.
-
-An Expert in a weapon type gains Boon when using it to accomplish maneuvers.
+A Master of a weapon type (2,000 x market price of weapon type) also gains a Boon when using it to accomplish maneuvers.
 
 #### Armor Training
 
 A trained character gains +1 Defense when wearing a matching armor type.
 
-#### Talents
+Cost of training is 3x the standard market cost of the armor. 
 
-Talents marked with an * may be taken multiple times, and their effects stack.
+#### Talents
 
 Each talent requires 3 months of training time, and costs 4,000 to acquire.
 
-If a talent is taken multiple times, the training time remains the same, but the cost is multiplied by the number of times the character *will have* taken the talent.
-
 **Bravery:** Immune to Fear effects.
-**Penetrating Spells:** Saving throws made against your spells suffer Bane.
-**Spell Resistant:** Gain Boon on any saving throws made against a spell.
+**Penetrating Spells:** Saving Throws made against your spells suffer a Bane.
+**Spell Resistant:** Gain a Boon on any Saving Throw made against a spell.
 **Tough:** +3 hit points per future level.
 **Innovator:** Allow Weapon Training with a second weapon.
-**Indomitable** Gain one AC.
+**Indomitable** Gain one DEF.
 **Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
-**Precise Shot:** Fire into melee without any chance of hitting allies.
+**Precise Shot:** Fire into melee without a chance of hitting allies.
 
 #### Carousing
 
