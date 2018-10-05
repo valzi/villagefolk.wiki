@@ -77,12 +77,11 @@ Cost of training is 3x the standard market cost of the armor.
 
 Each talent requires 3 months of training time, and costs 4,000 to acquire.
 
-**Bravery:** Immune to Fear effects.
+**Deep Breathing:** Immune to Fear effects.
 **Penetrating Spells:** Saving Throws made against your spells suffer a Bane.
 **Spell Resistant:** Gain a Boon on any Saving Throw made against a spell.
 **Tough:** +3 hit points per future level.
-**Innovator:** Allow Weapon Training with a second weapon.
-**Indomitable** Gain one DEF.
+**Martial:** Allow Weapon Training with a second weapon.
 **Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
 **Precise Shot:** Fire into melee without a chance of hitting allies.
 
@@ -100,16 +99,13 @@ Read poetry or hear it read
 
 #### Philanthropy
 
-Swap sp for 80% of the value in exp. Philanthropy has a minimum cost based on the size of
-the town, but you can otherwise choose the size of your donation
-lucrative but quicker and a lot more predictable than Carousing. Philanthropists roll 2d10 on the Being a
-Good Person table. Charisma modifier applies. 
+Swap sp for 80% of the value in exp. Philanthropy has a minimum cost based on the size of the town, but you can otherwise choose the size of your donation. 
+Philanthropists roll 2d10 on the Being a Good Person table. Charisma modifier applies. 
 
 #### Banking
 
-You can put your money in the bank for safe keeping. Banks give a 2% p.a interest rate compounded monthly and allow you to withdraw cash in any major city. In the event of your death a 10%
-death tax is enacted on your savings, but your money may be withdrawn by anyone you choose such as
-other party members or your successor character. Safest option, but a large penalty for dying.
+You can put your money in the bank for safe keeping. Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. In the event of your death a 10%
+death tax is enacted on your savings, but your money may be withdrawn by anyone you choose. Safest option, but a large penalty for dying.
 
 #### Property
 
@@ -129,8 +125,7 @@ If an Enterprise ends a month with Profit, its Income and Threat dice both move 
 
 ##### Liquidated Assets
 
-If you want to get your money out you can withdraw an investment or liquidate a
-business at the time of the monthly income.
+If you want to get your money out you can withdraw an investment or liquidate a business at the time of the monthly income.
 
 
 

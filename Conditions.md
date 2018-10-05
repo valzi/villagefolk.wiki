@@ -20,5 +20,5 @@ Fatigue can be caused by:
 
 **Thirst** Lose 1d6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source somewhere whenever outdoors unless the environment would indicate otherwise.
 
-**Aflame**: d6 damage per round. Burns d6+1 rounds or until extinguished. X-in-6 chance to ignite each flammable item, like bombs or scrolls. X is the amount of damage just done by the fire.
+
 
