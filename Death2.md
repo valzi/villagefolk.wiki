@@ -2,13 +2,13 @@
 
 ## Damage
 
-When an individual takes *Damage,* they lose that much *HP.* If they have no *HP* left, they gain a Wound, and any remaining *Damage* is removed from their STR score. When any STR is lost, they must then pass a STR save to avoid *Critical Damage.*
+When an individual takes *Damage,* they lose that much *HP.* If they have no *HP* left, they gain a Wound, and any remaining *Damage* is removed from their CON. When any CON is lost, they must then pass a CON save to avoid *Critical Damage.*
 
 ## Death
 
-When a character's HP is reduced to exactly 0, gain a *Scar*.
+When HP is reduced to exactly 0, gain a *Scar*.
 
-If an Attribute drops to 0, the character dies.
+If an Attribute drops to 0, the character is dead.
 
 ## Critical Damage
 

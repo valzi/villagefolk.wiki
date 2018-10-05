@@ -1,6 +1,6 @@
 # Encounters
 
-Which creatures will be involved in the encounter will be determined by the location of the encounter. Most dungeons, for example, include an encounter table to roll on to determine what is encountered.
+The location of the encounter will determine which creatures might be appear. Most dungeons, for example, include an encounter table to roll on to determine what will be encountered.
 
 ## Encounter Sequence
 

@@ -2,7 +2,7 @@
 
 Typically, doors in a dungeon are heavy.
 
-Heavy doors require 1 exploration turn to open and are likely to swing shut if not wedged open. 
+Heavy doors require 1 Standard Turn to open and are likely to swing shut if not wedged open. 
 
 ## Stuck Doors
 
