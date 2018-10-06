@@ -1,8 +1,8 @@
-# Thief
+# Class: Specialist
 
 Starting Equipment: leather armor, lockpicks, dagger
 
-You gain +1 Stealth for each Art of Thievery template you possess.
+You gain +1 Stealth for each *Specialist Art* you possess.
 
 **A: Take a 1 template from any Art** and gain **Silent Movement**.
 

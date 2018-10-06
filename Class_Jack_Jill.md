@@ -1,4 +1,4 @@
-# Jack/Jill
+# Class: Jack/Jill
 
 You were great at something normal once, but you burned some bridges and accrued some debt. Now you adventure, but you don't have any relevant experiences or special skills. 
 
@@ -10,7 +10,7 @@ You were great at something normal once, but you burned some bridges and accrued
 
 **Determined**
 
-Gain +1 to highest attribute and +1 to lowest attribute upon gaining a level. When attributes are tied, player chooses. 18 max. 
+Gain +1 to highest attribute and +1 to lowest attribute upon gaining a level. When attributes are tied, player chooses. Each Attribute may reach a maximum of 18. 
 
 **Expert**
 

@@ -31,7 +31,3 @@ Stealth = 5 + DEX MOD.
 In a group, use the STEALTH of the least stealthy character.
 
 Check STEALTH to move silently, hide, or pickpocket.
-
-## Inventory
-
-Inventory slots are equal to Strength + 2. This number describes how much a character can carry. (See *Inventory*.)

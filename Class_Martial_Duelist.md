@@ -1,4 +1,4 @@
-# Duelist
+# Martial Class: Duelist
 
 For every Duelist template you have, gain +1 Initiative. 
 

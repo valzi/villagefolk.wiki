@@ -1,24 +1,28 @@
 # Levels
 
-## Templates
+## Changes
 
-Whenever gaining a Level, gain a new Class Template (up to a max of 4.) Attack and HP also increase as shown on the Level Chart.
+When gaining a Level, gain a new Class Template (up to a maximum of 4.) 
+
+Attack and HP also increase as shown on the Level Chart.
+
+**Saving Throws** are equal to half of the most relevant Attribute plus your Level, as shown on the Level Chart.
 
 ## Level Chart
 
-| **Level** | **HP (20 Max)** | **Gain Class Template?** | **Attack** | **XP (1GP = 1XP)** |
-| --------- | --------------- | ------------------------ | ---------- | ------------------ |
-| 1         | Con  - 4        | Yes                      | 11         | -                  |
-| 2         | Con  - 2        | Yes                      | 12         | 2,000              |
-| 3         | Con             | Yes                      | 12         | 5,000              |
-| 4         | Con  + 2        | Yes                      | 13         | 8,000              |
-| 5         | Con  +4         | No                       | 13         | 11,000             |
-| 6         | Con  + 6        | No                       | 14         | 15,000             |
-| 7         | Con  +7         | No                       | 14         | 19,000             |
-| 8         | Con  + 8        | No                       | 15         | 23,000             |
-| 9         | Con  + 9        | No                       | 15         | 27,000             |
-| 10        | Con  + 10       | No                       | 15         | 31,000             |
-| +1        | +1              | No                       | 15         | +5,000             |
+| **Level** | **Gain Class Template?** | **Attack** | **HP (20 Max)** | Saves      | **XP Required** |
+| --------- | ------------------------ | ---------- | --------------- | ---------- | --------------- |
+| 1         | Yes                      | 11         | Con  - 4        | (ATR+1)/2  | -               |
+| 2         | Yes                      | 12         | Con  - 2        | (ATR+2)/2  | 2,000           |
+| 3         | Yes                      | 12         | Con             | (ATR+3)/2  | 5,000           |
+| 4         | Yes                      | 13         | Con  + 2        | (ATR+4)/2  | 8,000           |
+| 5         | No                       | 13         | Con  +4         | (ATR+5)/2  | 11,000          |
+| 6         | No                       | 14         | Con  + 6        | (ATR+6)/2  | 15,000          |
+| 7         | No                       | 14         | Con  +7         | (ATR+7)/2  | 19,000          |
+| 8         | No                       | 15         | Con  + 8        | (ATR+8)/2  | 23,000          |
+| 9         | No                       | 15         | Con  + 9        | (ATR+9)/2  | 27,000          |
+| 10        | No                       | 15         | Con  + 10       | (ATR+10)/2 | 31,000          |
+| +1        | No                       | 15         | +1              | +1         | +5,000          |
 
 
 

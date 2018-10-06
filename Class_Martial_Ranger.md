@@ -1,4 +1,4 @@
-# Ranger
+# Martial Class: Ranger
 
 **A: Trophies, Monster Slayer **
 

@@ -1,4 +1,4 @@
-# Blackguard
+# Martial Class: Blackguard
 
 You get +3 Naked HP for every Blackguard template you possess. You get +1 Stealth for every two Blackguard templates you possess.
 

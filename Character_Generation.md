@@ -2,9 +2,13 @@
 
 # Player Character Generation Procedure
 
-1. Roll **Attribute** scores. 3D6 six times, in order. Charisma, Constitution, Dexterity, Intelligence, Strength, Wisdom
+Before the first party is created, roll a random *Race*. Every party member is a member of this Race.
 
-2. Note Attribute score **Modifiers**. **ATR MOD** = (ATR Score÷3) – 3, rounding down. 
+1. You may choose a race if it exists, is unlocked (by discovering something meaningful about its culture), and is neutral or friendly toward the current party.
+
+2. Roll **Attribute** scores. 3D6 six times, in order. Charisma, Constitution, Dexterity, Intelligence, Strength, Wisdom
+
+3. Note Attribute score **Modifiers**. **ATR MOD** = (ATR Score÷3) – 3, rounding down. 
 
    You may consult the chart below instead of using the formula.
 
@@ -12,11 +16,9 @@
    | :----------- | :--- | :--- | :--- | :---- | :---- | :--- |
    | **Modifier** | -2   | -1   | 0    | +1    | +2    | +3   |
 
-3. Choose a **Class**. *Gain the first Class Template and whatever items and tags are attached.*
+4. Choose a **Class**. *Gain the first Class Template and whatever items and tags are attached.*
 
-4. Roll for your background **Profession**. *Gain whatever skills and items are attached.* 
-
-5. You may choose a race if it's unlocked (by discovering something meaningful about its culture.) Otherwise, you're human.
+5. Roll for your background **Profession**. *Gain whatever skills and items are attached.*
 
 6. Note scores derived from the level chart and scores derived from attributes.
 
@@ -29,8 +31,9 @@
 
 7. **Name** character.
 
-8. The party shares a debt of 100,000 SP. Ask the Referee about your Debtor. The debtor will make things hard if you don't continue your payments. Your next character will inherit your debt.
+8. The party shares a debt of 10,000 SP. Ask the Referee about your Debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your debt as an initiation cost.
 
 9. Ask the Referee about your Rival. The Referee has rolled or will roll a rival character who is also leading expeditions for treasure.
+
 
 

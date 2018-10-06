@@ -1,4 +1,4 @@
-# Vermin Master
+# Class: Vermin Master
 
 For every Vermin Master template you have, you can call five vermin per
 day. Each vermin has HP 1, Defense 0, Movement 5.

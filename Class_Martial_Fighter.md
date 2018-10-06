@@ -1,4 +1,4 @@
-# Fighter
+# Martial Class: Fighter
 
 For every Fighter template you have, increase your HP by 1.
 

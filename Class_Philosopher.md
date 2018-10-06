@@ -1,4 +1,4 @@
-# Philosopher
+# Class: Philosopher
 
 Starting Equipment: 3 books (any subjects), ink, quill, paper
 **A: Book Learning, Literacy**

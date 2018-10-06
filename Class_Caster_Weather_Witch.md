@@ -1,4 +1,4 @@
-# Weather Witch
+# Caster Class: Weather Witch
 
 You might have a leather case with barometers and charts. You might have sticks in your hair and hallucinogenic plants in a pouch. You might  have a white collar and a black book. You might be a wise woman from the wind-swept heath, a radical doctor from a grand city, or the inheritor of an ancient tradition. Whatever you do, you do it well, but you're not a reliable wizard. 
 
