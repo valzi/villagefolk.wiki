@@ -1,31 +1,19 @@
 # Climbing
 
-Check *Strength* to *climb*. If a new segment becomes visible, a second Check is required to progress further.
+Roll 1d6 and check the chart to climb. If a new segment becomes visible, a second roll is required to progress further.
 
 Each Standard Turn spent studying the climbing route will add +1 to the roll.
 
-If the roll fails, the referee should roll a D10 to see what percent of the climb is completed before the fall.
+Studying for more than 6 turns does not grant any benefit. Climbing equipment grants +1. A rope grants +2.
 
+| Turns of Study | Easy Climb | Hard Climb | Expert Climb |
+| -------------- | ---------- | ---------- | ------------ |
+| 0              | Fail       | Fail       | Fail         |
+| 1              | 1 in 6     | Fail       | Fail         |
+| 2              | 2 in 6     | 1 in 6     | Fail         |
+| 3              | 3 in 6     | 2 in 6     | 1 in 6       |
+| 4              | 4 in 6     | 3 in 6     | 2 in 6       |
+| 5              | 5 in 6     | 4 in 6     | 3 in 6       |
+| 6              | Success    | 5 in 6     | 4 in 6       |
 
-
-# Climbing Option 2
-
-| Study Time   | Success Chance |
-| ------------ | -------------- |
-| ≤ 1 Round    | 1 in 6         |
-| ≤ 1 Minute   | 2 in 6         |
-| ≤ 10 Minutes | 3 in 6         |
-| ≤ 1 Hour     | 4 in 6         |
-| \> 1 Hour    | 5 in 6         |
-
-# Climbing Option 3
-
-Studying for more than 5 turns does not grant any benefit. Especially difficult climbs
-
-| Study Time | Easy Climb | Hard Climb | Expert Climb |
-| ---------- | ---------- | ---------- | ------------ |
-| 1 Turn     | 1 in 6     | 0 in 6     | 0 in 6       |
-| 2 Turns    | 2 in 6     | 1 in 6     | 0 in 6       |
-| 3 Turns    | 3 in 6     | 2 in 6     | 1 in 6       |
-| 4 Turns    | 4 in 6     | 3 in 6     | 2 in 6       |
-| 5 Turns    | 5 in 6     | 4 in 6     | 3 in 6       |
+If the climber fails, the referee should roll a D10 to see what percent of the climb is completed before the fall.
