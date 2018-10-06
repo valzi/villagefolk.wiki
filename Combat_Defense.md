@@ -2,15 +2,21 @@
 
 ### Player Defense
 
-A character's Defense score is 0 + worn armor. 
+A character's Defense is 10 + worn armor. 
 
-To defend against an attack, check [10+Defense - Enemy HD.]
+To defend against an attack, check [Defense - Enemy HD.]
 
-### Enemy Defense
+### Converting Ascending AC to Defense
 
-In whatever oldschool RPG book you might find a monster in, Monster AC (if ascending) is whatever is listed - 10. If the AC is descending, subtract it from 19 (if it has Original or B/X AC) or from 20 (if it has 1st edition or 2nd edition AC) to find its ascending equivalent.
+In whatever oldschool RPG book you might find a monster or NPC in, the "AC" listed is a way of describing the monster's Defense. 
 
-Exception: Lamentations of the Flame Princess increases the base AC from 10 to 12. To convert AC in Lamentations of the Flame Princess to Defense, subtract 12.
+If the book uses ascending AC (meaning that higher numbers are better), subtract 10 to find the Defense score. 
+
+### Converting Descending AC to Ascending AC
+
+If a monster or NPC's AC is descending, subtract the number from 19 (if it uses Original or B/X AC) or from 20 (if it uses 1st edition or 2nd edition AC) to find its ascending equivalent.
+
+Exception: Lamentations of the Flame Princess increases the base ascending AC from 10 to 12. To convert AC in Lamentations of the Flame Princess to Defense, subtract 2.
 
 
 

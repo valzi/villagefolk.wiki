@@ -1,6 +1,6 @@
 ## Firing into Melee
 
-On a roll of 15 or more the attack will strike a random ally in melee doing full damage, ignoring the victim’s defense.
+On an ATK roll of 15 or more, a ranged attack fired into a melee will strike a random ally in melee for full damage, ignoring the victim’s Defense.
 
 
 
