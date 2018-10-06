@@ -2,9 +2,9 @@
 
 Roll 1d6 and check the chart to climb. If a new segment becomes visible, a second roll is required to progress further.
 
-Each Standard Turn spent studying the climbing route will add +1 to the roll.
+Each Standard Turn spent studying the climbing route will add +1 to the roll. Studying for more than 6 turns does not grant any benefit.
 
-Studying for more than 6 turns does not grant any benefit. Climbing equipment grants +1. A rope grants +2.
+A PC's STR modifier modifies the result of the roll. Climbing equipment grants +1. A rope grants +2.
 
 | Turns of Study | Easy Climb | Hard Climb | Expert Climb |
 | -------------- | ---------- | ---------- | ------------ |
