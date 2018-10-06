@@ -1,8 +1,8 @@
 # Climbing
 
-Roll 1d6 and check the chart to climb. If a new segment becomes visible, a second roll is required to progress further.
+Roll 1d6 and check the chart to climb the next visible segment of the climb. If a new segment of the climb becomes visible, a second roll is required to progress further.
 
-Each Standard Turn spent studying the route (up to 6 turns) will add +1 to the roll.
+Each Standard Turn spent studying the segment(up to 6 turns) will add +1 to the roll.
 
 A PC's STR modifier modifies the result of the roll. Climbing equipment grants +1. A rope (hanging from above in a way that helps the climb) grants a Boon.
 
