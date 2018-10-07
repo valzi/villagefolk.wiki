@@ -1,4 +1,4 @@
-Chaos inDex
+﻿Chaos inDex
 Marlinko sits in the Borderlands, the boundary between human civilization and the Weird. The Chaos Index is a tool used to generate the ebb and flow of the Weird. The various actions that the party takes (see modifiers at the end of the Index below) can cause the borders around Marlinko to shift and more of the elemental chaos of the Weird to influence the city. As the scenario opens the Index is set to 1. As strange and chaotic events occur around Marlinko, the Index increases more and more.  At the start of each game session, the GM should roll 1d4-1 to determine how much the various power groups and factions inside the city have increased the index. 
 Gamemasters desiring a little more fever in their fever dreaming city may want to set the initial Chaos Index higher (the author would). Setting it from 2 to 5 will cause events in to be stranger and set off some of the triggers. Setting it in the 6 to 9 range will make the city downright weird and decidedly more dangerous. Because Marlinko is a borderlands area, with a foot in the rational order of human civilization (and not the full-on otherworld of the Slum-bering Ursine Dunes), the Index will never rise higher than 9.
 Actions by the players, or even their mere presence in certain areas (especially those in nearby points in the Dunes and other mythical wilderness), also affect the Index; add or subtract relevant actions (or others of the Labyrinth Lord’s devising). Move the Index up and see the effect it has on the urban environment.
@@ -59,7 +59,7 @@ thunder can be heard the distant moans of the Sun Lord as he is whipped
 by the silver chains of his estranged divine wife. By long standing religious
 tradition all residents will wear a single item of mustard-yellow apparel
 in solidarity with their suffering deity. Any character not so adorned will
-suffer a -2 to reaction checks for the rest of the day. (Though annoying
+suffer a -2 to Reaction Rolls for the rest of the day. (Though annoying
 and dramatic, the rains produce super nutrients to the soil that increase
 crop yields beyond earthly medieval equivalents.)
 7-9

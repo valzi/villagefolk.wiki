@@ -17,4 +17,3 @@ Bond levels normally adjust reaction rolls for an individual, but a bond with a 
 | 10         |
 | 11         |
 | 12         |
-

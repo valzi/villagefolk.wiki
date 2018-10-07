@@ -1,5 +1,7 @@
 # Class: Jack/Jill
 
+**Only available as a first Template**
+
 You were great at something normal once, but you burned some bridges and accrued some debt. Now you adventure, but you don't have any relevant experiences or special skills. 
 
 **A: Desperate, Determined, Expert**

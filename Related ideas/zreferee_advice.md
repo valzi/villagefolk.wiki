@@ -9,12 +9,12 @@ By Chris McDowall at http://soogagames.blogspot.com/
 3. Players take personal action with their character.
 4. Referee resolves the consequences of the action and the aftermath becomes the next situation.
 
-## **Information**
+## Information
 
 Give **Information** generously.
 
 1. Tell the players the **current** **situation**.
-2. When they ask a question, give your answer and ask a **question** **back**.
+2. When they ask a question, give your answer and ask a **question back**.
 3. If you think they have misunderstood, **clarify**.
 
 When the players **declare action**, consider your response in the following order:
@@ -28,7 +28,7 @@ Whichever you use, describe the **Consequences.**
 
 ## **Dilemmas**
 
-A **Dilemma** is a tough choice. When ruling a Dilemma, remember the mantra **Pick or Push.**
+A **Dilemma** is a tough choice. ruling a Dilemma, remember the mantra **Pick or Push.**
 
 1. Present two desirable, or equally undesirable, choices.
 2. The players either **Pick** one OR **Push** for both.

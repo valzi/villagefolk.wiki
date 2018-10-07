@@ -102,6 +102,10 @@ Read poetry or hear it read
 Swap sp for 80% of the value in exp. Philanthropy has a minimum cost based on the size of the town, but you can otherwise choose the size of your donation. 
 Philanthropists roll 2d10 on the Being a Good Person table. Charisma modifier applies. 
 
+OR
+
+**Philanthropy** allows a player to spend money and gain reputation in a neighborhood. This costs 1000c in a poor neighborhood and 10,000c in a rich one. You gain +1 to all reaction rolls in that area. If you succeed on a Charisma check, you also gain a permanent friendly ally in that neighborhood.  You can also choose one small change to make to the neighborhood that your money makes.  Perhaps all of the street urchins are in a free orphanage school now, or the shitty roads finally get repaid.  Players should be able to easily see how their money has changed the neighborhood for the better.  This is how they change the world for the better--one neighborhood at a time.  Villages and towns are so small they usually only count as a single neighborhood.  +1 Rumor.
+
 #### Banking
 
 You can put your money in the bank for safe keeping. Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. In the event of your death a 10%
