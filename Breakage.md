@@ -19,11 +19,11 @@ If a player rolls a 20 when defending, check the armor for Breakage. Damaged Arm
 
 When crushing damage is applied to an item, check for Breakage.
 
-When falling more than 10' or when a pack or other container is damaged, check every fragile item for Breakage.
+When falling more than 10' or when a pack or other container is damaged, check every Fragile item for Breakage.
 
 ## **Repair**
 
-Repair requires an appropriate craftsman and costs 40% of the item’s price.
+Repair requires an appropriate craftsman and costs 30% of the item’s price per break.
 
 
 
