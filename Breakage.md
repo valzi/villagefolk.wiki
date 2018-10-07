@@ -1,7 +1,8 @@
 # Breakage
 
-Roll 1d6 to check an item for Breakage.
+Roll 1d6 to check an item for Breakage. On the first Break, the item becomes Damaged. On the second break, the item is useless.
 
+**Damaged** items immediately break without a dice roll.
 **Fragile** items break on a 4-6.
 **Standard** items break on a 5-6.
 **Sturdy** items break on a 6.
@@ -10,9 +11,9 @@ Weapons and armor are usually Standard.
 
 ## In Combat
 
-If a player rolls a 20 when attacking, check the weapon for Breakage.
+If a player rolls a 20 when attacking, check the weapon for Breakage. A Damaged weapon does -1 damage. 
 
-If a player rolls a 20 when defending, check the armor for Breakage. On the first break, a suit of armor's DEF is halved. On the second break, the armor is useless.
+If a player rolls a 20 when defending, check the armor for Breakage. Damaged Armor's DEF is halved. 
 
 ## Other Situations
 
@@ -22,7 +23,7 @@ When falling more than 10' or when a pack or other container is damaged, check e
 
 ## **Repair**
 
-Repair requires an appropriate craftsman and costs 40% of the item’s price. (A shield that only has one break only costs 20% to repair.)
+Repair requires an appropriate craftsman and costs 40% of the item’s price.
 
 
 
