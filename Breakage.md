@@ -1,6 +1,8 @@
 # Breakage
 
-Roll 1d6 to check an item for Breakage. On the first Break, the item becomes Damaged. On the second break, the item is useless.
+## Breakage Check
+
+Roll 1d6 to check an item for Breakage. On the first break, the item becomes Damaged. On the second break, the item is useless.
 
 **Damaged** items immediately break without a dice roll.
 **Fragile** items break on a 4-6.

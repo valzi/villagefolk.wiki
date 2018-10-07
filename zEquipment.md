@@ -371,7 +371,7 @@ When attacked while wielding a reactive weapon the defender will receive an auto
 
 Require a powder horn or flask. 
 
-**Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
+**Exploding Damage Die**. On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll.  (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
 
 When hit by a firearm, save or lose your action(s) on your next combat round.
 
