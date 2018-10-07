@@ -3,8 +3,10 @@
 Roll 1d6 to check an item for Breakage.
 
 **Fragile** items break on a 4-6.
-**Standard** items break on a 5-6. All weapons are Standard unless specified otherwise.
+**Standard** items break on a 5-6.
 **Sturdy** items break on a 6.
+
+Weapons and armor are usually Standard.
 
 ## In Combat
 
