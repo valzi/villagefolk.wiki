@@ -22,7 +22,7 @@ When falling more than 10' or when a pack or other container is damaged, check e
 
 ## **Repair**
 
-Repair requires an appropriate craftsman and costs 40% of the item’s price *per* break. (A shield that only has one break only costs 20% to repair.)
+Repair requires an appropriate craftsman and costs 40% of the item’s price. (A shield that only has one break only costs 20% to repair.)
 
 
 
