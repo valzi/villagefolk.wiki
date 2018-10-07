@@ -1,20 +1,20 @@
-# Gunner
+# Martial Class: Gunner
 
-For every Fighter template you have, increase your HP by 1.
+For every Gunner template you have, increase your HP by 1.
 
 A: Marksman, Quick Reload.
 
 B: Sniper, Quickdraw
 
-C: Dead-eye, Bullet Terror
+C: Bullet Terror, Under Your Pillow
 
-D: 
+D: Dead-eye
 
-Starting Equipment:  1 pistol, rifle or blunderbuss, 12 charges, dagger 
+Starting Equipment:  1 pistol, rifle or blunderbuss, 1 powder horn, dagger 
 
-## Your Gun
+## Under Your Pillow 
 
-Choose a type of gun that your party has observed or that is on the equipment list. Whenever you're using that gun type, 
+Choose a type of gun that your party has observed or that is on the equipment list. You may attempt a Combat Manuever and make an Attack on the same combat round. 
 
 ## Marksman
 
@@ -42,4 +42,4 @@ An ATK roll of 1 with a firearm will do x3 damage.
 
 ## Bullet-terror
 
-If you make a charge attack (or any other startling attack) with a gun, and kill your target, enemies who can see the attack must check Morale.
+If you make a charge attack (or any other startling attack) with a gun and kill your target, enemies who can see the attack must Check Morale.

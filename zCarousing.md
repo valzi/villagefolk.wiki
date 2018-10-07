@@ -57,23 +57,9 @@ Carousing Mishaps
 
 ## Carousing in Wessex
 
-I'm pretty sure my carousing rules (reprinted below the break) are the most widely-used idea I've come up with here on the ol' Gameblog.  If you use them or something similar, it might do you some good to think about what that gold spent actually buys you within the context of the campaign.  Different campaigns will have different luxuries and debaucheries based upon differing economies and extent of trade.  For example, in a game where gold flows freely and a thousand items are imported from across the world, that 100 to 600gp may buy you just enough Black Lotus Powder for the lone carouser to get blasted out of their skull for a single evening.
+**Basic Carousing Rules:** Spend d6 x 100sp to earn that many XP. Then save versus Poison or roll on the Carousing Mishaps table below. If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
 
-Looking at the Caves of Myrddin outings, set in fake Cornwall A.D. 1140, a carousing roll basically buys you a large multi-day feast/festival.  Peasants from miles around bring buckets of ale, baskets of bread, armfuls of veggies, strings of fresh fish, and whole beasts poached off some lord's land.  More than a few show up with live animals: chickens, pigs, sheep, etc.  Some of this food is shared with the brothers of the abbey, as any food preparation beyond simple heating by the fireplace requires that it be sent to the abbey kitchens.  Wagons bearing tuns of wine trundle their way across rough Cornish trails.  Additionally, the guest house of the abbey is inundated by minstrels, jugglers, mimes, storytellers, dancers and other entertainers of various levels of skill.
-
-Sometimes, but not always, stronger stuff than wine and ale are available.  Merwik has a line on Welsh whiskey and can occasionally obtain aqua vita (brandy) from an alchemist.  Sometimes a nearby halfling community will send a delegation carrying clay pipes and bundles of pipeweed.  Apple cider and mead are available when in season.  Maybe Dremelza the Witch shows up with her famous henbane homebrew.  If it doesn't kill you it's quite a trip.
-
-Extra candles must be procured for the late nights, as well as replacement furniture and dishes for whatever is broken.  Occasionally a temporary stage needs to be built or a Maypole obtained.  Ewella the Alewife and Merwik the Merchant try their best to manage these affairs, as it allows them to claim some portion of the money exchanged.  In fact, they will happily act as go-between for a large portion of the affair, allowing them to claim even more of that 100 to 600gp.
-
-Merry lads and lasses of several types attend these affairs.  Outright prostitution is uncommon, but some of the travelling performers are subject to improved reaction rolls when showered with gifts, if you catch my drift.  Ewella the Alewife tries to keep her kin away from the drunken embraces of the adventurers, but some of the country youths sneak into the party anyway.  Some of these enthusiastic lads and lasses are 'adventure groupies' seeking secondhand excitement but some of the craftier ones are looking to marry up.
-
-So carousing in Wessex is a public, community affair.  The PC spending the money has a good time, but so do all the other adventurers in the vicinity as do many other people who crash the party (including a few brothers of the abbey who sneak out of there cells).  Anyone carousing even once will be remembered by many in that hex of the overland map as a right worthy old so-and-so.  Once the whole debauch peters out, most folks spend the next day attending Mass in the abbey church.  Some do this to repent the various sins committed during the previous night(s), others just like to keep the abbot on their good side.  Whatever of the 100 to 600gp is unspent by this point goes into the collection box.
-
-Incidentally, the carnival nature of carousing in Wessex is the reason I feel free in blabbing adventure details whenever anyone uses the rules below.  Everyone knows you got the gold for the feast from the dungeons.  You're asked constantly to relate the tale of derring-do that resulted in your riches.  You're already the life of the party, since you're paying for everything.  You're drunk on God knows what.  And this sweet young thing you've been chatting up is gazing at you with that look that tells you you're almost there.  How many *days* in a row do you think you could resist bragging about your exploits under these circumstances?
-
-**Basic Carousing Rules:** Spend d6 x 100gp to earn that many XP.  The save versus Poison or roll on the Carousing Mishaps table below.  If you roll more money than you have on hand you now owe the difference to some sort of criminal unless another PC can cover your expenses. 
-
-Carousing Mishaps (d20)
+### Carousing Mishaps (d20)
 
 1) Make a fool of yourself in public. Gain no XP. Roll Charisma check or gain reputation in this town as a drunken lout.
 
@@ -117,9 +103,11 @@ Carousing Mishaps (d20)
 
 ## Carousing Tables - HMS Apollyon Player's Guide
 
-The scavenger lifestyle is one of contrasts, danger and deprivation can lead to a sudden influx of luxurious amounts of cash, and a corresponding amount of fear, and bad memories.  Most scavengers don’t think of the future if they can help it, given that their future most likely involves a horrible terrifying death somewhere down a decaying gangway.  The most common way to avoid thinking about the inevitable during downtime between expeditions is to carouse with the abandon of the doomed.  As wounds heal, memories fade and wealth dwindles Scavengers may spend up to their Level x 100GP on carousing from one of the three tables below between sessions.
+1. Choose: debauchery, lust, or violence. Then spend up to Level X 100sp.
 
-Carousing can provide additional experience, either directly or by providing time for reflection on the events of recent expeditions.  More often than not any sage advice, or personal revelation is lost to the haze of drugs, violence, lust and the ever present drinking of the Rust Gate’s bars and food stands.  Before carousing the player chooses which type of vices their character will seek: debauchery, lust, or violence, and spending their stake, a scavenger must roll a save vs. poison and a D20.  On a successful save the scavenger gains an addition XP equal to the GP spent on carousing, while on failure the carouser gains no XP.  Regardless of the result of the first roll the carouser   then rolls on the appropriate table.
+2. Save vs. CON.  On a successful Save, gain an additional XP equal to the SP spent on carousing. On failure, gain no XP. 
+
+3. Roll on the appropriate table.
 
 | D20  | Debauchery Aboard the Hms Appollyon                          |
 | ---- | ------------------------------------------------------------ |

@@ -6,7 +6,7 @@ Every Damage roll removes an equal amount of HP. If a Player has no HP left, any
 
 ## Death
 
-If any Attribute drops to 0, the character is dead. The player should now create a new character or take control of a Henchman, Hired Hand, or neutral character.
+If any Attribute drops to 2, the character is dead. The player should now create a new character or take control of a Henchman, Hired Hand, or neutral character.
 
 ## Scar
 
@@ -27,5 +27,6 @@ Any Attribute loss is equal to the damage that was applied to CON.
 | 3    | Arm/Hand    | D6: 1-3 STR loss. 4: Broken arm. 5-6 Maimed arm.             |
 | 4    | Legs        | D6: 1-3 DEX loss. 5. Broken leg 5-6 Maimed leg.              |
 
+Severe bleeding or head trauma cause unconsciousness.
 
 

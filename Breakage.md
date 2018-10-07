@@ -1,24 +1,24 @@
 # Breakage
 
-Each X placed next to an item on a player's inventory marks damage to that item.
+Roll 1d6 to check an item for Breakage.
 
 ## In Combat
 
-If a player rolls a 20 when attacking, place an X next to the weapon used. When a weapon has half of the Xs required for a break, it has a Bane to ATK rolls.
+If a player rolls a 20 when attacking, check the weapon for Breakage.
 
-If a player rolls a 20 when defending, place an X next to their armor. This causes-1 to DEF per X. Armor breaks when this penalty equals the DEF the armor would normally grant.
+If a player rolls a 20 when defending, check the armor for Breakage. On the first break, a suit of armor's DEF is halved. On the second break, the armor is useless.
 
 ## Other Situations
 
-When crushing damage is applied to an item, mark an X next to the item.
+When crushing damage is applied to an item, check for Breakage.
 
-When falling more than 10' or when a pack or other container is damaged, Check CON/2 for each item. If this Check fails, mark an X next to the item.
+When falling more than 10' or when a pack or other container is damaged, check every fragile item for Breakage.
 
 ## Item qualities
 
-**Fragile** items break with one X.
-**Standard** items break with 2 Xs. All weapons are Standard unless specified otherwise.
-**Sturdy** items break with 4 Xs.
+**Fragile** items break on a 4-6.
+**Standard** items break on a 5-6. All weapons are Standard unless specified otherwise.
+**Sturdy** items break on a 6.
 
 ## **Repair**
 
