@@ -339,6 +339,10 @@ Crossbow notes: Reload costs 1 Standard Turn.
 
 Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damage
 
+**Exploding Damage**
+
+On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll. (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
+
 **Light or Improvised**
 
 1D6-1 damage.
@@ -369,9 +373,9 @@ When attacked while wielding a reactive weapon the defender will receive an auto
 
 ### **Firearms**
 
-Require a powder horn or flask. 
+*Exploding damage*.
 
-**Exploding Damage Die**. On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll.  (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
+Require a powder horn or flask. 
 
 When hit by a firearm, save or lose your action(s) on your next combat round.
 
@@ -383,7 +387,7 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 | Name        | Traits                                                       | Range | Cost |
 | ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss | Reactive. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
+| Blunderbuss | Reactive. Exploding Damage. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
 | Derringer   | Easily hidden. Reactive.                                     | melee | --   |
 | Musket      | 2-handed.                                                    | 100'  | --   |
 | Pistol      | Reactive.                                                    | 30'   | --   |

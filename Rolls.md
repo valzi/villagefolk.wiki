@@ -8,9 +8,15 @@ To check a stat, a player rolls 1D20 and, if the result is less than or equal to
 
 ## Boons and Banes
 
+Boons and Banes only apply to d20 rolls.
+
 When making a roll in an advantageous circumstance, the player gains a Boon. When making a roll in a disadvantageous circumstance, the player gains a Bane. 
 
-Each Bane or Boon is a d6. Of all the boons rolled, the highest number is subtracted from a roll's result. Of all banes rolled, the highest number is added to a roll's result.
+Each Bane or Boon is a d6. 
+
+Of all the Boons rolled, the highest number is subtracted from a roll's result.
+
+Of all Banes rolled, the highest number is added to a roll's result.
 
 Banes and Boons cancel each other, so only Banes or only Boons will be added to a roll.
 
@@ -25,4 +31,3 @@ A successful Saving Throw is a last chance to decrease or cancel a negative effe
 To make a **Saving Throw**, roll under half of the most relevant Attribute plus your level.
 
 **Saving Throw = [(Relevant Attribute+level)/2, rounded down]**
-
