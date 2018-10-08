@@ -1,7 +1,7 @@
 # Gus L
 
-1. Before session, choose: debauchery, lust, or violence. Then spend up to Level X 100sp to earn that much XP.
-2. Save vs. CON.  On a successful Save, gain an additional XP equal to the SP spent on carousing. On failure, gain no XP. 
+1. Before a session starts, choose: debauchery, lust, or violence. Then spend d6X100 SP.
+2. Save vs. CON. On a successful Save, gain XP equal to the SP spent on carousing. On failure, gain no XP. 
 3. Roll on the appropriate table.
 
 ## Debauchery
@@ -111,15 +111,16 @@
 
 Save vs CON to avoid mishap.
 
-**Basic Carousing Rules:** At the beginning of a session in a settlement, spend d6 x 100sp to earn that much XP. Then save versus CON or roll on the Carousing Mishaps table. If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
+**Basic Carousing Rules:** 
 
-The d6 x 100 standard applies to villages only. Towns are worth d8 x 150 sp/xp and cities d10 x 200sp/xp. Hedonistic cities might be worth even more.
+1. Before a session starts (only in a settlement), spend d6x100 SP to earn that much XP. 
+2. Save versus CON or roll on the Carousing Mishaps table. 
 
-Members of local organized crime may spend 50sp more per dice pip.
-
-If a character cannot afford their roll, they automatically fail the CON Save and only gain XP equal to half the money spent.
-
-PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC but only on a successful loyalty check.
+* Members of local organized crime may spend 50sp more per dice pip.
+* If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
+* If a character cannot afford their roll, they automatically fail the CON Save and only gain XP equal to half the money spent.
+* The d6 x 100 standard applies to villages only. Towns are worth d8 x 150 sp/xp and cities d10 x 200sp/xp. Hedonistic cities might be worth even more.
+* PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC but only on a successful loyalty check.
 
 
 
