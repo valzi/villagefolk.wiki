@@ -8,3 +8,5 @@
 
 ## Illusionist
 
+## Blue Mage
+

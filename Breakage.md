@@ -25,7 +25,7 @@ When falling more than 10' or when a pack or other container is damaged, check e
 
 ## **Repair**
 
-Repair requires an appropriate craftsman and costs 30% of the item’s price per break.
+Repair requires an appropriate craftsman and costs 30% of the item’s price *per break*.
 
 
 

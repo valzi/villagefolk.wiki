@@ -337,35 +337,39 @@ Crossbow notes: Reload costs 1 Standard Turn.
 
 **2-Handed**
 
-Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damage
-
-**Exploding Damage**
-
-On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll. (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
-
-**Light or Improvised**
-
-1D6-1 damage.
-
-**Reach**
-
-Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker.
+Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damage.
 
 **Close**
 
 Close weapons allow use while grappling or partially restrained.
 
-**Reactive**
+**Crushing**
 
-When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
+Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF.
+
+**Entangling**
+
+Grant a +1 bonus to initiative.
+
+**Exploding Damage**
+
+On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll. (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
 
 **Finesse** - Finesse weapons allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
 
+**Light or Improvised**
+
+1D6-1 damage.
+
 **Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent.
 
-**Crushing** - Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF.
+**Reach**
 
-**Entangling** - Grant a +1 bonus to initiative.
+Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker.
+
+**Reactive**
+
+When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
 
 **Shock:** On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a Saving Throw versus death to avoid being knocked out.
 
@@ -388,9 +392,9 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 | Name        | Traits                                                       | Range | Cost |
 | ----------- | ------------------------------------------------------------ | ----- | ---- |
 | Blunderbuss | Reactive. Exploding Damage. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
-| Derringer   | Easily hidden. Reactive.                                     | melee | --   |
-| Musket      | 2-handed.                                                    | 100'  | --   |
-| Pistol      | Reactive.                                                    | 30'   | --   |
+| Derringer   | Reactive. Exploding Damage. Easily hidden.                   | melee | --   |
+| Musket      | 2-handed. Exploding Damage.                                  | 100'  | --   |
+| Pistol      | Reactive. Exploding Damage.                                  | 30'   | --   |
 
 ### Grenades
 
@@ -410,10 +414,10 @@ Characters who attempt to employ lasers but are untrained in their use need to l
 
 An ATK roll of 1 depletes all charges in one burst.
 
-| Name         | Traits                         | Range | Cost |
-| ------------ | ------------------------------ | ----- | ---- |
-| Laser Pistol | 2d6 DMG                        | 100'  | --   |
-| Laser Rifle  | 3d6 DMG, consumes 3 cartridges | 100'  | --   |
+| Name         | Traits                                           | Range | Cost |
+| ------------ | ------------------------------------------------ | ----- | ---- |
+| Laser Pistol | Exploding Damage. 2d6 DMG.                       | 100'  | --   |
+| Laser Rifle  | Exploding Damage. 3d6 DMG. consumes 3 cartridges | 100'  | --   |
 
 
 
