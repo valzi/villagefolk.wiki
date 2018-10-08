@@ -264,9 +264,11 @@ Rules are standard, pay your gold and roll a save vs. poison.  If you succeed yo
 
 ## **Fine Dining**
 
+
+
 Seeking out the best food and drink the city has to offer and enjoying it immensely. Risks primarily include stumbling into unwanted situations, eating something questionable, or offending influential cooks.
 
-Cost: D4 x 100 Silver Skillings
+Cost: D4 x 100 SP. Gain XP equal to cost.
 
 Test: Constitution Check
 
