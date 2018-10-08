@@ -109,8 +109,6 @@
 
 # Jeff Rients
 
-Save vs CON to avoid mishap.
-
 **Basic Carousing Rules:** 
 
 1. Before a session starts (only in a settlement), spend d6x100 SP to earn that much XP. 
@@ -121,8 +119,6 @@ Save vs CON to avoid mishap.
 * If a character cannot afford their roll, they automatically fail the CON Save and only gain XP equal to half the money spent.
 * The d6 x 100 standard applies to villages only. Towns are worth d8 x 150 sp/xp and cities d10 x 200sp/xp. Hedonistic cities might be worth even more.
 * PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC but only on a successful loyalty check.
-
-
 
 ### Carousing Mishaps
 
