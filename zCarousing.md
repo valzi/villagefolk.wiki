@@ -57,7 +57,7 @@ Carousing Mishaps
 
 ## Carousing in Wessex
 
-**Basic Carousing Rules:** Spend d6 x 100sp to earn that many XP. Then save versus Poison or roll on the Carousing Mishaps table below. If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
+**Basic Carousing Rules:** Spend d6 x 100sp to earn that much XP. Then save versus CON or roll on the Carousing Mishaps table. If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
 
 ### Carousing Mishaps (d20)
 

@@ -1,4 +1,4 @@
-1. Choose: debauchery, lust, or violence. Then spend up to Level X 100sp.
+1. Choose: debauchery, lust, or violence. Then spend up to Level X 100sp to earn that much XP.
 2. Save vs. CON.  On a successful Save, gain an additional XP equal to the SP spent on carousing. On failure, gain no XP. 
 3. Roll on the appropriate table.
 
@@ -52,11 +52,11 @@
 
 
 
-| D20  | Violence Aboard the Hms Appollyon                            |
+| D20  | Violence                                                     |
 | ---- | ------------------------------------------------------------ |
-| 1    | Battle Scars – Those pit fighting professionals don’t really fight any better then Scavengers, but they sure fight dirtier.  You have received superficial but disfiguring wounds. Roll 1D4  1 – Hideous facial scaring (-1 CHR), 2 – Gouged out eye (-1 to all missile attacks), 3 – Impressive and mysterious scar (+1 CHR),   4 – Ear bitten off (-1 to Listen checks) |
-| 2    | Evil Don’t Look Like Anything – You have become possessed by a dark spirit of violence and slaughter, heal 1HP for every living creature you kill in melee combat.  There will be side effects. |
-| 3    | Gang Fight – you decide to weigh in on one side of a fight between barflies and street thugs.  Impressed by your fighting ability the gang has decided you are now a member.  They number 2D10 and will provide zero level henchmen, but expect a cut of your income (At least 50 GP a session to maintain the connection and access to LVL 1 Specialist (skirmisher or thief) henchmen). |
+| 1    | Roll 1D4  1 – Hideous facial scarring (-1 CHA), 2 – Gouged eye (-1 to ranged ATK), 3 – Impressive scar (+1 CHA),   4 – Missing ear (-1 to Listen checks) |
+| 2    | Heal 1HP for every living creature you kill in melee combat.  Debt to evil spirit. |
+| 3    | Joined gang. Gang size is 2D10 and will provide level 0 Henchmen, but expect 50 SP per session or violent removal. access to LVL 1 Specialist (skirmisher or thief) henchmen). |
 | 4    | Blood Crazed – The thrill on the blood spattered faces of victory and the agony of the defeated has seduced you.  You have become a thing of bloodlust and sadistic pleasures.  Should you fail to kill an opponent in a game Session, the Session afterwards you will be depressed and roll all rolls at -1. |
 | 5    | Bare Knuckle – Win or lose, your hands really hurt from pounding the heck out of someone or something |
 | 6    | Tavern Games – On a bet you played a game of mumbly peg, or some similar game involving knives and your extremities.  Not only are you wounded (suffer 1 HP/HD damage)  but the wound makes it awkward to fight (-1 to hit and damage for the session). |
@@ -74,3 +74,4 @@
 | 18   | An Eye for a Winner – At the gaming pits you seem to be able to spot the creatures with the ferocity and toughness to triumph.  Crabs, dogs, giant rats, imps and even the squid fights hold no surprises for you tonight. 1D10x25 GP in winnings. |
 | 19   | The Devil You Know – Your rage and lust for violence has attracted the attentions of an otherworldly patron.   You are slowly going mad from the whisperings that demand violence.  -3 to all reaction rolls for the next Session as you fume glower and froth, ready and excited by the desire for violence.  You may keep this frothing madness as long as you like, gaining the abilities of a TIER 1 Berserker (fight on for 1D6/2 rounds after death/serious injury as if uninjured) while accepting the boon of your sanguine patron. |
 | 20   | Taught a Lesson – Loitering around the sword school or poking through rare books about combat you find a truly elucidating text about the art of combat.  Roll an INT check to understand the hoary document or stunning show of skill and gain +1  Attack Bonus. |
+
