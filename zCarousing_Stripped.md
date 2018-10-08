@@ -1,8 +1,10 @@
-## Appollyon
+# Gus L
 
 1. Before session, choose: debauchery, lust, or violence. Then spend up to Level X 100sp to earn that much XP.
 2. Save vs. CON.  On a successful Save, gain an additional XP equal to the SP spent on carousing. On failure, gain no XP. 
 3. Roll on the appropriate table.
+
+## Debauchery
 
 | **D20** | **Debauchery**                                               |
 | ------- | ------------------------------------------------------------ |
@@ -27,6 +29,8 @@
 | 19      | Lose all treasure and coin, and suffer -1 HP maximum per Level this session. |
 | 20      | You know the answer to one question about something supernatural. Negotiate with the GM. |
 
+## Lust
+
 | **D20** | **Lust**                                                     |
 | ------- | ------------------------------------------------------------ |
 | 1       | Give a gift less than 50SP before each session, gain -1 DEF.  Gifts over 100SP before a session, gain +1 ATK. |
@@ -49,6 +53,8 @@
 | 18      | Fight jealous paramour or suffer potential ambush and certain social consequences. Paramour is level D8+2 and fight will probably be non-lethal unless PC pushes it. |
 | 19      | Lose all easily sellable wealth (not equipment.)             |
 | 20      | You purchased a small but vicious animal that can fit in a small sack or purse. Stats: 3 HP, +1 ATK. |
+
+## Violence
 
 | **D20** | **Violence**                                                 |
 | ------- | ------------------------------------------------------------ |
@@ -101,3 +107,43 @@
 | 19      | Start session with 1D4 less HP, but gain a +1 ATK.           |
 | 20      | Gain an extra-planar ally of HD equal to your Level.  Base loyalty of 8. |
 
+# Jeff Rients
+
+Save vs CON to avoid mishap.
+
+**Basic Carousing Rules:** At the beginning of a session in a settlement, spend d6 x 100sp to earn that much XP. Then save versus CON or roll on the Carousing Mishaps table. If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
+
+The d6 x 100 standard applies to villages only. Towns are worth d8 x 150 sp/xp and cities d10 x 200sp/xp. Hedonistic cities might be worth even more.
+
+Members of local organized crime may spend 50sp more per dice pip.
+
+If a character cannot afford their roll, they automatically fail the CON Save and only gain XP equal to half the money spent.
+
+PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC but only on a successful loyalty check.
+
+
+
+### Carousing Mishaps
+
+| d20  | Mishap                                                       |
+| ---- | ------------------------------------------------------------ |
+| 1    | Gain no XP. Check Charisma or gain reputation in this town as a drunk. |
+| 2    | Check Strength or start adventure d3 hit points short.       |
+| 3    | Check Charisma. Success indicates a fine of 2d6 x 25sp. Failure or (inability to pay fine) indicates d6 days jail. |
+| 4    | Check Wisdom check to avoid elopement. Otherwise, 1-3 scorned lover, 4-6 angered parents. |
+| 5    | Roll the dice as if you caroused again to see how much you lose. (No additional XP.) |
+| 6    | Check CHA. On success, all future carousing here costs double. |
+| 7    | Insult significant local person. A successful Charisma check indicates the person apology and reparations are possible. |
+| 8    | Check Constitution to avoid venereal disease.                |
+| 9    | New tattoo. 1-3 Good 4 Bad 5 Botched 6 Awful/crude/insults you |
+| 10   | Lose all inventory half of HP.                               |
+| 11   | Lose all your gold, gems, and jewelry. Check Wisdom for each magic item in your possession. Failure indicates loss. |
+| 12   | First day of adventuring is at -2 ATK and -2 to Saves. Casters must Check Int for casting to avoid mishap. |
+| 13   | Save versus *Wis* or become a pig.                           |
+| 14   | Joined a secret society or cult. Check Int to remember the signs and passwords. |
+| 15   | Invest all your spare cash (50% chance of all gems and jewelry too) in merchant’s scheme. 1-4 It's a scam 5 It's a scam and the local government believes you're a scammer 6 returns d% profits in 3d4 months. |
+| 16   | Awaken naked in a temple. 1-3 the religious authorities seek repercussions 4-6 they're pleased with you. |
+| 17   | Imprisoned until fines and bribes totaling d6 x 1,000sp paid. All weapons, armor, and magic items confiscated. |
+| 18   | In love. 3 in 4 chance your beloved is already married. If so, the spouse seeks your harm. |
+| 19   | A god has taken control of your will and is forcing you to seek the completion of a task. |
+| 20   | Roll d6 twice. 1-2 burn down your favorite inn 3-4 burn another inn, tavern, or pleasure den 5-6 burn down a large section of town. 1-2 no one knows it was you 3-4 your carousing buddies know you did it 5 a possible blackmailer knows 6 everybody knows. |

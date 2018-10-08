@@ -12,94 +12,7 @@ Read poetry or hear it read
 
 Apply wisdom mod
 
-
-
-## Party like it's 999
-
-Roll 1d6 and spend 100gp times the roll on liquor and/or lechery. The character gains experience equal to the gold spent. The d6 x 100 standard applies to villages only. 
-
-A PC could travel to a town or city and debauch much more efficiently. Towns are worth d8 x 150 gp/xp and cities d10 x 200. The city of Hautville is worth d12 x 250 owing to its extreme wickedness. 
-
-Carousing occurs at the beginning of a session and normally only characters that ended their last adventure in a town or city can take advantage of the bigger dice and higher standard of living sinfully. 
-
-Thieves who are members of the local guild can spend 50gp more per pip if they so desire, while their friends can spend 25gp extra. Being mobbed up gets you first crack at the really good lotus powder, etc.
-
-If a character cannot afford the carousing they have rolled, they also must consult the chart and they only gain XP equal to half their money (though all the money is spent). 
-
-Fellow PCs can chip in to cover a character’s bar tab, but henchmen only do so to avoid the imprisonment of the PC and then only if a loyalty check is successful.
-
-Save vs. poison to avoid mishap.
-
-Carousing Mishaps
-
-1) Make a fool of yourself in public. Gain no XP. Roll Charisma check or gain reputation in this town as a drunken lout.
-2) Involved in random brawl. Roll Strength check or start adventure d3 hit points short.
-3) Minor misunderstanding with local authorities. Roll Charisma check. Success indicates a fine of 2d6 x 25gp. Failure or (inability to pay fine) indicates d6 days in the pokey.
-4) Romantic entanglement. Roll Wisdom check to avoid nuptials. Otherwise 1-3 scorned lover, 4-6 angered parents.
-5) Gambling losses. Roll the dice as if you caroused again to see how much you lose. (No additional XP for the second carousing roll.)
-6) Gain local reputation as the life of a party. Unless a Charisma check is failed, all future carousing in this burg costs double due to barflies and other parasites.
-7) Insult local person of rank. A successful Charisma check indicates the personage is amenable to some sort of apology and reparations.
-8) You couldn’t really see the rash in the candlelight. Roll Constitution check to avoid venereal disease.
-9) New tattoo. 1-3 it’s actually pretty cool 4 it’s lame 5 it could have been badass, but something is goofed up or misspelled 6 it says something insulting, crude or stupid in an unknown language.
-10) Beaten and robbed. Lose all your personal effects and reduced to half hit points.
-11) Gambling binge. Lose all your gold, gems, jewelry. Roll Wisdom check for each magic item in your possession. Failure indicates it’s gone.
-12) Hangover from hell. First day of adventuring is at -2 to-hit and saves. Casters must roll Int check with each spell to avoid mishap.
-13) Target of lewd advances turns out to be a witch. Save versus *polymorph* or you’re literally a swine.
-14) One of us! One of us! You’re not sure how it happened, but you’ve been initiated into some sort of secret society or weird cult. Did you really make out with an emu of was that just the drugs? Roll Int check to remember the signs and passes.
-15) Invest all your spare cash (50% chance all gems and jewelry, too) in some smooth-tongued merchant’s scheme. 1-4 it’s bogus 5 it’s bogus and Johnny Law thinks you’re in on it 6 actual money making opportunity returns d% profits in 3d4 months.
-16) Wake up stark naked in a random local temple. 1-3 the clerics are majorly pissed off 4-6 they smile and thank you for stopping by.
-17) Major misunderstanding with local authorities. Imprisoned until fines and bribes totaling d6 x 1,000gp paid. All weapons, armor, and magic items confiscated.
-18) Despite your best efforts, you fall head over heels for your latest dalliance. 75% chance your beloved is already married.
-19) When in a drunken stupor you asked your god(s) to get you out of some stupid mess. Turns out they heard you! Now as repayment for saving your sorry ass, you’re under the effects of a *quest* spell.
-20) The roof! The roof! The roof is on fire! Accidentally start a conflagration. Roll d6 twice. 1-2 burn down your favorite inn 3-4 some other den of ill repute is reduced to ash 5-6 a big chunk of town goes up in smoke. 1-2 no one knows it was you 3-4 your fellow carousers know you did it 5 someone else knows, perhaps a blackmailer 6 everybody knows.  
-
-
-
 ## Carousing in Wessex
-
-**Basic Carousing Rules:** Spend d6 x 100sp to earn that much XP. Then save versus CON or roll on the Carousing Mishaps table. If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
-
-### Carousing Mishaps (d20)
-
-1) Make a fool of yourself in public. Gain no XP. Roll Charisma check or gain reputation in this town as a drunken lout.
-
-2) Involved in random brawl. Roll Strength check or start adventure d3 hit points short.
-
-3) Minor misunderstanding with local authorities. Roll Charisma check. Success indicates a fine of 2d6 x 25gp. Failure or (inability to pay fine) indicates d6 days in the pokey.
-
-4) Romantic entanglement. Roll Wisdom check to avoid nuptials. Otherwise 1-3 scorned lover, 4-6 angered parents.
-
-5) Gambling losses. Roll the dice as if you caroused again to see how much you lose. (No additional XP for the second carousing roll.)
-
-6) Gain local reputation as the life of a party. Unless a Charisma check is failed, all future carousing in this burg costs double due to barflies and other parasites.
-
-7) Insult local person of rank. A successful Charisma check indicates the personage is amenable to some sort of apology and reparations.
-
-8) You couldn’t really see the rash in the candlelight. Roll Constitution check to avoid venereal disease.
-
-9) New tattoo. 1-3 it’s actually pretty cool 4 it’s lame 5 it could have been badass, but something is goofed up or misspelled 6 it says something insulting, crude or stupid in an unknown language.
-
-10) Beaten and robbed. Lose all your personal effects and reduced to half hit points.
-
-11) Gambling binge. Lose all your gold, gems, jewelry. Roll Wisdom check for each magic item in your possession. Failure indicates it’s gone.
-
-12) Hangover from hell. First day of adventuring is at -2 to-hit and saves. Casters must roll Int check with each spell to avoid mishap.
-
-13) Target of lewd advances turns out to be a witch. Save versus polymorph or you’re literally a swine.
-
-14) One of us! One of us! You’re not sure how it happened, but you’ve been initiated into some sort of secret society or weird cult. Did you really make out with an emu of was that just the drugs? Roll Int check to remember the signs and passes.
-
-15) Invest all your spare cash (50% chance all gems and jewelry, too) in some smooth-tongued merchant’s scheme. 1-4 it’s bogus 5 it’s bogus and Johnny Law thinks you’re in on it 6 actual money making opportunity returns d% profits in 3d4 months.
-
-16) Wake up stark naked in a random local temple. 1-3 the clerics are majorly pissed off 4-6 they smile and thank you for stopping by.
-
-17) Major misunderstanding with local authorities. Imprisoned until fines and bribes totaling d6 x 1,000gp paid. All weapons, armor, and magic items confiscated.
-
-18) Despite your best efforts, you fall head over heels for your latest dalliance. 75% chance your beloved is already married.
-
-19) When in a drunken stupor you asked your god(s) to get you out of some stupid mess. Turns out they heard you! Now as repayment for saving your sorry ass, you’re under the effects of a quest spell.
-
-20) The roof! The roof! The roof is on fire! Accidentally start a conflagration. Roll d6 twice. 1-2 burn down your favorite inn 3-4 some other den of ill repute is reduced to ash 5-6 a big chunk of town goes up in smoke. 1-2 no one knows it was you 3-4 your fellow carousers know you did it 5 someone else knows, perhaps a blackmailer 6 everybody knows.
 
 ## Drunk in Denethix - ASE Carousing Table
 
@@ -144,48 +57,7 @@ Rules are standard, pay your gold and roll a save vs. poison.  If you succeed yo
 | 33   | Fame - During your carousing you are “discovered” by some kind of talent agent.  Either you memoires got turned into a series of dime novels, or your singing voice is apparently “what’s in style” in Denethix’s burlesque houses.  However it happened you’re a minor celebrity.  You immediately receive 1D20x100 GP (left after a fair bit of lavish spending), a legion of irksome but adoring fans and a potential career change. |
 | 34   | Super Science – You drank that stuff on a dare, and it really worked out for you.  Some kind of ancient super serum now courses through your veins or maybe you’re now in the body of an ancient megabot.  Gain +2 to all Stats but develop a strain of overweening megalomania and begin trying to find a Wizard tower to call your own. |
 
-## **Fine Dining**
-
-
-
-Seeking out the best food and drink the city has to offer and enjoying it immensely. Risks primarily include stumbling into unwanted situations, eating something questionable, or offending influential cooks.
-
-Cost: D4 x 100 SP. Gain XP equal to cost.
-
-Test: Constitution Check
-
- 
-
-| **Roll** | **Mishap**                                                   |
-| -------- | ------------------------------------------------------------ |
-| 1        | Man, ratmen really do deserve their reputation as the finest cooks. Your meal was perfectly cooked, delicately seasoned, and the portions were just right. On the way to the bathroom, though, you accidentally looked into the kitchen. The owners don’t want word getting out the secret ingredient is human children, and they’re after you. |
-| 2        | Really, the pork chop *was* a bit dry, and you didn’t come here for dry pork chops, so you sent it back. Now one of the city’s most prominent chefs has sworn a blood feud with you. |
-| 3        | After the pre-dinner cocktail, the bottle of wine with the meal (excellent, really), and the chef’s recommended aperitif, the suggestion to head to a bar sounds *great*. Roll on the drinking mishaps table. |
-| 4        | People have been telling you to try half dwarf food for ages, and man are you glad you did, it was spicy and delicious. But you’re not so happy the next day, or the day after. -1 to all rolls due to gastro-intenstinal difficulties for two days. |
-| 5        | Your first foray into crabmen food was a great success! Beautifully plated, and despite your initial skepticism, the raw, aged meat was quite flavorful, and their noodles are to die for. But apparently it didn’t sit so well with you. -1 to all rolls for two days from food poisoning. |
-| 6        | While eating at the nicest Ratmen restaurant in the city, you overhear two prominent members of a major faction discussing their plans over dinner, and they notice you noticing. You’re not *sure* that people have been following you since, but you definitely think so. |
-| 7        | Tieflings don’t really have their own food culture, but damn they are good at fusion. Unfortunately, they must literally do something magical, as you now have some minor mutation. |
-| 8        | This quaint little lumberjack restaurant is so *authentic*. So authentic, in fact, that a fight breaks out in the middle of the dining room! Roll on the violence mishaps table. |
-| 9        | Those were the best pancakes you’ve ever had in your life! When you excitedly bring your friends back to check it out, you find nobody there and the place is all smashed up. |
-| 10       | No, no, it can’t be! Your favorite restaurant, it’s closed! The owner and cook just couldn’t afford the rent payments any more, and he doesn’t think he can start over somewhere without a loan. |
-| 11       | You unwisely decided to take on the monster melt - three feet and four pounds of meat, cheese, and bread, with all the fixins. The good news is, your next meal is free, because you finished. The bad news is that can’t fit into any of your clothes comfortably for a week. -1 to any dexterity related tasks due to lingering discomfort. |
-| 12       | In order to get a table at that secret pop-up restaurant, you had to promise a major favor to someone shady. You owe a job to a random NPC. Oh, and the food was alright, but the privilege of telling everyone that couldn’t get in how great it was was definitely worth it. |
-| 13       | Turns out you’re terribly allergic to something that was in that meal. Your max HP is reduced by 1 for a week as you recover. |
-| 14       | You send your compliments to the chef, and when they come out to personally thank you, well, your mutual passion for food turns into plain old mutual passion. Roll on the Sex mishaps table, but you have a new contact that is totally into you. |
-| 15       | On a whim, you try a new place, and it is absolutely amazing. Your new favorite restaurant. Ask the referee to place it in one of the districts as a place of interest and detail the owner/cook as an NPC. |
-| 16       | You overhear some mighty interesting things at that street food cart you love so much. Roll a rumor from the city-wide rumor table. |
-| 17       | A casual conversation over dinner turns into a disagreement, which turns into a fierce debate, and you just *know* you’re right, but you need proof. Roll on the Study mishaps table. |
-| 18       | Ugh, that was disgusting, how can these people eat this? Randomly determine one of the races of Fellhold - you can’t stomach their food, and you’ll even have trouble keeping it down to stave off starvation. |
-| 19       | Your palate has become too refined and jaded, and plain food just won’t do it for you anymore. Receive half the benefit from normal rations, or spend 1.5 times as much for fancy rations that meet your standards. This effect is cumulative if rolled again. |
-| 20       | What the hell is going on in the back room? Turns out this noodle shop is a front for a random conspiracy. |
-
-
-
 ## Carousing in marlinKo
-
-Carousing in marlinKo
-Thanks to Jeff Rients for initially inspiring this optional rule (and many similar).
-Adventuring parties often find themselves overburdened with an excess of wealth, which they may choose to rid themselves of through nights of excess and debauchery. In Marlinko, PCs may choose from a variety of pleasures based on the contrada that they choose to carouse in.
 
 In the Sullen Apiarian Contrada, PCs may treat themselves to luxurious visits to the bath-houses, partake in the lotus powder dens (an expensive but mild and effervescent high), and sample the craft beers of the Flaming Goat. Cost: 1d8x100 gp.
 
