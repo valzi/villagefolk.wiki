@@ -1,4 +1,4 @@
-# Gus L
+﻿# Gus L
 
 1. Before a session starts, choose: debauchery, lust, or violence. Then spend d6X100 SP.
 2. Save vs. CON. On a successful Save, gain XP equal to the SP spent on carousing. On failure, gain no XP. 
@@ -144,3 +144,6 @@
 | 18   | In love. 3 in 4 chance your beloved is already married. If so, the spouse seeks your harm. |
 | 19   | A god has taken control of your will and is forcing you to seek the completion of a task. |
 | 20   | Roll d6 twice. 1-2 burn down your favorite inn 3-4 burn another inn, tavern, or pleasure den 5-6 burn down a large section of town. 1-2 no one knows it was you 3-4 your carousing buddies know you did it 5 a possible blackmailer knows 6 everybody knows. |
+ 
+ 
+ 

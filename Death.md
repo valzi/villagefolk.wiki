@@ -30,3 +30,6 @@ Any Attribute loss is equal to the damage that was applied to CON.
 Severe bleeding or head trauma cause unconsciousness.
 
 
+ 
+ 
+ 

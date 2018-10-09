@@ -1,4 +1,4 @@
-# Art of Rigging
+﻿# Art of Rigging
 
 Riggers are crafters and modifiers of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers, some chemists. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
 
@@ -111,3 +111,6 @@ Components might include bits of plants or preserved animal bits that can suck, 
 
 
 
+ 
+ 
+ 

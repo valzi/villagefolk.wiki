@@ -31,3 +31,6 @@ A successful Saving Throw is a last chance to decrease or cancel a negative effe
 To make a **Saving Throw**, roll under half of the most relevant Attribute plus your level.
 
 **Saving Throw = [(Relevant Attribute+level)/2, rounded down]**
+ 
+ 
+ 

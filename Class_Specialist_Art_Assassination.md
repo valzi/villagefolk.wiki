@@ -1,4 +1,4 @@
-# Art of Assassination
+﻿# Art of Assassination
 
 You gain the *Read Mood* skill when you take your first *Assassination* template.
 
@@ -44,3 +44,6 @@ May recognize common, detectable poisons on a successful INT roll.
 
 
 
+ 
+ 
+ 

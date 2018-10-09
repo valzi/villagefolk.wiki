@@ -1,4 +1,4 @@
-# Carousing
+﻿# Carousing
 
 Eat a scone 
 
@@ -116,3 +116,6 @@ Apply wisdom mod
 | 98        | **Valuable Secret.** A treasure map, blackmail material, the location of a vitally important clue. |
 | 99        | **Improve Yourself.** The experience changed you for the better. Gain +1 to a random Stat. |
 | 100       | **True Love****.** Oh dear. It's mutual (because it's capital-T-True capital-L-Love). |
+ 
+ 
+ 

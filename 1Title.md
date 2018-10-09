@@ -1,4 +1,4 @@
-# Village Folk
+﻿# Village Folk
 
 By Michael R. Bacon
 
@@ -35,8 +35,4 @@ Skerples
 Type1Ninja
 
 Is your name missing? Let me know.
-
-
-
-
-
+ 

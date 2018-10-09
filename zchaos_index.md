@@ -133,3 +133,6 @@ Frog-tongued Demon: AC: -2, Hp: 50, HD: 9, Attk: 3 (claws 1d3/
 1d3, razor tongue 4d4), Cause Fear, Detect Invisibility (LL p. 30),
 Telekinesis (LL p. 40), XP: 3,110, treat as Demon, Hezrou, AEC p.
 111.
+ 
+ 
+ 

@@ -117,3 +117,6 @@ PCs do not take weapons from this list. They are only for NPCs.
 Normally, a player character starts with a Profession as a Skill and with the item listed, but not with the weapon listed.
 
 Taken from Skerples' blog "Coins and Scrolls": [1d100 Actually Medieval Professions](https://coinsandscrolls.blogspot.se/2017/06/osr-1d100-actually-medieval-professions.html.)
+ 
+ 
+ 

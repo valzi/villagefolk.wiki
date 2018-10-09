@@ -1,4 +1,4 @@
-
+﻿
 # Garden Wizard
 
 Everyone's favorite kind of [wizard](https://coinsandscrolls.blogspot.ca/2017/07/osr-class-wizards.html.) If you live in a feudal society where crop failure can result in total existence failure, having someone around who can talk to plants, move trees, and get crops to grow is incredibly valuable. Nobles sponsor them; up-and-coming merchants and landowners want to marry them. Peasants leave them gifts and come to them with all sorts of problems. Alone, among wizards, they are beloved.
@@ -94,3 +94,6 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 
 
 
+ 
+ 
+ 

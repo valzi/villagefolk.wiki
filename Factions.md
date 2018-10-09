@@ -10,3 +10,6 @@ A party's reputation with any one faction ranges from -5 to +5 and modifies the 
 
 
 
+ 
+ 
+ 

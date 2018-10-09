@@ -1,4 +1,4 @@
-# Martial Class: Ranger
+﻿# Martial Class: Ranger
 
 **A: Trophies, Monster Slayer **
 
@@ -42,3 +42,6 @@ Handle strange and unusual beast that have been subdued – Beasts must have les
 
 
 
+ 
+ 
+ 

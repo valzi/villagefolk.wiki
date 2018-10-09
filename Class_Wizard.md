@@ -1,4 +1,4 @@
-# Wizard
+﻿# Wizard
 
 When you first gain a Wizard template, you must choose a school. You cannot change schools later.
 
@@ -76,3 +76,6 @@ Learn up to 6 spells from your school’s spell list.
 
 
 
+ 
+ 
+ 

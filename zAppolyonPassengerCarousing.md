@@ -1,4 +1,4 @@
-## Wealthy Decadence
+﻿## Wealthy Decadence
 
 - XP is provided by curios and trophies.  Additional XP will be granted for making and keeping daring promises and completing specified goals.  Generally a major goal is worth 1,000 x current level XP and a minor 100 x current level. Curios and trophies will provide XP at GP value, though they are presumed to be used as gifts or placed into the character's private collections.
 - Carousing Rules - At least 1/2 of all money collected *must* be spent on carousing.  Maximum XP gained is still only 100 x LVL (with at least an equal amount of gold.) Excess wealth is wasted. 
@@ -25,3 +25,6 @@
 | 18      | +1 spell slot this session.                                  |
 | 19      | Start session with 1D4 less HP, but gain a +1 ATK.           |
 | 20      | Gain an extra-planar ally of HD equal to your Level.  Base loyalty of 8. |
+ 
+ 
+ 

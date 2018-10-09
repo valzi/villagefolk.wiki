@@ -1,4 +1,4 @@
-| **1D10** | **Who's my Hireling – HMS Apollyon**                         | **Profession/LVL**          | **Hireling Fobiles**                                         |
+﻿| **1D10** | **Who's my Hireling – HMS Apollyon**                         | **Profession/LVL**          | **Hireling Fobiles**                                         |
 | -------- | ------------------------------------------------------------ | --------------------------- | ------------------------------------------------------------ |
 | 1        | Stone Age dinosaur hunter/whaler. Loincloth, bolos and stone spear | Hunter  0/SPC1 (50%)        | Scares Easy (Moral -1 after 1st combat)                      |
 | 2        | Eskimo whaler. Thick furs (AC8), bone harpoon, dagger        | Hunter  0/SPC1 (25%)        | Sadistic (Will do creepy things )                            |
@@ -51,3 +51,6 @@
 | 49       | Frogling Whaler.  Short Sword, polearm                       | Local Frog 1                | Card Cheat                                                   |
 | 50       | Retired Scavanger. Leather armor, helmet crowbar, 10' pole   | Local 0/SPC 1(60%)          | Elderly (-1 STR, -1 CON, -1 DEX, +2 WIS)                     |
 |          |                                                              |                             |                                                              |
+ 
+ 
+ 
