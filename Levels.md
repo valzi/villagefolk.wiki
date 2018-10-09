@@ -38,3 +38,8 @@ Attack and HP also increase as shown on the Level Chart.
 | 8                | +9      | +3      | +1        |
 | 9                | +10     | +4      | +1        |
 | 10               | +11     | +4      | +1        |
+
+
+
+
+

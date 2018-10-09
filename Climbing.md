@@ -19,3 +19,8 @@ A PC's STR modifier modifies the result of the roll. Climbing equipment grants +
 If the climber fails, the referee should roll a D10 to see what percent of the climb is completed before the fall.
 
 > This is nearly the only roll I like to keep secret from my players. I like to roll it and cover the dice to create suspense, only revealing the roll after narrating the climb.
+
+
+
+
+

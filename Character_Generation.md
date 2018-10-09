@@ -6,7 +6,7 @@ Before the first party is created, roll a random *Race*. Every party member is a
 
 1. You may choose a race if it exists, is unlocked (by discovering something meaningful about its culture), and is neutral or friendly toward the current party.
 
-2. Roll **Attribute** scores. 3D6 six times, in order. Charisma, Constitution, Dexterity, Intelligence, Strength, Wisdom
+2. Roll **Attribute** scores. 3D6 six times, in order. Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma.
 
 3. Note Attribute score **Modifiers**. **ATR MOD** = (ATR Score÷3) – 3, rounding down. 
 

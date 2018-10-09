@@ -59,3 +59,6 @@ Benefit directly from beauty
 Charm anyone
 
 **Destiny:** Transform into a true monster and lose all humanity.
+
+
+
