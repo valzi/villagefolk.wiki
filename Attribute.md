@@ -2,34 +2,29 @@
 
 
 
-## Strength
+## Strength (STR)
 
 Muscle. Physical power.
 
-## Intelligence
-
-Mental precision, rationality, memory, concentration.
-
-## Wisdom
-
-Willpower, perception, intuition, instinct.
-
-## Dexterity
+## Dexterity (DEX)
 
 Agility, reflexes, balance, poise, speed.
 
-## Constitution
+## Constitution (CON)
 
 Health and stamina.
 
-## Charisma
+## Intelligence (INT)
+
+Mental precision, rationality, memory, concentration.
+
+## Wisdom (WIS)
+
+Willpower, perception, intuition, instinct.
+
+## Charisma (CHA)
 
 Personality, persuasiveness, deception, charm, provocation, intimidation.
 
-## Stealth
 
-Stealth = 5 + DEX MOD. 
 
-In a group, use the STEALTH of the least stealthy character.
-
-Check STEALTH to move silently, hide, or pickpocket.
