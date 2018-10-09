@@ -1,6 +1,6 @@
 # Campaign
 
-Everyone is a Jack or a Jill until another class has been unlocked.
+When starting a campaign, everyone is a Jack or a Jill until another class has been unlocked.
 
 Once a major feat is accomplished, a relevant class is unlocked. Access to a wizard's library, cutting open a recently dead wizard's skull, or conniving a wizard into tutelage might unlock the Wizard class, for example. 
 
