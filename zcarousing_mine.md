@@ -1,37 +1,36 @@
-1. Before a session starts (only in a settlement), choose: debauchery, lust, or violence. Then spend d6X100 SP.
-2. Save vs. CON. On a successful Save, gain XP equal to the SP spent on carousing. On failure, gain no XP. 
-3. Roll on the appropriate table.
+1. Before a session starts, choose: debauchery, lust, or violence.
+2. Then spend d6X100 SP to earn that much XP.
+3. Save versus CON or roll 1d20 on the appropriate table.
 
-# Gus L
-
-1. Before a session starts, choose: debauchery, lust, or violence. Then spend d6X100 SP.
-2. Save vs. CON. On a successful Save, gain XP equal to the SP spent on carousing. On failure, gain no XP. 
-3. Roll on the appropriate table.
+- Members of local organized crime may spend 50sp more per dice pip.
+- If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
+- If a character cannot afford their roll, they automatically fail the CON Save and only gain XP equal to half the money spent.
+- The d6 x 100 standard applies to villages only. Towns are worth d8 x 150 sp/xp and cities d10 x 200sp/xp. Hedonistic cities might be worth even more.
+- PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Loyalty Check.
 
 ## Debauchery
 
-| **D20** | **Debauchery**                                               |
-| ------- | ------------------------------------------------------------ |
-| 1       | -1 on all physical actions this session.                     |
-| 2       | Gain 50+2D20 SP (or 100+2D20 on a successful save)           |
-| 3       | No effect                                                    |
-| 4       | Addiction – Anytime you return to town you must (spending 50 SP x Level) on intoxicants.  If this is not possible, -2 on all rolls during the this session. |
-| 5       | Roll on an equipment table to see who you swapped clothing and equipment with (1D6) 1- Fighter/Cleric 2-Specialist 3 – Magic User 4- Passenger 5-Frogling 6-Roll Twice, pick your favorite.  On a failed save this may include any magical or special equipment, on a successful save it includes only simple equipment. |
-| 6       | Gambling -  Lose LevelX1D4x50 additional SP. On a failed carousing save this can include a debt, while on a successful save you only lose money you have. |
-| 7       | Gain 1D6/2+levelx100 XP.                                     |
-| 8       | -1 to initiative for the this session                        |
-| 9       | On a successful save, nothing. On a failure -1 reputation with whichever faction you like least. |
-| 10      | Transformation - Randomly swap 1D4 points between two random statistics.  On a successful save this swap cannot reduce a statistic below ‘3’, on a failed save it can, causing death. |
-| 11      | Your tastes now require double investment on future carousing rolls. |
-| 12      | This Session reroll one roll of your choice.                 |
-| 13      | Partial paralysis – Dexterity and Strength are reduced to “6” for the this session. Save vs.  CON (with a +4 if you succeeded in your carousing roll) or it’s permanent. |
-| 14      | Gain 1 point of reputation with a random faction.            |
-| 15      | Roll a Save vs DEX (with a +4 if you succeeded in your carousing roll) or be captured by a faction. If in jail, spend 100 SP per 10% cumulative chance of getting out per session or remove a reputation point with the settlement. |
-| 16      | An odd magical trinket is now yours. It might be cursed. It might be blessed. |
-| 17      | Suffer partial blindness this session (-2 to hit rolls.) On a failed carousing save, Save vs CON or it’s permanent. |
-| 18      | Gain 1D10X25 SP.                                             |
-| 19      | Lose all treasure and coin, and suffer -1 HP maximum per Level this session. |
-| 20      | You know the answer to one question about something supernatural. Negotiate with the GM. |
+| 1    | *Gambling/Theft* Gain 1D10X25 SP.                            |
+| ---- | ------------------------------------------------------------ |
+| 2    | *Gambling/Theft/Performance* Gain 50+2D20 SP (or 100+2D20 on a successful save.) |
+| 3    | *Realization*. Gain (1D3+level)x100 XP.                      |
+| 4    | Reinvigorated/ Reroll one roll of your choice this session.  |
+| 5    | Gain 1 point of reputation with a random faction.            |
+| 6    | An odd magical trinket is now yours.                         |
+| 7    | *Vision*. You know the answer to one question about something supernatural. Ask the GM now. |
+| 8    | No effect.                                                   |
+| 9    | *Mugged*. Lose all treasure and carried currency. Suffer -1 HP maximum per Level this session. |
+| 10   | Insulting Behavior - Roll a Save vs DEX or anger a faction and be captured. If the faction accepts bribes, spend 100 SP per 10% cumulative chance of getting out per session (starting with the next one) or remove a reputation point with the settlement to do the same. Play a different character this session. |
+| 11   | Partial paralysis – Dexterity and Strength are reduced to “6” for this session. Save vs.  CON or it’s permanent. |
+| 12   | Roll on an equipment table to see who you swapped clothing and equipment with (1D6) 1- Fighter 2-Specialist 3 – Magic User 4- Aristocrat 5-Other Race 6-Roll Twice, pick your favorite.  On a failed save this may include any magical or special equipment, on a successful save it includes only simple equipment. |
+| 13   | -1 to initiative for the this session.                       |
+| 14   | -1 on all physical actions this session.                     |
+| 15   | Transformation - Randomly swap 1D4 points between two random statistics.  On a successful save this swap cannot reduce a statistic below ‘3’, on a failed save it can, causing death. |
+| 16   | Suffer partial blindness this session (-2 to hit rolls.) Save vs CON or it’s permanent. |
+| 17   | Your tastes now require double investment on future carousing rolls. |
+| 18   | Gambling -  Lose LevelX1D4x50 additional SP. On a failed carousing save this can include a debt, while on a successful save you only lose money you have. |
+| 19   | Addiction – Anytime you return to town you must (spending 50 SP x Level) on intoxicants.  If this is not possible, -2 on all rolls during that session. |
+| 20   | On a successful save, nothing. On a failure -1 reputation with whichever faction you like least. |
 
 ## Lust
 

@@ -118,7 +118,7 @@
 * If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
 * If a character cannot afford their roll, they automatically fail the CON Save and only gain XP equal to half the money spent.
 * The d6 x 100 standard applies to villages only. Towns are worth d8 x 150 sp/xp and cities d10 x 200sp/xp. Hedonistic cities might be worth even more.
-* PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC but only on a successful loyalty check.
+* PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Loyalty Check.
 
 ### Carousing Mishaps
 
