@@ -6,6 +6,8 @@
 
 3d20/2 means roll 3 twenty-sided dice, add the results together, and divide that result by 2 (rounding down.) 
 
+*Rolling under* a number means "rolling under or equal to" the number.
+
 ## Checks
 
 Sometimes, the referee might ask a player character to make a check against a stat to determine if a character accomplishes a task. For example, STR might be checked to attempt to push a heavy or stuck object, and Wisdom might be used to notice a hidden detail.
@@ -37,12 +39,3 @@ A successful Saving Throw is a last chance to decrease or cancel a negative effe
 To make a **Saving Throw**, roll under half of the most relevant Attribute plus your level.
 
 **Saving Throw = [(Relevant Attribute+level)/2, rounded down]**
-
- 
-
- 
-
- 
-
- 
- 
