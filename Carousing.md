@@ -86,3 +86,4 @@
 | 19      | Supernatural patron for as long as you like. -3 to all reaction rolls. Fight on for 1D6/2 rounds after death or serious injury as if uninjured. |
 | 20      | Check INT to gain +1  ATK.                                   |
  
+ 

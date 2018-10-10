@@ -38,3 +38,4 @@ AC 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20’), ML 12
  
  
  
+ 

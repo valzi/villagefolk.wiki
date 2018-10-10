@@ -19,3 +19,4 @@ Standard ways to earn reputation with a faction include:
 * Friends and Enemies. Reputation has a cascading effect, as factions are allied and opposed to each other, in general, for every two points of reputation with one faction a positive and negative point of ‘unearned’ reputation is added with other factions.  This sort of reputation is of course capped at the level an organization demands “Loyalty” from its adherents as an individual may only be loyal to one faction at a time.
 
  
+ 

@@ -12,3 +12,4 @@ The player who cast the spell rolls a d4. On a 1, the spell's effect ends this r
  
  
  
+ 
