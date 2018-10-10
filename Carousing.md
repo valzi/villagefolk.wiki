@@ -87,3 +87,4 @@
 | 20      | Check INT to gain +1  ATK.                                   |
  
  
+ 

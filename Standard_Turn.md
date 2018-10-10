@@ -27,3 +27,4 @@ When the party is noisy, roll an additional time but only apply the second roll 
  
  
  
+ 

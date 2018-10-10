@@ -7,3 +7,4 @@
 - Emphasis on a campaign about a stable/gang of characters and about the world rather than about playing the same character from one session to the next.
 
  
+ 
