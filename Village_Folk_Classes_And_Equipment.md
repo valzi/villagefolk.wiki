@@ -1,4 +1,4 @@
-﻿# Village Folk
+# Village Folk: Classes and Equipment
 
 By Michael R. Bacon
 
@@ -35,4 +35,6 @@ Skerples
 Type1Ninja
 
 Is your name missing? Let me know.
+
  
+

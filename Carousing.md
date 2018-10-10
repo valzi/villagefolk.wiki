@@ -25,8 +25,8 @@
 | 8    | No effect.                                                   |
 | 9    | *Mugged*. Lose all treasure and carried currency. Suffer -1 HP maximum per Level this session. |
 | 10   | *Insulting*. Roll a Save vs DEX or anger a faction and be captured. If the faction accepts bribes, spend 100 SP per 10% cumulative chance of getting out per session (starting with the next one) or remove a reputation point with the settlement to do the same. Play a different character this session. |
-| 11   | *Hangover/Drug*. Dexterity and Strength are reduced to “6” for this session. Save vs.  CON or it’s permanent. |
-| 12   | *Disguise/Dress-up/Romance*. You swapped clothing and equipment with (1D6) 1- Fighter 2-Specialist 3 – Magic User 4- Aristocrat 5-Other Race 6-Roll Twice, pick your favorite.  On a failed save this may include any magical or special equipment, on a successful save it includes only simple equipment. |
+| 11   | *Drug/Experiment*. Dexterity and Strength are reduced to “6” for this session. Save vs.  CON or it’s permanent. |
+| 12   | *Disguise/Dress-up/Romance*. You swapped clothing and equipment with (1D6) 1. Fighter 2. Specialist 3. Magic User 4. Aristocrat 5. Other Race 6. Roll Twice, pick your favorite.  On a failed save this may include any magical or special equipment, on a successful save it includes only simple equipment. |
 | 13   | *Hangover/Drug.* -1 to initiative for the this session.      |
 | 14   | *Exhaustion/Hangover/Drug*. -1 on all physical actions this session. |
 | 15   | *Transform/Experiment*. Randomly swap 1D4 points between two random statistics.  On a successful save this swap cannot reduce a statistic below ‘3’, on a failed save it can, causing death. |
@@ -65,7 +65,7 @@
 
 | **D20** | **Violence**                                                 |
 | ------- | ------------------------------------------------------------ |
-| 1       | Roll 1D4  1 – Hideous facial scarring (-1 CHA), 2 – Gouged eye (-1 to ranged ATK), 3 – Impressive scar (+1 CHA),   4 – Missing ear (-1 to Listen checks) |
+| 1       | Roll 1D4  1. Hideous facial scarring (-1 CHA) 2. Gouged eye (-1 to ranged ATK) 3. Impressive scar (+1 CHA). 4. Missing ear (-1 to Listen checks). |
 | 2       | Heal 1HP for every living creature you kill in melee combat.  Debt to evil spirit. |
 | 3       | Joined gang. Gang size is 2D10 and will provide level 0 Henchmen, but expect 50 SP per session or violent removal. Paying 100 SP per session grants access to LVL 1 Specialist Henchmen who must still be hired. |
 | 4       | Should you fail to kill an opponent in a Session, the Session afterwards you will roll all rolls at -1. |
@@ -85,6 +85,4 @@
 | 18      | 1D10x25 SP.                                                  |
 | 19      | Supernatural patron for as long as you like. -3 to all reaction rolls. Fight on for 1D6/2 rounds after death or serious injury as if uninjured. |
 | 20      | Check INT to gain +1  ATK.                                   |
- 
- 
  

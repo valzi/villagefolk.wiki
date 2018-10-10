@@ -31,12 +31,13 @@ Before the first party is created, roll a random *Race*. Every party member is a
 
 7. **Name** character.
 
-8. The party shares a debt of 10,000 SP. Ask the Referee about your Debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your debt as an initiation cost.
+8. The party shares a debt of 10,000 SP. Ask the Referee about your Debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your share of the debt as an initiation cost.
 
-9. Ask the Referee about your Rival. The Referee has rolled or will roll a rival character who is also leading expeditions for treasure.
 
 
 
  
+
  
+
  

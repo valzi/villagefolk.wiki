@@ -6,7 +6,7 @@ Patrons may be expected to take great offense at being sought out without offer 
 
 # Patronage
 
-Brand new devotees of a **Patron** take the Patron's **Pledge** and are given the Patron's **Paraphernalia** to allow them to show their allegiance, when circumstances require.
+Brand new devotees of a **Patron** take the Patron's **Pledge** and are given the Patron's **Paraphernalia** to allow them to show their allegiance, when circumstances require. A character may only be Pledged to one Patron at a time. 
 
 Breaking the Pledge requires atonement, or in more serious cases, expulsion and/or retaliation.
 
@@ -63,5 +63,7 @@ Charm anyone
 
 
  
+
  
+
  
