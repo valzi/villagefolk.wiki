@@ -2,7 +2,7 @@
 
 ## Light
 
-In light, PCs may not surprise monsters or NPCs.
+In light, PCs may not surprise monsters or NPCs except in special circumstances, such as an ambush or if an entire party is stealthily moving through a jungle.
 
 ## Darkness
 
@@ -53,9 +53,9 @@ Instead of attacking HP on a surprise round, foes should do other things.  They 
 
 
  
+
  
+
  
- 
- 
- 
+
  

@@ -1,4 +1,10 @@
-# Rolls
+# Dice
+
+## Notation
+
+1d6-1 means roll 1 six-sided die and subtract 1.
+
+3d20/2 means roll 3 twenty-sided dice, add the results together, and divide that result by 2 (rounding down.) 
 
 ## Checks
 
@@ -12,7 +18,7 @@ Boons and Banes only apply to d20 rolls.
 
 When making a roll in an advantageous circumstance, the player gains a Boon. When making a roll in a disadvantageous circumstance, the player gains a Bane. 
 
-Each Bane or Boon is a d6. 
+Each Bane or Boon is 1d6. 
 
 Of all the Boons rolled, the highest number is subtracted from a roll's result.
 
@@ -31,10 +37,10 @@ A successful Saving Throw is a last chance to decrease or cancel a negative effe
 To make a **Saving Throw**, roll under half of the most relevant Attribute plus your level.
 
 **Saving Throw = [(Relevant Attribute+level)/2, rounded down]**
+
  
+
  
+
  
- 
- 
- 
- 
+

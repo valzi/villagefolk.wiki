@@ -6,23 +6,25 @@
 
 ## Spending Reputation
 
-Gaining access to better equipment and hiring competent henchman.
+Reputation points, wagering or spending them for boons.
 
-Reputation is a currency, and the greater reputation one has with a faction the more likely that faction is two help.  There are generally two ways to use Reputation points, wagering or spending them for boons. Wagering means that the character presents his or her credentials as a friend or member of the faction and asks for a boon.  The GM makes a reaction roll adding or subtracting any reputation over/under the number required to buy access to a specific boon and any Charisma bonus or penalty.  On a result better then ‘neutral’ (8 or above) the petition is granted and the reputation point preserved.  On a roll of neutral or less (7 or less) the character has offended the faction and loses the reputation point without gaining any benefit.
+ Wagering: 
+1. prove friendship or membership of the faction and ask for a Boon. 
+2. Reaction roll. On a result of 8 or higher, the Boon is granted and the reputation point preserved. On a roll of 7 or less, offend the faction and lose the reputation point.
 
-Purchasing boons with reputation is easier, a point of reputation may be exchanged for the boon once the character has enough reputation to qualify. Once in possession of a boon reputation may be spent in lieu of gold to hire henchmen, obtain spells or purchase items at a value of 1,000 GP per point of reputation spent (thus a suit of full plate costs 3 reputation points).  Once gained boons can only be lost if the character drops below a reputation of one with the faction, or renounces it. 
+Purchase boon with reputation. Once in possession of a boon, reputation may be spent in lieu of gold to hire henchmen, obtain spells or purchase items at a value of 1,000 GP per point of reputation spent. Once gained, boons can only be lost if the character drops below a reputation of one with the faction, or renounces it. 
 
 Specific boons vary from faction to faction, and their quality does as well, but general types are as follows from easiest to hardest to obtain:
 
-**Information:**  Access to the knowledge and rumors available to the faction.  This almost always includes sage services, though the ability of faction sages will depend on the type of knowledge sought and the nature of the faction.  I.E. Vory sages will be able to cheaply and easily provide information on poisons, but are unlikely to be much help in unraveling diabolic spells scrolls.
+**Information:**  Access to the knowledge and rumors available to the faction.
 
 **Armory and Equipment:** Access to the specialized equipment of the faction including higher quality weaponry and armor then is normally available.
 
-**Normal Henchmen:**  1st level henchman capable of leveling, with appropriate skills and equipment related to the faction may be hired for 50GP a session these henchmen have a base loyalty of 7 as opposed to 5.  If too many faction henchmen die or if they are used callously it may affect the character’s reputation with the faction.
+**Normal Henchmen:**  1st level henchman capable of leveling, with appropriate skills and equipment of the faction may be hired for 50 SP per session. These henchmen have a base loyalty of 7 instead of 5. If too many faction henchmen die or if they are used callously, it will damage reputation with the faction.
 
-**Intervention:** Faction leaders will intervene with other factions on behalf of the character to protect them from repercussions, arrange meetings or negotiate deals.
+**Intervention:** Faction leaders will intervene with other factions on behalf of the character to protect the character, arrange meetings, or negotiate deals.
 
-**Spells:** Faction will provide access to its unique spell knowledge and instruction in special magical disciplines
+**Spells:** access to its unique spell knowledge and instruction in special magical disciplines.
 
 **Specialists and Craftsmen:** The ability to use faction prestige to have the best sorts of equipment and armaments manufactured or procured.  It also includes faction specialists such as enchanters or healers. 
 

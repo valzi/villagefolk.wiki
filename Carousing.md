@@ -2,7 +2,7 @@
 
 # Carousing
 
-1. Before a session starts, you may carouse. Choose debauchery, lust, or violence.
+1. If you are in a settlement at the start of a session, you may carouse before you do anything else. Choose debauchery, lust, or violence.
 2. Then spend d6X100 SP to earn that much XP.
 3. Save versus CON or roll 1d20 on the appropriate table.
 
@@ -85,6 +85,6 @@
 | 18      | 1D10x25 SP.                                                  |
 | 19      | Supernatural patron for as long as you like. -3 to all reaction rolls. Fight on for 1D6/2 rounds after death or serious injury as if uninjured. |
 | 20      | Check INT to gain +1  ATK.                                   |
+
  
- 
- 
+
