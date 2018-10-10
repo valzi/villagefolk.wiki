@@ -1,8 +1,8 @@
 ﻿
 
-# Carousing
+## Carousing
 
-1. If you are in a settlement at the start of a session, you may carouse before you do anything else. Choose debauchery, lust, or violence.
+1. Choose debauchery, lust, or violence.
 2. Then spend d6X100 SP to earn that much XP.
 3. Save versus CON or roll 1d20 on the appropriate table.
 
@@ -12,7 +12,7 @@
 - The d6 x 100 standard applies to villages. Towns are worth d8 x 100 SP/XP and cities d10 x 100 SP/XP. Hedonistic cities are worth d10x200 SP/XP.
 - PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Loyalty Check.
 
-## Debauchery
+### Debauchery
 
 | 1    | *Gambling/Theft* Gain 1D10X25 SP.                            |
 | ---- | ------------------------------------------------------------ |
@@ -36,7 +36,7 @@
 | 19   | *Addiction* Anytime you return to town you must (spending 50 SP x Level) on intoxicants.  If this is not possible, -2 on all rolls during that session. |
 | 20   | *Vandalism/loose tongue/public display/performance* On a successful save, nothing. On a failure -1 reputation with whichever faction you like least. |
 
-## Lust
+### Lust
 
 | **D20** | **Lust**                                                     |
 | ------- | ------------------------------------------------------------ |
@@ -61,7 +61,7 @@
 | 19      | Lose all easily sellable wealth (not equipment.)             |
 | 20      | You purchased a small but vicious animal that can fit in a small sack or purse. Stats: 3 HP, +1 ATK. |
 
-## Violence
+### Violence
 
 | **D20** | **Violence**                                                 |
 | ------- | ------------------------------------------------------------ |
@@ -89,3 +89,4 @@
  
 
  
+
