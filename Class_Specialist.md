@@ -4,6 +4,8 @@ Starting Equipment: leather armor, lockpicks, dagger
 
 You gain +1 Stealth for each *Specialist Art* you possess.
 
+## Templates
+
 **A: Take a 1 template from any Art** and gain **Silent Movement**.
 
 **B: Take a 1 or 2 template from any Art**.
@@ -19,12 +21,12 @@ Stealth checks that attempt to do no more than move silently usually succeed wit
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

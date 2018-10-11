@@ -1,17 +1,24 @@
 # Class: Philosopher
 
+You gain +2 to Save vs Fear for each Philosopher template you possess.
+
 Starting Equipment: 3 books (any subjects), ink, quill, paper
+
+## Templates
+
 **A: Book Learning, Literacy**
 **B: Obscure Knowledge**
 **C: Deep Learning, Educated Guess**
 **D. A Reputation for Wisdom**
 
-You gain +2 to Save vs Fear for each Philosopher template you possess.
+
 
 ## Book Learning
+
 Choose a Skill from the following list or suggest your own: Surgery, Botany, Zoology, Folklore, Religion, Poetry, Literature, Navigation.
 
 ## Literacy
+
 You are skilled at reading and writing. Your letters can allow for Charisma tests at a distance. You can roll to see the intentions of an author, the delicate themes of a poem, and the inconsistencies in a complex text. To most people this is a kind of sorcery.
 
 ## Obscure Knowledge
@@ -34,12 +41,12 @@ Once per session, you can give a well-reasoned command to almost anyone and they
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

@@ -1,12 +1,14 @@
-﻿# Martial Class: Ranger
+# Martial Class: Ranger
+
+Starting Equipment: Shortbow
+
+## Templates
 
 **A: Trophies, Monster Slayer **
 
 **B: Animal Companion, Bait**
 
 **C: Advantageous Terrain, Tracking**
-
-Starting Equipment: Shortbow
 
 ## Trophies
 
@@ -43,12 +45,12 @@ Handle strange and unusual beast that have been subdued – Beasts must have les
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

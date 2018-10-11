@@ -2,19 +2,17 @@
 
 For every Gunner template you have, increase your HP by 1.
 
-A: Marksman, Quick Reload.
-
-B: Sniper, Quickdraw
-
-C: Bullet Terror, Under Your Pillow
-
-D: Dead-eye
-
 Starting Equipment:  1 pistol, rifle or blunderbuss, 1 powder horn, dagger 
 
-## Under Your Pillow 
+## Templates
 
-Choose a type of gun that your party has observed or that is on the equipment list. You may attempt a Combat Manuever and make an Attack on the same combat round. 
+**A: Marksman, Quick Reload.**
+
+**B: Sniper, Quickdraw**
+
+**C: Bullet Terror, Under Your Pillow**
+
+**D: Dead-eye**
 
 ## Marksman
 
@@ -34,25 +32,30 @@ When braced and spending 2 rounds to prepare, receive +1 damage per damage die f
 
 If no one is looking in your direction, you can draw your gun and shoot it before they have a chance to react (granting you surprise.) This does not grant the party surprise.
 
+## Bullet-terror
+
+If you make a charge attack (or any other startling attack) with a gun and kill your target, enemies who can see the attack must Check Morale.
+
+## Under Your Pillow 
+
+Choose a type of gun that your party has observed or that is on the equipment list. This is, permanently, your best friend. You may do BOTH of the following on the same combat round while wielding that weapon:
+
+- Attempt a Combat Maneuver
+- make an Attack 
+
 ## Dead-Eye
 
 An ATK roll of 1 with a firearm will do x3 damage.
 
 +1 damage to all firearm damage dice. (This counts toward exploding damage.)
 
-## Bullet-terror
-
-If you make a charge attack (or any other startling attack) with a gun and kill your target, enemies who can see the attack must Check Morale.
-
-
+ 
 
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
+

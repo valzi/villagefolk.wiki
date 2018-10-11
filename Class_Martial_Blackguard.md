@@ -1,24 +1,24 @@
 # Martial Class: Blackguard
 
-You get +3 Naked HP for every Blackguard template you possess. You get +1 Stealth for every two Blackguard templates you possess.
+You get **+3 Naked HP** (see below) for every Blackguard template you possess.
 
-Starting Equipment: battleaxe, ugly scars
+**Starting Equipment**: battleaxe, ugly scars
 
-Templates
+## Templates
 
-A Rage, Demoralizing
+**A Rage, Demoralizing**
 
-B Feat of Strength
+**B Feat of Strength**
 
-C Wicked
+**C Wicked**
 
-D Cleave, Double Rage
+**D Cleave, Double Rage**
 
-**Naked HP**
+## Naked HP
 
 This increases your maximum HP, but only if you are unarmored. (Shields don't count as armor.) 
 
-**Rage**
+## Rage
 
 Anytime you take damage in combat you enter a rage. While in a rage, you have +1 Attack, +1 Damage, and are immune to pain and fear.
 
@@ -28,34 +28,34 @@ You cannot stop fighting until you kill, subdue, or drive off all enemies. If on
 
 Alternatively, you can will yourself to stop raging with a 1-in-6 chance of success, once per round. 
 
-**Demoralizing**
+## **Demoralizing**
 
 Enemies who have a morale score of anything lower than 12 gain a penalty to their morale rolls equal to the number of Blackguard templates you possess.
 
-**Feat of Strength**
+## **Feat of Strength**
 
 Your Strength score is 20 for 1 round, once per day.
 
-**Wicked**
+## **Wicked**
 
 Your ATK score is two points higher when attacking a target who has HD less than or equal to your level -2.
 
-**Cleave**
+## **Cleave**
 Whenever you reduce a creature to 0 HP with an attack, you can make another attack with the same weapon against another creature in range.
 
-**Double Rage**
+## **Double Rage**
 
 While in a rage, you now have +2 Attack, +2 Damage, and are immune to pain and fear.
 
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

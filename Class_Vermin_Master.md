@@ -1,15 +1,18 @@
 # Class: Vermin Master
 
-For every Vermin Master template you have, you can call five vermin per
-day. Each vermin has HP 1, Defense 0, Movement 5.
+For every Vermin Master template you have, you can call five vermin per day. Each vermin has HP 1, Defense 0, Movement 5.
 
-A: Vermin Friend, Vermin Commander
+Starting Equipment: 
 
-B: Psychic Impressions, Vermin Blessing
+## Templates
 
-C: Summon Dire Vermin, Transfer Affliction
+**A: Vermin Friend, Vermin Commander**
 
-D: Vermin Form, +20 Vermin Cap
+**B: Psychic Impressions, Vermin Blessing**
+
+**C: Summon Dire Vermin, Transfer Affliction**
+
+**D: Vermin Form, +20 Vermin Cap**
 
 **Vermin Friend**
 
@@ -48,12 +51,12 @@ Your Vermin Cap increases by an extra 20. The total is now 40.
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

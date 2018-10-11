@@ -6,6 +6,10 @@ As you level, you will gain spells from your school’s spell list. You can lear
 
 You gain +1 Magic Die (MD) and +1 Spell Slot for each Wizard template you possess, to a maximum of 4 each.
 
+Starting Equipment: spellbook, ink, quill. Some wizard schools may give additional items.
+
+## Templates
+
 **A: +2 Spells (roll 1D6 on your spell list), Spell Breeding**
 
 **B: +1 Spell (roll 1D8 on your spell list), Book Casting**
@@ -13,8 +17,6 @@ You gain +1 Magic Die (MD) and +1 Spell Slot for each Wizard template you posses
 **C: +1 Spell (roll 1D10 on your spell list), Friendly Spell**
 
 **D: Master of Magics**
-
-Starting Equipment: spellbook, ink, quill. Some wizard schools may give additional items.
 
 ## **Spell Breeding**
 
@@ -77,12 +79,12 @@ Learn up to 6 spells from your school’s spell list.
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

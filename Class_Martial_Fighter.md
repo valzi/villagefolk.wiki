@@ -2,6 +2,10 @@
 
 For every Fighter template you have, increase your HP by 1.
 
+Starting Equipment: Medium Weapon (melee or ranged), Light Weapon (melee or ranged), ammo for chosen weapons, Leather Armor
+
+## Templates
+
 **A: Notches, Tricky**
 
 **B: Cleave, +2 ATK**
@@ -10,7 +14,7 @@ For every Fighter template you have, increase your HP by 1.
 
 **D: Tactician**
 
-Starting Equipment: Medium Weapon (melee or ranged), Light Weapon (melee or ranged), ammo for chosen weapons, Leather Armor
+
 
 ## **Notches**
 
@@ -36,17 +40,17 @@ Whenever you win a fight against challenging foes, people who don't like you mak
 
 ## Tactician
 
-Once per combat, either negate a successful attack roll against you or turn a missed attack roll you made into a successful hit.
+Once per combat, either negate a failed Defense roll or turn a missed attack roll you made into a successful hit.
 
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+
