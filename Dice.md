@@ -40,16 +40,10 @@ To make a **Saving Throw**, roll under half of the most relevant Attribute plus 
 
 **Saving Throw = [(Relevant Attribute+level)/2, rounded down]**
 
-
-
 ## Saving Throws Option 2
 
 A successful Saving Throw is a last chance to decrease or cancel a negative effect.
 
-To make a **Saving Throw**, roll under the most relevant Attribute, with one bane. (Mark this on your character sheet as *Saving Throws: -1*) Remove the Bane at level 2. 3. Add a Boon each level after that.
-
-> This makes Saving Throws at level 1 about 1-2 points harder than standard B/X. I'm fine with that. Saving Throws are rolled when a character has really *already* failed at avoiding a negative effect.
-
-## Saving Throws Option 3
+To make a **Saving Throw**, roll under your Saving Throw number.
 
 A character's Saving Throw is 4+Level. A monster's Saving Throw is 4+HD. 

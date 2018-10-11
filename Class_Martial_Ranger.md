@@ -10,6 +10,8 @@ Starting Equipment: Shortbow
 
 **C: Advantageous Terrain, Tracking**
 
+**D: Beast Taming**
+
 ## Trophies
 
 You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual.
@@ -40,7 +42,7 @@ You have a Boon on checks to find food in the wilderness.
 
 ## Beast Taming
 
-Handle strange and unusual beast that have been subdued – Beasts must have less HD than handler and handler must take 1 week per HD of the beast and pass a Wisdom check in order to successfully tame a beast, even after it is subdued.
+Handle a strange and unusual beast that has been subdued. Beasts must have fewer HD than the your level and you must spend 1 week per HD of the beast and pass a Wisdom check in order to successfully tame a beast, even after it is subdued.
 
 
 

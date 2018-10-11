@@ -11,15 +11,13 @@ Starting Equipment: 3 books (any subjects), ink, quill, paper
 **C: Deep Learning, Educated Guess**
 **D. A Reputation for Wisdom**
 
-
-
 ## Book Learning
 
-Choose a Skill from the following list or suggest your own: Surgery, Botany, Zoology, Folklore, Religion, Poetry, Literature, Navigation.
+Choose a Skill from the following list or suggest your own: Surgery, Botany, Zoology, Folklore, Religion, Poetry, Literature, Language, Navigation.
 
 ## Literacy
 
-You are skilled at reading and writing. Your letters can allow for Charisma tests at a distance. You can roll to see the intentions of an author, the delicate themes of a poem, and the inconsistencies in a complex text. To most people this is a kind of sorcery.
+You are skilled at reading and writing. Your letters can allow for Charisma Checks at a distance. You can roll to see the intentions of an author, the delicate themes of a poem, and the inconsistencies in a complex text. To most people this is a kind of sorcery.
 
 ## Obscure Knowledge
 Once per session, you can declare something is true because you read it in a book. The base chance of the thing actually being true is 50%. There has to be a plausible way you could know about it from reading books (new discoveries, minor details, and personal secrets are unlikely.) You don't know whether or not it is true right away; the GM will roll when it matters. You might only be partially correct, but you won't be catastrophically wrong unless absolutely necessary. If you declare that bugbears fear albino goats, they will either fear albino goats or be indifferent to albino goats. They won't be driven into a murderous rage by them. If you have access to a library of 50 books, the base chance increases to 80%.

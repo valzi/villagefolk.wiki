@@ -10,7 +10,7 @@ Starting Equipment: *see the Thief Class* and a fancy outfit.
 
 ## Evaluate
 
-You know the market value of any mundane item. Unique items may require an intelligence test to evaluate.
+You know the market value of any mundane item. Unique items may require an INT Check to evaluate.
 
 ## Winning Smile
 
@@ -35,12 +35,12 @@ Once per session, you can remove one non-obvious item from a person that mostly 
 
 
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+

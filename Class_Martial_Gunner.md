@@ -26,7 +26,7 @@ Reloading a firearm only requires one round.
 
 ## Sniper
 
-When braced and spending 2 rounds to prepare, receive +1 damage per damage die for the first shot. (This counts toward exploding damage.)
+When bracing your body against a stable object and spending 2 rounds to prepare, receive +1 damage per damage die for the first shot. (This counts toward exploding damage.)
 
 ## Quickdraw
 
