@@ -1,12 +1,14 @@
 # Dice
 
+## Rolling Under
+
+*Rolling under* a number means "rolling under or equal to" the number.
+
 ## Notation
 
 1d6-1 means roll 1 six-sided die and subtract 1.
 
 3d20/2 means roll 3 twenty-sided dice, add the results together, and divide that result by 2 (rounding down.) 
-
-*Rolling under* a number means "rolling under or equal to" the number.
 
 ## Checks
 
@@ -32,25 +34,11 @@ Banes and Boons cancel each other, so only Banes or only Boons will be added to 
 
 Whenever *any value* must be rounded, round down.
 
-## Saving Throws - 2 Values (Option 1)
+## Saving Throws
 
-A successful Saving Throw is a last chance to decrease or cancel a negative effect.
+A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect.
 
-To make a **Saving Throw**, roll under your Saving Throw number.
-
-Saving Throws increase by 1 at level 3, 5, 7, 9 and 11.
-
-Fighter: Physical 6, Will 4.
-
-Magic-User: Physical 4. Will 6.
-
-Thief: Physical 4. Will 4.
-
-## Saving Throws - Single Value (Option 2)
-
-A successful Saving Throw is a last chance to decrease or cancel a negative effect.
-
-To make a **Saving Throw**, roll under your Saving Throw number.
+To make a Saving Throw, roll under your Saving Throw number.
 
 Any character's Saving Throw starts at 5.
 
@@ -58,11 +46,12 @@ Saving Throws increase by 1 at level 3, 5, 7, 9 and 11.
 
 ### Saving Throw Boons
 
-Some class archetypes have a Boon to a broad category of saving throws.
+Most classes have a Boon to a broad category of Saving Throws.
 
-Fighter: Boon against saves against physical damage.
+Here are the most common classes:
 
-Magic-User: Boon for saves against magic & magical devices.
+* Fighter: Boon against saves against physical damage.
 
-Thief: Boon for Saves against non-magical devices.
+* Magic-User: Boon for saves against magic & magical devices.
 
+* Thief: Boon for Saves against non-magical devices.
