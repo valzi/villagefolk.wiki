@@ -24,7 +24,7 @@ Special attacks and other points of information are listed under the monster.
 
 *10’ cubes of jelly. Absorb debris and living creatures.*
 
-AC 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20’), ML 12
+Defense (*aka AC*) 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20’), ML 12
 
 - **Surprise:** On a roll of 1-4, due to near-invisibility.
 - **Paralysis:**  For 2d4 turns (**save vs Dexterity**.)
@@ -34,16 +34,18 @@ AC 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20’), ML 12
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
+
  
  

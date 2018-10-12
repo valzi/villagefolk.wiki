@@ -38,7 +38,7 @@ Whenever *any value* must be rounded, round down.
 
 A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect.
 
-To make a Saving Throw, roll under your Saving Throw number.
+To make a Saving Throw, roll 1d20 under your Saving Throw value.
 
 Any character's Saving Throw starts at 5.
 
@@ -48,10 +48,13 @@ Saving Throws increase by 1 at levels 3, 5, 7, 9 and 11.
 
 Most classes have a Boon to a broad category of Saving Throws.
 
-Here are the most common classes:
+Here are boons for the most common classes:
 
 * Fighter: Boon against saves against physical damage.
 
 * Magic-User: Boon for saves against magic & magical devices.
 
 * Thief: Boon for Saves against non-magical devices.
+
+ 
+ 

@@ -1,0 +1,46 @@
+# Damage, Death, and Injury
+
+## Damage
+
+Every Damage roll removes an equal amount of HP.  
+
+## Death
+
+If a Player has no HP left, Save against Death or die. On success, roll on the Injuries table.
+
+If any Attribute drops to 0, the character is dead.
+
+If a player's character is dead, the player should create a new character or take control of a Henchman, Hired Hand, or neutral character.
+
+### Injury Table
+
+Roll 1d4. 
+
+Any damage points remaining after reducing HP to 0 will be applied if the loss of an Attribute is indicated below.
+
+| Roll | Anatomy     | Effect                                                       |
+| ---- | ----------- | ------------------------------------------------------------ |
+| 1    | Head        | D8: 1-2 INT loss 3 WIS loss 4-5 CHA loss 6 Blindness 7-8 Disfigurement |
+| 2    | Torso/Groin | D6: 1-3 CON loss. 4: Internal bleeding 5-6: Death.           |
+| 3    | Arm/Hand    | D6: 1-3 STR loss. 4: Broken arm. 5-6 Maimed arm.             |
+| 4    | Legs        | D6: 1-3 DEX loss. 5. Broken leg 5-6 Maimed leg.              |
+
+Severe bleeding or head trauma cause unconsciousness.
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 

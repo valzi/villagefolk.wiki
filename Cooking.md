@@ -48,3 +48,5 @@ For normal meat, roll 1d6. Add +1 if the food was properly cooked and prepared, 
  
  
  
+ 
+ 
