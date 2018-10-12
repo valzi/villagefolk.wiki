@@ -32,13 +32,19 @@ Banes and Boons cancel each other, so only Banes or only Boons will be added to 
 
 Whenever *any value* must be rounded, round down.
 
-## Saving Throws - From Attributes (Option 1)
+## Saving Throws - 2 Values (Option 1)
 
 A successful Saving Throw is a last chance to decrease or cancel a negative effect.
 
-To make a **Saving Throw**, roll under half of the most relevant Attribute plus your level.
+To make a **Saving Throw**, roll under your Saving Throw number.
 
-**Saving Throw = [(Relevant Attribute+level)/2, rounded down]**
+Saving Throws increase by 1 at level 3, 5, 7, 9 and 11.
+
+Fighter: Physical 6, Will 4.
+
+Magic-User: Physical 4. Will 6.
+
+Thief: Physical 4. Will 4.
 
 ## Saving Throws - Single Value (Option 2)
 
@@ -46,15 +52,14 @@ A successful Saving Throw is a last chance to decrease or cancel a negative effe
 
 To make a **Saving Throw**, roll under your Saving Throw number.
 
-A character's Saving Throw is 4+Level. A monster's Saving Throw is 4+HD. 
+Saving Throws increase by 1 at level 3, 5, 7, 9 and 11.
 
-## Saving Throws - Two Values (Option 3)
+### Saving Throw Boons
 
-Fighter: Physical 6, Will 4. *Fighters have iron guts and know how to take a hit. They don't know anything about magic, willpower, etc and don't have as much practice using their brains/souls*
+Some class archetypes have a Boon to a broad category of saving throws.
 
-Magic-User: Physical 4. Will 6. *Opposite of fighters, basically*
+Fighter: Boon against saves against physical damage.
 
-Thief: Physical 4. Will 4. *jack of all trades, master of none*
+Magic-User: Boon for saves against magic & magical devices.
 
-Cleric: Physical 5, Will 7. *Trained in resisting/handling whatever. They're the buff/debuff class, right? That's all they do.*
- 
+Thief: Boon for Saves against non-magical devices.
