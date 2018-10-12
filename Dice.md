@@ -57,3 +57,4 @@ Magic-User: Physical 4. Will 6. *Opposite of fighters, basically*
 Thief: Physical 4. Will 4. *jack of all trades, master of none*
 
 Cleric: Physical 5, Will 7. *Trained in resisting/handling whatever. They're the buff/debuff class, right? That's all they do.*
+ 
