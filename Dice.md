@@ -52,6 +52,8 @@ A successful Saving Throw is a last chance to decrease or cancel a negative effe
 
 To make a **Saving Throw**, roll under your Saving Throw number.
 
+Any character's Saving Throw starts at 5.
+
 Saving Throws increase by 1 at level 3, 5, 7, 9 and 11.
 
 ### Saving Throw Boons
@@ -63,3 +65,4 @@ Fighter: Boon against saves against physical damage.
 Magic-User: Boon for saves against magic & magical devices.
 
 Thief: Boon for Saves against non-magical devices.
+

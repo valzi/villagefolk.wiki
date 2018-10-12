@@ -17,3 +17,4 @@ The Rival has a few Henchmen and usually has access to the same rumors the party
  
  
  
+ 
