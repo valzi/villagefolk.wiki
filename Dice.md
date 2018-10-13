@@ -40,9 +40,7 @@ A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel 
 
 To make a Saving Throw, roll 1d20 under your Saving Throw value.
 
-Any character's Saving Throw starts at 5.
-
-Saving Throws increase by 1 at levels 3, 5, 7, 9 and 11.
+Any character's Saving Throw starts at 5 and increases by 1 at levels 3, 5, 7, 9 and 11.
 
 ### Saving Throw Boons
 
@@ -57,4 +55,5 @@ Here are boons for the most common classes:
 * Thief: Boon for Saves against non-magical devices.
 
  
+
  

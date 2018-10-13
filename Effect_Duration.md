@@ -6,3 +6,4 @@ For example, if a spell in a physical book you have purchased (a "module," "adve
 The player who cast the spell rolls a d4. On a 1, the spell's effect ends this round. Otherwise, roll a d4 on the next round. If it's a 1 or a 2, the spell's effect ends on that round. Continue increasing the chance of the spell ending each round until the spell has ended.
  
  
+ 

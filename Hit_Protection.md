@@ -1,26 +1,8 @@
 # Hit Protection
 
-A Player Character's maximum Hit Points are derived from Constitution as shown on the Level Chart.
+A Player Character's maximum Hit Points (**HP**) are derived from Constitution as shown on the Level Chart.
 
 HP is an abstract measure of a PC's well-being and fitness for combat. Losing HP represents bruises, weakened resolve, aching muscles, depleted breath and so on.
 
 When a character has 0 HP use the *Death and Dismemberment* system. 
-
-
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
