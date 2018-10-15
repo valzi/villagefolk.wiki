@@ -23,7 +23,7 @@ A "good pair of boots" takes up one inventory slot, but provides bonuses to clim
 **1. Clarity**
 
 **R**: 30’ **T**: [dice] creatures **D**: 0
-Target makes another Save against a emotion-affecting effect (fear, anger, sadness, pleasure, pain.) You can target yourself.
+Target makes another Save vs an emotional effect (fear, anger, sadness, pleasure, pain.) You can target yourself.
 **2. Woodbend**
 
 **R**: touch **T**: staff **D**: [dice] hours
@@ -85,7 +85,7 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 3. Random mutation for 1d6 rounds, then Save. Permanent if you fail. 
 4. Plants wither for 5xd20 feet around you. 
 5. Save vs Fear against fire for the next 24 hours. 
-6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Dex or be entangled and slowed. 
+6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Paralysis or be entangled and slowed. 
    **Doom of the Gardener **
 7. Take sufficient fire damage to reduce you to zero HP. 
 8. You can no longer read maps or symbolic representations of places, or non-magical languages. 
@@ -95,19 +95,20 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
+
  
  

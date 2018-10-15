@@ -1,4 +1,4 @@
-# Martial Class: Ranger
+﻿# Martial Class: Ranger
 
 Starting Equipment: Shortbow
 
@@ -14,7 +14,7 @@ Starting Equipment: Shortbow
 
 ## Trophies
 
-You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must save against fear or make two Morale checks. Failed Morale checks have the same effect as usual.
+You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must Save vs Fear or make two Morale checks. Failed Morale checks have the same effect as usual.
 
 ## Monster Slayer
 
@@ -57,9 +57,10 @@ Handle a strange and unusual beast that has been subdued. Beasts must have fewer
  
 
  
+
  
+
  
- 
- 
+
  
  

@@ -9,3 +9,4 @@ A character may hold their action to brace for a reactive attack or a character 
 > The Player Party rolls 1d6 and adds Initiative modifiers from each PC, if any. The enemy rolls 1d6 and adds Initiative modifiers, if any.
  
  
+ 

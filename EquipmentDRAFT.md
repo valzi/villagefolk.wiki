@@ -391,7 +391,7 @@ When hit by a firearm, save or lose your action(s) on your next combat round.
 
 | Name        | Traits                                                       | Range | Cost |
 | ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss | Reactive. Exploding Damage. Instead of rolling ATK or DEF, Save against DEX. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
+| Blunderbuss | Reactive. Exploding Damage. Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
 | Derringer   | Reactive. Exploding Damage. Easily hidden.                   | melee | --   |
 | Musket      | 2-handed. Exploding Damage.                                  | 100'  | --   |
 | Pistol      | Reactive. Exploding Damage.                                  | 30'   | --   |
@@ -426,19 +426,20 @@ An ATK roll of 1 depletes all charges in one burst.
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
+
  
  

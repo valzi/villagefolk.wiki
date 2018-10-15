@@ -26,28 +26,29 @@ A well-supplied party able to take time while camping succeeds automatically.
 
 For normal meat, roll 1d6. Add +1 if the food was properly cooked and prepared, subtract -4 if the meat is rotten.
 
-- 0 or less: Save vs CON or lose d6 HP from food poisoning.
-- 1: Save vs CON or no benefit from meal. 
+- 0 or less: Save vs Poison or lose d6 HP from food poisoning.
+- 1: Save vs Poison or no benefit from meal. 
 - 2-5: No extra effect.
 - 6: Heal 1 additional HP. 
 
 
 
 
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
+
  
