@@ -38,7 +38,7 @@ Dimness allows normal vision for you (though colors are as grey for you as for a
 
 ## Cat Brain
 
-You instantaneously see the best way to move across gaps/obstacles.
+You instantaneously see the best way to move across gaps/obstacles. (This means you may see and use a path that others would not consider and it means that you can often bypass a Check to move through difficult terrain.)
 
 ## Worm Body
 
@@ -51,20 +51,20 @@ You may climb a sheer surface with a successful Check, even without tools.
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+

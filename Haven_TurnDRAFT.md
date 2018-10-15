@@ -54,24 +54,13 @@ Some Haven Actions may only be available in large cities.
 ### Carousing
 
 1. Choose Debauchery, Lust, or Violence.
-2. Then spend d6X100 SP to earn that much XP.
+2. Spend d6x100 SP in villages or d8x100 SP in towns or d10x100 SP in cities to earn that much XP.
 3. Save versus Poison then roll 1d20 on the appropriate table.
 
-- Members of local organized crime may spend 50sp more per dice pip.
+- Members of local organized crime may increase their expenditure by 50SP X their roll result.
 - If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
 - If a character cannot afford their roll, they automatically fail the Save and only gain XP equal to half the money spent.
-- The d6 x 100 standard applies to villages. Towns are worth d8 x 100 SP/XP and cities d10 x 100 SP/XP. Hedonistic cities are worth d10x200 SP/XP.
 - PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Loyalty Check.
-
-> **Carousing actions to add for proper relaxation**
->
-> Eat a scone 
->
-> Drink gourmet coffee
->
-> Have a bath
->
-> Read poetry or hear it read
 
 #### Debauchery
 
@@ -114,7 +103,7 @@ Some Haven Actions may only be available in large cities.
 | 11      | Allies gain +1 HP maximum this session.                      |
 | 12      | Minor magical item.                                          |
 | 13      | Married – upset faction if you leave, mistreat or provide less than 100 SP each session. |
-| 1       | May spend 1D6/2 x 1,000 SP or 1D6/2 faction reputation points to free lover. Result: randomly gain permanent +1 to WIS+CHA or +1 CON and a henchman with a loyalty of 12. |
+| 1       | May spend 1D3 x 1,000 SP or 1D3 faction reputation points to free lover. Result: randomly gain permanent +1 to WIS+CHA or +1 CON and a henchman with a loyalty of 12. |
 | 15      | If you failed your Save, be jailed. (100 SP per 10% cumulative chance of getting out per session) or spend a reputation point with the faction to earn your release. |
 | 16      | Statuette of you worth 2D6x100 SP will be delivered to your address in two days. |
 | 17      | Attacks do +1 Damage to you until you have a successful ‘Lust’ carousing check (not including this one.) |
@@ -137,51 +126,27 @@ Some Haven Actions may only be available in large cities.
 | 9       | Brutality – -1 reputation with a random faction, and your maimed victim may seek revenge. |
 | 10      | +1 reputation with a random faction.                         |
 | 11      | +1 to all healing efforts (amount healed and skill checks) this session. |
-| 12      | Gain 1D6/2 + level x100 XP.                                  |
+| 12      | Gain 1D3 + level x100 XP.                                    |
 | 13      | Half HP Maximum this session.                                |
 | 14      | Deflect the next critical strike you receive.                |
 | 15      | Gain a weapon of higher quality then normal with one minor, common magical effect. |
-| 16      | You may spend 100 SP to rescue an an injured, normal, 1 HD guard/attack animal of loyalty 1d6+6 in 1D6/2 Sessions. |
+| 16      | You may spend 100 SP to rescue an an injured, normal, 1 HD guard/attack animal of loyalty 1d6+6 in 1D3 Sessions. |
 | 17      | Gain 2D6x100 SP.                                             |
 | 18      | 1D10x25 SP.                                                  |
-| 19      | Supernatural patron for as long as you like. -3 to all reaction rolls. Fight on for 1D6/2 rounds after death or serious injury as if uninjured. |
-| 20      | Check INT to gain +1  ATK.   |
+| 19      | Supernatural patron for as long as you like. -3 to all reaction rolls. Fight on for 1D3 rounds after death or serious injury as if uninjured. |
+| 20      | Check INT to gain +1  ATK.                                   |
 
-### Philanthropy Option 1
+>**Note to self: Carousing actions to add for a Proper Relaxation Option**
+Eat a scone 
+Drink gourmet coffee
+Have a bath
+Read poetry or hear it read
 
-Spend any amount of SP (in steps of 100SP) for 80% of the value in XP. This money must be spent on a faction that some locals consider worthy of donation.
+### Philanthropy
 
-Then roll on the table. 
+Choose a Faction to donate to.
 
-#### Philanthropy Table
-
-| D20 | Philanthropy                                                 |
-| ---- | ------------------------------------------------------------ |
-| 2    | Recipients are a front for an evil organization.             |
-| 3    | Thieves are interested in your wealth.                       |
-| 4    | Gain an envious enemy from the lower class.                  |
-| 5    | Gain an envious enemy from the middle class.                 |
-| 6    | No effect.                                                   |
-| 7    | No effect.                                                   |
-| 8    | No effect.                                                   |
-| 9    | No effect.                                                   |
-| 10   | No effect.                                                   |
-| 11   | No effect.                                                   |
-| 12   | No effect.                                                   |
-| 13   | No effect                                                    |
-| 14   | +1 to neighborhood (or whole village, if in a village) reaction rolls. |
-| 15   | Gain some useful information.                                |
-| 16   | Make a small change in the neighborhood. Gain an ally from the middle class. |
-| 17   | Make a small change in the neighborhood. Gain an ally from the aristocracy. |
-| 18   | Make a small change in the neighborhood. Gain an ally from  the lower class. |
-| 19   | Gain reputation with a local faction.                        |
-| 20   | Your name is recognized throughout every settlement within 30 miles. Previous result, plus people make a statue of you and you gain +1 to reaction rolls when dealing with people within 5 hexes. |
-
-### Philanthropy Option 2
-
-Choose a faction to donate to.
-
-Spend any amount of SP (in steps of 100SP) for 80% of the value in XP, but each Faction has a minimum contribution requirement. 
+Spend any amount of SP (in steps of 100SP) that satisfies the Faction's minimum donation amount to gain 80% of the SP value as XP.
 
 Roll 1d6. Add +1 for every reputation point you already have with the faction.
 
@@ -250,5 +215,5 @@ If an Enterprise ends a month with Profit, its Income and Threat dice both move 
 You can withdraw an investment or liquidate a business at the time of monthly income.
 
 
- 
+
  

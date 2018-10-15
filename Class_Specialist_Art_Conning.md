@@ -26,7 +26,7 @@ If you choose not to attack in a round your DEF is the same as if you were playi
 
 ## Prominence
 
-Once per round, you can choose to be the most prominent person in a group or the least prominent person in a group. (This does not effect stealth.)
+Once per round, you can choose to be the most prominent person in a group or the least prominent person in a group. (This does not affect stealth.)
 
 ## You Mean This?
 
@@ -45,10 +45,10 @@ Once per session, you can remove one non-obvious item from a person that mostly 
  
 
  
+
  
+
  
+
  
- 
- 
- 
- 
+

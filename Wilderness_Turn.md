@@ -102,16 +102,16 @@ They may push it and travel up to 16 hours. If they do, they gain Fatigue and ma
 
 Hours to move 6 miles (the size of a standard hex.)
 
-| **Terrain**  | **Hours to Enter** | **Mi./day** | **6-mi. Hexes/day** | **Chance of Getting Lost** |
-| ------------ | ------------------ | ----------- | ------------------- | -------------------------- |
-| **Road**     | 1                  | 72          | 12                  | Never                      |
-| **Plain**    | 3                  | 24          | 4                   | 1 in 6                     |
-| **Hill**     | 4                  | 18          | 3                   | 2 in 6                     |
-| **Forest**   | 5                  | 12          | 2                   | 2 in 6                     |
-| **Desert**   | 5                  | 12          | 2                   | 3 in 6                     |
-| **Jungle**   | 6                  | 12          | 2                   | 3 in 6                     |
-| **Swamp**    | 6                  | 12          | 2                   | 3 in 6                     |
-| **Mountain** | 7                  | 6           | 1                   | 2 in 6                     |
+| **Terrain**  | **Hours to Enter** | **Mi./day** | **Chance of Getting Lost** |
+| ------------ | ------------------ | ----------- | -------------------------- |
+| **Road**     | 1                  | 72          | Never                      |
+| **Plain**    | 3                  | 24          | 1 in 6                     |
+| **Hill**     | 4                  | 18          | 2 in 6                     |
+| **Forest**   | 5                  | 12          | 2 in 6                     |
+| **Desert**   | 5                  | 12          | 3 in 6                     |
+| **Jungle**   | 6                  | 12          | 3 in 6                     |
+| **Swamp**    | 6                  | 12          | 3 in 6                     |
+| **Mountain** | 7                  | 6           | 2 in 6                     |
 
 #### Daylight
 
@@ -163,20 +163,20 @@ Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+

@@ -2,8 +2,6 @@
 
 # Player Character Generation Procedure
 
-Before the first party is created, roll a random *Race*. Every party member is a member of this Race.
-
 1. You may choose a race if it exists, is unlocked (by discovering something meaningful about its culture), and is neutral or friendly toward the current party.
 
 2. Roll **Attribute** scores. 3D6 six times, in order. Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma.
@@ -36,21 +34,21 @@ Before the first party is created, roll a random *Race*. Every party member is a
 
 
 
+
+
+
+
+
+ 
+
  
 
  
 
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
  

@@ -41,7 +41,7 @@ You will, however owe each contact a favor, if their reaction roll is less than 
 
 ## Fence
 
-Check INT to appraise art and antiques. You will also often gain some knowledge of their history.
+You may easily appraise most art and antiques. An INT Check may be needed to appraise some objects and to remember something  of their history.
 
 ## Forgery
 
@@ -58,20 +58,20 @@ Will notice anyone sneaking or hiding if at all possible. Enemies usually may no
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
