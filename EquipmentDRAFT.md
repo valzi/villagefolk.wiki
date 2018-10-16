@@ -1,4 +1,4 @@
-﻿# Equipment
+# Equipment
 
 * Prices are in silver pennies. 
 * Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
@@ -442,4 +442,4 @@ An ATK roll of 1 depletes all charges in one burst.
  
 
  
- 
+

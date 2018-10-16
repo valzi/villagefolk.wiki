@@ -1,4 +1,4 @@
-﻿# Martial Class: Ranger
+# Martial Class: Ranger
 
 Starting Equipment: Shortbow
 
@@ -63,4 +63,4 @@ Handle a strange and unusual beast that has been subdued. Beasts must have fewer
  
 
  
- 
+
