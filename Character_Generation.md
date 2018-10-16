@@ -6,7 +6,7 @@
 
 2. Roll **Attribute** scores. 3D6 six times, in order. Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma.
 
-3. Note Attribute score **Modifiers**. **ATR MOD** = (ATR Score÷3) – 3, rounding down. 
+3. Note Attribute score **Modifiers**. **ATR MOD** = (ATR Score÷3) – 3, rounding down.
 
    You may consult the chart below instead of using the formula.
 
@@ -23,7 +23,7 @@
    - **Hit Points**. *Hit Points for a level 1 PC begin at Con - 4. After level 1, consult the Level Chart.*
    - **Attack** for a level 1 PC begins at 11. *After level 1, consult the Level Chart.*
    - **Defense** score = 10 + worn armor.
-   - **Stealth** = 5 + Dexterity Modifier. 
+   - **Stealth** = 5 + Dexterity Modifier.
    - **Initiative** = Wisdom.
    - **Inventory Slots** = Strength+2.
 
@@ -39,16 +39,16 @@
 
 
 
- 
 
- 
 
- 
 
- 
 
- 
 
- 
 
- 
+
+
+
+
+
+
+

@@ -8,43 +8,39 @@ Starting Equipment:
 
 **A: Vermin Friend, Vermin Commander**
 
-**B: Psychic Impressions, Vermin Blessing**
+**B: Vermin Blessing**
 
 **C: Summon Dire Vermin, Transfer Affliction**
 
 **D: Vermin Form, +20 Vermin Cap**
 
-**Vermin Friend**
+## **Vermin Friend**
 
 Pick a type of vermin, for example: rats, spiders, snakes, pigeons, or small swarms of bees. You can speak to them, and they can speak to you, and they treat you with respect (+1 to reaction rolls) but do not obey you. (Supernatural relations of your vermin can speak to you but might not be respectful.) 
 
 You can call out for vermin almost anywhere. Doing so takes ten minutes, and you are limited to 5 vermin (your *Vermin Cap*) for each Vermin Master template per day.
 
-**Vermin Commander**
+## **Vermin Commander**
 
 You can command your vermin to attack a target, dealing 1 HP damage per vermin (Save for half.) This takes your action in combat. No more than 10 vermin can attack a single target. You can split the damage between multiple targets.
 
-**Psychic Impressions**
-
-You are dimly aware of the positions of all of your called vermin even without being able to see them. When they describe things to you, you get brief flashes of what they saw and heard in addition to whatever they say.
-
-**Vermin Blessing**
+## **Vermin Blessing**
 
 You take on some aspect of your vermin (rat agility, spiderclimb, snake venom, bee sting - negotiate with the Referee.) Abilities are *active* (not passive) and most may only be used X times per day, where X is the number of Vermin Master templates you have.
 
-**Summon Dire Vermin**
+## **Summon Dire Vermin**
 
 Summon a dog-sized version of your vermin. It counts for 5 vermin against your cap. It has 1 HD and Defense 12, and deals 1d6 damage.
 
-**Transfer Affliction**
+## **Transfer Affliction**
 
 Once per day, you can transfer a disease, poison, or curse from yourself onto d4 (exploding die) of your vermin.
 
-**Vermin Form**
+## **Vermin Form**
 
 Once per day, you can transform partially or fully into a person-sized form of your vermin. Depending on the transformation, you gain some (or all) of the strengths and weaknesses of your vermin. You cannot transform back until the end of that day. This ability might make people around you scared, including a Save vs Fear for weaker people.
 
-**+20 Vermin Cap**
+## **+20 Vermin Cap**
 
 Your Vermin Cap increases by an extra 20. The total is now 40.
 
@@ -61,10 +57,10 @@ Your Vermin Cap increases by an extra 20. The total is now 40.
  
 
  
+
  
+
  
+
  
- 
- 
- 
- 
+
