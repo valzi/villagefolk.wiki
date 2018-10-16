@@ -1,4 +1,4 @@
-﻿# Monsters
+# Monsters
 
 Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but making up a brand new creature is better.
 
@@ -50,4 +50,4 @@ Defense (*aka AC*) 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20�
  
 
  
- 
+
