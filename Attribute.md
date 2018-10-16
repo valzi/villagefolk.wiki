@@ -25,3 +25,4 @@ Willpower, perception, intuition, instinct.
 ## Charisma (CHA)
 
 Personality, persuasiveness, deception, charm, provocation, intimidation.
+

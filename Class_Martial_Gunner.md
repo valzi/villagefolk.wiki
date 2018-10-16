@@ -49,21 +49,7 @@ An ATK roll of 1 with a firearm will do x3 damage.
 
 +1 damage to all firearm damage dice. (This counts toward exploding damage.)
 
- 
 
- 
 
- 
 
- 
 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
