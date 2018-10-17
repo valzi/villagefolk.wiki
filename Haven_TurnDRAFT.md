@@ -146,14 +146,16 @@ Read poetry or hear it read
 
 Choose a Faction to donate to.
 
-Spend any amount of SP (in steps of 100SP) that satisfies the Faction's minimum donation amount to gain 80% of the SP value as XP.
+Spend the minimum SP or greater (in steps of 100SP) required by the Faction. Gain 80% of the SP value as XP.
 
-Roll 1d6. Add +1 for every reputation point you already have with the faction.
+Roll 1d6. Add +1 for every reputation point you already have with the Faction.
 
-* 1 Your offer is offensive. Pay double or lose 1 Reputation. 
+* 1 Your donation is insignificant. Pay double or lose 1 Reputation.
 * 2-3 No effect.
-* 4-8 +1 reputation with that Faction.
-* 8-10 +1 reputation with that Faction. 1d6: 1: gain an ally. 2-5: no effect. 6: gain an enemy.
+* 4-8 +1 reputation with this Faction.
+* 9-11 +1 reputation with this Faction. 1d6: 1: gain a pleased ally. 2-5: no effect. 6: gain a jealous enemy.
+
+You may not gain more than 5 reputation with any Faction without a pledge. See *Factions*.
 
 ### Haven Training
 
