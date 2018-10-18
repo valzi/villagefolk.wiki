@@ -35,7 +35,7 @@ When you gain a Scar, gain 2 max HP, and roll 1D6.
 
 Your scar can be used to impress or intimidate. If it's more than a dent it can be used to disgust and will also modify some reaction rolls (sometimes negatively, sometimes positively) if it's visible.
 
-## Death
+## Death and Debilitation
 
-If a player's character is dead, the player should create a new character or take control of a Henchman, Hired Hand, or neutral character.
+If a player's character is dead or temporarily debilitated, the player should create a new character or take control of a Henchman, Hired Hand, or neutral character.
 
