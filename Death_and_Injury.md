@@ -49,13 +49,35 @@ Regardless of the result, the player will probably be best-served by taking cont
 
 | 1d10         |                                                              |
 | ------------ | ------------------------------------------------------------ |
-| 0 or lower   | **Grisly Death.** Body so spectacularly destroyed that only a resurrection or wish spell can bring it back to life. |
-| 1 to 3       | **Just Plain Dead.** Dead as per the usual rules.            |
-| 4 to 5       | **Fatal Wound.** Character dies in 1d12 rounds unless magical healing is applied. Character is completely incapacitated and will remain an invalid for 3d6 weeks. Scarring makes for -2 to Charisma. |
-| 6 to 7       | **Severed or Mangled Limb or Digit.** Roll randomly or GM pick for which limb or digit (can also be eyes, ears, or nose). Unconscious for 3d6 rounds. Character requires 3d4 weeks of healing before being able to adventure. -1 to Charisma. |
-| 8-9          | **Broken Bone.** Roll randomly or GM picks limb. 3d4 weeks to heal bone. Also unconscious for 2d6 rounds. |
-| 10 or higher | **Concussion.** Unconscious for 2d6 rounds. 3D6 if not wearing helmet |
+| 0 or lower   | Grisly death                                                 |
+| 1 to 3       | Death                                                        |
+| 4 to 5       | Dead in 1d12 rounds without magical healing. Otherwise, completely incapacitated for 3d6 weeks. |
+| 6 to 7       | Maimed (d8) 1. leg, 2. arm, 3. finger, 4. toe, 5 eye, 6. ear, 7. nose or 8. hand.) Unconscious for 3d6 rounds. 3d4 weeks of healing before a return to adventure. |
+| 8-9          | Crippled. 1D4: 1. main arm, 2. off-arm, or 3-4 one leg. 3d4 weeks to heal bone. Unconscious for 2d6 rounds. |
+| 10 or higher | Unconscious for 2d6 rounds.                                  |
 
 ## Alternate 0 HP result 3
 
-When reduced to 0 HP, make a saving throw. Success indicates unconsciousness, failure indicates death. Unconscious characters may be revived after combat with 1 HP and will be Gravely Injured until they are treated in a settlement or magically healed. Any damage to a Gravely Injured character results in immediate death.
+Make a Saving Throw when a character reaches reaches 0 to -10 hit points (anything lower causes instant death.) Success indicates unconsciousness and Injury. Failure indicates death.
+
+Unconscious characters may be revived after combat with 1 HP.
+
+When Gaining an Injury, roll on the Anatomy Table and the Seriousness of Injury Table, below.
+
+Injuries may be treated in a settlement or magically healed. Any damage to an Injured character results in immediate death.
+
+| D6   | Anatomy |
+| ---- | ------- |
+| 1    | Head    |
+| 2    | Torso   |
+| 3    | Arm     |
+| 4    | Leg     |
+| 5    | Hand    |
+| 6    | Foot    |
+
+| D4   | Seriousness of Injury                |
+| ---- | ------------------------------------ |
+| 1    | 1d6+2 days of recovery               |
+| 2    | 1D8 weeks to recover                 |
+| 3    | Permanent injury (disabled)          |
+| 4    | Permanent *horrible* injury (maimed) |
