@@ -8,7 +8,7 @@ Make a Saving Throw when your character reaches reaches 0 to -10 hit points (any
 
 Unconscious characters may be revived after combat with 1 HP.
 
-When Gaining an Injury, roll on the Anatomy Table and the Seriousness of Injury Table, below. Regardless of the result, the player will probably be best-served by taking control of a different character for the remainder of the session.
+When Gaining an Injury, roll 1d6 and 1d4 on the Injury Table below.
 
 Injuries may be treated in a settlement. Any damage to an Injured character results in immediate death.
 
