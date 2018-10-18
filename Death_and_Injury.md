@@ -4,13 +4,13 @@ If any Attribute drops to 0, the character is immediately dead.
 
 ## 0 HP
 
-Make a Saving Throw when your character reaches reaches 0 to -10 hit points (anything lower causes instant death.) Success indicates unconsciousness and **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
+Make a Saving Throw when your character reaches reaches 0 to -10 hit points (anything lower causes instant death.) Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
 
-Unconscious characters may be revived after combat with 1 HP.
+When Gaining an Injury, roll 1d6 for anatomy and 1d6 for severity, below. Your character will also lose consciousness. 
 
-When Gaining an Injury, roll 2d6 on the Injury Table below.
+Injured characters may be revived after combat with 0 HP. Any further damage to an Injured character results in immediate death.
 
-Injuries may be treated in a settlement. Any further damage to an Injured character results in immediate death.
+Injuries may be treated in a settlement. 
 
 ### Injury Table
 
@@ -23,7 +23,7 @@ Injuries may be treated in a settlement. Any further damage to an Injured charac
 | 5    | Hand    | 5    | Permanent injury (disable anatomy or reduce related Attribute by 1d6+1) |
 | 6    | Foot    | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
 
-*Severe bleeding* causes -1 CON per Turn until the bleeding is stopped.
+*Severe bleeding* causes -1 CON per Turn until the bleeding is stopped. This Con may be healed at the usual rate for temporarily reduced Attributes. 
 
 ## Scars
 
