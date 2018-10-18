@@ -14,14 +14,14 @@ Injuries may be treated in a settlement. Any further damage to an Injured charac
 
 ### Injury Table
 
-| D6   | Anatomy | D4   | Seriousness                                                  |
+| D6   | Anatomy | D6   | Seriousness                                                  |
 | ---- | ------- | ---- | ------------------------------------------------------------ |
-| 1    | Head    | 1-2  | 3d6 days to recover                                          |
-| 2    | Torso   | 3-4  | 3D6 weeks to recover                                         |
-| 3    | Arm     | 5    | Permanent injury (disable anatomy or reduce related Attribute by 1d6+1) |
-| 4    | Leg     | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
-| 5    | Hand    | -    | -                                                            |
-| 6    | Foot    | -    | -                                                            |
+| 1    | Head    | 1    | 3d6 days to recover                                          |
+| 2    | Torso   | 2    | 3d6 days to recover                                          |
+| 3    | Arm     | 3    | 3D6 weeks to recover                                         |
+| 4    | Leg     | 4    | 3D6 weeks to recover                                         |
+| 5    | Hand    | 5    | Permanent injury (disable anatomy or reduce related Attribute by 1d6+1) |
+| 6    | Foot    | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
 
 *Severe bleeding* causes -1 CON per Turn until the bleeding is stopped.
 
