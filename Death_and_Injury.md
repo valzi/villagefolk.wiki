@@ -4,7 +4,7 @@ If any Attribute drops to 0, the character is immediately dead.
 
 ## 0 HP
 
-Make a Saving Throw when a character reaches reaches 0 to -10 hit points (anything lower causes instant death.) Success indicates unconsciousness and **Injury**. Failure indicates death. Additionally, if you succeed at your Save by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
+Make a Saving Throw when your character reaches reaches 0 to -10 hit points (anything lower causes instant death.) Success indicates unconsciousness and **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
 
 Unconscious characters may be revived after combat with 1 HP.
 
