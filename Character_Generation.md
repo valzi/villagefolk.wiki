@@ -27,9 +27,14 @@
    - **Initiative** = Wisdom.
    - **Inventory Slots** = Strength+2.
 
-7. **Name** character.
+7. Calculate **age**:
+   Your age is 20+1d10, except:
+   if the d10 result is 10, add 3d20 to your age. 
+   the d10 rolls a 1: then subtract 1d10 from your age
 
-8. The party shares a debt of 10,000 SP. Ask the Referee about your Debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your share of the debt as an initiation cost.
+8. **Name** character.
+
+9. The party shares a debt of 10,000 SP. Ask the Referee about your Debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your share of the debt as an initiation cost.
 
 
 

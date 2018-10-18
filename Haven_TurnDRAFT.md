@@ -157,6 +157,65 @@ Roll 1d6. Add +1 for every reputation point you already have with the Faction.
 
 You may not gain more than 5 reputation with any Faction without a pledge. See *Factions*.
 
+#### Notes
+
+You can spend up to 500sp per maximum lifestyle level of the settlement, with a minimum of 100sp.
+You earn 1xp per SP spent this way.
+
+The player and GM will describe their philanthropy applying words from the table to one neighborhood. A Village counts as one neighborhood.
+
+There is a 1-in-6 chance of a Philanthropy Event.
+
+Get a +1 to your Philanthropy Event Table roll for every 1000 SP beyond the the first 500.
+
+#### Words table
+
+3d6 tables where each d6 is a subject, verb, and object. If a high number is rolled, also roll on the mechanics table for consequences.
+
+1. art
+2. patronage
+3. fraud
+4. radical
+5. politics
+6. orphans
+7. animals
+8. institution
+9. heritage
+10. criminals
+11. orthodox
+12. revolutionary
+13. anti-monarchist
+14. love-thy-neighbor
+15. poor
+16. cult
+17. education
+18. prestigious
+19. civics
+20. hunger
+21. ineffective
+22. transform
+23. inform
+24. widow/widower
+25. minority
+26. embezzlement
+
+#### Mechanics Table
+
+1. You spend double because you feel good about yourself, but the money is wasted on frivolity.
+2. Your good deeds inspire zealous, incompetent followers - d6 per cha bonus, minimum of one d6.  half will follow you into danger (and requires a cha save to stop them)
+3. You gain a jealous enemy. 1d3 1 Wealthy 2 Middle class 3 Poor
+4. You gain an impressed ally. 1d3 1 Wealthy 2 Middle class 3 Poor
+5. d6 would-be thieves are interested in you per 500sp spent.
+6. Nothing worked out as intended but you still get the XP.
+7. +1 to local reaction rolls
+8. Gain a truthful local rumor 
+9. d4 similar changes for the better occur in imitation of your good work.
+10. Local business offers 10% off everything out of gratitude.
+11. +1 reputation with a local faction. 
+12. Gain 100% XP instead of 80%.
+
+
+
 ### Haven Training
 
 #### Skill Training
