@@ -8,22 +8,22 @@ Make a Saving Throw when your character reaches reaches 0 to -10 hit points (any
 
 Unconscious characters may be revived after combat with 1 HP.
 
-When Gaining an Injury, roll 1d6 and 1d4 on the Injury Table below.
+When Gaining an Injury, roll 2d6 on the Injury Table below.
 
-Injuries may be treated in a settlement. Any damage to an Injured character results in immediate death.
+Injuries may be treated in a settlement. Any further damage to an Injured character results in immediate death.
 
 ### Injury Table
 
 | D6   | Anatomy | D4   | Seriousness                                                  |
 | ---- | ------- | ---- | ------------------------------------------------------------ |
-| 1    | Head    | 1    | 3d6 days to recover                                          |
-| 2    | Torso   | 2    | 3D6 weeks to recover                                         |
-| 3    | Arm     | 3    | Permanent injury (disable or reduce related Attribute by 1d6+1) |
-| 4    | Leg     | 4    | Permanent *horrible* injury (maimed)                         |
+| 1    | Head    | 1-2  | 3d6 days to recover                                          |
+| 2    | Torso   | 3-4  | 3D6 weeks to recover                                         |
+| 3    | Arm     | 5    | Permanent injury (disable anatomy or reduce related Attribute by 1d6+1) |
+| 4    | Leg     | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
 | 5    | Hand    | -    | -                                                            |
 | 6    | Foot    | -    | -                                                            |
 
-> I'd like to add the following effect somehow: "Severe bleeding causes unconsciousness and 1 CON loss per Turn until the bleeding is stopped."
+*Severe bleeding* causes -1 CON per Turn until the bleeding is stopped.
 
 ## Scars
 
