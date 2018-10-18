@@ -16,8 +16,8 @@ Injuries may be treated in a settlement. Any further damage to an Injured charac
 
 | D6   | Anatomy | D6   | Seriousness                                                  |
 | ---- | ------- | ---- | ------------------------------------------------------------ |
-| 1    | Head    | 1    | 3d6 days to recover                                          |
-| 2    | Torso   | 2    | 3d6 days to recover                                          |
+| 1    | Head    | 1    | 3D6 days to recover                                          |
+| 2    | Torso   | 2    | 3D6 days to recover                                          |
 | 3    | Arm     | 3    | 3D6 weeks to recover                                         |
 | 4    | Leg     | 4    | 3D6 weeks to recover                                         |
 | 5    | Hand    | 5    | Permanent injury (disable anatomy or reduce related Attribute by 1d6+1) |
