@@ -35,179 +35,96 @@ Mysterious, untainted tech is rumored to be on the highest floors, guarded by tr
 
 Other wonders are rumored to be lost in the high rises: archives, cultural texts, and manuals. 
 
-## Guilds/Services
+## Services
 
-wheeled transportation
-
-medicine
-
-protection
-
-guides
-
-lawful church
-
-accounting
-
-storehouses
-
-cataloguing
-
-quarantine of dungeon creatures
-
-preservation of ecology
-
-lantern-making
-
-candle-making
-
-scavenging in cramped spaces
-
-scavenging in the open
-
-oracular
-
-calming
-
-gas and coal
-
-Archivists collect information from the city but also from anywhere. 
-
-Keepers of ancient knowledge, relics, etc live atop the highrises. 
-
-Cleaning
-
-Communication with the dead
-
-delicate clothing
-
-economics
-
-horse breeders
-
-tiny contraptions
-
-plumbing
-
-botany
-
-glass
-
-beggars
-
-street performers
-
-disguises
-
-spies
-
-farming
-
-limb replacement
-
-feasts and parties
-
-banking/vaults/safes
-
-jewelry-making
-
-gentlemen thieves
-
-currency-makers
-
-philosophers
-
-library
-
-teachers
-
-surgeons
-
-fishing
-
-contracts and arbitration of oaths
-
-debt collectors
-
-scales and other measures
-
-smiths
-
-tinkers
-
-history/archive/library destroyers
-
-dissolvement of bonds/contracts/agreements
-
-guards
-
-bounty hunters
-
-armor forging
-
-weapon forging
-
-locksmiths
-
-maintainers of architecture
-
-butchers
-
-tattooing/scarring/piercing
-
-gardeners
-
-perfumists
-
-gambling
-
-riotists
-
-demolitionists
-
-artifact/junk recyclers
-
-shipwrights
-
-cartographers/map archivists
-
-Diviners
-
-Merchants of foreign goods
-
-Beast trainers
-
-Comedians
-
-Construction
-
-Prostitution
-
+Archivists Collect Information from the City but Also from Anywhere.
+Beast Trainers
 Beer
-
-Wine
-
-Liquor
-
-Book binding
-
-Leather
-
+Book Binding
 Carpentry
-
-Tunnelers
-
-Stone miners
-
+Cleaning
+Comedians
+Communication with the Dead
+Construction
+Diviners
+Keepers of Ancient Knowledge, Relics, Etc Live Atop the Highrises.
+Leather
+Liquor
 Masons
-
-curio-purchasers/patrons
-
-scroll-writers
-
-curses (they don't actually work)
-
-killers of petty gods
+Medicine
+Merchants of Foreign Goods
+Prostitution
+Protection
+Stone Miners
+Tunnelers
+Wheeled Transportation
+Wine
+Accounting
+Armor Forging
+Artifact/junk Recyclers
+Banking/vaults/safes
+Beggars
+Bone Smiths
+Botany
+Bounty Hunters
+Butchers
+Calming
+Candle-making
+Cartographers/map Archivists
+Cataloguing
+Contracts and Arbitration of Oaths
+Curio-purchasers/patrons
+Currency-makers
+Curses (they Don't Actually Work)
+Debt Collectors
+Delicate Clothing
+Demolitionists
+Disguises
+Dissolvement of Bonds/contracts/agreements
+Economics
+Farming
+Feasts and Parties
+Fishing
+Gambling
+Gardeners
+Gas and Coal
+Gentlemen Thieves
+Glass
+Guards
+Guides
+History/archive/library Destroyers
+Horse Breeders
+Jewelry-making
+Killers of Petty Gods
+Lantern-making
+Lawful Church
+Library
+Limb Replacement
+Locksmiths
+Maintainers of Architecture
+Oracular
+Perfumists
+Philosophers
+Placaters of Petty Gods
+Plumbing
+Preservation of Ecology
+Quarantine of Dungeon Creatures
+Riotists
+Scales and Other Measures
+Scavenging in Cramped Spaces
+Scavenging in the Open
+Scroll-writers
+Shipwrights
+Smiths
+Spies
+Storehouses
+Street Performers
+Surgeons
+Tattooing/scarring/piercing
+Teachers
+Tinkers
+Tiny Contraptions
+Weapon Forging
 
 
 
