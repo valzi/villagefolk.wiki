@@ -16,7 +16,7 @@ A party's reputation with any one faction normally ranges from -5 to +5 and modi
 
 * Status. Some factions will not respect anyone of low status. Some factions will not trust anyone of high status.
 
-### Methods 
+### Methods
 
 Standard ways to earn reputation with a faction include:
 
@@ -33,8 +33,20 @@ A player character may reduce Reputation points with a faction in exchange for r
 
 A player may request anything from a faction and the GM will decide whether the player has enough reputation to gain access to it and whether the request will spend Reputation Points. The GM must inform the player before the decision to spend the reputation is made. 
 
-Examples :
+### Examples:
 
-1 
+**Information**.
 
- 
+**Specialized Equipment**. (This is usually the only way to get plate armor)
+
+**Normal Henchmen**. 1st level with faction equipment. 50SP per session. +2 Loyalty.
+
+**Intervention**. Arrange meetings or negotiate with other factions.
+
+**Specialists and Craftsmen**.
+
+**Elite Henchmen** ½ share of loot from an expedition or 500SP per level for one session. Elite henchmen are usually one level less than the hiring character. Base loyalty of 10.
+
+**Squads**. 100 SP each season for guard duty. More for greater risks.  Most factions will not allow the use of their soldiers for tasks that do not benefit the faction.
+
+**Artifacts**. Some factions have unique items limited to the faction’s most valued members.

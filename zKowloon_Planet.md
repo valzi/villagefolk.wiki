@@ -37,94 +37,81 @@ Other wonders are rumored to be lost in the high rises: archives, cultural texts
 
 ## Services
 
-Archivists Collect Information from the City but Also from Anywhere.
-Beast Trainers
-Beer
-Book Binding
-Carpentry
-Cleaning
-Comedians
-Communication with the Dead
-Construction
-Diviners
-Keepers of Ancient Knowledge, Relics, Etc Live Atop the Highrises.
-Leather
-Liquor
-Masons
-Medicine
-Merchants of Foreign Goods
-Prostitution
-Protection
-Stone Miners
-Tunnelers
-Wheeled Transportation
-Wine
-Accounting
-Armor Forging
-Artifact/junk Recyclers
-Banking/vaults/safes
-Beggars
-Bone Smiths
-Botany
-Bounty Hunters
-Butchers
-Calming
-Candle-making
-Cartographers/map Archivists
-Cataloguing
-Contracts and Arbitration of Oaths
-Curio-purchasers/patrons
-Currency-makers
-Curses (they Don't Actually Work)
-Debt Collectors
-Delicate Clothing
-Demolitionists
-Disguises
-Dissolvement of Bonds/contracts/agreements
-Economics
-Farming
-Feasts and Parties
-Fishing
-Gambling
-Gardeners
-Gas and Coal
-Gentlemen Thieves
-Glass
-Guards
-Guides
-History/archive/library Destroyers
-Horse Breeders
-Jewelry-making
-Killers of Petty Gods
-Lantern-making
-Lawful Church
-Library
-Limb Replacement
-Locksmiths
-Maintainers of Architecture
-Oracular
-Perfumists
-Philosophers
-Placaters of Petty Gods
-Plumbing
-Preservation of Ecology
-Quarantine of Dungeon Creatures
-Riotists
-Scales and Other Measures
-Scavenging in Cramped Spaces
-Scavenging in the Open
-Scroll-writers
-Shipwrights
-Smiths
-Spies
-Storehouses
-Street Performers
-Surgeons
-Tattooing/scarring/piercing
-Teachers
-Tinkers
-Tiny Contraptions
-Weapon Forging
+* archivists/book binders/cataloguers (collect information, especially manuals, especially from the capital.)
+* recyclers of artifacts/junk
+* accounting/banking/safes/vaults
+* beast trainers - take pride in attempting to train anything that won't kill them.
+* beer/wine/cider/cigarettes/liquor/water - provide a minimum standard of living
+* beggars
+* botanists/gardeners
+* bounty hunters
+* butchers
+* candle-making/lantern-building/torch-making/oil preparation
+* cartographers/map archivists
+* constructors (carpenters/stoneworkers/brick-workers)
+* arbiters/administrators of contracts and oaths
+* bounty-setters/purchasers of artifacts
+* currency-makers
+* Setters/removers of curses (they're mostly ineffective)
+* collectors of debt/slave-merchants
+* delicate clothing
+* demolitionists
+* disguises
+* dissolvement of bonds/contracts/agreements
+* diviners (various mancies and communication with the dead)
+* economics
+* farming
+* feasts and parties
+* fishing
+* gambling
+* gardeners
+* gas and coal
+* gentlemen thieves
+* glass
+* guards
+* guides
+* history/archive/library destroyers
+* horse breeders
+* jewelry-making
+* keepers of ancient knowledge, relics, etc live atop the highrises.
+* killers of petty gods
+* lantern-making
+* lawful church
+* leatherworkers
+* library
+* limb replacement
+* locksmiths
+* maintainers of architecture
+* medics
+* merchants (foreign and local goods)
+* oracular
+* perfumists
+* philosophers
+* placaters of petty gods
+* plumbing
+* preservation of ecology
+* protect
+* public cleaners
+* quarantine of dungeon creatures
+* riotists
+* scales and other measures
+* scavenging in cramped spaces
+* scavenging in the open
+* scroll-writers
+* shipwrights
+* smiths of bone/metal/leather
+* spies
+* stone miners
+* storehouses
+* street performers
+* surgeons
+* tattooing/scarring/piercing
+* teachers
+* tinkers
+* tiny contraptions
+* tunnelers
+* weapon forging
+* wheeled transportation
 
 
 
