@@ -4,9 +4,9 @@
 
 Wilderness turns are used when traveling over a distance.
 
-1. The referee checks for light sources and other things altered by time.
-2. The party decides where to travel.
-3. The referee determines whether the party becomes lost and determines weather, if necessary.
+1. The party decides where to travel.
+2. Determine weather.
+3. The referee determines whether the party becomes lost.
 4. The referee rolls the Wilderness Encounter Die
 5. The referee describes terrain and locations as players move through, allowing players to react and describing the results. If an encounter with a possibly hostile creature or person occurs, follow the encounter procedure.
 
@@ -54,9 +54,9 @@ To explore the hex the characters are in, spend the same number of hours it woul
 
 ### Forage for Food
 
-Foraging requires every party member to search together. Roll under half the Wisdom of one party member to gain d3 rations for the party.
+Foraging requires every party member to search together. Check Wisdom, with a Bane, of one party member to gain 1d3 rations for the party.
 
-Foraging does not take extra time or slow travel, but it may only be done once per 6 miles per day. 
+Foraging does not take extra time or slow travel, but it may only be done once per 6 hours, per day. 
 
 ### Forage for Herbs
 
@@ -65,6 +65,10 @@ See *Herbs*.
 ### Hunt
 
 A party may hunt when in a wilderness environment. It requires three hours of travel time (decreasing the time that may be traveled that day) and causes two encounter checks. Roll under half of a party member's Wisdom and decrease arrows twice. Hunting results in 1d6 rations.
+
+### Rest
+
+See *Rest*. Resting causes one Encounter Check.
 
 ### Scout
 
@@ -161,22 +165,4 @@ Hail, rain, thunderhead, storm, drizzle, hazy, snowflakes.
 Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
 
 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 

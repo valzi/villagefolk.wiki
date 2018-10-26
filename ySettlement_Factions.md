@@ -4,14 +4,14 @@
 | ---- | ---------------------------------- |
 | 1    | Peasants                           |
 | 2    | Tavern/Drug Den/Tea House          |
-| 3    | Local Outsider                     |
-| 4    | Foreign Culture                    |
-| 5    | Rival Adventurers                  |
-| 6    | Criminal Organization              |
-| 7    | Merchant(s)                        |
-| 8    | Aristocrat(s)                      |
-| 9    | Religious Organization (Cultists)  |
-| 10   | Legitimized Religious Organization |
-| 11   | Local Government                   |
-| 12   | Regional or Rival Government       |
+| 3    | Foreign Culture                    |
+| 4    | Rival Adventurers                  |
+| 5    | Criminal Organization              |
+| 6    | Merchant(s)                        |
+| 7    | Aristocrat(s)                      |
+| 8    | Religious Organization (Cultists)  |
+| 9    | Legitimized Religious Organization |
+| 10   | Local Government                   |
+| 11   | Regional or Rival Government       |
+| 12   | Outsider/Other                     |
 

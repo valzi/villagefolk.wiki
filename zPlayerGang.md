@@ -19,7 +19,6 @@
 * Foreign clan
 * Librarians/archivists
 * Noble house
-* 
 
 
 The party manages a band of 20 - 100, containing some classed characters (a leader and some officers) but mostly made up of level 0 Hired Hands. Each game the players decide who the band is sending on a mission - maybe it's just a gang of 0-level men at arms, and each player picks or is randomly assigned a PC from whomever is on the mission. 
