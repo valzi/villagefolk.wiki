@@ -9,6 +9,8 @@ Inventory, light, food, and even HP aren't worth tracking if time isn't tracked.
 1 **Standard Turn** = about 10 minutes.
 1 **Combat Round** = about 6 seconds.
 
+> Consider renaming "Combat Round" to something more intuitive like "Short Turn"
+
 ## Time
 
 6 Seconds = 1 **Combat Round**
@@ -23,20 +25,20 @@ Inventory, light, food, and even HP aren't worth tracking if time isn't tracked.
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+

@@ -128,3 +128,35 @@ Other wonders are rumored to be lost in the high rises: archives, cultural texts
 
 * minor outdoor weather control
 * gardening
+
+## Governments
+
+* Rule by Lottery. Lottery-cracy: rulership assigned by lottery on randomly assigned dates unknown to all except the lottery-council. The current ruler may choose a single assassin to remove their successor within the first two weeks to regain power.
+* Lottery 2: nation that selects its form of government a new by lot every year. the only constant are the clerks. there is naturally a shadowy clerical conspiracy
+
+* Pure plutocracy.  $1 = 1 vote.  No need for taxes?  Governmental positions can be bought and sold as commodities?  Speculative market for governerships?
+
+* Elderocracy.  You get a number of votes equal to your age.  Bonus points if there are a few elves around to fuck things up.
+
+* Exilocracies are awesome.  Rulership by a deposed monarch/anti-pope.
+  Necrocracy.  Rulership by the dead.  Either living representatives of established families who speak for the dead, or actual conjured spirits.  For best results, leave ambiguous and/or mix the two.
+
+* Rulership by the strong.  Can be (a) whoever is best at chess, (b) best at magic, (c) best at having the strongest champion, (d) best at having a soccer team.  For best results use all four.  Make it 20% more ridiculous than common sense dictates.
+
+* Goodocracy.  Rulership by the goodest.  Basically the pope throws out merits.  Like "50 points to Gryffindor" and equally bullshit, EXCEPT over time a codified system of precedent emerges.  Like, you get 1 point for every invading orc you kill, no discussion.  Probably involves fuzziness and pope-kissing, BUT it might also include fun things like politicians/dukes making a big show of saving orphans, not having dinner with women who aren't their wife, shedding a tear whenever they see a dove, etc.
+
+* Kleptocracy.  Rulership by whoever physically possesses the crown, without violence. Anyone who steals it by way of violence is the king, but the death penalty for murderous crown theft is the highest law of the land.
+
+* Protagonocracy. A council of writers decides who would be most dramatically appropriate to rule.
+* Ascetocracy: temporal power awarded based on ability to deny oneself temporal pleasures, self-denial. Mass fasts instead of debates. Every crown is made of worse thorns. Longest in deprivation chamber is king.
+* Narcocracy: leader has everyone else addicted to drug only they can supply
+
+### Unusable?
+
+*  Mancycracy: rule according to the best prophecies, oracles are lobbyists
+
+* Eugenic bureaucracy - hyper specialized mandarin-castes, mentats who can draft tax policy at a supernatural level but drooling Hapsburg imbeciles at anything else
+
+* Amnesiocracy, policy-makers are dosed with recollection-inhibiting drug before making decisions, retain their skills but don’t know where in society they’ll be after the policy takes effect. Also possibly kidnapped off the street and programmed with sociological information beforehand.
+* Genitocracy - The ruler is the greatest lay (the entire society sleeps with itself, sans incest stuff.)
+

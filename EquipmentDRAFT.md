@@ -408,8 +408,6 @@ A cartridge holds 6 shots.
 
 A character who concentrates on moving unpredictably can avoid beams by making a save versus Dexterity. No other action can be taken during that round. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
 
-If a “0” is rolled on any damage dice, it is counted as 10 and an additional dice may be rolled.
-
 Characters who attempt to employ lasers but are untrained in their use need to learn by practice. They roll ATK with a Bane until three battles in which the character successfully uses a laser.
 
 An ATK roll of 1 depletes all charges in one burst.
