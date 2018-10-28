@@ -27,7 +27,7 @@ From a distance, it's a giant block made of individual highrises occasionally co
 
 Navigating it occasionally requires parkour, bridge-building, climbing, or the use of a zip line. 
 
-It's not a city anymore. It's a claustrophobic wilderness with occasional settled spaces. (It's a point-crawl dungeon.) 
+It's not a city anymore. It's a claustrophobic, half-vertical wilderness with occasional settled spaces. (It's a point-crawl dungeon.) 
 
 Traps originally existed to protect property /gang territory etc. Some are still for that purpose and some are recently-built, but many are ancient and technologically advanced.
 
@@ -146,7 +146,6 @@ Other wonders are rumored to be lost in the high rises: archives, cultural texts
 * Goodocracy.  Rulership by the goodest.  Basically the pope throws out merits.  Like "50 points to Gryffindor" and equally bullshit, EXCEPT over time a codified system of precedent emerges.  Like, you get 1 point for every invading orc you kill, no discussion.  Probably involves fuzziness and pope-kissing, BUT it might also include fun things like politicians/dukes making a big show of saving orphans, not having dinner with women who aren't their wife, shedding a tear whenever they see a dove, etc.
 
 * Kleptocracy.  Rulership by whoever physically possesses the crown, without violence. Anyone who steals it by way of violence is the king, but the death penalty for murderous crown theft is the highest law of the land.
-
 * Protagonocracy. A council of writers decides who would be most dramatically appropriate to rule.
 * Ascetocracy: temporal power awarded based on ability to deny oneself temporal pleasures, self-denial. Mass fasts instead of debates. Every crown is made of worse thorns. Longest in deprivation chamber is king.
 * Narcocracy: leader has everyone else addicted to drug only they can supply
@@ -159,4 +158,40 @@ Other wonders are rumored to be lost in the high rises: archives, cultural texts
 
 * Amnesiocracy, policy-makers are dosed with recollection-inhibiting drug before making decisions, retain their skills but don’t know where in society they’ll be after the policy takes effect. Also possibly kidnapped off the street and programmed with sociological information beforehand.
 * Genitocracy - The ruler is the greatest lay (the entire society sleeps with itself, sans incest stuff.)
+
+## Hazards
+
+- Spinning industrial fans
+
+- Exposed electrical wiring (electrified floor/circuit breaker/generator) 
+
+- Pipes with explosive gas, clearly labeled
+
+- glass, lots of
+
+- hazardous chemical feeds for fabrication.
+
+- automated forklifts that carry things around on poorly marked lanes at 90 mph
+
+- conveyor belts for unknown purpose left on after the factory shut down. carrying heaps of melted plastic into an ever increasing pile
+
+- various booby traps guarding a small homeless encampment in the third floor of a megacorp building
+
+- Stacks of old machinery parts that have been built up over many years, which could collapse at the slightest touch.
+
+- Defunct medical machine that injects anyrhing moving with an unknown substance.
+
+- an alleyway filled with rotting flesh and animals. ten feet above the alleyway is netting filled with bodies . the company keeps the netting for compliance with anti suicide regulations but doesn't bother to clean it out
+
+- One of those "hologram" machines that whips a glowing wire around at invisible speeds. Except, it takes up an entire room.
+
+- Classic steam vents
+
+- a room filled with burning computer hard drives. They need to be disposed of for security reasons, this is the cheapest way to do it. Improper ventilation causes the entire floor to be filled with choking toxic smoke
+
+- Motion sensing doors that greet people loudly, alerting anyone in earshot.
+
+- a mass of crickets escaping from a giant vat filled with them.  cricket bars are a valuable and cheap source of protein and also the most effective diet for data entry workers
+
+- A giant burning tire heap. the city threatens to remove the tire heap as it's a blight on the city but armed residents fight back as they use the tires for fuel during the winter.
 

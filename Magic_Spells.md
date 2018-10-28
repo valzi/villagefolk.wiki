@@ -49,7 +49,7 @@ Spells cast this way do not return to their Wizard. Instead, they search for som
 
 ### Consult a Spell
 
-A spell may be expended to allow a Wizard to consult the spell about relevant information instead of  applying its regular effect. [Sum] = number of minutes to allow conversation.
+A spell may be expended to allow a Wizard to consult the spell about relevant information instead of  applying its regular effect. [Sum] = number of minutes to allow consultation.
 
 ### Mishaps and Doom
 
@@ -61,21 +61,3 @@ Rolling triples causes a Doom. A character can only ever suffer three Dooms.
 
 
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 

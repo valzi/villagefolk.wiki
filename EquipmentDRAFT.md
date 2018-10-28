@@ -417,27 +417,14 @@ An ATK roll of 1 depletes all charges in one burst.
 | Laser Pistol | Exploding Damage. 2d6 DMG.                       | 100'  | --   |
 | Laser Rifle  | Exploding Damage. 3d6 DMG. consumes 3 cartridges | 100'  | --   |
 
+## Complicated Artifacts
 
+Characters with relevant expertise may subtract their level from the roll.
 
-
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+| Difficulty | To Become Proficient                                         |
+| ---------- | ------------------------------------------------------------ |
+| A          | Roll 5d6 under INT. No one can teach anyone else how to use this. |
+| B          | Roll 4d6 under INT. Can teach proper use to anyone of INT 13 or over. |
+| C          | Roll 3d6 under INT. Can teach proper use to anyone of INT 8 or over. |
+| D          | Only characters with combined INT and WIS of 32 or over may use these artifacts. They cannot be used without a manual. |
 
