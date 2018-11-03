@@ -1,5 +1,7 @@
 # Light and Surprise
 
+The final 10' of any light source is Dim. 
+
 ## Light
 
 In light, PCs may not surprise monsters or NPCs except in special circumstances, such as an ambush or if an entire party is stealthily moving through a jungle.
@@ -16,9 +18,8 @@ In the dark, Retainers must make a loyalty check every turn.
 
 Monsters and NPCs can be surprised with a 2 in 6 chance if all members of the party are in dim light (monsters may also surprise PCs with the same chance.)
 
-All rolls, including defense rolls, have one bane.
-
-
+All rolls, including defense rolls, have one Bane. 
+
 Retainers suffer a Bane to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
 
 | Light Condition | Penalties                |

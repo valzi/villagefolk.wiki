@@ -466,4 +466,12 @@ Smaller self-governed districts
 
 http://3.bp.blogspot.com/_cZ56RNjccUE/TSD7vQrpycI/AAAAAAAAACo/S9nJ80D2rH4/s1600/BlackCityCrossSection.jpg
 
-Shodan? 
+Shodan?
+
+Butterfly Migration - Sapphire lords, a butterfly with a 2’ wingspan, rich vibrancy and long feathery antenna travel in locust like swarms.  They are defenseless to the birds that trail after them nibbling at the edges of the swarm.  THe birds dare not eat too many as the butterflys are deadly poisonous, even to a larger creature if eaten in bulk (a meal’s worth requires a Save v. Poison).
+
+Creature that smell like liquor. Causes drunkenness when eaten.
+
+Owlbears (2D6) - Usually arcanovore scavengers, the jay feathered ‘growlyhoots’ of the Midnight jungle have grown more predatory in an environment where all life is infused with magic.  They are lean pack hunters, tracking, circling, and distracting their prey with quizzical hooting and then rushing in from the rear to drag it down beaks snapping.
+
+  Blue Monks (2D6) - blue monks roam from the city on a mission from their “god”, they are unlikely to talk but also unlikely to attack, preferring to return immediately to the city a inform their fellows before organizing a hunt for trespassers to sacrifice.
