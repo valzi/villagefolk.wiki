@@ -20,7 +20,7 @@
 
 6. Note scores derived from the level chart and scores derived from attributes.
 
-   - **Hit Points**. *Hit Points for a level 1 PC begin at Con - 4. After level 1, consult the Level Chart.*
+   - **Hit Prevention**. *Hit Prevention for a level 1 PC begins at 1HD + or - CON MOD.*
    - **Attack** for a level 1 PC begins at 11. *After level 1, consult the Level Chart.*
    - **Defense** score = 10 + worn armor.
    - **Stealth** = 5 + Dexterity Modifier.

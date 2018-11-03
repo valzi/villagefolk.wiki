@@ -19,9 +19,9 @@ Injuries may be treated in a settlement.
 | 1    | Head    | 1    | 3D6 days to recover                                          |
 | 2    | Torso   | 2    | 3D6 days to recover                                          |
 | 3    | Arm     | 3    | 3D6 weeks to recover                                         |
-| 4    | Leg     | 4    | 3D6 weeks to recover                                         |
-| 5    | Hand    | 5    | Permanent injury (partially disable anatomy or reduce related Attribute by 1d6+1) |
-| 6    | Foot    | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
+| 4    | Leg     | 4    | Permanent injury (partially disable anatomy or reduce related Attribute by 1d6+1) |
+| 5    | Hand    | 5    | Permanent *horrible* injury (maimed, severe bleeding)        |
+| 6    | Foot    | 6    | Roll 1d4 each round. If you roll a 4, you die.               |
 
 *Severe bleeding* causes -1 CON per Turn until the bleeding is stopped. This (Con may be healed at the usual rate for damaged Attributes.) 
 
