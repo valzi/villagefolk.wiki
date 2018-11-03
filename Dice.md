@@ -59,6 +59,7 @@ Here are boons for the most common classes:
 * Thief: Boon for Saves against non-magical devices.
 
  
-
+## alternate saving throws
+Roll all your HD. Any 1 = success.
  
  

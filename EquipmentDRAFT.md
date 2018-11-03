@@ -428,3 +428,21 @@ Characters with relevant expertise may subtract their level from the roll.
 | C          | Roll 3d6 under INT. Can teach proper use to anyone of INT 8 or over. |
 | D          | Only characters with combined INT and WIS of 32 or over may use these artifacts. They cannot be used without a manual. |
 
+
+I really like this damage dice conversion (to be used with d6s as HD) 
+
+You almost always hit hard with a big weapon.
+
+1d4 = 2d6L 
+1d6 = 1d6
+1d8 = 2d6H
+1d10 = 2d6H+1
+1d12 = 2d6H+2
+
+"L" means low, you take the smallest result of two dice
+"H" means high, you take the largest result of two dice 
+
+
+
+
+Another method: if a successful blow with a weapon can easily kill, it's d6. If its verrrry likely to kill 2d6H. If it's not likely to kill, 2d6L. All other differences are narrative or tags
