@@ -23,7 +23,13 @@ Injuries may be treated in a settlement.
 | 5    | Hand    | 5    | Severe bleeding                                              |
 | 6    | Foot    | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
 
-*Severe bleeding* causes -1 CON per Turn until the bleeding is stopped. (This Con may be healed at the usual rate for damaged Attributes.) Also roll 1d4 each round: on a 4, you die.
+A *maimed* body part is no longer functional. It might be removed or crippled.
+
+### Severe Bleeding
+
+Severe bleeding causes -1 CON per Turn until the bleeding is stopped. (This Con may be healed at the usual rate for damaged Attributes.) Also roll 1d4 each round that the bleeding continues: on a 4, you die. At the moment battle ends, anyone may attempt to stop the bleeding. If they fail to do so, you die.
+
+Anyone may Check INT to attempt to reduce the bleeding (roll 1d4 only once per *turn*) and then anyone may Check INT to attempt to stop the bleeding.
 
 ## Scars
 
