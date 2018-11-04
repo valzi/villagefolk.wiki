@@ -29,7 +29,7 @@ A *maimed* body part is no longer functional. It might be removed or crippled.
 
 Severe bleeding causes -1 CON per Turn until the bleeding is stopped. (This Con may be healed at the usual rate for damaged Attributes.) Also roll 1d4 each round that the bleeding continues: on a 4, you die. At the moment battle ends, anyone may attempt to stop the bleeding. If they fail to do so, you die.
 
-Anyone may Check INT to attempt to reduce the bleeding (roll 1d4 only once per *turn*) and then anyone may Check INT to attempt to stop the bleeding.
+Anyone may Check INT, once per round, to attempt to reduce the bleeding (so you will only have to roll 1d4 once per *turn*) and then anyone may Check INT to attempt to stop the bleeding.
 
 ## Scars
 
