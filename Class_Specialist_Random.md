@@ -255,25 +255,3 @@ Boon to ranged weapons if you spend a round aiming.
 
 If you spend your entire round attempting to dodge and the attacker misses, the attacker loses one of their actions on their turn (usually, this means they lose all actions, but they might have more than one attack.)
 
-
-
-## +1 Dex
-
-## +1 Wis
-
-## +1 Int
-
-## + 1 to Saves
-
-## +1 to a skill
-
-## Locksmith
-
-## Pickpocket skill
-
-## Tongue Skill
-
-## Read Mood skill
-
-## Burglar Skill
-
