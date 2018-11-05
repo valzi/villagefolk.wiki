@@ -59,6 +59,9 @@ The buildings here are generally under 10 stories tall. Unsealed buildings house
 5. Bandits who ambush and loot other explorers, killing them if afraid to let them live or if they're uncooperative
 6. Aristocrat party
 7. Tainted explorer
+8. Obsessed Tinkerer with tools and stashed keys
+9. Totally devoted suppliers of the elder families at the top of the towers. Like a cult. They bring gardening stuff, ugly enslaved women (less likely to be discontent), and raw materials.
+10. Cyborgs work to connect the ai to everything. They're corpses with lots of cybernetics keeping them alive. "Killed" ones are collected by crabots and transported to nearest surgical cube for repair. Stat as skeletons and zombies. 
 
 Traders
 Traders consist of 3-18 level 1 fighters, with 1-4 mules, engaged primarily in excavation and recovery of artifacts - they'll be armed, and will also have shovels, picks, and digging equipment.  Like everyone else, they've arrived in Trade Town via longship and will be dressed appropriately.
@@ -67,6 +70,27 @@ Veterans
 A group of veterans is a mix of 2-12 fighters of levels 1-3, per the BX rules.  Unlike traders, these Vikings explore the ruins seeking monster lairs and creatures to fight and loot.
 
 Wight, Wraith and Specter
+
+Cyborg motives:
+
+1. cleanse the nearby area of lifeforms. 
+2. prevent all harm to human beings. follow any orders directly given to it.
+3. terraform the area to jungle. 
+4. eliminate a deadly pathogen. (ERROR: believes all humans are infected)
+5. provide translation services to any beings it sees.
+6. analyze its surroundings to compile a detailed biological report.
+7. harvest the brains of exceptionally intelligent beings.
+8. gather every tech-core it can find.
+9. provide medical services to anyone it sees.
+
+Cyborg weapon
+1. None
+2. teargas grenade
+3. Laser pistol
+4. Industrial drill
+
+Also has 
+1. radio for ai communication. 
 
 ## Rival Party
 
@@ -209,7 +233,7 @@ Called upon for mediation of disagreement. Little else.
 - personal disagreements/feuds handled by meditation, duel, or trial (last resort though only official method.) 
 - harm to locals by outsiders meets harshest punishment
 
-## Bestiary
+## NPCs
 
 ### Children of the Capital
 
@@ -381,6 +405,22 @@ motivated by diety
 5 Intelligence - first character touching it gains a point of Intelligence. 
 * art
 * damaged gear from parties of recent years
+* Dueling Cane - A gentleman’s dueling cane of the last epoch is a dangerous ornately carved (often with harmless animals such as rabbits) flexible hexed weapon of ensorcelled bonewhite designed for breaking bones [finesse] +1 hit/damage vs. any target in light or no armor.
+* Boatman’s Cape - A mat of woven reeds, impregnated with special tars and saps from magical sinks known only to the ferrymen of the grand canals, this cape offers excellent protection (½ damage reduction or full immunity on a Save v. Breath) against acid and similar corrosive substances.
+* collar causes the wearer to launch a melee attack at any within 30’ and gain +2 to hit and damage for a loss of 2 points of AC.  To avoid attacking the victim may Save vs. Spells once a round.
+* Alchemical Bandage - A tin marked with a the badge of the Imperial legions, this was once a common item in military stores, a long linen bandage laced with sealants, drugs and magical unguents. When applied to a wound (takes 1 round) it will immediately start healing injuries at a rate of 1 HP per round until it has healed 2d6 hit points. It cannot be reused.
+* Drain Cleaner - Within a scroll triple sealed by the shrine of the 27th Emperor (Saint of hygiene and infrastructure) is an oddly phrased incantation that cannot be translated into contemporary magic, but if cast will produce a wave of howling fiery force that travels for 100’ down any tube or corridor no wider than 10’. All caught in the advancing blast must save vs. spells or take 4D6 disintegration damage.
+* bomb be set to explode, after a 1D6/2 round delay.  The 30’ radius blast will kill any human sized target that fails a save vs. spells and do 2D6 damage to those who do (unless someone saving rolls a 20 - then it’s a dud)
+* Fancifully glazed and decorated with dancing pot bellied demons, this clay goblet will turn any water based liquid (wine, spirits, swamp slime) into clear fresh water
+* Light Feet: treat your falls as 20ft shorter distance.
+*  a laser pointer.
+*  You can sweat at will.
+*  You can see magnetic fields.
+*  You can mix oil and water. 
+*  Your hallucinations are contagious.
+*  You can slowly sink into earth or stone, but cannot breathe if submerged.
+*  white noise machine
+*  see through metal.
 
 Every item has a 1 in 20 chance of being cursed. Cursed items :
 1. Attempt to control character at half hp. Save. 
@@ -461,6 +501,14 @@ Smaller self-governed districts
 
 - A giant burning tire heap. the city threatens to remove the tire heap as it's a blight on the city but armed residents fight back as they use the tires for fuel during the winter.
 
+## Languages
+Common
+Old common (semi intelligible to anyone) 
+Empire 2
+Machine, verbal
+Machine, written
+Undead
+Native tongue (Yoon Suin?) 
 
 ## inspiration
 
@@ -477,3 +525,9 @@ Creature that smell like liquor. Causes drunkenness when eaten.
 Owlbears (2D6) - Usually arcanovore scavengers, the jay feathered ‘growlyhoots’ of the Midnight jungle have grown more predatory in an environment where all life is infused with magic.  They are lean pack hunters, tracking, circling, and distracting their prey with quizzical hooting and then rushing in from the rear to drag it down beaks snapping.
 
 Blue Monks (2D6) - blue monks roam from the city on a mission from their “god”, they are unlikely to talk but also unlikely to attack, preferring to return immediately to the city a inform their fellows before organizing a hunt for trespassers to sacrifice.
+
+Slave laborers digging, mining, breaking walls,building stairs.
+
+Some kind of rust monster or aurek.
+
+Wight

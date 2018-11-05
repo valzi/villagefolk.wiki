@@ -17,8 +17,8 @@
 * agents of glorious new emperor sweeping away pockets of vile resistance
 * rogue cynic taking advantage of one of the former innocent groups
 * Foreign clan
-* Librarians/archivists
-* Noble house
+* Librarians/archivists  (Gain XP equal to the sale amount of rare information)
+* Noble house (Gain XP only for collectible objects for display, but you have funding and support from your family, if you don't alienate them)
 
 
 The party manages a band of 20 - 100, containing some classed characters (a leader and some officers) but mostly made up of level 0 Hired Hands. Each game the players decide who the band is sending on a mission - maybe it's just a gang of 0-level men at arms, and each player picks or is randomly assigned a PC from whomever is on the mission. 
