@@ -18,56 +18,53 @@ Stealth checks that attempt to do no more than move silently usually succeed wit
 
 Roll once on this list every time you level.
 
-1 Assassinate
-2 Poison
-3 Embarrassing Secret
-4 Paralyzing Poison
-5 Infiltration
-6 Draining Poison
-7 Recognize Poison
-8 Monkey Digits
-9 Frog Legs
-10 Cat Instincts
-11 Cat Legs
-12 Cat Feet
-13 Cat Eyes
-14 Cat Brain
-15 Worm Body
-16 Spider Legs
-17 Evaluate
-18 Winning Smile
-19 Fast Talk
-20 Flighty
-21 Prominence
-22 You Mean This?
-23 Code Language
-24 Urchin
-25 Mugger 1
-26 Quick Hands
-27 Mugger 2
-28 Bonded Tool
-29 Contacts
-30 Fence
-31 Forgery
-32 Lucky
-33 Watchful
-34 Tripping
-35 Bleed Them
-36 Ranged
-37 Dodge
-38-50 From here on, Check two Attributes each time you gain a level. Success = the Attribute improves by one.
-
-51-60 +1 to Saves
-61-70 +1 to a skill
-
-71-100 Gain a Specialist skill:
-
-1 Locksmith
-2 Pickpocket
-3 Tongue
-4 Read Mood
-5 Burglar
-6 ?
+1. Assassinate
+2. Poison
+3. Embarrassing Secret
+4. Paralyzing Poison
+5. Infiltration
+6. Draining Poison
+7. Recognize Poison
+8. Monkey Digits
+9. Frog Legs
+10. Cat Instincts
+11. Cat Legs
+12. Cat Feet
+13. Cat Eyes
+14. Cat Brain
+15. Worm Body
+16. Spider Legs
+17. Evaluate
+18. Winning Smile
+19. Fast Talk
+20. Flighty
+21. Prominence
+22. You Mean This?
+23. Code Language
+24. Urchin
+25. Mugger 1
+26. Quick Hands
+27. Mugger 2
+28. Bonded Tool
+29. Contacts
+30. Fence
+31. Forgery
+32. Lucky
+33. Watchful
+34. Tripping
+35. Bleed Them
+36. Ranged
+37. Dodge
+* 38-50 From here on, Check two Attributes each time you gain a level. Success = the Attribute improves by one.
+* 51-60 +1 to Saves
+* 61-70 +1 to a skill
+* 71-100 Gain a Specialist skill:
+1. Locksmith
+2. Pickpocket
+3. Tongue
+4. Read Mood
+5. Burglar
+6. ?
 
 
 
