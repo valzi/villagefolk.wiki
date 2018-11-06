@@ -14,6 +14,34 @@
    | :----------- | :--- | :--- | :--- | :---- | :---- | :--- |
    | **Modifier** | -2   | -1   | 0    | +1    | +2    | +3   |
 
+   > Note to self: consider switching to:
+   >
+   > ATR: 15 or 5
+   >
+   > **STR** +1/-1   Melee damage and to hit with melee weapons
+   >
+   > **INT** + 1/-1  Initiative
+   >
+   > **WIS** +1/-1  Saving Throws
+   >
+   > **CON** +1/-1 HP per die
+   >
+   > **DEX** +1/-1 To hit with ranged weapons and to AC
+   >
+   > **CHR** +1/-1 retainer and retainer loyalty
+
+   **STR** +10 = Inventory Slots.
+
+   **INT** does nothing
+
+   **WIS** = Initiative.
+
+   **CON** bonus +HD = HP.
+
+   **DEX** bonus + 5 = Stealth.
+
+   **CHR** bonus + 5 = Save. (Increases as shown in Level Chart.)
+
 4. Choose a **Class**. *Gain the first Class Template and whatever items and tags are attached.*
 
 5. Roll for your background **Profession**. *Gain whatever skills and items are attached.*
