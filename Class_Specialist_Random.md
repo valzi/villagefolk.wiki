@@ -6,10 +6,6 @@ Jeff Rient's said:
 > - As a player, not knowing how your PC is going to grow and change appeals to me.
 > - As a DM, not knowing what the PCs are even capable of keeps me on my toes.
 
-
-
-
-
 # Class: Specialist
 
 Gain +1 Stealth for each level up to Level 4.
@@ -59,12 +55,12 @@ Roll 1d100 twice on this list every time you level until level 5. At level 5 and
 * 51-60 +1 to Saves
 * 61-70 +1 to a skill
 * 71-100 Gain a Specialist skill:
-1. Locksmith
-2. Pickpocket
-3. Tongue
-4. Read Mood
-5. Burglar
-6. ?
+	1. Locksmith
+	2. Pickpocket
+	3. Tongue
+	4. Read Mood
+	5. Burglar
+	6. ?
 
 ## Assassinate
 

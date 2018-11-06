@@ -1,10 +1,12 @@
 # Death and Injury
 
-If any Attribute drops to 0, the character is immediately dead.
+If any Attribute drops to 0, the character is dead.
+
+If HP is -11 or worse, the character is dead. 
 
 ## 0 HP
 
-Make a Saving Throw when your character reaches 0 to -10 HP (anything lower causes instant death.) Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
+Make a Saving Throw when your character reaches 0 to -10 HP. Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
 
 When Gaining an Injury, roll 1d6 for anatomy and 1d6 for severity, below. Your character will also lose consciousness. 
 

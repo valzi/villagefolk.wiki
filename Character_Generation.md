@@ -18,19 +18,19 @@
    >
    > ATR: 15 or 5
    >
-   > **STR** +1/-1   Melee damage and to hit with melee weapons
+   > **STR** +1/-1 damage for melee and when strength propels weapon
    >
    > **INT** + 1/-1  Initiative
    >
    > **WIS** +1/-1  Saving Throws
    >
-   > **CON** +1/-1 HP per die
+   > **CON** +1/-1 HP per HD
    >
-   > **DEX** +1/-1 To hit with ranged weapons and to AC
+   > **DEX** +1/-1 to AC
    >
-   > **CHR** +1/-1 retainer and retainer loyalty
+   > **CHA** +1/-1 retainer and retainer loyalty
 
-   **STR** +10 = Inventory Slots.
+   **STR** bonus +10 = Inventory Slots.
 
    **INT** does nothing
 
@@ -40,7 +40,7 @@
 
    **DEX** bonus + 5 = Stealth.
 
-   **CHR** bonus + 5 = Save. (Increases as shown in Level Chart.)
+   **CHA** bonus + 4 = Save. (Increases as shown in Level Chart.)
 
 4. Choose a **Class**. *Gain the first Class Template and whatever items and tags are attached.*
 
@@ -53,12 +53,12 @@
    - **Defense** score = 10 + worn armor.
    - **Stealth** = 5 + Dexterity Modifier.
    - **Initiative** = Wisdom.
-   - **Inventory Slots** = Strength+2.
+   - **Inventory Slots** = STR Mod+2.
 
 7. Calculate **age**:
    Your age is 20+1d10, except:
-   if the d10 result is 10, add 3d20 to your age. 
-   the d10 rolls a 1: then subtract 1d10 from your age
+- if the d10 result is 10, add 3d20 to your age. 
+- if the d10 rolls a 1: then subtract 1d10 from your age
 
 8. **Name** character.
 

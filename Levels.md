@@ -14,7 +14,7 @@ Any character's Saving Throw starts at 5 and increases by 1 at levels 3, 5, 7, 9
 
 | **Level** | **Gain Class Template?** | **Attack** | **HD** | Saves | **XP Required** |
 | --------- | ------------------------ | ---------- | ------ | ----- | --------------- |
-| 1         | Yes                      | 11         | 1      | 5     | -               |
+| 1         | Yes                      | 11         | 1      | 4    | -               |
 | 2         | Yes                      | 12         | 2      | 5     | 2,000           |
 | 3         | Yes                      | 12         | 3      | 6     | 5,000           |
 | 4         | Yes                      | 13         | 4      | 6     | 8,000           |
@@ -42,24 +42,4 @@ Any character's Saving Throw starts at 5 and increases by 1 at levels 3, 5, 7, 9
 | 10               | +11     | +4      | +1        |
 
 
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
+Made level =7?

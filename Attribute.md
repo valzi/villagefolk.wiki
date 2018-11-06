@@ -1,7 +1,5 @@
 # Attributes
 
-
-
 ## Strength (STR)
 
 Muscle. Physical power.
