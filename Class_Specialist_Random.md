@@ -1,10 +1,10 @@
 Jeff Rient's said:
-Why try random advancement?  I can think of a few reasons why I like it:
-- Rolling dice when you level up is fun.
-- Players can access all sorts of kewl powerz without having to do a bunch of planning.
-- Since said powerz show up by random die roll, you can sprinkle the chart with some doozies (or some sick power combos) without them coming up every dang game.
-- As a player, not knowing how your PC is going to grow and change appeals to me.
-- As a DM, not knowing what the PCs are even capable of keeps me on my toes.
+> Why try random advancement?  I can think of a few reasons why I like it:
+> - Rolling dice when you level up is fun.
+> - Players can access all sorts of kewl powerz without having to do a bunch of planning.
+> - Since said powerz show up by random die roll, you can sprinkle the chart with some doozies (or some sick power combos) without them coming up every dang game.
+> - As a player, not knowing how your PC is going to grow and change appeals to me.
+> - As a DM, not knowing what the PCs are even capable of keeps me on my toes.
 
 
 
