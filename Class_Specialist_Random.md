@@ -16,7 +16,7 @@ Gain +1 Stealth for each level up to Level 4.
 
 Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
-Roll once on this list every time you level.
+Roll 1d100 once on this list every time you level.
 
 1. Assassinate
 2. Poison
