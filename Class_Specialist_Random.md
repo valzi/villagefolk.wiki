@@ -10,9 +10,23 @@ Jeff Rient's said:
 
 Gain +1 Stealth for each level up to Level 4.
 
+| **Level** | **Stealth** | **Attack** | **HD** | Saves | **XP Required** |
+| --------- | ----------- | ---------- | ------ | ----- | --------------- |
+| 1         | +1          | 11         | 1      | 4     | -               |
+| 2         | +1          | 12         | 2      | 5     | 2,000           |
+| 3         | +1          | 12         | 3      | 6     | 5,000           |
+| 4         | +1          | 13         | 4      | 6     | 8,000           |
+| 5         | --          | 13         | 5      | 7     | 11,000          |
+| 6         | --          | 14         | 6      | 7     | 15,000          |
+| 7         | --          | 14         | 7      | 8     | 19,000          |
+| 8         | --          | 15         | 8      | 8     | 23,000          |
+| 9         | --          | 15         | 9      | 9     | 27,000          |
+| 10        | --          | 15         | 10     | 9     | 31,000          |
+| +1        | --          | 15         | +1     | 10    | +5,000          |
+
 Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
-Roll 1d100 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
+Roll 1d100 once on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
 
 1. Assassinate
 2. Poison
