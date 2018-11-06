@@ -1,4 +1,4 @@
-> Jeff Rient's said:
+Jeff Rient's said:
 > Why try random advancement?  I can think of a few reasons why I like it:
 > - Rolling dice when you level up is fun.
 > - Players can access all sorts of kewl powerz without having to do a bunch of planning.
