@@ -26,7 +26,7 @@ Gain +1 Stealth for each level up to Level 4.
 
 Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
-Roll 1d100 once on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
+Roll 1d100 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
 
 1. Assassinate
 2. Poison
@@ -65,16 +65,15 @@ Roll 1d100 once on this list every time you level until level 5. At level 5 and 
 35. Bleed Them
 36. Ranged
 37. Dodge
-* 38-50 From here on, Check two Attributes each time you gain a level. Success = the Attribute improves by one.
 * 51-60 +1 to Saves
 * 61-70 +1 to a skill
 * 71-100 Gain a Specialist skill:
-	1. Locksmith
-	2. Pickpocket
-	3. Tongue
-	4. Read Mood
-	5. Burglar
-	6. ?
+  1. Locksmith
+  2. Pickpocket
+  3. Tongue
+  4. Read Mood
+  5. Burglar
+  6. ?
 
 ## Assassinate
 
