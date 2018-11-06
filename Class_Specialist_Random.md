@@ -16,7 +16,7 @@ Gain +1 Stealth for each level up to Level 4.
 
 Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
-Roll 1d100 once on this list every time you level.
+Roll 1d100 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
 
 1. Assassinate
 2. Poison
@@ -65,8 +65,6 @@ Roll 1d100 once on this list every time you level.
 4. Read Mood
 5. Burglar
 6. ?
-
-
 
 ## Assassinate
 
