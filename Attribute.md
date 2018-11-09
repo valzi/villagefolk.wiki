@@ -1,5 +1,7 @@
 # Attributes
 
+When needed, NPC or monster Attributes are HD+10, altered according to referee discretion. 
+
 ## Strength (STR)
 
 Muscle. Physical power.

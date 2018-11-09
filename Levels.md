@@ -8,8 +8,6 @@ Attack also increases as shown on the Level Chart.
 
 Any character's Saving Throw starts at 5 and increases by 1 at levels 3, 5, 7, 9 and 11.
 
-
-
 ## Level Chart
 
 | **Level** | **Gain Class Template?** | **Attack** | **HD** | Saves | **XP Required** |
@@ -40,6 +38,3 @@ Any character's Saving Throw starts at 5 and increases by 1 at levels 3, 5, 7, 9
 | 8                | +9      | +3      | +1        |
 | 9                | +10     | +4      | +1        |
 | 10               | +11     | +4      | +1        |
-
-
-Made level =7?

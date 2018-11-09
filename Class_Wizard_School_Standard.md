@@ -126,6 +126,10 @@ Coins will leap up and obey your single-word commands. Affects all unattended co
 
 A huge cone of white foam sprays from your hand. It's as dense as porridge, but tastes like seawater. Creatures inside must Save vs Con or begin to drown unless they struggle free. Any creatures covered in foam have -2 to Attack until they can wash.
 
+### Control Water
+R: 50’ T: a bucket’s worth of water D: concentration 
+Control a small amount of water within 50’. At one [die]: (a) propel a small boat, (b) carry a small item through the water, (c) allow someone to swim at 2x speed, (d) force someone to swim at half speed, (e) splash something no more than 5' away, (f) dry something that is wet, (g) freeze a small amount of water, (h) cool a hot cup of tea. Each [dice] you invest increases the effects.
+
 ### Cuspit's Swarm of Irritating Vermin
 
 **R:** 50' **T:** [dice] creatures or objects **D:** [sum] rounds  

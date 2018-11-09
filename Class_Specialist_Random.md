@@ -26,24 +26,24 @@ Gain +1 Stealth for each level up to Level 4.
 
 Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
-Roll 1d100 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
+Roll 2d6 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
 
-1. Assassinate
-2. Poison
-3. Embarrassing Secret
-4. Paralyzing Poison
-5. Infiltration
-6. Draining Poison
-7. Recognize Poison
-8. Monkey Digits
-9. Frog Legs
-10. Cat Instincts
-11. Cat Legs
-12. Cat Feet
-13. Cat Eyes
-14. Cat Brain
-15. Worm Body
-16. Spider Legs
+11. Assassinate
+12. Poison
+13. Embarrassing Secret
+14. Paralyzing Poison
+15. Infiltration
+16. Draining Poison
+21. Recognize Poison
+22. Monkey Digits
+23. Frog Legs
+24. Cat Instincts
+25. Cat Legs
+26. Cat Feet
+27. Cat Eyes
+28. Cat Brain
+29. Worm Body
+30. Spider Legs
 17. Evaluate
 18. Winning Smile
 19. Fast Talk
@@ -65,16 +65,6 @@ Roll 1d100 twice on this list every time you level until level 5. At level 5 and
 35. Bleed Them
 36. Ranged
 37. Dodge
-* 51-60 +1 to Saves
-* 61-70 +1 to a skill
-* 71-100 Gain a Specialist skill:
-  1. Locksmith
-  2. Pickpocket
-  3. Tongue
-  4. Read Mood
-  5. Burglar
-  6. ?
-
 ## Assassinate
 
 For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.

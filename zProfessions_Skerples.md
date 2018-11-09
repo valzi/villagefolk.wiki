@@ -1,4 +1,24 @@
-
+You get a weapon and another thing.
+01 Banker. Pistol (d6, exploding on 6), Sack of Counterfeit Coins
+02 Chimneysweep. Barbed Broom (Heavy, d8+2), Insuﬀerable Accent
+03 Chirurgeon. Bonesaw (Light, d6), Needle and Thread
+04 Falconer. Crossbow (d8), Trained Hawk (3 HP, d6)
+05 Farmer. Pitchfork (Heavy, d8+2), Pig
+06 Fireman. Fireaxe (Medium, d8), Bucket
+07 Forester. Bow (d6+1), Bear Trap
+08 Gambler. Pistol (d6, exploding on 6), Deck of Cards
+09 Glassblower. Obsidian Knife (Light, d6), 3 Jars
+10 Gravedigger. Shovel (Medium, d8), Sack of Dirt
+11 Lantern Holder. Knife (Light, d6), 10 Foot Pole, Bullseye Lantern
+12 Mason. Hammer (Medium, d8), Chunk of Marble
+13 Mercenary. Riﬂe (d6, exploding on 5-6), Chain Mail (2 Slots, DR 1)
+14 Milkmaid. Broken Stool (Light, d6), Bucket, Immunity to Smallpox
+15 Minstrel. Rapier (Medium, d8), Stupid Instrument
+16 Organ Thief. Scalpel (Light, d6), Kidney on Ice in Sack
+17 Outlaw. Longsword (Medium, d8), Shield (Shater to Block 1d12)
+18 Pirate. Cutlass (Medium, d8), Pistol (d6, exploding on 6)
+19 Spy. Dagger in Sleeve Sheath (Light, d6), 1 Dose Lethal Poison
+20 Street Magician. Brass Knuckles (Light, d6), White Rabbit, Top Hat. 
 
 # Professions
 
@@ -117,21 +137,21 @@ PCs do not take weapons from this list. They are only for NPCs.
 Normally, a player character starts with a Profession as a Skill and with the item listed, but not with the weapon listed.
 
 Taken from Skerples' blog "Coins and Scrolls": [1d100 Actually Medieval Professions](https://coinsandscrolls.blogspot.se/2017/06/osr-1d100-actually-medieval-professions.html.)
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
  
