@@ -6,10 +6,10 @@ When needed, NPC or monster Attributes are HD+10, altered according to referee d
 
 Muscle. Physical power.
 
-| **STR**                  | 3-5      | 6-8      | 9-11   | 12-14    | 15-17    | 18       |
-| :----------------------- | :------- | :------- | :----- | :------- | :------- | :------- |
-| **Muscle-based Damage ** | Weapon-2 | Weapon-1 | Weapon | Weapon+1 | Weapon+2 | Weapon+3 |
-| **Inventory Slots**      | 10-2     | 10-1     | 10     | 10+1     | 10+2     | 10+3     |
+| **STR**                 | 3-5      | 6-8      | 9-11   | 12-14    | 15-17    | 18       |
+| :---------------------- | :------- | :------- | :----- | :------- | :------- | :------- |
+| **Muscle-based Damage** | Weapon-2 | Weapon-1 | Weapon | Weapon+1 | Weapon+2 | Weapon+3 |
+| **Inventory Slots**     | 10-2     | 10-1     | 10     | 10+1     | 10+2     | 10+3     |
 
 Muscle-based damage applies to melee weapons and to weapons propelled by muscles (such as arrows propelled by a bow or a rock thrown by a hand.)
 
