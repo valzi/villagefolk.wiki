@@ -10,7 +10,7 @@ Standard wage: 5 SP per day.
 
 ### Default Hired Hand
 
-HD0 5HP ATK 10 DEF 10
+HD0 5Grit ATK 10 DEF 10
 Morale 6
 ATR 10 All
 Random Profession + associated gear and dagger, club, or other minor implement of self-defense.
@@ -27,7 +27,7 @@ A Henchman is generally hired from a faction, perhaps a guild.
 
 ### Default Henchman
 
-HD1 5HP ATK 10 DEF 10
+HD1 5Grit ATK 10 DEF 10
 Morale 8
 ATR 10 All (roll 3D6 if needed)
 Random Profession + associated gear and weapon.

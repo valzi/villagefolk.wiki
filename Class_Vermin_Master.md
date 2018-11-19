@@ -1,6 +1,6 @@
 # Class: Vermin Master
 
-For every Vermin Master template you have, you can call five vermin per day. Each vermin has HP 1, Defense 0, Movement 5.
+For every Vermin Master template you have, you can call five vermin per day. Each vermin has Grit 1, Defense 0, Movement 5.
 
 Starting Equipment: 
 
@@ -22,7 +22,7 @@ You can call out for vermin almost anywhere. Doing so takes ten minutes, and you
 
 ## **Vermin Commander**
 
-You can command your vermin to attack a target, dealing 1 HP damage per vermin (Save for half.) This takes your action in combat. No more than 10 vermin can attack a single target. You can split the damage between multiple targets.
+You can command your vermin to attack a target, dealing 1 Grit damage per vermin (Save for half.) This takes your action in combat. No more than 10 vermin can attack a single target. You can split the damage between multiple targets.
 
 ## **Vermin Blessing**
 

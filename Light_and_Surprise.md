@@ -49,7 +49,7 @@ If there is a chance that either party is surprised, roll 1D6.
 
 ### When Foes Surprise PCs
 
-Instead of attacking HP on a surprise round, foes should do other things.  They should either (a) change the battlefield (throwing nets, springing traps, setting fire to furniture) (b) deprive the characters of a resource (smash backpacks, extinguish torches, etc), or (c) create a new risk or reward (they begin destruction of treasure, they send one to set off an alarm, they have their weapons ready and the party doesn't. ) 
+Instead of attacking Grit on a surprise round, foes should do other things.  They should either (a) change the battlefield (throwing nets, springing traps, setting fire to furniture) (b) deprive the characters of a resource (smash backpacks, extinguish torches, etc), or (c) create a new risk or reward (they begin destruction of treasure, they send one to set off an alarm, they have their weapons ready and the party doesn't. ) 
 
 
 

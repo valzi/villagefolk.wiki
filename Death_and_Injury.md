@@ -8,7 +8,7 @@ When your character loses any Flesh, make a Saving Throw. Success indicates **In
 
 When Gaining an Injury, roll 1D6 for anatomy and 1D6 for severity, below. Your character will also lose consciousness. 
 
-Injured characters may be revived after combat with 0 HP. Any further damage to an Injured character results in immediate death.
+Injured characters may be revived after combat with 0 Grit. Any further damage to an Injured character results in immediate death.
 
 Injuries may be treated in a settlement. 
 
@@ -33,7 +33,7 @@ Anyone may Check INT, once per round, to attempt to reduce the bleeding (so you 
 
 ## Scars
 
-When you gain a Scar, gain 2 max HP, and roll 1D6.
+When you gain a Scar, gain 2 max Grit, and roll 1D6.
 
 - 1: Just a dent.
 - 2-4: Quite a mark.

@@ -123,7 +123,7 @@ Many believe the form determines function determines morality.
 **R**: 50'
 **T**: conjuration  **D**: concentration
 You summon a houndlike creature that obeys your commands.  It has stats as a wolf except that it 
-has HP [sum] and deals +[dice] damage.  It can teleport 50' once for every dice invested beyond the second.
+has Grit [sum] and deals +[dice] damage.  It can teleport 50' once for every dice invested beyond the second.
 
 **Teleport**
 **R**: touch **T**: objects **D**: 0
@@ -147,7 +147,7 @@ chance for borderline cases.
 **R**: 50'
 **T**: conjuration **D**: 10 minutes
 
-You create a rectangular wall composed of 10' x 10' panels arranged in a flat plane.  You can conjure a total of [dice] panels.  You can orient it however you want.  It has [sum] HP.  You can  control who and what can pass through the wall.  (For example, a wall of doors could be used as a  bridge; allies can run across safely while enemies would fall through suddenly open doors.)
+You create a rectangular wall composed of 10' x 10' panels arranged in a flat plane.  You can conjure a total of [dice] panels.  You can orient it however you want.  It has [sum] Grit.  You can  control who and what can pass through the wall.  (For example, a wall of doors could be used as a  bridge; allies can run across safely while enemies would fall through suddenly open doors.)
 
 
 

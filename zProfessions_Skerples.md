@@ -2,7 +2,7 @@
 01 Banker. Pistol (D6, exploding on 6), Sack of Counterfeit Coins
 02 Chimneysweep. Barbed Broom (Heavy, D8+2), Insuﬀerable Accent
 03 Chirurgeon. Bonesaw (Light, D6), Needle and Thread
-04 Falconer. Crossbow (D8), Trained Hawk (3 HP, D6)
+04 Falconer. Crossbow (D8), Trained Hawk (3 Grit, D6)
 05 Farmer. Pitchfork (Heavy, D8+2), Pig
 06 Fireman. Fireaxe (Medium, D8), Bucket
 07 Forester. Bow (D6+1), Bear Trap

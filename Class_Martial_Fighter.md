@@ -1,6 +1,6 @@
 # Martial Class: Fighter
 
-For every Fighter template you have, increase your HP by 1.
+For every Fighter template you have, increase your Grit by 1.
 
 Starting Equipment: Medium Weapon (melee or ranged), Light Weapon (melee or ranged), ammo for chosen weapons, Leather Armor
 
@@ -34,7 +34,7 @@ You get a Boon whenever rolling a combat maneuver.
 
 ## **Cleave**
 
-When you reduce a creature to 0 HP with an attack, you may make another (free) attack against a target adjacent to the first.
+When you reduce a creature to 0 Grit with an attack, you may make another (free) attack against a target adjacent to the first.
 
 ## **Impress**
 

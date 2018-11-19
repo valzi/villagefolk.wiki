@@ -464,7 +464,7 @@ A blinking globe of light flies from your hand and sink's into the target's head
 
 **R:** **T:** **D:**
 
-10'  Damaged object or creature with HP/2  Instant  
+10'  Damaged object or creature with Grit/2  Instant  
 
 Target must Save or take [sum]x2 damage as the prexisting weakness splits open. Touching the target deals half damage even on a successful save.
 
@@ -512,7 +512,7 @@ The weather will be horrible in the affected locale [sum] hours after the effect
 ### Cure Light Wounds
 
 **R:** touch **T:** creature **D:** Instant
-Target creature heals [sum] HP. It costs 2 HP to remove one negative HP. This spell cannot remove Fatal Wounds, cure diseases, or heal lost limbs. 
+Target creature heals [sum] Grit. It costs 2 Grit to remove one negative Grit. This spell cannot remove Fatal Wounds, cure diseases, or heal lost limbs. 
 
 ### Darkness
 

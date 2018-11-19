@@ -1,6 +1,6 @@
 # Martial Class: Gunner
 
-For every Gunner template you have, increase your HP by 1.
+For every Gunner template you have, increase your Grit by 1.
 
 Starting Equipment:  1 pistol, rifle or blunderbuss, 1 powder horn, dagger 
 

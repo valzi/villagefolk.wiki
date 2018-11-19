@@ -22,7 +22,7 @@ A street rat has heard of you and demands to serve and learn. The kid respects y
 
 Urchins are willing to do a bit more than a Hired Hand, so long as they're learning the ropes of thieving.
 
-1HP. Street smart.
+1Grit. Street smart.
 
 Give your urchin an equal share of your treasure (and therefore your XP) if you'd like a backup character.
 

@@ -73,7 +73,7 @@ Some Haven Actions may only be available in large cities.
 | 6    | *Stranger*. An odd magical trinket is now yours.             |
 | 7    | *Vision*. You know the answer to one question about something supernatural. Ask the GM now. |
 | 8    | No effect.                                                   |
-| 9    | *Mugged*. Lose all treasure and carried currency. Suffer -1 HP maximum per Level this session. |
+| 9    | *Mugged*. Lose all treasure and carried currency. Suffer -1 Grit maximum per Level this session. |
 | 10   | *Vandalism*. Succeed at a Stealth check or anger a faction and be captured. If the faction accepts bribes, spend 100 SP per 10% cumulative chance of getting out per session (starting with the next one) or remove a reputation point with the settlement to do the same. Play a different character this session. |
 | 11   | *Drug/Experiment*. Dexterity and Strength are reduced to “6” for this session. If you failed your Save, it’s permanent. |
 | 12   | *Disguise/Dress-up/Romance*. You swapped clothing and equipment with (1D6) 1. Fighter 2. Specialist 3. Magic User 4. Aristocrat 5. Other Race 6. Roll Twice, pick your favorite. Check CHA. Failure indicates that this includes magical or special equipment. |
@@ -100,7 +100,7 @@ Some Haven Actions may only be available in large cities.
 | 8       | -1 CHA per session until disease is cured. When your CHA reaches 0, die. If you succeed, you're cured and recover ½ the lost CHA. |
 | 9       | Awake in partner's body. Reroll all stats and gain new appearance/gender/age etc. Find the body snatcher and remove curse to reverse. |
 | 10      | Reroll one roll this session.                                |
-| 11      | Allies gain +1 HP maximum this session.                      |
+| 11      | Allies gain +1 Grit maximum this session.                      |
 | 12      | Minor magical item.                                          |
 | 13      | Married – upset faction if you leave, mistreat or provide less than 100 SP each session. |
 | 1       | May spend 1D3 x 1,000 SP or 1D3 faction reputation points to free lover. Result: randomly gain permanent +1 to WIS+CHA or +1 CON and a henchman with a loyalty of 12. |
@@ -109,25 +109,25 @@ Some Haven Actions may only be available in large cities.
 | 17      | Attacks do +1 Damage to you until you have a successful ‘Lust’ carousing check (not including this one.) |
 | 18      | Fight jealous paramour or suffer potential ambush and certain social consequences. Paramour is level D8+2 and fight will probably be non-lethal unless PC pushes it. |
 | 19      | Lose all easily sellable wealth (not equipment.)             |
-| 20      | You purchased a small but vicious animal that can fit in a small sack or purse. Stats: 3 HP, +1 ATK. |
+| 20      | You purchased a small but vicious animal that can fit in a small sack or purse. Stats: 3 Grit, +1 ATK. |
 
 #### Violence
 
 | **D20** | **Violence**                                                 |
 | ------- | ------------------------------------------------------------ |
 | 1       | Roll 1D4  1. Hideous facial scarring (-1 CHA) 2. Gouged eye (-1 to ranged ATK) 3. Impressive scar (+1 CHA). 4. Missing ear (-1 to Listen checks). |
-| 2       | Heal 1HP for every living creature you kill in melee combat.  Debt to evil spirit. |
+| 2       | Heal 1Grit for every living creature you kill in melee combat.  Debt to evil spirit. |
 | 3       | Joined gang. Gang size is 2D10 and will provide level 0 Henchmen, but expect 50 SP per session or violent removal. Paying 100 SP per session grants access to LVL 1 Specialist Henchmen who must still be hired. |
 | 4       | Should you fail to kill an opponent in a Session, the Session afterwards you will roll all rolls at -1. |
 | 5       | No effect.                                                   |
-| 6       | This session: -1 ATK, -1 Damage. Also -1 HP maximum per Level. |
+| 6       | This session: -1 ATK, -1 Damage. Also -1 Grit maximum per Level. |
 | 7       | A supernatural entity judges your violence.  Each Session gain a cumulative +1 to damage done and damage received, until you have personally killed 10 times your level in foes. |
 | 8       | Contracted lycanthropy. In future sessions, the GM will roll a secret WIS check to see if you turn when you first take damage. |
 | 9       | Brutality – -1 reputation with a random faction, and your maimed victim may seek revenge. |
 | 10      | +1 reputation with a random faction.                         |
 | 11      | +1 to all healing efforts (amount healed and skill checks) this session. |
 | 12      | Gain 1D3 + level x100 XP.                                    |
-| 13      | Half HP Maximum this session.                                |
+| 13      | Half Grit Maximum this session.                                |
 | 14      | Deflect the next critical strike you receive.                |
 | 15      | Gain a weapon of higher quality then normal with one minor, common magical effect. |
 | 16      | You may spend 100 SP to rescue an an injured, normal, 1 HD guard/attack animal of loyalty 1D6+6 in 1D3 Sessions. |

@@ -1,6 +1,6 @@
 # Martial Class: Blackguard
 
-You get **+3 Naked HP** (see below) for every Blackguard template you possess.
+You get **+3 Naked Grit** (see below) for every Blackguard template you possess.
 
 **Starting Equipment**: battleaxe, ugly scars
 
@@ -14,9 +14,9 @@ You get **+3 Naked HP** (see below) for every Blackguard template you possess.
 
 **D Cleave, Double Rage**
 
-## Naked HP
+## Naked Grit
 
-This increases your maximum HP, but only if you are unarmored. (Shields don't count as armor.) 
+This increases your maximum Grit, but only if you are unarmored. (Shields don't count as armor.) 
 
 ## Rage
 
@@ -41,7 +41,7 @@ Your Strength score is 20 for 1 round, once per day.
 Your ATK score is two points higher when attacking a target who has HD less than or equal to your level -2.
 
 ## **Cleave**
-Whenever you reduce a creature to 0 HP with an attack, you can make another attack with the same weapon against another creature in range.
+Whenever you reduce a creature to 0 Grit with an attack, you can make another attack with the same weapon against another creature in range.
 
 ## **Double Rage**
 

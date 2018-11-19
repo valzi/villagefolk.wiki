@@ -87,7 +87,7 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 5. Save vs Fear against fire for the next 24 hours. 
 6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Paralysis or be entangled and slowed. 
    **Doom of the Gardener **
-7. Take sufficient fire damage to reduce you to zero HP. 
+7. Take sufficient fire damage to reduce you to zero Grit. 
 8. You can no longer read maps or symbolic representations of places, or non-magical languages. 
 9. Your memory fades. You cannot memorize spells. Save every hour or forget every detail of the previous few hours. 
    This doom can be averted by planting 10,000 trees by hand, and tending them as they grow to maturity. You may also journey to the Heart of the Forest, and battle the wild spirits within.

@@ -2,7 +2,7 @@
 
 ## Enemy Morale
 
-Check enemy Morale if the enemy is outnumbered, outclassed, or reduced to half in number (or in HP for a single enemy.)
+Check enemy Morale if the enemy is outnumbered, outclassed, or reduced to half in number (or in Grit for a single enemy.)
 
 To **check enemy Morale**, roll 2D6. If the result is higher than the enemy's Morale, the enemy flees or surrenders. If the enemy's Morale is 12, the enemy never flees or surrenders. Otherwise, the enemy continues combat. 
 
