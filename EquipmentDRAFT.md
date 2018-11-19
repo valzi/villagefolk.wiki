@@ -476,3 +476,4 @@ Also, alternate Breakage :
 On a roll of 1 in combat the wielder of a weapon has fumbled and may either elect to break their weapon, making it unusable until repaired (if possible) or take an immediate counter attack from the opponent they are facing.
 
 And an inspirational (loud?) item (horn?) to reroll Morale Checks and counter fear. 
+ 

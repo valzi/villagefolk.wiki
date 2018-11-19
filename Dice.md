@@ -45,3 +45,4 @@ A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel 
 To make a Saving Throw, roll 1D20 under your Saving Throw value.
 
 Any character's Saving Throw starts at 4 and increases by 1 at levels 2, 3, 5, 7, 9 and 11.
+ 

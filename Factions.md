@@ -50,3 +50,4 @@ A player may request anything from a faction and the GM will decide whether the 
 **Squads**. 100 SP each season for guard duty. More for greater risks.  Most factions will not allow the use of their soldiers for tasks that do not benefit the faction.
 
 **Artifacts**. Some factions have unique items limited to the faction’s most valued members.
+ 

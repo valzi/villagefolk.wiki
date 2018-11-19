@@ -8,3 +8,4 @@ The player who cast the spell rolls a D4. On a 1, the spell's effect ends this r
  
  
  
+ 

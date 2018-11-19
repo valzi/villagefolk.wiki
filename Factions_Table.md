@@ -177,3 +177,4 @@ Roll until interesting. Don't discard bad results. Interpret them more abstractl
 98. wholesome
 99. wild beasts in constant use
 100. worships horrible thing(s)
+ 

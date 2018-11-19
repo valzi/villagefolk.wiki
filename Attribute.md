@@ -55,3 +55,4 @@ Personality, persuasiveness, deception, charm, provocation, intimidation.
 | -------------------- | ---- | ---- | ---- | ----- | ----- | ----- |
 | **Maximum Henchmen** | 0    | 0    | 0    | 1     | 2     | 3     |
 | **Henchmen Loyalty** | 0    | 0    | 0    | 2D6+1 | 2D6+2 | 2D6+3 |
+ 

@@ -40,3 +40,4 @@ Only award XP for the value of artifacts recovered, not for mundane items and co
 
 1D6x1000 XP for starting a war.
  
+ 

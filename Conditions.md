@@ -46,3 +46,4 @@ Lose 1D6 Con per day (or per 12 hours if overheated) without water. Assume there
  
  
  
+ 

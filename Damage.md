@@ -18,3 +18,4 @@ Every **Damage** roll removes Grit from the victim in an amount equal to the res
 
 
 
+ 

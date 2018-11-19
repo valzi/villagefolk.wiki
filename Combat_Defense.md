@@ -24,3 +24,4 @@ If a monster or NPC's AC is descending, subtract the number from 19 (if it uses 
 
 
 
+ 

@@ -759,3 +759,4 @@ duration ofthe spell, though the sorcerer must will this to
 happen, subjects always emerge where they entered (thus, the
 spell may not be used to walk through a wall), and such
 reemergence occurs automatically when the spell ends.
+ 

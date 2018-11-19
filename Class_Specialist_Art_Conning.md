@@ -31,3 +31,4 @@ Once per round, you can choose to be the most prominent person in a group or the
 ## You Mean This?
 
 Once per session, you can remove one non-obvious item from a person that mostly trusts you and has spent at least 10 minutes near you in the past hour. Not their sword or their hat, but a key, a trinket, or a letter, or half the wealth they carry. Before the hour is up, you need to tell them that you've taken it. Basically, you retroactively steal a thing.
+ 
