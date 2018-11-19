@@ -2,7 +2,7 @@
 
 When a monster or NPC is encountered, a reaction may be rolled.
 
-| 2d6  | Reaction            |
+| 2D6  | Reaction            |
 | ---- | ------------------- |
 | 2-   | Loyal               |
 | 3    | Genial              |

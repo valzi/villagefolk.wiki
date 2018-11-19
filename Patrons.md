@@ -12,7 +12,7 @@ Breaking the Pledge requires atonement, or in more serious cases, expulsion and/
 
 Each time the character returns from an Expedition:
 1. Pay 10% XP of all experience earned per Secret known. (If you know 2 secrets, you must pay 20% of your experience to the Patron.)
-2. If they can explain what they have achieved for a Patron, roll 2d4. If the result is higher than the number of secrets learned from *that* Patron, the Patron teaches them a new **Secret**.
+2. If they can explain what they have achieved for a Patron, roll 2D4. If the result is higher than the number of secrets learned from *that* Patron, the Patron teaches them a new **Secret**.
 
 Breaking a taboo removes the power of a random Secret. Though you still know the Secret, your knowledge produces no effect.
 

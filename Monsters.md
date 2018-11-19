@@ -1,4 +1,4 @@
-# Monsters
+﻿# Monsters
 
 Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but making up a brand new creature is better.
 
@@ -24,10 +24,10 @@ Special attacks and other points of information are listed under the monster.
 
 *10’ cubes of jelly. Absorb debris and living creatures.*
 
-Defense (*aka AC*) 8, HD 4 (18hp), Att 1×touch (2d4 + paralysis), MV 60’ (20’), ML 12
+Defense (*aka AC*) 8, HD 4 (18hp), Att 1×touch (2D4 + paralysis), MV 60’ (20’), ML 12
 
 - **Surprise:** On a roll of 1-4, due to near-invisibility.
-- **Paralysis:**  For 2d4 turns (**save vs Paralysis**.)
+- **Paralysis:**  For 2D4 turns (**save vs Paralysis**.)
 - **Energy immunity:** Unharmed by cold or lightning.
 - **Embedded items:** Indigestible items (e.g. gems, coins) are carried inside the cube.
 

@@ -1,4 +1,4 @@
-Jeff Rient's said:
+﻿Jeff Rient's said:
 > Why try random advancement?  I can think of a few reasons why I like it:
 > - Rolling dice when you level up is fun.
 > - Players can access all sorts of kewl powerz without having to do a bunch of planning.
@@ -26,7 +26,7 @@ Gain +1 Stealth for each level up to Level 4.
 
 Stealth checks that attempt to do no more than move silently usually succeed without a roll.
 
-Roll 2d6 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
+Roll 2D6 twice on this list every time you level until level 5. At level 5 and after, only roll once. If you get the same result twice, roll again.
 
 11. Assassinate
 12. Poison
@@ -71,7 +71,7 @@ For every non-trivial fact (something you can't learn from glancing around) you 
 
 ## Poison
 
-If you possess the proper ingredients (150 SP), you can create a single-use vial of poison that deals 2d6 (take the higher result) damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+If you possess the proper ingredients (150 SP), you can create a single-use vial of poison that deals 2D6 (take the higher result) damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
 
 ## Embarrassing Secret
 
@@ -79,7 +79,7 @@ Once per session, recall learning of an embarrassing secret about an NPC. The Re
 
 ## Paralyzing Poison
 
-Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
+Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1D6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
 
 ## Infiltration
 
@@ -87,11 +87,11 @@ You may declare that you are leaving the area then later declare yourself to hav
 
 ## Draining Poison
 
-Roll 1d4 to learn which 2 ability scores your poisons can drain.
+Roll 1D4 to learn which 2 ability scores your poisons can drain.
 
 1\.STR 2. DEX 3. CON 4. INT
 
-Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to whichever ability score you choose (from the two options that you have) for 1d6 hours.
+Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2D6 damage to whichever ability score you choose (from the two options that you have) for 1D6 hours.
 
 ## Recognize Poison
 
@@ -145,7 +145,7 @@ As long as no bloodshed has taken place and you are the one doing the talking, y
 
 ## Fast Talk
 
-You are an expert blatherer, liar, punner, and trickster. You can persuade any number of people of that whatever you are saying is true for 1d6 minutes, provided it is not obviously untrue. Sober, angry, and intelligent people get a Save to negate. When the effect ends, they realize whatever you've been saying is utter nonsense. They'll be very angry with you and immune to any future use of your Fast Talk ability.
+You are an expert blatherer, liar, punner, and trickster. You can persuade any number of people of that whatever you are saying is true for 1D6 minutes, provided it is not obviously untrue. Sober, angry, and intelligent people get a Save to negate. When the effect ends, they realize whatever you've been saying is utter nonsense. They'll be very angry with you and immune to any future use of your Fast Talk ability.
 
 ## Flighty
 
@@ -242,7 +242,7 @@ Once per combat (unless fighting idiots), you may Check Dex to trip an enemy.
 
 ## Bleed Them
 
-If using a dagger, you may choose to make your Attack roll with a bane to twist the knife. It will do d6 further damage per round. You may check Dex to pull it out. Failure = they get to make a free attack against you.
+If using a dagger, you may choose to make your Attack roll with a bane to twist the knife. It will do D6 further damage per round. You may check Dex to pull it out. Failure = they get to make a free attack against you.
 
 ## Ranged
 

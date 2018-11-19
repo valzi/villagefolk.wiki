@@ -1,4 +1,4 @@
-# Equipment
+﻿# Equipment
 
 * Prices are in silver pennies. 
 * Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
@@ -118,13 +118,13 @@ A Light Source depletes according to *Encounter Die* rolls and illuminates an ar
 
 **Candle**: 20' dim light. 6 per 1 slot. May be worn on a hat brim.
 
-**Lantern**: 40' bright light. 1 per slot. 1d6/2 fire damage if thrown. 1d6 on the second round. An oil flask refills a lantern and requires 1 slot.
+**Lantern**: 40' bright light. 1 per slot. 1D6/2 fire damage if thrown. 1D6 on the second round. An oil flask refills a lantern and requires 1 slot.
 
 **Oil** is stored in the lantern. It may be thrown to start a fire. If it's worn instead of held, critical defense failures will light the wearer on fire.
 
 Some lanterns have shutters to quickly close them, filters or screens to dim them or a directional lens to focus them in one direction (a bulls-eye lantern.)
 
-**Tinderbox** requires 1d6/2 rounds to ignite a light source.
+**Tinderbox** requires 1D6/2 rounds to ignite a light source.
 
 **Torch**: 30’ bright light. 4 per one slot. 1D6/3 fire damage if used as a weapon.
 
@@ -296,7 +296,7 @@ Each round when Dual Wielding, choose which weapon you attack with and obtain th
 
 ### Melee Weapons
 
-Melee weapons cause 1d6 + STR mod damage.  Exceptions exist in the list below.
+Melee weapons cause 1D6 + STR mod Damage. Exceptions exist in the list below.
 
 | Name                                  | Traits                     | Cost |
 | ------------------------------------- | -------------------------- | ---- |
@@ -313,35 +313,41 @@ Melee weapons cause 1d6 + STR mod damage.  Exceptions exist in the list below.
 | **Axe**                               | Cleaving                   |      |
 | **Flail**                             | Entangling                 |      |
 | *3 slots, 2 hands*                    |                            | 20   |
-| **Halberd**                           | Reach, 2-handed            |      |
-| **War Hammer, Maul**                  | Crushing, 2-handed         |      |
-| **Long Sword**                        | Exploding Damage, 2-handed |      |
-| **Battle Axe**                        | Overpowering, 2-handed     |      |
+| **Halberd**                           | Reach, Heavy            |      |
+| **War Hammer, Maul**                  | Crushing, Heavy         |      |
+| **Long Sword**                        | Deadly, Heavy |      |
+| **Battle Axe**                        | Overpowering, Heavy     |      |
 
 ### Ranged Weapons
 
-On a successful hit, ranged weapons cause 1d6 damage.
+On a successful hit, ranged weapons cause 1D6 Damage.
 
-Ranged weapons may  be shot up to double their range, but with a Bane to the ATK roll.
+May be shot up to double their range, with a Bane to the ATK roll.
 
-Crossbow notes: Reload costs 1 Standard Turn.
+Useless in melee. 
+
+Crossbow note: Reload costs 1 Standard Turn.
 
 | Name                                             | Traits                     | Range | Cost |
 | ------------------------------------------------ | -------------------------- | ----- | ---- |
-| **Bow** *(2 slots* *2 hands)*                    |                            | 60'   | 15   |
-| **Crossbow** *(1D6\*2 damage, 2 slots, 2 hands)* | Exploding Damage           | 100'  | 60   |
+| **Bow** (*Heavy*)                 |                            | 60'   | 15   |
+| **Crossbow** *(x2 damage, Heavy)* | Deadly           | 100'  | 60   |
 | **Quiver** *(contains arrows)*                   |                            |       | 15   |
 | **Throwing Knife**, **Tomahawk**                 | Reactive, (Light in Melee) | 20'   | 5    |
 
 ### Traits
 
-**2-Handed**
+**Heavy**
 
-Melee-only. Roll 2d6 and keep the higher for damage. Crossbows deal 1D6\*2 damage.
+Roll 2D6 and keep the higher result for damage. Crossbows deal 1D6*2 damage.
+
+A non-martial character wielding a heavy weapon goes last in combat. 
+
+Use 2 slots. 
 
 **Close**
 
-Close weapons allow use while grappling or partially restrained.
+Close weapons automatically hit each round while grappling.
 
 **Crushing**
 
@@ -349,19 +355,27 @@ Crushing and penetrating weapons can mitigate the protection  provided  by  heav
 
 **Entangling**
 
-Grant a +1 bonus to initiative.
+Grant a Boon to initiative.
 
-**Exploding Damage**
+**Deadly**
 
 On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll. (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
 
-**Finesse** - Finesse weapons allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
+**Finesse**
 
-**Light or Improvised**
+Allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
 
-1D6-1 damage.
+**Light**
 
-**Overpowering** - A killing blow with an overpowering weapon allows an additional attack against a nearby opponent.
+1D6-2 damage. (Minimum of 1.)
+
+**Improvised**
+
+1D6-3 damage. (Minimum of 1.) Hands are *improvised* weapons. 
+
+**Overpowering**
+
+A killing blow with an overpowering weapon allows an additional attack against a nearby opponent.
 
 **Reach**
 
@@ -371,51 +385,59 @@ Reach weapons can be used from the second rank of combat and may be 'set' to rea
 
 When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
 
-**Shock:** On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a Saving Throw versus death to avoid being knocked out.
+**Shock**
 
-**Subdual:** Does subdual damage.
+ On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a Saving Throw versus death to avoid being knocked out.
+
+**Subdual**
+
+Does disabling (nonfatal) damage.
+
+**Thrown**
+
+*Reactive* and *reach* when thrown. Only 1D6-2 damage in melee. (Minimum of 1.)
 
 ### **Firearms**
 
-*Exploding damage*.
+*Deadly*.
 
 Require a powder horn or flask. 
 
-When hit by a firearm, save or lose your action(s) on your next combat round.
+When hit by a firearm, Save or lose your action(s) on the next combat round.
 
 3 rounds to **reload**.
 
-> Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1d6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
+> Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1D6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
 
 > Consider making ammo charges (combined shot and powder.)
 
 | Name        | Traits                                                       | Range | Cost |
 | ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss | Reactive. Exploding Damage. Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. Success is 1D6 DMG (applies to exploding dice) and failure is 1D6/2 DMG. | melee | --   |
-| Derringer   | Reactive. Exploding Damage. Easily hidden.                   | melee | --   |
-| Musket      | 2-handed. Exploding Damage.                                  | 100'  | --   |
-| Pistol      | Reactive. Exploding Damage.                                  | 30'   | --   |
+| Blunderbuss | Reactive. Deadly. 1D6 DMG. Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. Success results in half damage. | melee | --   |
+| Derringer   | Reactive. Deadly. Easily hidden.                   | melee | --   |
+| Musket      | 2-handed. Deadly.                                  | 100'  | --   |
+| Pistol      | Reactive. Deadly.                                  | 30'   | --   |
 
 ### Grenades
 
-Each victim Saves against DEX instead of rolling ATK or DEF. Damage: 1d6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when the first one succeeds at a Saving Throw.
+Each victim Saves instead of rolling ATK or DEF. Damage: 1D6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when any target succeeds at a Save.
 
 ### Ancient Lasers
 
-**Exploding Damage**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled.
+In most circumstances, a laser weapon will hit a target without making an Attack roll. 
 
-A cartridge holds 6 shots.
+A character may spend an entire round attempting to avoid beams by making a Save. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
 
-A character who concentrates on moving unpredictably can avoid beams by making a save versus Dexterity. No other action can be taken during that round. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
+A cartridge holds 6 shots and uses one inventory slot.
 
-Characters who attempt to employ lasers but are untrained in their use need to learn by practice. They roll ATK with a Bane until three battles in which the character successfully uses a laser.
+**Deadly**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled. After this happens, the cartridge will be depleted.
 
-An ATK roll of 1 depletes all charges in one burst.
+
 
 | Name         | Traits                                           | Range | Cost |
 | ------------ | ------------------------------------------------ | ----- | ---- |
-| Laser Pistol | Exploding Damage. 2d6 DMG.                       | 100'  | --   |
-| Laser Rifle  | Exploding Damage. 3d6 DMG. consumes 3 cartridges | 100'  | --   |
+| Laser Pistol | Deadly. 1D6+6 DMG.                       | 100'  | --   |
+| Laser Rifle  | Deadly. 1D6+12 DMG. | 100'  | --   |
 
 ## Complicated Artifacts
 
@@ -423,21 +445,21 @@ Characters with relevant expertise may subtract their level from the roll.
 
 | Difficulty | To Become Proficient                                         |
 | ---------- | ------------------------------------------------------------ |
-| A          | Roll 5d6 under INT. No one can teach anyone else how to use this. |
-| B          | Roll 4d6 under INT. Can teach proper use to anyone of INT 13 or over. |
-| C          | Roll 3d6 under INT. Can teach proper use to anyone of INT 8 or over. |
+| A          | Roll 5D6 under INT. No one can teach anyone else how to use this. |
+| B          | Roll 4D6 under INT. Can teach proper use to anyone of INT 13 or over. |
+| C          | Roll 3D6 under INT. Can teach proper use to anyone of INT 8 or over. |
 | D          | Only characters with combined INT and WIS of 32 or over may use these artifacts. They cannot be used without a manual. |
 
 
-I really like this damage dice conversion (to be used with d6s as HD) 
+I really like this damage dice conversion (to be used with D6s as HD) 
 
 You almost always hit hard with a big weapon.
 
-1d4 = 2d6L 
-1d6 = 1d6
-1d8 = 2d6H
-1d10 = 2d6H+1
-1d12 = 2d6H+2
+1D4 = 2D6L 
+1D6 = 1D6
+1D8 = 2D6H
+1D10 = 3D6H
+1D12 = 4D6H
 
 "L" means low, you take the smallest result of two dice
 "H" means high, you take the largest result of two dice 
@@ -445,4 +467,12 @@ You almost always hit hard with a big weapon.
 
 
 
-Another method: if a successful blow with a weapon can easily kill, it's d6. If its verrrry likely to kill 2d6H. If it's not likely to kill, 2d6L. All other differences are narrative or tags
+Another method: if a successful blow with a weapon can easily kill, it's D6. If its verrrry likely to kill 2D6H. If it's not likely to kill, 2D6L. All other differences are narrative or tags
+
+
+
+Also, alternate Breakage :
+
+On a roll of 1 in combat the wielder of a weapon has fumbled and may either elect to break their weapon, making it unusable until repaired (if possible) or take an immediate counter attack from the opponent they are facing.
+
+And an inspirational (loud?) item (horn?) to reroll Morale Checks and counter fear. 

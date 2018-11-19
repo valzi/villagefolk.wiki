@@ -24,7 +24,7 @@
 22. Travelling circus
 23. Nomadic clan
 24. Sponsored expedition
-25. Drug addicts (d6: 1-3 poor and desperate 4-6 rich and exotic)
+25. Drug addicts (D6: 1-3 poor and desperate 4-6 rich and exotic)
 26. Burglars
 27. Amateur detectives
 28. Merchant caravan
@@ -36,12 +36,12 @@
 34. Laid-off miners
 35. Disgraced, indebted noble and remaining retainers.
 36. Sent by a grim corporation
-37. Shared dream led you to the megadungeon (d6: 1-3 dream is grim 4-6 dream is promising)
+37. Shared dream led you to the megadungeon (D6: 1-3 dream is grim 4-6 dream is promising)
 38. Seeking new converts
-39. Outlaws (d6 1-3 did bad stuff 4-6 bogus crimes)
+39. Outlaws (D6 1-3 did bad stuff 4-6 bogus crimes)
 40. Engineers seeking knowledge to build a modernized city-state
 41. Revolutionaries seeking to eventually overthrow a city-state
-42. Builders who wish to convert megadungeon into refuge city-state for 1d6: 1. poor. 2. criminals who make oath of loyalty 3. feminists 4. minority races 5. magic-users 6. anarchists
+42. Builders who wish to convert megadungeon into refuge city-state for 1D6: 1. poor. 2. criminals who make oath of loyalty 3. feminists 4. minority races 5. magic-users 6. anarchists
 43. Escaped nuns
 44. Overthrown nobles of a city state (1-3 reclaim homeland 4-6 dont care)
 45. Researchers who wish to end a debilitating disease

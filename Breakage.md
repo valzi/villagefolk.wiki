@@ -1,4 +1,4 @@
-# Breakage
+﻿# Breakage
 
 ## In Combat
 
@@ -14,7 +14,7 @@ When falling more than 10' or when a pack or other container is damaged, check e
 
 ## Breakage Check
 
-Roll 1d6 to check an item for Breakage. On the first break, the item becomes Damaged. On the second break, the item is useless.
+Roll 1D6 to check an item for Breakage. On the first break, the item becomes Damaged. On the second break, the item is useless.
 
 * **Damaged** items immediately break without a dice roll.
 * **Fragile** items break on a 4-6.

@@ -18,7 +18,7 @@ As long as no bloodshed has taken place and you are the one doing the talking, y
 
 ## Fast Talk
 
-You are an expert blatherer, liar, punner, and trickster. You can persuade any number of people of that whatever you are saying is true for 1d6 minutes, provided it is not obviously untrue. Sober, angry, and intelligent people get a Save to negate. When the effect ends, they realize whatever you've been saying is utter nonsense. They'll be very angry with you and immune to any future use of your Fast Talk ability.
+You are an expert blatherer, liar, punner, and trickster. You can persuade any number of people of that whatever you are saying is true for 1D6 minutes, provided it is not obviously untrue. Sober, angry, and intelligent people get a Save to negate. When the effect ends, they realize whatever you've been saying is utter nonsense. They'll be very angry with you and immune to any future use of your Fast Talk ability.
 
 ## Flighty
 

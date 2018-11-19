@@ -1,4 +1,4 @@
-# Art of Assassination
+﻿# Art of Assassination
 
 You gain the *Read Mood* skill when you take your first *Assassination* template.
 
@@ -16,7 +16,7 @@ For every non-trivial fact (something you can't learn from glancing around) you 
 
 ## Poison
 
-Using common kitchen ingredients, you can create a single-use vial of poison that deals 1d6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+Using common kitchen ingredients, you can create a single-use vial of poison that deals 1D6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
 
 ## Embarrassing Secret
 
@@ -24,7 +24,7 @@ Once per session, recall learning of an embarrassing secret about an NPC. The Re
 
 ## Paralyzing Poison
 
-Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1d6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
+Using 40 sp of ingredients purchased from criminal contacts, you can create paralyzing poison, which paralyzes targets for 1D6 minutes on a failed Save. Strong creatures might get new saves every minute or round.
 
 ## Infiltration
 
@@ -32,11 +32,11 @@ You may declare that you are leaving the area then later declare yourself to hav
 
 ## Draining Poison
 
-Roll 1d4 to learn which 2 ability scores your poisons can drain.
+Roll 1D4 to learn which 2 ability scores your poisons can drain.
 
 1\.STR 2. DEX 3. CON 4. INT
 
-Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2d6 damage to whichever ability score you choose (from the two options that you have) for 1d6 hours.
+Using 80 sp of ingredients purchased from criminal contacts, you can create draining poison which deals 2D6 damage to whichever ability score you choose (from the two options that you have) for 1D6 hours.
 
 ## Recognize Poison
 

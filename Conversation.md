@@ -14,7 +14,7 @@ The following is not the limit of a conversation. Other factors may also influen
 
 ## Reaction
 
-The first PC to engage in conversation makes a reaction roll: 2d6+CHA MOD.
+The first PC to engage in conversation makes a reaction roll: 2D6+CHA MOD.
 
 1. The result equals the number of communications the party may attempt before the NPC wants to end the conversation. The referee should note this number down in a place visible to the players, if possible. (Example: If the NPC reacts with a 7, the party has 7 communications available.) 
 
@@ -28,7 +28,7 @@ Every communication belongs in one of the following categories: Simple, Giving, 
 
 Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often include a -1 or a Bane. This depends on the generosity or audacity involved.
 
-| 2d6   | Result                                                       |
+| 2D6   | Result                                                       |
 | ----- | ------------------------------------------------------------ |
 | 0-4   | Reaction drops by 1 *category* or -1 to further communication rolls during *this* conversation. |
 | 4-6   | Uncooperative/uninterested/displeased.                       |

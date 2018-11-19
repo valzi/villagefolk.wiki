@@ -6,7 +6,7 @@ A character may hold their action to brace for a reactive attack or a character 
 
 > **Alternative Initiative**
 >
-> The Player Party rolls 1d6 and adds Initiative modifiers from each PC, if any. The enemy rolls 1d6 and adds Initiative modifiers, if any.
+> The Player Party rolls 1D6 and adds Initiative modifiers from each PC, if any. The enemy rolls 1D6 and adds Initiative modifiers, if any.
  
  
  

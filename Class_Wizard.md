@@ -1,4 +1,4 @@
-# Wizard
+﻿# Wizard
 
 When you first gain a Wizard template, you must choose a school. You cannot change schools later.
 
@@ -22,7 +22,7 @@ Starting Equipment: spellbook, ink, quill. Some wizard schools may give addition
 
 You can attempt to combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
 
-1. a random spell from your spell list (roll 1d10)
+1. a random spell from your spell list (roll 1D10)
 
 2. a random spell from a random spell list
 
@@ -48,7 +48,7 @@ Learn up to 6 spells from your school’s spell list.
 
 ## Spell Mutations
 
-**Improved Effect**. The spell does more of whatever it does. 5d6 damage becomes 6d6, charm becomes obsession. 
+**Improved Effect**. The spell does more of whatever it does. 5D6 damage becomes 6D6, charm becomes obsession. 
 
 **Improved Range**. The range of the spell improves.
 
@@ -72,7 +72,7 @@ Learn up to 6 spells from your school’s spell list.
 
 **Spellborn Homunculus**. Your spell becomes a physical person. They are neutral towards you. Roll a random personality and goals.
 
-**Breeding**. Your spell has just given birth. This newborn spell is a weaker version of its parent, but after being cast 5 times it will have grown to adulthood. Roll a d100 to see if it has mutated from it's parent breed (the same as encountering a new spell in the wild.)
+**Breeding**. Your spell has just given birth. This newborn spell is a weaker version of its parent, but after being cast 5 times it will have grown to adulthood. Roll a D100 to see if it has mutated from it's parent breed (the same as encountering a new spell in the wild.)
 
 **Spell Fusion**. Your spell has fused with another spell in your head, rolled at random. Fireball + cure light wounds becomes cureball. Charm person + heat metal becomes charm fire (and once you befriend a fire, it will do favors for you). Cure wounds + cause wounds becomes summon miniature black hole (because that's like dividing by zero or something). If there is no other spell in your head to fuse with, your spell dies of loneliness.
 

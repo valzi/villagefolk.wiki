@@ -1,6 +1,6 @@
 ## Settlement Factions
 
-| d12  | Faction                            |
+| D12  | Faction                            |
 | ---- | ---------------------------------- |
 | 1    | Peasants                           |
 | 2    | Tavern/Drug Den/Tea House          |

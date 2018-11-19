@@ -10,17 +10,19 @@ In light, PCs may not surprise monsters or NPCs except in special circumstances,
 
 Monsters and NPCs can be surprised with a 2 in 6 chance.
 
-All rolls, including defense rolls, gain a Bane.
+All rolls, including defense rolls, gain two Banes.
 
-In the dark, Retainers must make a loyalty check every turn. 
+In the dark, Henchmen and Hired Hands must make a Loyalty check every turn. 
 
 ## Dimness
 
 Monsters and NPCs can be surprised with a 2 in 6 chance if all members of the party are in dim light (monsters may also surprise PCs with the same chance.)
 
-All rolls, including defense rolls, have one Bane. 
+All rolls, including defense rolls, gain one Bane. 
 
-Retainers suffer a Bane to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
+Henchmen and Hired Hands suffer a Bane to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
+
+A stealthy character (Stealth 6 or better) suffers no Banes from dimness and gains a Boon to stealthy actions.
 
 | Light Condition | Penalties                |
 | --------------- | ------------------------ |
@@ -28,15 +30,13 @@ Retainers suffer a Bane to all loyalty or morale checks when in dim light, unles
 | Dimness         | 1 Bane (unless stealthy) |
 | Light           | --                       |
 
-A stealthy character (Stealth 6 or better) suffers no Banes from dimness and gains a Boon to stealthy actions.
-
 ## Surprise
 
 A party that has surprise will act 1st on round 1 without need for an initiative check and gain a Boon for round 1.
 
 If there is a chance that either party is surprised, roll 1D6.
 
-| 1d6  | Result                                                     |
+| 1D6  | Result                                                     |
 | ---- | ---------------------------------------------------------- |
 | 1    | PCs Surprise in Dimness or Darkness or when opening a door |
 | 2    | PCs Surprise in Dimness or Darkness or when opening a door |

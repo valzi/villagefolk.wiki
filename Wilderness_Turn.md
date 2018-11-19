@@ -16,7 +16,7 @@ Encounters are checked once when the party is sleeping, once per hex moved throu
 
 ## Wilderness Encounter Die
 
-The following tables show *typical* results on a d6. You may wish to use different probabilities for specific locations.
+The following tables show *typical* results on a D6. You may wish to use different probabilities for specific locations.
 
 **Plains, Roads**
 
@@ -50,7 +50,7 @@ Each encounter has an Omen. If the PCs are moving slowly and cautiously, they wi
 
 Obvious features are discovered upon moving into a hex.
 
-To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Overland Travel Chart.) Then roll 1d6 to determine if unnoticed features of interest are discovered. (Give a bonus to this roll equal to the Wisdom modifier of a party member who has knowledge of this kind of terrain.) A second exploration reveals everything but the most carefully hidden features, without need to make a roll.
+To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Overland Travel Chart.) Then roll 1D6 to determine if unnoticed features of interest are discovered. (Give a bonus to this roll equal to the Wisdom modifier of a party member who has knowledge of this kind of terrain.) A second exploration reveals everything but the most carefully hidden features, without need to make a roll.
 
 ### Forage for Food
 
@@ -64,7 +64,7 @@ See *Herbs*.
 
 ### Hunt
 
-A party may hunt when in a wilderness environment. It requires three hours of travel time (decreasing the time that may be traveled that day) and causes two encounter checks. Roll under half of a party member's Wisdom and decrease arrows twice. Hunting results in 1d6 rations.
+A party may hunt when in a wilderness environment. It requires three hours of travel time (decreasing the time that may be traveled that day) and causes two encounter checks. Roll under half of a party member's Wisdom and decrease arrows twice. Hunting results in 1D6 rations.
 
 ### Rest
 
@@ -76,7 +76,7 @@ A party may spend half the hours required to enter the hex to search for a defen
 
 ### Track
 
-1d6 turns to find the source of tracks.
+1D6 turns to find the source of tracks.
 
 ### Travel
 
@@ -86,9 +86,9 @@ A party may spend half the hours required to enter the hex to search for a defen
 
 #### Navigation
 
-To navigate accurately (without getting lost,) roll 1d6.  See the *Travel Chart* for the result. A player character with relevant (usually local) knowledge may improve the roll by 1. Keeping a large landmark in sight ensures accurate navigation.
+To navigate accurately (without getting lost,) roll 1D6.  See the *Travel Chart* for the result. A player character with relevant (usually local) knowledge may improve the roll by 1. Keeping a large landmark in sight ensures accurate navigation.
 
-When lost, the party randomly moves to a different hex adjacent to the one intended. Roll 1d6 to determine which.
+When lost, the party randomly moves to a different hex adjacent to the one intended. Roll 1D6 to determine which.
 
 | 1-3  | The party wanders left  |
 | ---- | ----------------------- |
@@ -135,7 +135,7 @@ This range may sometimes be reduced (e.g. in overgrown terrain such as a forest)
 
 ## Weather
 
-Roll d6 each morning/afternoon/evening.
+Roll D6 each morning/afternoon/evening.
 
 | D6   | Result                                            |
 | ---- | ------------------------------------------------- |

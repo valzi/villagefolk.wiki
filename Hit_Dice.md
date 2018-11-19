@@ -1,6 +1,6 @@
 # Hit Dice
 
-A Hit Die (HD) is a d6 unless otherwise specified. It is helpful for defining creatures and NPCs.
+A Hit Die (HD) is a D6 unless otherwise specified. It is helpful for defining creatures and NPCs.
 
 The number of HD a monster or NPC has may usually be considered *their level*. (Example: "a monster with 3 HD" is another way of saying "a level 3 monster.")
 

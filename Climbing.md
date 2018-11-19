@@ -1,6 +1,6 @@
 # Climbing
 
-Roll 1d6 and check the chart to climb the next visible segment of the climb. If a new segment of the climb becomes visible, a second roll is required to progress further.
+Roll 1D6 and check the chart to climb the next visible segment of the climb. If a new segment of the climb becomes visible, a second roll is required to progress further.
 
 Each Standard Turn spent studying the segment(up to 6 turns) will add +1 to the roll.
 

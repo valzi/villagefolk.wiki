@@ -30,11 +30,11 @@ You take on some aspect of your vermin (rat agility, spiderclimb, snake venom, b
 
 ## **Summon Dire Vermin**
 
-Summon a dog-sized version of your vermin. It counts for 5 vermin against your cap. It has 1 HD and Defense 12, and deals 1d6 damage.
+Summon a dog-sized version of your vermin. It counts for 5 vermin against your cap. It has 1 HD and Defense 12, and deals 1D6 damage.
 
 ## **Transfer Affliction**
 
-Once per day, you can transfer a disease, poison, or curse from yourself onto d4 (exploding die) of your vermin.
+Once per day, you can transfer a disease, poison, or curse from yourself onto D4 (exploding die) of your vermin.
 
 ## **Vermin Form**
 

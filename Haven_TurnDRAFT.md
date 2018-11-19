@@ -1,11 +1,11 @@
-# Haven Turn
+﻿# Haven Turn
 
 A **Haven Turn** (4 weeks) may be spent on one action per player and requires that the session starts at a settlement. 
 
 ## Procedure
 
 1. Roll the Haven Encounter Die.
-2. Roll 1d6 for each Potential Drama to see how many times it advances.
+2. Roll 1D6 for each Potential Drama to see how many times it advances.
 3. Pay for accommodations, retainers, property upkeep, etc.
 4. Rest. DMG to Attributes heals at 1 point per week. (See *Rest*.)
 5. Check Hired Hand Morale. (Failure means they quit and aren't readily available for hire.)
@@ -54,8 +54,8 @@ Some Haven Actions may only be available in large cities.
 ### Carousing
 
 1. Choose Debauchery, Lust, or Violence.
-2. Spend d6x100 SP in villages or d8x100 SP in towns or d10x100 SP in cities to earn that much XP.
-3. Save versus Poison then roll 1d20 on the appropriate table.
+2. Spend D6x100 SP in villages or D8x100 SP in towns or D10x100 SP in cities to earn that much XP.
+3. Save versus Poison then roll 1D20 on the appropriate table.
 
 - Members of local organized crime may increase their expenditure by 50SP X their roll result.
 - If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
@@ -130,7 +130,7 @@ Some Haven Actions may only be available in large cities.
 | 13      | Half HP Maximum this session.                                |
 | 14      | Deflect the next critical strike you receive.                |
 | 15      | Gain a weapon of higher quality then normal with one minor, common magical effect. |
-| 16      | You may spend 100 SP to rescue an an injured, normal, 1 HD guard/attack animal of loyalty 1d6+6 in 1D3 Sessions. |
+| 16      | You may spend 100 SP to rescue an an injured, normal, 1 HD guard/attack animal of loyalty 1D6+6 in 1D3 Sessions. |
 | 17      | Gain 2D6x100 SP.                                             |
 | 18      | 1D10x25 SP.                                                  |
 | 19      | Supernatural patron for as long as you like. -3 to all reaction rolls. Fight on for 1D3 rounds after death or serious injury as if uninjured. |
@@ -185,7 +185,7 @@ Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the firs
 #### Mechanics Table
 
 1. You spend double (up to the amount you own) because you feel good about yourself. The money is wasted on frivolity.
-2. Your deeds inspire zealous, incompetent followers - d6 per Cha Mod, minimum of one d6. Half will follow you into danger (Any attempt to stop them requires a Cha check with a Bane.)
+2. Your deeds inspire zealous, incompetent followers - D6 per Cha Mod, minimum of one D6. Half will follow you into danger (Any attempt to stop them requires a Cha check with a Bane.)
 3. You gain a jealous enemy. 1d3. 1: Wealthy 2: Middle class 3: Poor.
 4. Investigated for tax evasion or other monetary crimes against the state. 
 5. D6 criminals per 500sp spent are interested in your possessions. 
@@ -247,11 +247,11 @@ Enterprises cost 1000s to establish.
 
 #### Income
 
-New Enterprises generate d4x100s Income each month. They also face a Threat that will cause d4x100s in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
+New Enterprises generate D4x100s Income each month. They also face a Threat that will cause D4x100s in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
 
 #### Growth
 
-If an Enterprise ends a month with Profit, its Income and Threat dice both move up to the next larger type of die, to a maximum of d12.
+If an Enterprise ends a month with Profit, its Income and Threat dice both move up to the next larger type of die, to a maximum of D12.
 
 #### Liquidated Assets
 

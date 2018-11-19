@@ -1,4 +1,4 @@
-
+﻿
 # Garden Wizard
 
 Everyone's favorite kind of [wizard](https://coinsandscrolls.blogspot.ca/2017/07/osr-class-wizards.html.) If you live in a feudal society where crop failure can result in total existence failure, having someone around who can talk to plants, move trees, and get crops to grow is incredibly valuable. Nobles sponsor them; up-and-coming merchants and landowners want to marry them. Peasants leave them gifts and come to them with all sorts of problems. Alone, among wizards, they are beloved.
@@ -38,7 +38,7 @@ Allows you to ask a [dice] questions of a plant that you touch. Answer appears i
 **4. Whirling Staff ** 
 
 **R**: touch **T**: staff **D**: [dice] rounds
-You can cast this spell as a free action. You get +1 Defense while you whirl your staff around with both hands. The next attack you make with the staff does an additional 1d6+[dice] damage and counts as magical. This spell lasts for [sum] rounds or until you attack. You can also throw a whirling staff 60' with a standard attack, dealing 1d6+[dice] damage. It does not return.
+You can cast this spell as a free action. You get +1 Defense while you whirl your staff around with both hands. The next attack you make with the staff does an additional 1D6+[dice] damage and counts as magical. This spell lasts for [sum] rounds or until you attack. You can also throw a whirling staff 60' with a standard attack, dealing 1D6+[dice] damage. It does not return.
 **5. Locate Animal**
 **R**: [dice] miles **T**: creature **D**: [dice] hours
 Name a common animal. You now know where the nearest example of the animal is. If the area is infested with manticores, they count as common creatures. 
@@ -48,7 +48,7 @@ Name a common animal. You now know where the nearest example of the animal is. I
 **7. Obedient Stone**
 
 **R**: touch **T**: stone **D**: [dice] hours
-Cast this spell on a stone small enough to fit in your palm and then give it a command. It will attempt to follow your commands to the best of it's ability. If thrown at a target, it will get +10 to hit (and deals 1d6 damage.) It can also be asked to trip targets when they run past, jump off a shelf when a certain person enters the room, etc. Limited to [sum] small hops or actions. Lasts [dice] hours or until the stone runs out of actions.
+Cast this spell on a stone small enough to fit in your palm and then give it a command. It will attempt to follow your commands to the best of it's ability. If thrown at a target, it will get +10 to hit (and deals 1D6 damage.) It can also be asked to trip targets when they run past, jump off a shelf when a certain person enters the room, etc. Limited to [sum] small hops or actions. Lasts [dice] hours or until the stone runs out of actions.
 
 ------
 
@@ -81,9 +81,9 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 **Mishaps **
 
 1. MD only return to your pool on a 1-2 for 24 hours 
-2. Take 1d6 damage 
-3. Random mutation for 1d6 rounds, then Save. Permanent if you fail. 
-4. Plants wither for 5xd20 feet around you. 
+2. Take 1D6 damage 
+3. Random mutation for 1D6 rounds, then Save. Permanent if you fail. 
+4. Plants wither for 5xD20 feet around you. 
 5. Save vs Fear against fire for the next 24 hours. 
 6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Paralysis or be entangled and slowed. 
    **Doom of the Gardener **

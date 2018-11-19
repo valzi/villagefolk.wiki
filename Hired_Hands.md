@@ -29,12 +29,12 @@ A Henchman is generally hired from a faction, perhaps a guild.
 
 HD1 5HP ATK 10 DEF 10
 Morale 8
-ATR 10 All (roll 3d6 if needed)
+ATR 10 All (roll 3D6 if needed)
 Random Profession + associated gear and weapon.
 
 ## Hiring Hired Hands and Henchmen
 
-| **2d6** | **Hiring Reaction** |
+| **2D6** | **Hiring Reaction** |
 | ------- | ------------------- |
 | 12      | Refuse, insulted*   |
 | 9-11    | Refuse              |

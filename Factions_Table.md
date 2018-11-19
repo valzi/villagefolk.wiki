@@ -1,7 +1,7 @@
 ## Factions
 
 1. architectural maintenance/patching crew
-2. archivists/book binders/cataloguers/library
+2. archivists/book binders/cataloguers/librarians
 3. beast/monster trainers
 4. botanists/gardeners
 5. bounty hunters
@@ -48,7 +48,7 @@
 46. Travelling circus
 47. Nomadic clan
 48. Sponsored expedition
-49. Drug addicts (d6: 1-3 poor and desperate 4-6 rich and exotic)
+49. Drug addicts (D6: 1-3 poor and desperate 4-6 rich and exotic)
 50. Burglars
 51. Amateur detectives
 52. Merchant caravan
@@ -60,12 +60,12 @@
 58. Laid-off miners
 59. Disgraced, indebted noble and remaining retainers.
 60. Sent by a grim corporation
-61. Shared dream led you to the megadungeon (d6: 1-3 dream is grim 4-6 dream is promising)
+61. Shared dream led you to the megadungeon (D6: 1-3 dream is grim 4-6 dream is promising)
 62. Seeking new converts
-63. Outlaws (d6 1-3 did bad stuff 4-6 bogus crimes)
+63. Outlaws (D6 1-3 did bad stuff 4-6 bogus crimes)
 64. Engineers seeking knowledge to build a modernized city-state
 65. Revolutionaries seeking to eventually overthrow a city-state
-66. Builders who wish to convert megadungeon into refuge city-state for 1d6: 1. poor. 2. criminals who make oath of loyalty 3. feminists 4. minority races 5. magic-users 6. anarchists
+66. Builders who wish to convert megadungeon into refuge city-state for 1D6: 1. poor. 2. criminals who make oath of loyalty 3. feminists 4. minority races 5. magic-users 6. anarchists
 67. Escaped nuns
 68. Overthrown nobles of a city state (1-3 reclaim homeland 4-6 dont care)
 69. Researchers who wish to end a debilitating disease

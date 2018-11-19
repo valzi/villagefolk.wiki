@@ -10,7 +10,7 @@ A Wizard may spend one round to determine if an item is magical. Spending one ho
 
 ## Using Magic Items
 
-On each use, roll a d6. On a 6, the magic will be gone, drained, or otherwise unusable after it's used once more.
+On each use, roll a D6. On a 6, the magic will be gone, drained, or otherwise unusable after it's used once more.
 
 When possible, devise a way to remove or drain the item which will allow a player to find a risky or difficult way to get it back or sacrifice something to keep it usable.
 

@@ -1,8 +1,8 @@
 # Chases
 
 1. The **Chased** begins one "**step**" (about 10') ahead of the **Chaser(s)**.
-2. To flee or to chase, the party **rolls 1d6**+DEX modifier of the slowest party member.
-3. The non-player party rolls 1d6+modifier (-6 to +6 according the referee's discretion - see chart below.)
+2. To flee or to chase, the party **rolls 1D6**+DEX modifier of the slowest party member.
+3. The non-player party rolls 1D6+modifier (-6 to +6 according the referee's discretion - see chart below.)
 4. 
 	1. If the Chased roll a higher number than the Chasers, they've escaped. (Check the enemy's morale to determine whether they search for the player party.) 
 	2. If the Chasers have a higher result, they catch up and gain Initiative in the resulting encounter.

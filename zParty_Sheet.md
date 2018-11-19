@@ -40,7 +40,7 @@ A party's reputation with any one faction ranges from -5 to +5. This number modi
 
 ## Potential Drama
 
-Each session, roll a d6 for each. If you roll a 1, the party's history catches up with them.
+Each session, roll a D6 for each. If you roll a 1, the party's history catches up with them.
 
 |      |
 | ---- |

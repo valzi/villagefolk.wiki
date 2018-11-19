@@ -24,7 +24,7 @@ is caused by exposure to a very hot environment.
 Every 24 hours without food, lose one Constitution point. 
 
 ## **Thirst**
-Lose 1d6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source somewhere whenever outdoors unless the environment would indicate otherwise.
+Lose 1D6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source somewhere whenever outdoors unless the environment would indicate otherwise.
 
 
 

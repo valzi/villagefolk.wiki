@@ -8,7 +8,7 @@ If HP is -6 or worse, the character is dead.
 
 Make a Saving Throw when your character reaches 0 or fewer HP. Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
 
-When Gaining an Injury, roll 1d6 for anatomy and 1d6 for severity, below. Your character will also lose consciousness. 
+When Gaining an Injury, roll 1D6 for anatomy and 1D6 for severity, below. Your character will also lose consciousness. 
 
 Injured characters may be revived after combat with 0 HP. Any further damage to an Injured character results in immediate death.
 
@@ -21,7 +21,7 @@ Injuries may be treated in a settlement.
 | 1    | Head    | 1    | 3D6 days to recover                                          |
 | 2    |?   | 2    | 3D6 days to recover                                          |
 | 3    | Arm     | 3    | 3D6 weeks to recover                                         |
-| 4    | Leg     | 4    | Permanent injury (partially disable anatomy or reduce related Attribute by 1d6+1) |
+| 4    | Leg     | 4    | Permanent injury (partially disable anatomy or reduce related Attribute by 1D6+1) |
 | 5    | Hand    | 5    | Severe bleeding                                              |
 | 6    | Foot    | 6    | Permanent *horrible* injury (maimed, severe bleeding)        |
 
@@ -29,9 +29,9 @@ A *maimed* body part is no longer functional. It might be removed or crippled.
 
 ### Severe Bleeding
 
-Severe bleeding causes -1 CON per Turn until the bleeding is stopped. (This Con may be healed at the usual rate for damaged Attributes.) Also roll 1d4 each round that the bleeding continues: on a 4, you die. At the moment battle ends, anyone may attempt to stop the bleeding. If they fail to do so, you die.
+Severe bleeding causes -1 CON per Turn until the bleeding is stopped. (This Con may be healed at the usual rate for damaged Attributes.) Also roll 1D4 each round that the bleeding continues: on a 4, you die. At the moment battle ends, anyone may attempt to stop the bleeding. If they fail to do so, you die.
 
-Anyone may Check INT, once per round, to attempt to reduce the bleeding (so you will only have to roll 1d4 once per *turn*) and then anyone may Check INT to attempt to stop the bleeding.
+Anyone may Check INT, once per round, to attempt to reduce the bleeding (so you will only have to roll 1D4 once per *turn*) and then anyone may Check INT to attempt to stop the bleeding.
 
 ## Scars
 
