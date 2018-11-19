@@ -1,6 +1,6 @@
-This is all we ever do:
+What we do:
 
-Referee describes situation -> Players act -> Referee describes impact
+Referee describes the current situation -> Players act -> Referee describes impact.
 
 
 

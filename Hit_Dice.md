@@ -1,6 +1,6 @@
 # Hit Dice
 
-A Hit Die (HD) is a D6 unless otherwise specified. It is helpful for defining creatures and NPCs.
+Martial classes have a Hit Die (HD) of 1D6+1. Casters HD are 1D6-1. Everyone else uses 1D6 for each HD.
 
 The number of HD a monster or NPC has may usually be considered *their level*. (Example: "a monster with 3 HD" is another way of saying "a level 3 monster.")
 

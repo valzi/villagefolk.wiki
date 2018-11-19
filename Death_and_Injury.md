@@ -2,11 +2,9 @@
 
 If any Attribute drops to 0, the character is dead.
 
-If HP is -6 or worse, the character is dead. 
+## Flesh Loss
 
-## 0 HP
-
-Make a Saving Throw when your character reaches 0 or fewer HP. Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
+When your character loses any Flesh, make a Saving Throw. Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
 
 When Gaining an Injury, roll 1D6 for anatomy and 1D6 for severity, below. Your character will also lose consciousness. 
 
@@ -37,8 +35,8 @@ Anyone may Check INT, once per round, to attempt to reduce the bleeding (so you 
 
 When you gain a Scar, gain 2 max HP, and roll 1D6.
 
-- 1-2: Just a dent.
-- 3-4: Quite a mark.
+- 1: Just a dent.
+- 2-4: Quite a mark.
 - 5-6: Disfigured.
 
 Your scar can be used to impress or intimidate. If it's more than a dent it can be used to disgust and will also modify some reaction rolls (sometimes negatively, sometimes positively) if it's visible.
@@ -46,4 +44,6 @@ Your scar can be used to impress or intimidate. If it's more than a dent it can 
 ## Death and Debilitation
 
 If a player's character is dead or temporarily debilitated, the player should create a new character or take control of a Henchman, Hired Hand, or neutral character.
+
+
 

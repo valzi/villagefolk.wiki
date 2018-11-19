@@ -2,6 +2,8 @@
 
 ### Player Defense
 
+Defense is the ability to prevent an attack from connecting with your body.
+
 A character's Defense is 10 + worn armor. 
 
 To defend against an attack, check [Defense - Enemy HD.]
