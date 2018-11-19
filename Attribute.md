@@ -20,6 +20,7 @@ Agility, reflexes, balance, poise, speed.
 | **DEX**     | 3-5  | 6-8  | 9-11 | 12-14 | 15-17 | 18   |
 | ----------- | ---- | ---- | ---- | ----- | ----- | ---- |
 | **Stealth** | 5-2  | 5-1  | 5    | 5+1   | 5+2   | 5+3  |
+| Defense     | 10-2 | 10-1 | 10   | 10+1  | 10+2  | 10+3 |
 
 ## Constitution (CON)
 
@@ -55,4 +56,4 @@ Personality, persuasiveness, deception, charm, provocation, intimidation.
 | -------------------- | ---- | ---- | ---- | ----- | ----- | ----- |
 | **Maximum Henchmen** | 0    | 0    | 0    | 1     | 2     | 3     |
 | **Henchmen Loyalty** | 0    | 0    | 0    | 2D6+1 | 2D6+2 | 2D6+3 |
- 
+
