@@ -100,10 +100,10 @@ Some Haven Actions may only be available in large cities.
 | 8       | -1 CHA per session until disease is cured. When your CHA reaches 0, die. If you succeed, you're cured and recover ½ the lost CHA. |
 | 9       | Awake in partner's body. Reroll all stats and gain new appearance/gender/age etc. Find the body snatcher and remove curse to reverse. |
 | 10      | Reroll one roll this session.                                |
-| 11      | Allies gain +1 Grit maximum this session.                      |
+| 11      | Allies gain +1 Grit maximum this session.                    |
 | 12      | Minor magical item.                                          |
 | 13      | Married – upset faction if you leave, mistreat or provide less than 100 SP each session. |
-| 1       | May spend 1D3 x 1,000 SP or 1D3 faction reputation points to free lover. Result: randomly gain permanent +1 to WIS+CHA or +1 CON and a henchman with a loyalty of 12. |
+| 1       | May spend 1D3 x 1,000 SP or 1D3 faction reputation points to free lover. Result: randomly gain permanent +1 CHA or +1 CON and a henchman with a loyalty of 12. |
 | 15      | If you failed your Save, be jailed. (100 SP per 10% cumulative chance of getting out per session) or spend a reputation point with the faction to earn your release. |
 | 16      | Statuette of you worth 2D6x100 SP will be delivered to your address in two days. |
 | 17      | Attacks do +1 Damage to you until you have a successful ‘Lust’ carousing check (not including this one.) |
@@ -122,12 +122,12 @@ Some Haven Actions may only be available in large cities.
 | 5       | No effect.                                                   |
 | 6       | This session: -1 ATK, -1 Damage. Also -1 Grit maximum per Level. |
 | 7       | A supernatural entity judges your violence.  Each Session gain a cumulative +1 to damage done and damage received, until you have personally killed 10 times your level in foes. |
-| 8       | Contracted lycanthropy. In future sessions, the GM will roll a secret WIS check to see if you turn when you first take damage. |
+| 8       | Contracted lycanthropy. In future sessions, the GM will roll a secret CON check to see if you turn when you first take damage. |
 | 9       | Brutality – -1 reputation with a random faction, and your maimed victim may seek revenge. |
 | 10      | +1 reputation with a random faction.                         |
 | 11      | +1 to all healing efforts (amount healed and skill checks) this session. |
 | 12      | Gain 1D3 + level x100 XP.                                    |
-| 13      | Half Grit Maximum this session.                                |
+| 13      | Half Grit Maximum this session.                              |
 | 14      | Deflect the next critical strike you receive.                |
 | 15      | Gain a weapon of higher quality then normal with one minor, common magical effect. |
 | 16      | You may spend 100 SP to rescue an an injured, normal, 1 HD guard/attack animal of loyalty 1D6+6 in 1D3 Sessions. |
@@ -260,4 +260,4 @@ You can withdraw an investment or liquidate a business at the time of monthly in
 
 
  
- 
+

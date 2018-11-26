@@ -144,6 +144,13 @@ Roll D6 each morning/afternoon/evening.
 | 3    | A little better than it was.                      |
 | 4-6  | Typical for the season and locale.                |
 
+
+Kind of change:
+1: Temperature
+2: Visibility
+3: Wind
+4: Precipitation
+
 ### Descriptors
 
 These words might be inspirational after you've rolled the weather. 

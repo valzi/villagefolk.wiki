@@ -1,0 +1,82 @@
+# Hired Hands and Henchmen
+
+## Hired Hands
+
+Hired Hands are ordinary, level 0 folk, not adventurers. If forced to do anything dangerous, check their Morale. Regardless of success, remove one point from their Morale score afterward.
+
+A Hired Hand is usually an incompetent outcast, such as a street urchin, addict, or bum. They're not willing or able to meaningfully contribute to combat, nor are opposing combatants likely to pay much attention to them.
+
+Standard wage: 5 SP per day plus living expenses.
+
+### Default Hired Hand
+
+HD 0 Grit 5 ATK 10 DEF 10
+Morale 6
+ATR 10 each
+Random Profession + associated gear and dagger, club, or other minor implement of self-defense.
+
+## Henchmen
+
+Henchmen require one half-share of the party's loot and XP. A Henchman can replace their dead employer as a player's character.
+
+They obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
+
+Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) At the completion of an adventure (such as a return from a dungeon), check Morale. Any failed Morale check results in abandoning the party, never to risk their employment again,at least not without very special circumstances. After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
+
+A Henchman is generally hired from a faction or while adventuring.
+
+### Default Henchman
+
+HD1 5Grit ATK 10 DEF 10
+Morale 7+CHA mod of employer.
+ATR 10 All (roll 3D6 if needed)
+Random Profession + associated gear and weapon.
+
+## Hiring Hired Hands and Henchmen
+
+| **2D6** | **Hiring Reaction** |
+| ------- | ------------------- |
+| 12      | Refuse, insulted*   |
+| 9-11    | Refuse              |
+| 6-8     | Roll again          |
+| 3-5     | Accept              |
+| 2       | Accept, impressed** |
+
+*Insulted: Reactions of other potential employees in area penalized by 1. **Employee's morale gets +1 bonus.
+
+## Morale Adjustments
+
++1
+* if housed
+* if living expenses provided for
+* if given more than their share
+* if provided extra comforts
+
+-1 per
+* insult to them
+* unnecessary danger faced
+
+
+-2 for
+* harm that could have been avoided
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+

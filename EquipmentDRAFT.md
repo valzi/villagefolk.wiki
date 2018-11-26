@@ -1,4 +1,4 @@
-﻿# Equipment
+## Equipment
 
 * Prices are in silver pennies. 
 * Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
@@ -448,7 +448,7 @@ Characters with relevant expertise may subtract their level from the roll.
 | A          | Roll 5D6 under INT. No one can teach anyone else how to use this. |
 | B          | Roll 4D6 under INT. Can teach proper use to anyone of INT 13 or over. |
 | C          | Roll 3D6 under INT. Can teach proper use to anyone of INT 8 or over. |
-| D          | Only characters with combined INT and WIS of 32 or over may use these artifacts. They cannot be used without a manual. |
+| D          | Only characters with INT 18 or over may use these artifacts. They cannot be used without a manual. |
 
 
 I really like this damage dice conversion (to be used with D6s as HD) 
@@ -476,4 +476,4 @@ Also, alternate Breakage :
 On a roll of 1 in combat the wielder of a weapon has fumbled and may either elect to break their weapon, making it unusable until repaired (if possible) or take an immediate counter attack from the opponent they are facing.
 
 And an inspirational (loud?) item (horn?) to reroll Morale Checks and counter fear. 
- 
+

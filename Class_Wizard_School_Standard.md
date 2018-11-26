@@ -760,3 +760,8 @@ happen, subjects always emerge where they entered (thus, the
 spell may not be used to walk through a wall), and such
 reemergence occurs automatically when the spell ends.
  
+## my spells
+
+### Omens
+
+Roll 2D20 and set them aside. These are the next 2 D20 rolls. The player decides which is used first. 

@@ -1,35 +1,35 @@
 # Attributes
 
-When needed, NPC or monster Attributes are HD+10, altered according to referee discretion. 
+When needed, NPC or monster Attributes are HD+10, altered according to Referee discretion. 
 
 ## Strength (STR)
 
 Muscle. Physical power.
 
-| **STR**                 | 3-5      | 6-8      | 9-11   | 12-14    | 15-17    | 18       |
-| :---------------------- | :------- | :------- | :----- | :------- | :------- | :------- |
-| **Muscle-based Damage** | Weapon-2 | Weapon-1 | Weapon | Weapon+1 | Weapon+2 | Weapon+3 |
-| **Inventory Slots**     | 10-2     | 10-1     | 10     | 10+1     | 10+2     | 10+3     |
-
-Muscle-based damage applies to melee weapons and to weapons propelled by muscles (such as arrows propelled by a bow or a rock thrown by a hand.)
+| **STR**                 | 3        | 4-5      | 6-8      | 9-12   | 13-15    | 16-17    | 18       |
+| :---------------------- | -------- | :------- | :------- | :----- | :------- | :------- | :------- |
+| **Melee Damage** | Weapon-3 | Weapon-2 | Weapon-1 | Weapon | Weapon+1 | Weapon+2 | Weapon+3 |
+| **Inventory Slots**     | 10-3     | 10-2     | 10-1     | 10     | 10+1     | 10+2     | 10+3     |
 
 ## Dexterity (DEX)
 
 Agility, reflexes, balance, poise, speed.
 
-| **DEX**     | 3-5  | 6-8  | 9-11 | 12-14 | 15-17 | 18   |
-| ----------- | ---- | ---- | ---- | ----- | ----- | ---- |
-| **Stealth** | 5-2  | 5-1  | 5    | 5+1   | 5+2   | 5+3  |
-| Defense     | 10-2 | 10-1 | 10   | 10+1  | 10+2  | 10+3 |
+| **DEX**     | 3    | 4-5  | 6-8  | 9-12 | 13-15 | 16-17 | 18   |
+| ----------- | ---- | ---- | ---- | ---- | ----- | ----- | ---- |
+| **Stealth** | 5-3  | 5-2  | 5-1  | 5    | 5+1   | 5+2   | 5+3  |
+| **Defense** | 10-3 | 10-2 | 10-1 | 10   | 10+1  | 10+2  | 10+3 |
+
+Initiative = DEX.
 
 ## Constitution (CON)
 
 Health and stamina.
 
-| **CON**   | 3-5   | 6-8   | 9-11 | 12-14 | 15-17 | 18    |
-| --------- | ----- | ----- | ---- | ----- | ----- | ----- |
-| **Grit**  | HD-2  | HD-1  | HD   | HD+1  | HD+2  | HD+3  |
-| **Flesh** | 1D6-2 | 1D6-1 | 1D6  | 1D6+1 | 1D6+2 | 1D6+3 |
+| **CON**   | 3     | 4-5   | 6-8   | 9-12 | 13-15 | 16-17 | 18    |
+| --------- | ----- | ----- | ----- | ---- | ----- | ----- | ----- |
+| **Grit**  | HD-3  | HD-2  | HD-1  | HD   | HD+1  | HD+2  | HD+3  |
+| **Flesh** | 1d6-3 | 1D6-2 | 1D6-1 | 1D6  | 1D6+1 | 1D6+2 | 1D6+3 |
 
 Minimum of 1 Grit and 1 Flesh.
 
@@ -37,23 +37,34 @@ Minimum of 1 Grit and 1 Flesh.
 
 Mental precision, rationality, memory, concentration.
 
-| **INT**                            | 3-5  | 6-8  | 9-11 | 12-14 | 15-17 | 18   |
-| ---------------------------------- | ---- | ---- | ---- | ----- | ----- | ---- |
-| **Secondary Languages**            | 0    | 0    | 0    | +1    | +2    | +3   |
-| **Areas of Specialized Knowledge** | 0    | 0    | 0    | +1    | +2    | +3   |
+Example checks:  
 
-## Wisdom (WIS)
+* The player asks a question the character might know the answer to.
+* The PC tries to pressure a spell into acting against its nature.
+* The PC encounters an area of knowledge that could have already been acquired in their life before the game started (second language, medicine, history, fine arts, poetry, literature, philosophy.) See table below for the number of Areas of Previously-Acquired Knowledge are available to a PC.
 
-Willpower, perception, intuition, instinct.
+To abstract some intelligence-requiring task that we do not want to play through, for whatever reason.
 
-**WIS = Initiative**.
+> Alternate names: Education (EDU), Knowledge (KNOW)
+
+| **INT**                                    | 3                                         | 4-5           | 6-8  | 9-12   | 13-15  | 16-17  | 18     |
+| ------------------------------------------ | ----------------------------------------- | ------------- | ---- | ------ | ------ | ------ | ------ |
+| **Areas of Previously-Acquired Knowledge** | 0. Native language is broken. Illiterate. | 0. Illiterate | 0    | 0      | 1      | 2      | 3      |
+| **Awareness**                              | 0                                         | 0             | 0    | 1 in 6 | 2 in 6 | 3 in 6 | 4 in 6 |
+
+**Awareness**: If players nearly stumble onto a trap or are about to leave behind a secret, they have an x-in-6 chance of noticing. x= Int Mod of the PC with the highest Int Mod.
+
+Some things have no chance of being noticed and are not rolled for. For example, a switch behind a painting is not noticeable.
 
 ## Charisma (CHA)
 
-Personality, persuasiveness, deception, charm, provocation, intimidation.
+Personality, persuasiveness, deception, charm, provocation, intimidation
 
-| **CHA**              | 3-5  | 6-8  | 9-11 | 12-14 | 15-17 | 18    |
-| -------------------- | ---- | ---- | ---- | ----- | ----- | ----- |
-| **Maximum Henchmen** | 0    | 0    | 0    | 1     | 2     | 3     |
-| **Henchmen Loyalty** | 0    | 0    | 0    | 2D6+1 | 2D6+2 | 2D6+3 |
+> Alternate names: Presence (PRE), Leadership (LEAD)
 
+| **CHA**              | 3    | 4-5  | 6-8  | 9-12 | 13-15 | 16-17 | 18    |
+| -------------------- | ---- | ---- | ---- | ---- | ----- | ----- | ----- |
+| **Maximum Henchmen** | 0    | 0    | 0    | 0    | 1     | 2     | 3     |
+| **Henchmen Loyalty** | --   | --   | --   | --   | 2D6+1 | 2D6+2 | 2D6+3 |
+
+Max gang size
