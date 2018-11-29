@@ -56,15 +56,13 @@ To abstract some intelligence-requiring task that we do not want to play through
 
 Some things have no chance of being noticed and are not rolled for. For example, a switch behind a painting is not noticeable.
 
-## Charisma (CHA)
+## Leadership (Lead)
 
 Personality, persuasiveness, deception, charm, provocation, intimidation
 
-> Alternate names: Presence (PRE), Leadership (LEAD)
+> Alternate names: Charisma (CHA), Presence (PRE)
 
 | **CHA**              | 3    | 4-5  | 6-8  | 9-12 | 13-15 | 16-17 | 18    |
 | -------------------- | ---- | ---- | ---- | ---- | ----- | ----- | ----- |
 | **Maximum Henchmen** | 0    | 0    | 0    | 0    | 1     | 2     | 3     |
 | **Henchmen Loyalty** | --   | --   | --   | --   | 2D6+1 | 2D6+2 | 2D6+3 |
-
-Max gang size

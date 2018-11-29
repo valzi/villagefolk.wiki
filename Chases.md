@@ -1,11 +1,10 @@
 # Chases
 
-1. The **Chased** begins one "**step**" (about 10') ahead of the **Chaser(s)**.
-2. To flee or to chase, the party **rolls 1D6**+DEX modifier of the slowest party member.
-3. The non-player party rolls 1D6+modifier (-6 to +6 according the referee's discretion - see chart below.)
-4. 
-	1. If the Chased leave the sight of the Chasers by a meaningful distance or are able to hide after getting around a corner, check the enemy's Morale to determine whether they search for the player party.
-	2. If the Chasers catch up, they gain Initiative in the resulting encounter.
+1. To flee or to chase, the party **rolls 1D6+DEX modifier** of the slowest party member. The slowest party member may drop an item held in their hands to add 1 to this roll.
+2. The non-player party rolls 1D6+modifier (-6 to +6 according the referee's discretion - see chart below.)
+3. 
+  1. If the Chased roll is higher, check the enemy's Morale to determine whether they search for the player party. If the Chased dropped something the Chasers desire, add 2 to this Morale roll.
+  2. If the Chasers's roll is higher, they gain Initiative in the resulting encounter.
 
 | Chase bonus| Creature            |
 | -------- | ------------------- |
@@ -16,8 +15,6 @@
 | +4       | Unarmored/Unarmed   |
 | +5       | Cheetah             |
 | +6       | Ghost               |
-
-**At any time**, a Chased may drop an item held in hands to add 1 to this roll.  If it is something the Chasers desire, roll morale to see if the Chasers stop pursuit to take the item.
 
 
 
