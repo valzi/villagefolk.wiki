@@ -5,7 +5,7 @@
 3. The non-player party rolls 1D6+modifier (-6 to +6 according the referee's discretion - see chart below.)
 4. 
 	1. If the Chased leave the sight of the Chasers by a meaningful distance or are able to hide after getting around a corner, check the enemy's Morale to determine whether they search for the player party.
-	2. If the Chasers have a higher result, they catch up and gain Initiative in the resulting encounter.
+	2. If the Chasers catch up, they gain Initiative in the resulting encounter.
 
 | Chase bonus| Creature            |
 | -------- | ------------------- |
