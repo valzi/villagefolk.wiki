@@ -12,10 +12,7 @@ The world will appear to be mundane at first, but players will reveal the supern
 
 All classes have four templates (except the Jack/Jill class.) The PC gets one per level for the first four levels, and they must be taken in order (A before B.)
 
- 
 
- 
 
- 
 
- 
+
