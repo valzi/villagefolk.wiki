@@ -1,12 +1,20 @@
-# NPC Generator
+# NPC Appearance, Personality, and Motivation Generator
 
 Roll once, twice, or thrice on the table to create appearance, personality, and/or motivation. Don't forget to use a reaction roll to determine their attitude toward a PC or the party.
 
-Example for rolling once: Giraffe. We only rolled once, so all traits will are inspired by a giraffe. Georgio is aloof, tall, and has his eyes half closed most of the time. He has long eyelashes. He's peaceful, a vegetarian, and wants to keep out of the affairs of others. 
+**Example for rolling once**: Giraffe. All traits are inspired by a giraffe. 
 
-Example for rolling thrice: Cobra, Mule, Bear. Cobra appearance: introverted, thoughtful demeanor. Mule personality: stubborn to the point of being utterly impossible to influence. Bear motivation: fisher, seeking simple pleasures.
+Georgio is aloof, tall, and has his eyes half closed most of the time. He has long eyelashes. He's peaceful, a vegetarian, and wants to keep out of the affairs of others. 
 
-Roll 1d60.
+**Example for rolling thrice**: Cobra, Mule, Bear. 
+
+* Cobra appearance: introverted, thoughtful demeanor. 
+* Mule personality: stubborn to the point of being utterly impossible to influence.
+* Bear motivation: fisher, seeking simple pleasures.
+
+## NPC Generation Table
+
+Roll 1d60. (1D6 for the ten's place and 1D10 for the one's place.)
 
 1. Ape
 2. Badger
@@ -68,4 +76,6 @@ Roll 1d60.
 58. Turtle
 59. Vulture
 60. Wolf
+
+
 

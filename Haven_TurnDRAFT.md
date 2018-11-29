@@ -260,10 +260,9 @@ Each talent requires 3 months of training time, and costs 4,000 to acquire.
 **Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
 **Precise Shot:** Fire into melee without a chance of hitting allies.
 
-
-
 ### Property
 
 Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
+
 
 

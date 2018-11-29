@@ -24,21 +24,3 @@ Inventory, light, food, and even Grit aren't worth tracking if time isn't tracke
 
 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-

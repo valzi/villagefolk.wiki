@@ -6,6 +6,12 @@ A PC has inventory slots equal to Strength + 2 (so long as they are carrying a p
 
 Most items use 1 slot each.
 
+## During Combat
+
+To retrieve an item from your inventory in combat, roll 1d4. If you roll a 1, you've found it. Otherwise, you've wasted your combat round.
+
+Outside of combat you may place an asterisk next to one item which you can place in a handy spot and will find it without making a roll, though it will still spend a combat round to retrieve it.
+
 ## Fast access
 
 The first three slots may be instantly accessed without searching the character's pack. If an item is in hand, it's in one of the first three slots. The remaining item is worn. 
@@ -30,21 +36,3 @@ Large Items such as statue chunks, rolled up carpets, or furniture will take up 
 
 
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 

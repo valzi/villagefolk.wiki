@@ -16,29 +16,33 @@ Encounters are checked once when the party is sleeping, once per hex moved throu
 
 ## Wilderness Encounter Die
 
-The following tables show *typical* results on a D6. You may wish to use different probabilities for specific locations.
+The following tables show *typical* results on 1D6. You may wish to use different probabilities for specific locations.
 
 **Plains, Roads**
 
-| 1-3     | 4          | 5              | 6         |
-| ------- | ---------- | -------------- | --------- |
-| Nothing | Non-combat | Encounter Omen | Encounter |
+| 1    | 2                                                      | 3-5     | 6           |
+| ---- | ------------------------------------------------------ | ------- | ----------- |
+| Omen | Nothing (or progression of local events, if relevant.) | Nothing | Encounter\* |
 
 **Desert, Forest, Hills**
 
-| 1-2     | 3          | 4              | 5-6       |
-| ------- | ---------- | -------------- | --------- |
-| Nothing | Non-combat | Encounter Omen | Encounter |
+| 1    | 2                                                      | 3-4     | 5-6         |
+| ---- | ------------------------------------------------------ | ------- | ----------- |
+| Omen | Nothing (or progression of local events, if relevant.) | Nothing | Encounter\* |
 
 **Jungle, Mountains, Swamp**
 
-| 1       | 2          | 3              | 4-6       |
-| ------- | ---------- | -------------- | --------- |
-| Nothing | Non-combat | Encounter Omen | Encounter |
+| 1    | 2                                                      | 3       | 4-6         |
+| ---- | ------------------------------------------------------ | ------- | ----------- |
+| Omen | Nothing (or progression of local events, if relevant.) | Nothing | Encounter\* |
 
 ### Omens
 
-Each encounter has an Omen. If the PCs are moving slowly and cautiously, they will get the Omen before they run into the Encounter. They might have time to douse their lights, hide, observe, or plan an ambush. As they learn to recognize Omens, they will be able to plan and manipulate encounters. Not all encounters are hostile; the usual Reaction rolls still apply. 
+Each encounter has an Omen.
+
+As they learn to recognize Omens, they will be able to plan and manipulate encounters. Not all encounters are hostile; the usual Reaction rolls still apply.
+
+\*If the PCs are moving slowly and cautiously, they will observe the Omen just before an Encounter begins. They might have time to douse their lights, hide, observe, or plan an ambush.
 
 ## Wilderness Actions
 

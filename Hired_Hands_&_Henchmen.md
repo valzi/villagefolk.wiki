@@ -8,6 +8,12 @@ A Hired Hand is usually an incompetent outcast, such as a street urchin, addict,
 
 Standard wage: 5 SP per day plus living expenses.
 
+Example Hired Hand jobs:
+
+* Hold a torch or lantern
+* Carry treasure
+* Manage pack animals
+
 ### Default Hired Hand
 
 HD 0 Grit 5 ATK 10 DEF 10
@@ -17,13 +23,17 @@ Random Profession + associated gear and dagger, club, or other minor implement o
 
 ## Henchmen
 
-Henchmen require one half-share of the party's loot and XP. 
+Henchmen require one half-share of the party's loot and XP.
 
-A Henchman can replace their dead employer as a player's character.
+A Henchman can replace a dead employer as a player character.
 
 They obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
 
-Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) At the completion of an adventure (such as a return from a dungeon), check Morale. Any failed Morale check results in abandoning the party, never to risk their employment again,at least not without very special circumstances. After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
+Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) 
+
+Check Morale at the completion of an adventure (such as a return from a dungeon). Any failed Morale check results in abandoning the party, never to risk their employment again, at least not without very special circumstances. 
+
+After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
 
 A Henchman is generally hired from a faction or while adventuring.
 
@@ -59,11 +69,12 @@ Random Profession + associated gear and weapon.
 * if provided extra comforts
 
 -1 per
+
 * insult to them
 * unnecessary danger faced
 
-
 -2 for
+
 * harm that could have been avoided
 
 

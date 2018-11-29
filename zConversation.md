@@ -36,21 +36,5 @@ Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often inc
 | 10-11 | Cooperative/interested/pleased. +1 to next social action     |
 | 12+   | Better than hoped for. +1 to next communication, +1 to reaction, and gain one communication |
 
- 
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
