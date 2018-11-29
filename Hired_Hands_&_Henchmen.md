@@ -17,13 +17,19 @@ Random Profession + associated gear and dagger, club, or other minor implement o
 
 ## Henchmen
 
-Henchmen require one half-share of the party's loot and XP. A Henchman can replace their dead employer as a player's character.
+Henchmen require one half-share of the party's loot and XP. 
+
+A Henchman can replace their dead employer as a player's character.
 
 They obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
 
 Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) At the completion of an adventure (such as a return from a dungeon), check Morale. Any failed Morale check results in abandoning the party, never to risk their employment again,at least not without very special circumstances. After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
 
 A Henchman is generally hired from a faction or while adventuring.
+
+> Note About Half Shares
+
+> When a party contains only PCs, everyone has a full share. 4 PCs get one share each. If they're sharing 400 SP, they each get 100 SP. If they brought one Henchmen along, she gets a half share. The result of this is that each PC has 2 shares and she has 1. This makes a total of 9 shares. Divide 400 by 9 to determine the size of a share. It's 44. This means she gets 44 SP and each PC gets 88 SP.
 
 ### Default Henchman
 
@@ -61,22 +67,4 @@ Random Profession + associated gear and weapon.
 * harm that could have been avoided
 
 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 

@@ -49,7 +49,11 @@ Some Haven Actions may only be available in large cities.
 - Those who know how to repair something can repair it.
 - Players can recover from debilitating injuries such as broken legs. 
 
-﻿
+### ﻿Banking
+
+You can put your money in the bank. Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. 
+
+10% death tax is applied when your money is withdrawn (by anyone you choose.)
 
 ### Carousing
 
@@ -137,10 +141,35 @@ Some Haven Actions may only be available in large cities.
 | 20      | Check INT to gain +1  ATK.                                   |
 
 >**Note to self: Carousing actions to add for a Proper Relaxation Option**
-Eat a scone 
-Drink gourmet coffee
-Have a bath
-Read poetry or hear it read
+>Eat a scone 
+>Drink gourmet coffee
+>Have a bath
+>Read poetry or hear it read
+
+### Enterprise
+
+Enterprises cost 1000s to establish. 
+
+#### Income
+
+New Enterprises generate D4x100s Income each month. They also face a Threat that will cause D4x100s in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
+
+#### Growth
+
+If an Enterprise ends a month with Profit, its Income and Threat dice both move up to the next larger type of die, to a maximum of D12.
+
+#### Liquidated Assets
+
+You can withdraw an investment or liquidate a business at the time of monthly income.
+
+### Hire *Skilled* Henchman
+
+Check Charisma. You earn XP equal to the spend. On a 10+, you can choose 3; on a 7-9, choose 1.
+
+* The henchman is loyal to you.
+* The henchman is neither cowardly nor reckless.
+* The henchman has the skillset that is expected of him or her.
+* The henchman lacks troublesome personality quirks.
 
 ### Philanthropy
 
@@ -198,7 +227,7 @@ Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the firs
 12. Gain 100% XP instead of 80%.
 13. +1 reputation with a local faction.
 
-### Haven Training
+### Training
 
 #### Skill Training
 
@@ -231,33 +260,10 @@ Each talent requires 3 months of training time, and costs 4,000 to acquire.
 **Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
 **Precise Shot:** Fire into melee without a chance of hitting allies.
 
-### Banking
 
-You can put your money in the bank. Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. 
-
-10% death tax is applied when your money is withdrawn (by anyone you choose.)
 
 ### Property
 
 Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
 
-### Enterprise
-
-Enterprises cost 1000s to establish. 
-
-#### Income
-
-New Enterprises generate D4x100s Income each month. They also face a Threat that will cause D4x100s in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
-
-#### Growth
-
-If an Enterprise ends a month with Profit, its Income and Threat dice both move up to the next larger type of die, to a maximum of D12.
-
-#### Liquidated Assets
-
-You can withdraw an investment or liquidate a business at the time of monthly income.
-
-
-
- 
 
