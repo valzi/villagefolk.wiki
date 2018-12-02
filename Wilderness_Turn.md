@@ -87,8 +87,7 @@ When in the Wilderness, Resting causes one Encounter Check.
 3. Research or preparation may be done.
 4. Timekeeper rolls the Wilderness Encounter Die.
 5. Timekeeper tracks time spent and benefits from resting are gained. (See *Rest*.)
-6. 
-7. Caller determines the party's next action.
+6. Caller determines the party's next action.
 
 ### Tracking
 
