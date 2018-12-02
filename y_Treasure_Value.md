@@ -1,5 +1,7 @@
 ### A Procedure for Fast Random Treasure Values
 
+by [John Bell](https://retiredadventurer.blogspot.com/2015/01/a-procedure-for-fast-random-treasure.html)
+
 | 1D6 for hoard | 1d8 for item | Dice | 1d4  | Digits |
 | ------------- | ------------ | ---- | ---- | ------ |
 | 1             | 1            | d0   | 1    | x      |

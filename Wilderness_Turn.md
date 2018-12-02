@@ -36,20 +36,18 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 
 - As players learn to recognize Omens, they will be able to plan and manipulate encounters. Not all encounters are hostile; the usual Reaction rolls still apply.
 
-
 ## Wilderness Actions
-
-
 
 ### Explore
 
-- To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Overland Travel Chart.) Then roll 1D6 to determine if unnoticed features of interest are discovered. A second exploration reveals everything but the most carefully hidden features, without need to make a roll.
+- To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Travel Chart.) Then roll 1D6 to determine if unnoticed features of interest are discovered. A second exploration reveals everything, regardless of the roll, except well-hidden features.
 
 1. Caller assigns party members to search parties.
-2. Timekeeper rolls the Wilderness Encounter Die.
-3. Referee determines whether the PCs find anything.
-4. Timekeeper records any resources recovered.
-5. Caller determines the party's next action.
+2. 
+3. Timekeeper rolls the Wilderness Encounter Die.
+4. Referee determines whether the PCs find anything.
+5. Timekeeper records any resources recovered.
+6. Caller determines the party's next action.
 
 | **Undiscovered Feature**            | Not Obvious | Hidden | Well-hidden |
 | ----------------------------------- | ----------- | ------ | ----------- |
@@ -57,13 +55,16 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 
 ### Forage for Food
 
-- Foraging requires every party member to search together. Check INT with a Bane of one party member to gain 1d3 rations for the party.
-
 - Foraging does not take extra time or slow travel, but it may only be done once per 6 hours, per day.
+- Check INT of one party member (make the roll with 1 Bane) to gain 1d3 rations for the party.
 
 ### Hunt
 
-A party may hunt when in a wilderness environment. It requires three hours of travel time (decreasing the time that may be traveled that day) and causes 1 encounter check. Check INT with a Bane and decrease arrows twice. Successful hunting results in 1D6 uncooked rations.
+1. Timekeeper rolls the Wilderness Encounter Die.
+2. Timekeeper notes 3 hours spent. 
+3. Check INT of one party member (make the roll with 1 Bane) and decrease ammo twice. Successful hunting results in 1D6 uncooked rations.
+4. Resolve encounter, if it was rolled.
+5. Caller determines the party's next action.
 
 ### Rest
 
@@ -71,14 +72,15 @@ When in the Wilderness, Resting causes one Encounter Check.
 
 1. PCs may attempt to determine if they are lost.
 2. Caller determines the watch schedule.
-3. Timekeeper rolls the Wilderness Encounter Die.
-4. Research or preparation may be done.
-5. Benefits from resting are gained. See *Rest*.
-6. Caller determines the party's next action.
+3. Research or preparation may be done.
+4. Timekeeper rolls the Wilderness Encounter Die.
+5. Timekeeper tracks time spent and benefits from resting are gained. (See *Rest*.)
+6. 
+7. Caller determines the party's next action.
 
 ### Tracking
 
-1D6 turns to find the source of tracks.
+A party member may spend 1D6 turns to find the source of tracks.
 
 ### Travel
 
