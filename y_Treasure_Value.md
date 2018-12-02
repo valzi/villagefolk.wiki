@@ -13,18 +13,12 @@
 
 **To generate the value of a hoard:** 
 
-Roll a d6. This tells you the number of significant digits in the hoard's value. If you plan to feature hoards of 1 million gp or greater in value, you may adjust the die type upwards as you please.
+Roll a d6. This tells you the number of significant digits in the hoard's value in SP.
 
 **To generate the value of specific items in the hoard:**
 
-Roll a d8 and a d4. The d4 tells you how many significant digits in the item's value, and the d8 tells you which die type from the above progression to roll for the leftmost significant digit (the "head"). If an exact value is required, based on a use of the Appraise skill or whatever other method you prefer, roll 1d10 for each remaining significant digit. "0" on the d10s is read as zero, not ten.
+Roll a d8 and a d4. The d4 is the number of digits in the item's value. The d8 determines which die type to roll for the leftmost digit. If an exact value is required, roll 1d10 for each remaining significant digit.
 
-e.g. You roll a 6 on the d8 and a 4 on the d4. This means the item is worth roughly d12 x 1000 gp. The d12 comes up 10. The item is worth roughly 10,000gp. A PC uses the appraise skill, so 3d10 are rolled, generating 3, 0, and 5. The item is worth 10,305 gp.
+> Example: You roll a 6 on the d8 and a 4 on the d4. The item is worth roughly d12 x 1000 SP. You roll a 10 on the d12. The item is worth roughly 10,000 SP. you may now roll 3d10 , generating 3, 0, and 5. The item is worth 10,305 gp.
 
 One continues using this process until the total value of the individual items in the hoard has the same number, or greater, as the number of significant digits in the total hoard value.
-
-**Notes:**
-
-I typically roll the head and the d10s simultaneously to speed this method up. After using this in my own games extensively, I find that I often simplify it mentally to a statement like "This item is worth d6+2d10" which means a value between 100 gp and 699.
-
-I often use multiple similar or identical lower value items - so you might find 2d6 busts of similar value in a single hoard, which also helps speed things up.
