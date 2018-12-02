@@ -2,11 +2,23 @@
 
 Wilderness turns are used when traveling over a distance.
 
-## Wilderness Encounters
+## Daylight
 
-Encounters are checked when the party is resting, hunting, or moving into a hex (or once per 6 miles if not using hexes).
+- Actions at night are nearly impossible (except travelling on a road.) (You might choose to make an exception for a full moon.) 
+- When night travel occurs, increase the probability of a random encounter by one die face at night.
+- Winter - 8 hours of light
+  Spring/Fall - 11 hours of light
+  Summer - 14 hours of light
+
+## Overland Sight
+
+Characters can usually see for three miles around them, in open terrain. 
+
+This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
 
 ## Wilderness Encounter Die
+
+The die is rolled when the party is exploring, hunting, resting, or traveling.
 
 The following tables show *typical* results on 1D6. You may wish to use different probabilities for specific locations.
 
@@ -144,21 +156,7 @@ Hours to move 6 miles (the size of a standard hex.)
 | **Swamp**    | 6                  | 12          |
 | **Mountain** | 7                  | 6           |
 
-#### Daylight
 
-- Traveling at night is nearly impossible without a road. (You might choose to make an exception for a full moon.) 
-
-- When night travel occurs, increase the probability of a random encounter by one die face at night.
-
-- Winter - 8 hours of light
-  Spring/Fall - 11 hours of light
-  Summer - 14 hours of light
-
-#### Overland Sight
-
-Characters can usually see for three miles around them, in open terrain. 
-
-This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
 
 ## Weather
 
