@@ -11,6 +11,7 @@ Some bits are taken nearly wholesale from elsewhere without direct credit. I’l
 * Gus L
 * James Young
 * Jeff Rients
+* John Bell
 * Skerples
 * Type1Ninja
 

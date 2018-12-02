@@ -1,31 +1,38 @@
 # Light and Surprise
 
+## Highlights
+
+- A PC can behave as a scout to increase the party's chance of surprising whomever they might encounter or fleeing before the encounter begins.
+- Darkness is scary.
+
 ## Light
 
-In light, PCs may not surprise monsters or NPCs except in special circumstances, such as an ambush or if an entire party is stealthily moving through a jungle.
+In light, PCs may not surprise monsters or NPCs except in special circumstances, such as when ambushing or when stealthily moving through a jungle.
 
 ## Darkness
 
-Monsters and NPCs can be surprised with a 2 in 6 chance.
+- Monsters and NPCs can be surprised with a 2-in-6 chance.
 
-All rolls, including defense rolls, gain two Banes.
+- All rolls, including defense rolls, gain two Banes.
 
-In the dark, Henchmen and Hired Hands must make a Loyalty check every turn.
+- In the dark, Hired Hands must make a Morale check every turn.
+
 
 ## Dimness
 
-The final 10' of any light source is dim.
+- The final 10' of any light source is dim.
 
-Some light sources provide only dim light.
+- Some light sources provide only dim light.
 
-Monsters and NPCs can be surprised with a 2 in 6 chance if all members of the party are in dim light (monsters may also surprise PCs with the same chance.)
+- Monsters and NPCs can be surprised with a 2-in-6 chance if all members of the party are in dim light (monsters may also surprise PCs with the same chance.)
 
-All rolls, including defense rolls, gain one Bane. 
+- All rolls, including defense rolls, gain one Bane. 
 
+- 
+  Henchmen and Hired Hands suffer a Bane to all Morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
 
-Henchmen and Hired Hands suffer a Bane to all loyalty or morale checks when in dim light, unless they are skilled in Stealth (5 or better) and are used to operating in such conditions.
+- A stealthy character (Stealth 6 or better) suffers no Banes from dimness and gains a Boon to stealthy actions.
 
-A stealthy character (Stealth 6 or better) suffers no Banes from dimness and gains a Boon to stealthy actions.
 
 | Light Condition | Penalties                |
 | --------------- | ------------------------ |

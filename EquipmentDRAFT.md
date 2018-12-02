@@ -98,7 +98,7 @@ Kits of Specialist Tools (alchemist’s kits, doctor’s bags, thieves tools and
 
 If a player searches their specialist’s equipment for a specific item they will likely find it if it is something fairly commonplace and reasonable for the profession or specialty to possesses.
 
-A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require a Wisdom check and GM approval.
+A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require an INT check and GM approval.
 
 These items are available in a limited number, and for each item taken out and used the kit will be diminished by one point (all kits start with 5 points) which can be replenished for 10SP in a civilized area.
 
@@ -296,7 +296,7 @@ Each round when Dual Wielding, choose which weapon you attack with and obtain th
 
 ### Melee Weapons
 
-Melee weapons cause 1D6 + STR mod Damage. Exceptions exist in the list below.
+Melee weapons cause 1D6 Damage + the player's Melee Damage score.
 
 | Name                                  | Traits                     | Cost |
 | ------------------------------------- | -------------------------- | ---- |

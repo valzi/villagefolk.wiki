@@ -42,26 +42,7 @@ You have a Boon on checks to find food in the wilderness.
 
 ## Beast Taming
 
-Handle a strange and unusual beast that has been subdued. Beasts must have fewer HD than the your level and you must spend 1 week per HD of the beast and pass a Wisdom check in order to successfully tame a beast, even after it is subdued.
+Handle a strange and unusual beast that has been subdued. Beasts must have fewer HD than the your level and you must spend 1 week per HD of the beast and pass an INT check in order to successfully tame a beast, even after it is subdued.
 
 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 

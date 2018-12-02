@@ -12,7 +12,6 @@ Every **Damage** roll removes Grit from the victim in an amount equal to the res
 
 - Flesh loss represents broken bones, torn and punctured flesh, blood loss, et cetera.
 - See *Constitution* in the *Attributes* section to determine how much Flesh you have.
-- Sneak attacks go straight to Flesh.
 - When a character loses any amount of Flesh, use the *Death and Injury* system. 
 - Rest heals 1 Flesh per week. 
 

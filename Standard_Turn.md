@@ -10,9 +10,9 @@ A **Standard Turn** (about ten minutes) is used in dungeons, cities, buildings, 
 
 1. Nothing.
 2. Nothing. 
-3. Torch/Candle depleted . Lantern 1/3rd depleted.
+3. Torch/Candle depleted. Lantern 1/3rd depleted.
 4. Nothing (or progression of local events, if relevant.)
-5. Omen
+5. Omen.
 6. Encounter.
 
 Ignore results that do not make sense, such as two torches being depleted within 3 turns.
@@ -21,7 +21,7 @@ When the party is noisy, roll an additional time but only apply the second roll 
 
 ### Omens
 
-Each encounter has an 0Omen. 
+Each encounter has an Omen. 
 
 If the PCs are moving slowly and cautiously, they will observe the Omen just before an Encounter begins. They might have time to douse their lights, hide, observe, or plan an ambush. 
 

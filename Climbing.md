@@ -4,7 +4,7 @@ Roll 1D6 and check the chart to climb the next visible segment of the climb. If 
 
 Each Standard Turn spent studying the segment(up to 6 turns) will add +1 to the roll.
 
-A PC's STR modifier modifies the result of the roll. Climbing equipment grants +1. A rope (hanging from above in a way that helps the climb) grants a Boon.
+A PC's Climb score modifies the result of the roll. Climbing equipment grants +1. A rope (hanging from above in a way that helps the climb) grants a Boon.
 
 | Turns of Study | Normal Climb | Hard Climb | Expert Climb |
 | -------------- | ------------ | ---------- | ------------ |
@@ -25,21 +25,21 @@ If the climber fails, the referee should roll a D10 to see what percent of the c
 
 
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
  

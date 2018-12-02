@@ -4,7 +4,7 @@
 
 1. You may choose a race if it exists, is unlocked (by discovering something meaningful about its culture), and is neutral or friendly toward the current party.
 2. Choose a **Class**. Gain the first Class Template and whatever items and tags are attached.
-3. Roll **Attribute** scores. 3D6 six times, in order. Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma.
+3. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Constitution, Intelligence, Charisma.
 4. Roll for your background **Profession**. *Gain whatever skills and items are attached.*
 5. Note scores derived from Attributes. (See *Attributes*.)
 6. If you have low Attribute Scores, roll on the the table below.

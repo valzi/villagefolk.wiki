@@ -1,12 +1,19 @@
 # Hired Hands and Henchmen
 
+## Highlights
+
+- Hired Hands are worthless in combat and aren't likely to be targeted by enemies.
+- Henchmen do pretty much whatever the players want, so long as they're not treated worse than a PC.
+- Henchmen must succeed at a morale check or seek other employment at the end of an adventure, but they stop checking morale *at all* once they've passed two morale checks.
+- Henchmen take only a half share of the entire party's loot and XP.
+- Henchmen are rare and usually sought for hire from factions whom the PC must have gained favor from.
+
 ## Hired Hands
 
-Hired Hands are ordinary, level 0 folk, not adventurers. If forced to do anything dangerous, check their Morale. Regardless of success, remove one point from their Morale score afterward.
-
-A Hired Hand is usually an incompetent outcast, such as a street urchin, addict, or bum. They're not willing or able to meaningfully contribute to combat, nor are opposing combatants likely to pay much attention to them.
-
-Standard wage: 5 SP per day plus living expenses.
+- Hired Hands are ordinary, level 0 folk, not adventurers.
+- If forced to do anything dangerous, check their Morale. Regardless of success, remove one point from their Morale score afterward.
+- A Hired Hand is usually an incompetent outcast, such as a street urchin, addict, or bum. They're not willing or able to meaningfully contribute to combat, nor are opposing combatants likely to pay much attention to them.
+- Standard wage: 5 SP per day plus living expenses.
 
 Example Hired Hand jobs:
 
@@ -16,9 +23,10 @@ Example Hired Hand jobs:
 
 ### Default Hired Hand
 
-HD 0 Grit 5 ATK 10 DEF 10
-Morale 6
-ATR 10 each
+HD: 0. Grit: 5. ATK: 10. DEF: 10.
+
+Morale: 6. ATR: 10 each (roll 3D6 if needed.)  
+
 Random Profession + associated gear and dagger, club, or other minor implement of self-defense.
 
 ## Henchmen
@@ -43,9 +51,10 @@ A Henchman is generally hired from a faction or while adventuring.
 
 ### Default Henchman
 
-HD1 5Grit ATK 10 DEF 10
-Morale 7+CHA mod of employer.
-ATR 10 All (roll 3D6 if needed)
+HD: 1. Grit: 5. ATK: 11. DEF: 10.
+
+Morale: 7. ATR: 10 each (roll 3D6 if needed.) 
+
 Random Profession + associated gear and weapon.
 
 ## Hiring Hired Hands and Henchmen

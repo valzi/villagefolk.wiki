@@ -4,12 +4,12 @@
 
 ## **Fatigue**
 
-Farigue is gained as a result of exhausting activity. A character may have more than one Fatigue. 
+Fatigue is gained as a result of exhausting activity. A character may have more than one Fatigue. 
 
 Fatigue applies a Bane to all rolls. (this effect does not stack.) A night's rest only removes one Fatigue.
 
 Fatigue can be caused by:
-* getting less than 8 hours of sleep in a day.
+* getting fewer than 8 hours of sleep in a day.
 * traveling more than 12 hours in one day (+1 Fatigue per additional hour. A player character may check Constitution to resist gaining Fatigue from travel.) 
 
 ## **Soaked**

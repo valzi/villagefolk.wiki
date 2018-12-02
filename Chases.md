@@ -2,12 +2,14 @@
 
 1. Determine how far the Chased move away from the location of the original encounter: 
      1D4: 1. near. 2. far. 3. very far. 4. distant. \*
-2. To flee or to chase, the party **rolls 1D6+DEX modifier** of the slowest party member. The slowest party member may drop an item held in their hands to add 1 to this roll.
+2. To flee or to chase the party rolls 1D6+modifier of slowest party member (-6 to +6. See chart below.) 
+     * The slowest party member may drop an item held in their hands to add +1 to this roll. 
+     * If the party is more than 30' away, +1 to this roll.
 3. The non-player party rolls 1D6+modifier (-6 to +6 according the referee's discretion - see chart below.)
 4. Compare the results.
-     1. If both roll results are the same, each side may exchange a round of missile fire. Then return to step 1 of this procedure.
-     2. If the Chased roll result is higher, check the enemy's Morale to determine whether they search for the player party. If the Chased dropped something the Chasers desire, add 2 to this Morale roll.
-     3. If the Chasers's roll result is higher, they catch up to the chased and gain Initiative in the resulting encounter.
+     * If both roll results are the same, each side may exchange a round of missile fire. Then return to step 1 of this procedure.
+     * If the Chased roll result is higher, check the enemy's Morale to determine whether they search for the player party. If the Chased dropped something the Chasers desire, add 2 to this Morale roll.
+     * If the Chasers's roll result is higher, they catch up to the chased and gain Initiative in the resulting encounter.
 
 | Chase bonus| Creature            |
 | -------- | ------------------- |
@@ -20,8 +22,5 @@
 | +6       | Ghost               |
 
 \* Define these distances however you like. You may wish to make them less abstract by using a multiple of 10' for each, for example.
-
-
-
 
 

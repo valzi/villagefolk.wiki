@@ -214,7 +214,7 @@ Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the firs
 #### Mechanics Table
 
 1. You spend double (up to the amount you own) because you feel good about yourself. The money is wasted on frivolity.
-2. Your deeds inspire zealous, incompetent followers - D6 per Cha Mod, minimum of one D6. Half will follow you into danger (Any attempt to stop them requires a Cha check with a Bane.)
+2. Your deeds inspire zealous, incompetent followers: 1D6 followers per Maximum Henchmen score, minimum of one D6. Half will follow you into danger (Any attempt to stop them requires a Cha check with a Bane.)
 3. You gain a jealous enemy. 1d3. 1: Wealthy 2: Middle class 3: Poor.
 4. Investigated for tax evasion or other monetary crimes against the state. 
 5. D6 criminals per 500sp spent are interested in your possessions. 
