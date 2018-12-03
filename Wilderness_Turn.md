@@ -2,7 +2,7 @@
 
 Wilderness turns are used when traveling over a distance.
 
-## Daylight
+## Daylight/Night
 
 - Actions at night are nearly impossible (except travelling on a road.) (You might choose to make an exception for a full moon.) 
 - When night travel occurs, increase the probability of a random encounter by one die face at night.
@@ -55,11 +55,10 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 - To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Travel Chart.) Then roll 1D6 to determine if unnoticed features of interest are discovered. A second exploration reveals everything, regardless of the roll, except well-hidden features.
 
 1. Caller assigns party members to search parties.
-2. 
-3. Timekeeper rolls the Wilderness Encounter Die.
-4. Referee determines whether the PCs find anything.
-5. Timekeeper records any resources recovered.
-6. Caller determines the party's next action.
+2. Timekeeper rolls the Wilderness Encounter Die.
+3. Referee determines whether the PCs find anything.
+4. Timekeeper records any resources recovered.
+5. Caller determines the party's next action.
 
 | **Undiscovered Feature**            | Not Obvious | Hidden | Well-hidden |
 | ----------------------------------- | ----------- | ------ | ----------- |
@@ -80,8 +79,6 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 
 ### Rest
 
-When in the Wilderness, Resting causes one Encounter Check.
-
 1. PCs may attempt to determine if they are lost.
 2. Caller determines the watch schedule.
 3. Research or preparation may be done.
@@ -98,8 +95,6 @@ A party member may spend 1D6 turns to find the source of tracks.
 > For compatibility, note that the following rules work as if assuming that Player Characters have a base movement rate of 120' in B/X, LL, et cetera.
 >
 > Also, you may need to make adjustments to your hexes or to these rules if you're not using a 6-mile hex.
-
-#### Procedure
 
 1. The Referee determines weather.
 2. The Caller determines where to travel.
@@ -154,8 +149,6 @@ Hours to move 6 miles (the size of a standard hex.)
 | **Jungle**   | 6                  | 12          |
 | **Swamp**    | 6                  | 12          |
 | **Mountain** | 7                  | 6           |
-
-
 
 ## Weather
 
