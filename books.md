@@ -6,8 +6,8 @@ How many books do you have and how long will you spend researching your question
 | ------------------------------------------------ | -------------------------- |
 | 1                                                | 1d4 + Research             |
 | 2                                                | 1d6 + Research             |
-| 3                                                | 1d8 + Research             |
-| 4                                                | 1d10 + Research            |
+| 4                                                | 1d8 + Research             |
+| 6                                                | 1d10 + Research            |
 
 Roll on the following table *before* asking a question you believe might be answerable by the book(s) you're consulting.
 
