@@ -4,12 +4,14 @@ How many books do you have and how long will you spend researching your question
 
 | Number of relevant books consulted + hours spent | Dice rolled on table below |
 | ------------------------------------------------ | -------------------------- |
-| 1                                                | 1d4 + Research             |
-| 2                                                | 1d6 + Research             |
-| 3                                                | 1d8 + Research             |
-| 4                                                | 1d10 + Research            |
+| 1                                                | 1d4                        |
+| 2                                                | 1d6                        |
+| 3                                                | 1d8                        |
+| 4                                                | 1d10                       |
 
 Roll on the following table *before* asking a question you believe might be answerable by the book(s) you're consulting.
+
+You may add 1 to the roll if you pass an INT test.
 
 | 1dx  | Answer                              |
 | ---- | ----------------------------------- |

@@ -105,18 +105,18 @@ A party member may spend 1D6 turns to find the source of tracks.
 
 #### Navigation
 
-* If a landmark remains in sight while traveling from one hex to another, navigation will be accurate.
+* If a landmark remains in sight while traveling from one hex to another, navigation will be accurate. A clear path or road counts as a landmark.
 
-- To navigate accurately (without getting lost,) roll a 5+ on 1D6. A player character with relevant (usually local) knowledge may improve the roll by 1.
+- To navigate accurately (without getting lost,) roll a 1 or less on 1D6. A player character with relevant (usually local) knowledge may improve the roll by 1.
 
 | **Conditions**           | **Modifier** |
 | ------------------------ | ------------ |
-| Already lost             | -2           |
-| Bad weather              | -1           |
-| Good map                 | +1           |
-| Terrain obscures horizon | -1           |
-| Landmark visible         | +1           |
-| No map                   | -1           |
+| Already lost             | +2           |
+| Bad weather              | +1           |
+| Good map                 | -1           |
+| Terrain obscures horizon | +1           |
+| Landmark visible         | -1           |
+| No map                   | +1           |
 
 **When resting**, the PCs may realize that they are lost by following the same procedure described above.
 

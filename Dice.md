@@ -1,5 +1,11 @@
 # Dice
 
+Only roll at the moment the dice matter. Roll Stealth when you might be seen, not when you first fade into the shadows. Roll Tinkering when first operating your invention, not while building it.
+
+Roll when there's a chance a competent adventurer might fail and when there is a risk for failure.
+
+Do checks as a group. Have the character with the best chance of succeeding do the roll when possible and apply that result for the whole party. 
+
 ## Rolling Under
 
 *Rolling under* a number means "rolling under or equal to" the number.
@@ -47,4 +53,13 @@ To make a Saving Throw, roll 1D20 under your Saving Throw value.
 Any character's Saving Throw starts at 4 and increases by 1 at levels 2, 3, 5, 7, 9 and 11.
 
 
+
+
+
+> | difficulty       | Chance of Success against random 3d6 Attribute |
+> | ---------------- | ---------------------------------------------- |
+> | traditional 1d20 | 0.53                                           |
+> | normal 3d6       | 0.55                                           |
+> | hard 4d6         | 0.26                                           |
+> | extreme 5d6      | 0.09                                           |
 

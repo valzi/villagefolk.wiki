@@ -64,7 +64,7 @@ You can put your money in the bank. Banks give a 2% yearly interest rate compoun
 - Members of local organized crime may increase their expenditure by 50SP X their roll result.
 - If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
 - If a character cannot afford their roll, they automatically fail the Save and only gain XP equal to half the money spent.
-- PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Loyalty Check.
+- PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Morale Check.
 
 #### Debauchery
 
