@@ -1,10 +1,10 @@
-# Cooking
+# Cooking Meat
 
-## Hunting and Gathering
+## Butchering
 
-- Dead monsters can provide 1 field ration per hit die (Field rations last for 1 day.)
+- Dead monsters can provide 1 field ration per HD. (Field rations last for 1 day.)
 
-  - Salt, fire, and HD hours can turn a dead monster into HDx2 standard rations.
+  - Salt, fire, and [HD] hours can turn a dead monster into [HD]x2 standard rations.
 
 ## Preparation
 

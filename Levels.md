@@ -1,13 +1,5 @@
 # Levels
 
-## Changes
-
-When gaining a Level, gain a new Class Template (up to a maximum of 4.) 
-
-Attack also increases as shown on the Level Chart.
-
-Any character's Saving Throw starts at 5 and increases by 1 at levels 3, 5, 7, 9 and 11.
-
 ## Level Chart
 
 | **Level** | **Gain Class Template?** | **Attack** | **HD** | Saves | **XP Required** |

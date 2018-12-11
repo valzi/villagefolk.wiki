@@ -1,13 +1,5 @@
 # Hired Hands and Henchmen
 
-## Highlights
-
-- Hired Hands are worthless in combat and aren't likely to be targeted by enemies.
-- Henchmen do pretty much whatever the players want, so long as they're not treated worse than a PC.
-- Henchmen must succeed at a morale check or seek other employment at the end of an adventure, but they stop checking morale *at all* once they've passed two morale checks.
-- Henchmen take only a half share of the entire party's loot and XP.
-- Henchmen are rare and usually sought for hire from factions whom the PC must have gained favor from.
-
 ## Hired Hands
 
 - Hired Hands are ordinary, level 0 folk, not adventurers.
@@ -31,19 +23,19 @@ Random Profession + associated gear and dagger, club, or other minor implement o
 
 ## Henchmen
 
-Henchmen require one half-share of the party's loot and XP.
+- Henchmen are rare and usually sought for hire from factions whom the PC must have gained favor from.
+- A Henchman can replace a dead employer as a player character.
+- Henchmen require one half-share of the party's loot and XP.
+- Henchmen obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
 
-A Henchman can replace a dead employer as a player character.
+### Henchmen Morale
 
-They obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
+- Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) 
 
-Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) 
+- Check Morale at the completion of an adventure (such as a return from a dungeon). Any failed Morale check results in abandoning the party, never to risk their employment again, at least not without very special circumstances. 
 
-Check Morale at the completion of an adventure (such as a return from a dungeon). Any failed Morale check results in abandoning the party, never to risk their employment again, at least not without very special circumstances. 
+- After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
 
-After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
-
-A Henchman is generally hired from a faction or while adventuring.
 
 > Note About Half Shares
 
@@ -78,12 +70,10 @@ Random Profession + associated gear and weapon.
 * if provided extra comforts
 
 -1 per
-
 * insult to them
 * unnecessary danger faced
 
 -2 for
-
 * harm that could have been avoided
 
 

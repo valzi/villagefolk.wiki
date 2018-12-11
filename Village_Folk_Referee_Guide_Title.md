@@ -2,8 +2,5 @@
 
 By Michael R. Bacon
 
- 
-
- 
 
 

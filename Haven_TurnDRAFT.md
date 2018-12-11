@@ -23,7 +23,7 @@ A **Haven Turn** (4 weeks) may be spent on one action per player and requires th
 
 ## Haven Complications
 
-These are abstract events (or failed events) in the region that the referee must interpret.
+These are abstract events (or failed events) in the region that the Referee must interpret.
 
 | D10  | COMPLICATION       |
 | ---- | ------------------ |
@@ -162,18 +162,20 @@ If an Enterprise ends a month with Profit, its Income and Threat dice both move 
 
 You can withdraw an investment or liquidate a business at the time of monthly income.
 
-### Hire *Skilled* Henchman
+### Hire a *Skilled* Henchman
 
-Check Charisma. You earn XP equal to the spend. On a 10+, you can choose 3; on a 7-9, choose 1.
+You earn XP equal to the amount spent.
+
+Roll 2d6. On a 10+, you can choose 3; on a 7-9, choose 2. Otherwise, choose one.
 
 * The henchman is loyal to you.
 * The henchman is neither cowardly nor reckless.
-* The henchman has the skillset that is expected of him or her.
+* The henchman has the entire skillset that is expected of him or her.
 * The henchman lacks troublesome personality quirks.
 
 ### Philanthropy
 
-1. Choose a Faction to donate to.
+1. Choose a Faction to donate to. (it cannot be a business.) 
 2. Spend the minimum SP required by the Faction or more (in steps of 100 SP.) Gain 80% of the SP value as XP. The maximum you may spend 
 
 Roll twice on the Words Table. Then explain how those words describe your philanthropy goals in one neighborhood. A village counts as one neighborhood.
@@ -249,6 +251,15 @@ A trained character gains +1 Defense when wearing a matching armor type.
 
 Cost of training is 3x the standard market cost of the armor. 
 
+### Property
+
+Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
+
+
+
+
+# delete the following
+
 #### Talents
 
 Each talent requires 3 months of training time, and costs 4,000 to acquire.
@@ -259,10 +270,5 @@ Each talent requires 3 months of training time, and costs 4,000 to acquire.
 **Martial:** Allow Weapon Training with a second weapon.
 **Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
 **Precise Shot:** Fire into melee without a chance of hitting allies.
-
-### Property
-
-Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
-
 
 

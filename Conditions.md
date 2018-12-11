@@ -14,7 +14,7 @@ Fatigue can be caused by:
 
 ## **Soaked**
 
-Soaked is caused by being very wet. Soaked things are not on fire and may not be lit. 
+Soaked is caused by being very wet. Soaked thing may not be lit on fire.
 
 ## **Cold**
 
@@ -25,11 +25,11 @@ Overheated is caused by exposure to a very hot environment.
 
 ## **Famished**
 
-Every 24 hours without food, gain one Famished and lose one Constitution point. 
+Every 24 hours without food, gain one Famished condition and lose one Constitution point.
 
 ## **Thirst**
 
-Lose 1D6 Con per day (or per 12 hours if overheated) without water. Assume there is a water source available nearby whenever characters are outdoors unless the environment would indicate otherwise.
+Every 24 hours (or per 12 hours if overheated) without water, lose 1D6 Con and gain one Thirst condition. Assume there is a water source available nearby whenever characters are outdoors unless the environment would indicate otherwise.
 
 
 

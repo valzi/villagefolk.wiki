@@ -1,4 +1,4 @@
-## Equipment
+﻿## Equipment
 
 * Prices are in silver pennies. 
 * Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
@@ -6,7 +6,7 @@
 
 ## Tools & Gear
 
-| Item                                        | SP   |       |
+| Item                                        | SP   | Note  |
 | ------------------------------------------- | ---- | ----- |
 | Air Bladder                                 | 5    |       |
 | Bear Trap                                   | 20   |       |
@@ -46,6 +46,7 @@
 | Ladder (10')                                | 10   | Bulky |
 | Ladder, Folding (10')                       | 50   |       |
 | Large Sponge                                | 5    |       |
+| Lasso                                       |      |       |
 | Lens                                        | 100  |       |
 | Manacles                                    | 10   |       |
 | Metal File                                  | 5    |       |
@@ -92,17 +93,18 @@ A **spade** can dig a six cubic foot hole in an hour.
 | Specialist's Tools              | 100  |
 | Set of Loaded Dice              | 5    |
 
-## Specialist’s Tools
+## Specialist Kits
 
-Kits of Specialist Tools (alchemist’s kits, doctor’s bags, thieves tools and engineer’s kits) contain many small items.
+Specialist Kits (alchemist’s kits, doctor’s bags, thief's tools and engineer’s kits) contain many small items, tracked by points (all kits start with 5 points.)
 
-If a player searches their specialist’s equipment for a specific item they will likely find it if it is something fairly commonplace and reasonable for the profession or specialty to possesses.
+- When searching for a specific item, it will be found if it is fairly commonplace and relevant to the specialty.
 
-A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require an INT check and GM approval.
+- Each item use spends one point. Points may be replenished for 10SP each in a civilized area.
+- Rarer, valuable or less likely items (does an alchemist have quicksilver or is a doctor carrying poison?) require an INT check and GM approval.
 
-These items are available in a limited number, and for each item taken out and used the kit will be diminished by one point (all kits start with 5 points) which can be replenished for 10SP in a civilized area.
-
-Secondly, a specialist’s kit does not contain extraordinary amounts of these items, for example, an Engineer’s toolbox, will certainly have an oilcan and enough oil to grease the hinges on a near infinite number of doors, it is unlikely to contain enough oil to cover more then a single 10’ x 10’ area with slippery grease.
+> A scholar’s kit will have writing materials, chalk, charcoal for rubbings and a magnifying glass.  A doctor’s bag will contain scalpels, sedatives, sutures, scissors and bandages.  
+>
+> An Engineer’s oilcan would have enough oil to grease the hinges on an endless number of doors, but not enough oil to cover more than a 10’ x 10’ area with.
 
 ## Light
 
@@ -118,15 +120,15 @@ A Light Source depletes according to *Encounter Die* rolls and illuminates an ar
 
 **Candle**: 20' dim light. 6 per 1 slot. May be worn on a hat brim.
 
-**Lantern**: 40' bright light. 1 per slot. 1D6/2 fire damage if thrown. 1D6 on the second round. An oil flask refills a lantern and requires 1 slot.
+**Lantern**: 40' bright light. 1 per slot. 1D3 fire damage if thrown. 1D6 damage on the second round. An oil flask refills a lantern and requires 1 slot.
 
 **Oil** is stored in the lantern. It may be thrown to start a fire. If it's worn instead of held, critical defense failures will light the wearer on fire.
 
 Some lanterns have shutters to quickly close them, filters or screens to dim them or a directional lens to focus them in one direction (a bulls-eye lantern.)
 
-**Tinderbox** requires 1D6/2 rounds to ignite a light source.
+**Tinderbox** requires 1D3 rounds to ignite a light source.
 
-**Torch**: 30’ bright light. 4 per one slot. 1D6/3 fire damage if used as a weapon.
+**Torch**: 30’ bright light. 4 per one slot. 1D3 fire damage if used as a weapon.
 
 Unless stated otherwise, characters set lanterns and torches down when starting a fight.
 
@@ -231,9 +233,6 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 | Guard, stationary | 30/month |
 | Driver            | 3/mile   |
 |                   |          |
-|                   |          |
-|                   |          |
-|                   |          |
 
 ### Mercenaries
 
@@ -270,13 +269,13 @@ Armor beyond light is usually funded or partially funded by a faction and marked
 
 ### Armor Types
 
-| Class   | Defense | Slots | Note                                 | Cost |
-| ------- | ------- | ----- | ------------------------------------ | ---- |
-| Shield  | +1      | 1     |                                      | 40   |
-| Padding | +1      | 3     |                                      | 100  |
-| Light   | +3      | 1     |                                      | 500  |
-| Medium  | +5      | 2     | Bane to STEALTH and swimming         | 1200 |
-| Heavy   | +6      | 4     | Bane to DEX and STEALTH and swimming | 5000 |
+| Class   | Defense | Slots | Note                                                         | Cost |
+| ------- | ------- | ----- | ------------------------------------------------------------ | ---- |
+| Shield  | +1      | 1     |                                                              | 40   |
+| Padding | +1      | 3     |                                                              | 100  |
+| Light   | +3      | 1     |                                                              | 500  |
+| Medium  | +5      | 2     | Bane to Stealth and swimming                                 | 1200 |
+| Heavy   | +6      | 4     | -1 to Initiative (even when trained.) Bane to DEX and Stealth and swimming. | 5000 |
 
 ### Penalties for Untrained Armor Use
 
@@ -335,7 +334,57 @@ Crossbow note: Reload costs 1 Standard Turn.
 | **Quiver** *(contains arrows)*                   |                            |       | 15   |
 | **Throwing Knife**, **Tomahawk**                 | Reactive, (Light in Melee) | 20'   | 5    |
 
-### Traits
+### **Firearms**
+
+*Deadly*.
+
+Require a powder horn or flask. 
+
+When hit by a firearm, Save or lose your action(s) on the next combat round.
+
+3 rounds to **reload**.
+
+> Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1D6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
+
+> Consider making ammo charges (combined shot and powder.)
+
+| Name        | Traits                                                       | Range | Cost |
+| ----------- | ------------------------------------------------------------ | ----- | ---- |
+| Blunderbuss | Reactive. Deadly. 1D6 DMG. Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. Success results in half damage. | melee | --   |
+| Derringer   | Reactive. Deadly. Easily hidden.                             | melee | --   |
+| Musket      | 2-handed. Deadly.                                            | 100'  | --   |
+| Pistol      | Reactive. Deadly.                                            | 30'   | --   |
+
+### Grenades
+
+#### Fragmentation
+
+Each victim Saves instead of rolling ATK or DEF. Damage: 1D6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when any target succeeds at a Save.
+
+#### Smoke
+
+20 foot diameter area; save or be unable to attack for 1d4+1 rounds.
+
+#### Tar
+
+10 foot diameter area. Save or feet entangled for 1d4+1 rounds.
+
+### Ancient Lasers
+
+In most circumstances, a laser weapon will hit a target without making an Attack roll. 
+
+A character may spend an entire round attempting to avoid beams by making a Save. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
+
+A cartridge holds 6 shots and uses one inventory slot.
+
+**Deadly**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled. After this happens, the cartridge will be depleted.
+
+| Name         | Traits              | Range | Cost |
+| ------------ | ------------------- | ----- | ---- |
+| Laser Pistol | Deadly. 1D6+6 DMG.  | 100'  | --   |
+| Laser Rifle  | Deadly. 1D6+12 DMG. | 100'  | --   |
+
+### Weapon Traits
 
 **Heavy**
 
@@ -344,6 +393,8 @@ Roll 2D6 and keep the higher result for damage. Crossbows deal 1D6*2 damage.
 A non-martial character wielding a heavy weapon goes last in combat. 
 
 Use 2 slots. 
+
+Wielding heavy weapons without training penalizes Initiative by +1. 
 
 **Close**
 
@@ -397,48 +448,6 @@ Does disabling (nonfatal) damage.
 
 *Reactive* and *reach* when thrown. Only 1D6-2 damage in melee. (Minimum of 1.)
 
-### **Firearms**
-
-*Deadly*.
-
-Require a powder horn or flask. 
-
-When hit by a firearm, Save or lose your action(s) on the next combat round.
-
-3 rounds to **reload**.
-
-> Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1D6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
-
-> Consider making ammo charges (combined shot and powder.)
-
-| Name        | Traits                                                       | Range | Cost |
-| ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss | Reactive. Deadly. 1D6 DMG. Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. Success results in half damage. | melee | --   |
-| Derringer   | Reactive. Deadly. Easily hidden.                   | melee | --   |
-| Musket      | 2-handed. Deadly.                                  | 100'  | --   |
-| Pistol      | Reactive. Deadly.                                  | 30'   | --   |
-
-### Grenades
-
-Each victim Saves instead of rolling ATK or DEF. Damage: 1D6 twice, keep higher. Damage up to 3-6 targets depending on grenade type, stopping when any target succeeds at a Save.
-
-### Ancient Lasers
-
-In most circumstances, a laser weapon will hit a target without making an Attack roll. 
-
-A character may spend an entire round attempting to avoid beams by making a Save. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
-
-A cartridge holds 6 shots and uses one inventory slot.
-
-**Deadly**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled. After this happens, the cartridge will be depleted.
-
-
-
-| Name         | Traits                                           | Range | Cost |
-| ------------ | ------------------------------------------------ | ----- | ---- |
-| Laser Pistol | Deadly. 1D6+6 DMG.                       | 100'  | --   |
-| Laser Rifle  | Deadly. 1D6+12 DMG. | 100'  | --   |
-
 ## Complicated Artifacts
 
 Characters with relevant expertise may subtract their level from the roll.
@@ -450,10 +459,7 @@ Characters with relevant expertise may subtract their level from the roll.
 | C          | Roll 3D6 under INT. Can teach proper use to anyone of INT 8 or over. |
 | D          | Only characters with INT 18 or over may use these artifacts. They cannot be used without a manual. |
 
-
-I really like this damage dice conversion (to be used with D6s as HD) 
-
-You almost always hit hard with a big weapon.
+## Converting Weapons from Other Games
 
 1D4 = 2D6L 
 1D6 = 1D6
@@ -463,17 +469,4 @@ You almost always hit hard with a big weapon.
 
 "L" means low, you take the smallest result of two dice
 "H" means high, you take the largest result of two dice 
-
-
-
-
-Another method: if a successful blow with a weapon can easily kill, it's D6. If its verrrry likely to kill 2D6H. If it's not likely to kill, 2D6L. All other differences are narrative or tags
-
-
-
-Also, alternate Breakage :
-
-On a roll of 1 in combat the wielder of a weapon has fumbled and may either elect to break their weapon, making it unusable until repaired (if possible) or take an immediate counter attack from the opponent they are facing.
-
-And an inspirational (loud?) item (horn?) to reroll Morale Checks and counter fear. 
 

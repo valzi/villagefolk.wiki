@@ -1,6 +1,8 @@
 # Attributes
 
-When needed, NPC or monster Attributes are HD+10, altered according to Referee discretion. 
+Each Attribute has some associated Stats shown on the tables below.
+
+> When needed, NPC or monster Attributes are HD+10, altered according to Referee discretion. 
 
 ## Strength (STR)
 
@@ -11,7 +13,7 @@ Muscle. Physical power.
 | **Melee Damage**    | Weapon-1 | Weapon | Weapon+1 |
 | **Inventory Slots** | 8        | 10     | 12       |
 
-## Dexterity
+## Dexterity (DEX)
 
 Agility, reflexes, balance, poise, speed.
 
@@ -31,30 +33,31 @@ Health and stamina.
 
 Minimum of 1 Grit and 1 Flesh.
 
-## Mind (MIND)
+## Intelligence (INT)
 
-Mental precision, rationality, memory, concentration, education, intuition.
+Mental precision, rationality, memory, concentration, education.
 
 Example checks:  
 
 - The player asks a question the character might know the answer to.
 - The PC tries to pressure a spell into acting against its nature.
 
-| **MIND**                             | 6-   | 7-14 | 15+  |
+| **INT**                              | 6-   | 7-14 | 15+  |
 | ------------------------------------ | ---- | ---- | ---- |
 | **Areas of Specialized Knowledge**\* | 1    | 2    | 3    |
 | **Initiative**                       | -1   | +0   | +1   |
 
 \***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When character knowledge is relevant to the game, roll INT to see if your character knows about the topic.
 
-## Leadership (Lead)
+## Charisma (CHA)
 
-Personality, persuasiveness, deception, charm, provocation, intimidation
+Personality, persuasiveness, deception, charm, provocation, intimidation.
 
-| **LEAD**                           | 6-    | 7-14 | 15+   |
-| ---------------------------------- | ----- | ---- | ----- |
-| **Maximum Henchmen**               | -1    | 1    | +1    |
-| **Hired Hand or Henchmen Loyalty** | 2d6-1 | 2d6  | 2D6+1 |
+| **CHA**                             | 6-    | 7-14 | 15+   |
+| ----------------------------------- | ----- | ---- | ----- |
+| **Maximum Henchmen**                | 0     | 1    | 2     |
+| **Hired Hand and Henchmen Loyalty** | 2d6-1 | 2d6  | 2D6+1 |
+| **Charm**                           | -1    | +0   | +1    |
 
 ## Note about Modifiers/Adjustments
 

@@ -26,40 +26,21 @@ Whenever *any value* must be rounded, round down.
 
 ## Checks
 
-Sometimes, the referee might ask a player character to make a check against a stat to determine if a character accomplishes a task. For example, STR might be checked to attempt to push a heavy or stuck object.
+When attempting a risky or difficult task roll XD6 under the most appropriate stat. If the result is less than or equal to the stat, the check succeeds. If the roll is greater than the ability, the check fails.
 
-To check a stat, a player rolls 1D20 and, if the result is less than or equal to the stat, the check succeeds. If the roll is greater than the ability, the check fails.
+Adding 1D6 is called "giving the player a Bane."
 
-Usually, a check may only be made once because a failure represents an inability to accomplish task, not a one-time failure.
+Removing 1D6 (or subtracting the result of 1D6 from a d20 roll) is called "giving the player a Boon."
 
-## Boons and Banes
+- Normal - 4d6. Something that an ordinary person has a chance of doing.
+- Difficult - 5D6 or 6D6. Tasks that the average person is sure to fail
+- Skilled Tasks - 7D6. An expert has a chance of success.
 
-When making a D20 roll (only a D20 roll) in an advantageous circumstance, the player gains a Boon. When making a roll in a disadvantageous circumstance, the player gains a Bane. 
+Usually, a Check represents an inability to accomplish task, not a one-time failure. However, sometimes a failure represents that the task wasn't completed under time pressure.
 
-Each Bane or Boon is 1D6. 
-
-Of all the Boons rolled, the highest number is subtracted from a roll's result.
-
-Of all Banes rolled, the highest number is added to a roll's result.
-
-Banes and Boons cancel each other, so only Banes or only Boons will be added to a roll.
+For example, STR might be checked to attempt to push a heavy or stuck object within a single turn, when monsters might arrive at any moment. This check could be made repeatedly, spending more time for each check.
 
 ## Saving Throws
 
-A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect.
-
-To make a Saving Throw, roll 1D20 under your Saving Throw value.
-
-Any character's Saving Throw starts at 4 and increases by 1 at levels 2, 3, 5, 7, 9 and 11.
-
-
-
-
-
-> | difficulty       | Chance of Success against random 3d6 Attribute |
-> | ---------------- | ---------------------------------------------- |
-> | traditional 1d20 | 0.53                                           |
-> | normal 3d6       | 0.55                                           |
-> | hard 4d6         | 0.26                                           |
-> | extreme 5d6      | 0.09                                           |
+A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect. To make a Saving Throw, roll 4D6 under the most relevant stat. (Boons and Banes may never be applied to a Save.)
 

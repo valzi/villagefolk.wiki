@@ -98,7 +98,7 @@ A party member may spend 1D6 turns to find the source of tracks.
 
 1. The Referee determines weather.
 2. The Caller determines where to travel.
-3. The referee determines whether the party becomes lost.
+3. The Referee determines whether the party becomes lost.
 4. The Timekeeper rolls the Wilderness Encounter Die. 
 5. The Referee describes terrain and locations as players move through, allowing players to react and describing the results. If an encounter with a possibly hostile creature or person occurs, follow the encounter procedure.
 6. Caller determines the party's next action.

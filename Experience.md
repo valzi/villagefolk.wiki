@@ -2,15 +2,15 @@
 
 1 Experience Point (XP) is gained for each silver penny of *treasure* returned to civilization. This is the only way to gain XP.
 
-Items stolen from civilized settlements do not count. Only treasure taken from "adventure locations" (a dungeon, wilderness hideaway, bandit cave, etc.) XP.
+Items stolen from civilized settlements do not count. Only treasure taken from adventure locations (a dungeon, wilderness hideaway, bandit cave, etc.) generate XP.
 
 ### Division of Experience
 
-Each surviving player character receives an equal percentage of all XP gained from treasure that was obtained through a collaborative effort. (Also see *Henchmen*.)
+Each surviving PC receives 1 share of all XP gained from treasure that was obtained through a collaborative effort. (See *Henchmen*.)
 
 ### Maximum Experience in One Day
 
-A character may not gain any experience beyond what is necessary to attain the next level until the following day.
+A character may not gain any XP beyond what is necessary to attain the next level until the following day.
 
 ## Optional: Additonal XP for exploration
 

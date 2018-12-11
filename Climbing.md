@@ -4,7 +4,7 @@ Roll 1D6 and check the chart to climb the next visible segment of the climb. If 
 
 Each Standard Turn spent studying the segment(up to 6 turns) will add +1 to the roll.
 
-A PC's Climb score modifies the result of the roll. Climbing equipment grants +1. A rope (hanging from above in a way that helps the climb) grants a Boon.
+Climbing equipment grants +1. A rope (hanging from above in a way that helps the climb) grants +3.
 
 | Turns of Study | Normal Climb | Hard Climb | Expert Climb |
 | -------------- | ------------ | ---------- | ------------ |
@@ -16,9 +16,9 @@ A PC's Climb score modifies the result of the roll. Climbing equipment grants +1
 | 5              | 5 in 6       | 4 in 6     | 3 in 6       |
 | 6              | Success      | 5 in 6     | 4 in 6       |
 
-If the climber fails, the referee should roll a D10 to see what percent of the climb is completed before the fall.
+The Referee should roll a D10 to see what percent of the climb is completed before a fall.
 
-> This is nearly the only roll I like to keep secret from my players. I like to roll it and cover the dice to create suspense, only revealing the roll after narrating the climb.
+> This is nearly the only roll I like to keep secret from my players. Roll it and cover the dice to create suspense, only revealing the roll after narrating the climb.
 
 
 

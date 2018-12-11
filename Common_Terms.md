@@ -6,11 +6,11 @@ PC = Player Character
 
 NPC = Non-Player Character
 
-/ = divided by
+/ = divided by. An "/" that divides words instead of numbers = "or"
 
 X = multiplied by
 
-/ that divides words instead of numbers = "or"
+
 
 
 

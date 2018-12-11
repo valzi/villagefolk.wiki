@@ -4,21 +4,21 @@ Martial classes have a Hit Die (HD) of 1D6+1. Casters HD are 1D6-1. Everyone els
 
 The number of HD a monster or NPC has may usually be considered *their level*. (Example: "a monster with 3 HD" is another way of saying "a level 3 monster.")
 
-Hit Dice can be used to determine the Hit Protection of a non-player character or a monster. (See below.) 
+Hit Dice can be used to determine the Grit of an NPC or a monster. (See below.) 
 
 Hit Dice can also be used to grant an ATK bonus to a non-player character or monster. (See below.) 
 
-## Hit Protection from Hit Dice
+## Grit from Hit Dice
 
-To determine the Hit Points of a non-player character or monster, do whichever the following you prefer:
+To determine the Grit of an NPC or monster, do whichever of the following you prefer:
 
 1. Check the stats (if the monster/npc is an adventure or book instead of your own creation) to see if they have a specific number of hit points. If so, use this number.
 2. Multiply the number of hit dice by 3 (or by 4 to create stronger enemies.) This is fast, simple, and consistent.
-3. Roll all of the hit dice and use the total. This is the most traditional method. It's very random, which is less consistent and less predictable for both the players and referee. (Less predictability can be interesting and exciting!)
+3. Roll all of the hit dice and use the total. This is the most traditional method. It's very random, which is less consistent and less predictable for both the players and Referee. (Less predictability can be interesting and exciting!)
 
 ## Bonus ATK from Hit Dice
 
-The default ATK for a NPC or monster is is 10. Apply a bonus to ATK equal to the number of Hit Dice (unless they are assigned a specific bonus in their stat block or description.) 
+The default ATK for a NPC or monster is 10. Apply a bonus to ATK equal to the number of Hit Dice (unless they are assigned a specific bonus in their stat block or description.) 
 
 A monster with 3 HD has a bonus of +3 and therefore an ATK of 13.
 

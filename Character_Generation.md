@@ -2,17 +2,15 @@
 
 # Player Character Generation Procedure
 
-1. You may choose a race if it exists, is unlocked (by discovering something meaningful about its culture), and is neutral or friendly toward the current party.
-2. Choose a **Class**. Gain the first Class Template and whatever items and tags are attached.
-3. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Constitution, Intelligence, Charisma.
-4. Roll for your background **Profession**. *Gain whatever skills and items are attached.*
-5. Note scores derived from Attributes. (See *Attributes*.)
-6. If you have low Attribute Scores, roll on the the table below.
-7. Note other scores:
+1. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Constitution, Intelligence.
+2. Choose a **Class** and gain whatever items are attached.
+3. Roll for your background **Profession**. *Gain whatever skills and items are attached.*
+4. Note stats derived from Attributes. (See *Attributes*.)
+5. If you have low Attribute Scores, roll on the the table below.
+6. Note other scores:
 
   - **Attack** for a level 1 PC begins at 11. After level 1, consult the Level Chart.
   - **Defense** score = 10 + worn armor.
-  - **Save** = for a level 1 PC begins at 4. After level 1, consult the Level Chart.
 
 7. Calculate **age**:
    Your age is 20+1D10, except if the D10 roll is

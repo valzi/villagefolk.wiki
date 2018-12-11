@@ -1,12 +1,12 @@
 # Magic Spells
 
-When a wizard's mind expands (by gaining a class template), it provides more room for nearby spirits. When this happens, whatever spirit the wizard is nearest to and capable of understanding (determined by a roll on a wizard school's table) enters their skull. A spirit trapped in a skull is a spell.
+When a wizard's mind expands (by gaining a level), it provides more room in the skull for nearby spirits. When this happens, whatever spirit the wizard is nearest to and capable of understanding (determined by a roll on a wizard school's table) enters the skull. A spirit trapped in a skull is a spell.
 
 Spells are creatures, not techniques.  You cannot prepare three copies of one spell unless you have three copies in your spellbook. You do not learn spells, they make nests in your skull. 
 
 ## Storing Spells
 
-A Wizard's **skull** may contain 4 spell slots. Spells typically remain in a dead Wizard's skull for one day and may be extracted in a laboratory.
+A Wizard's **skull** contains 4 spell slots. Spells typically remain in a dead Wizard's skull for one day and may be extracted in a laboratory.
 
 A **spellbook** holds **10** spells.
 
@@ -30,7 +30,7 @@ Spells may be gained if you:
 
 ### Casting from Memory
 
-1 Magic Die (MD) is 1 D6.
+1 Magic Die (MD) is 1D6.
 
 [**Dice**] = the number of Magic Dice (MD) invested. [**Sum**] = sum of the values rolled on those dice. 
 

@@ -6,22 +6,3 @@ To make an **Attack**, check [ATK - Enemy Defense Bonus.] If a successful attack
 
 
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 

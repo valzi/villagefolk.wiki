@@ -7,9 +7,7 @@ Inventory, light, food, and even Grit aren't worth tracking if time isn't tracke
 1 **Haven Turn** = 4 weeks. 
 1 **Wilderness Turn** = *varies*.
 1 **Standard Turn** = about 10 minutes.
-1 **Combat Round** = about 6 seconds.
-
-> Consider renaming "Combat Round" to something more intuitive like "Short Turn"
+1 **Combat Round** = about 6 seconds.
 
 ## Time
 

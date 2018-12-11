@@ -1,4 +1,4 @@
-What we do:
+﻿What we do:
 
 Referee describes the current situation -> Players act -> Referee describes impact.
 

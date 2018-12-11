@@ -11,7 +11,7 @@ Moving at a fast pace prevents mapping.
 
 ## Combat Movement
 
-Movement in a combat round is usually about 40' per Combat Round.
+Movement in a combat round is usually up to about 40' per Combat Round.
 
 ## Wilderness Movement
 

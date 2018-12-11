@@ -1,6 +1,6 @@
 # Player Duties
 
-Write these on index cards and randomly assign them to players. Then rotate roles each session, ensuring no one is the same role twice until they've had every role.
+Write these on index cards and randomly assign them to players. Then rotate roles each session, ensuring no one has the same role twice until they've had every role.
 
 **Caller**
 
