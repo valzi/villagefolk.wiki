@@ -1,6 +1,6 @@
-# Levels
+## Levels
 
-## Level Chart
+### Level Chart
 
 | **Level** | **Gain Class Template?** | **Attack** | **HD** | Saves | **XP Required** |
 | --------- | ------------------------ | ---------- | ------ | ----- | --------------- |
@@ -16,7 +16,7 @@
 | 10        | No                       | 15         | 10     | 9     | 31,000          |
 | +1        | No                       | 15         | +1     | 10    | +5,000          |
 
-## Alternate ATK
+### Alternate ATK
 
 | Experience Level | Warrior | Trained | Untrained |
 | ---------------- | ------- | ------- | --------- |

@@ -1,10 +1,10 @@
-# Attributes
+## Attributes
 
 Each Attribute has some associated Stats shown on the tables below.
 
 > When needed, NPC or monster Attributes are HD+10, altered according to Referee discretion. 
 
-## Strength (STR)
+### Strength (STR)
 
 Muscle. Physical power.
 
@@ -13,7 +13,7 @@ Muscle. Physical power.
 | **Melee Damage**    | Weapon-1 | Weapon | Weapon+1 |
 | **Inventory Slots** | 8        | 10     | 12       |
 
-## Dexterity (DEX)
+### Dexterity (DEX)
 
 Agility, reflexes, balance, poise, speed.
 
@@ -22,7 +22,7 @@ Agility, reflexes, balance, poise, speed.
 | **Stealth** | +0   | +1   | +2   |
 | **Defense** | -1   | +0   | +1   |
 
-## Constitution (CON)
+### Constitution (CON)
 
 Health and stamina.
 
@@ -33,7 +33,7 @@ Health and stamina.
 
 Minimum of 1 Grit and 1 Flesh.
 
-## Intelligence (INT)
+### Intelligence (INT)
 
 Mental precision, rationality, memory, concentration, education.
 
@@ -49,7 +49,7 @@ Example checks:
 
 \***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When character knowledge is relevant to the game, roll INT to see if your character knows about the topic.
 
-## Charisma (CHA)
+### Charisma (CHA)
 
 Personality, persuasiveness, deception, charm, provocation, intimidation.
 
@@ -59,7 +59,7 @@ Personality, persuasiveness, deception, charm, provocation, intimidation.
 | **Hired Hand and Henchmen Loyalty** | 2d6-1 | 2d6  | 2D6+1 |
 | **Charm**                           | -1    | +0   | +1    |
 
-## Note about Modifiers/Adjustments
+### Note about Modifiers/Adjustments
 
 Some adventures or other books might refer to an Attribute's "modifier" or "adjustment." This game does not ordinarily use those, but if needed, you may use this chart:
 

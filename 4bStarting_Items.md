@@ -1,4 +1,4 @@
-# Starting items
+## Starting items
 
 A new party always starts with the basics: a full lantern, a rope, and 2 additional flasks of oil.
 

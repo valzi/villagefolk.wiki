@@ -1,6 +1,4 @@
-﻿
-
-# Player Character Generation Procedure
+## Player Character Generation Procedure
 
 1. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Constitution, Intelligence.
 2. Choose a **Class** and gain whatever items are attached.
@@ -20,13 +18,13 @@
 8. **Name** character.
 9. The party shares a debt of 10,000 SP. Ask the Referee about your debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your share of the debt as an initiation cost.
 
-## Low Attribute Scores
+### Low Attribute Scores
 
 | Highest Attribute | 3-5    | 6-8   | 9-10 | \> 10   |
 | ----------------- | ------ | ----- | ---- | ------- |
 | **Roll 1d6**      | Thrice | Twice | Once | 0 times |
 
-### 1-3 Beneficial Mutations
+#### 1-3 Beneficial Mutations
 
 1. Ambidextrous
 2. Double jointed
@@ -39,7 +37,7 @@
 9. Cold resistance
 10. Heat resistance
 
-### 4-6 Artifacts
+#### 4-6 Artifacts
 
 1. Climbing shoes
 2. Oxygen tank
