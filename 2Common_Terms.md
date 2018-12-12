@@ -1,6 +1,6 @@
  
 
-# Common Terms
+## Common Terms
 
 PC = Player Character
 
