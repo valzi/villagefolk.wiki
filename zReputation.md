@@ -1,7 +1,6 @@
 # Reputation
 
 
-
 ## Earning Reputation
 
 ## Spending Reputation

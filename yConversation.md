@@ -14,7 +14,7 @@ The following is not the limit of a conversation. Other factors may also influen
 
 ## Reaction
 
-The first PC to engage in conversation makes a reaction roll: 2D6+CHA MOD.
+The first PC to engage in conversation makes a reaction roll: 2D6. 
 
 1. The result equals the number of communications the party may attempt before the NPC wants to end the conversation. The Referee should note this number down in a place visible to the players, if possible. (Example: If the NPC reacts with a 7, the party has 7 communications available.) 
 
