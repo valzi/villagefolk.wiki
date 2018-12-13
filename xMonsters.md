@@ -1,4 +1,4 @@
-﻿# Monster/NPC Stats
+# Monster/NPC Stats
 
 Describe creatures, don't name them. The *details* of a goblin might be interesting, but the *word* "Goblin" prevents players from imagining. Using new names helps, but using a new description is even better. Making up a brand new creature might be better still.
 

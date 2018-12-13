@@ -16,3 +16,5 @@ On each use, roll 1D6. On a 6, the magic will be gone, drained, or otherwise unu
 
 
 
+
+
