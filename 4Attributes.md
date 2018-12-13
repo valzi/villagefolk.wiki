@@ -67,3 +67,8 @@ Some adventures or other books might refer to an Attribute's "modifier" or "adju
 | ---------------------- | ---- | ---- | ---- |
 | **Attribute Modifier** | -1   | +0   | +1   |
 
+
+
+### weird attributes
+
+Technology. Esoteric knowledge, not education. 

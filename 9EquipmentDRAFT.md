@@ -381,8 +381,8 @@ A cartridge holds 6 shots and uses one inventory slot.
 
 | Name         | Traits              | Range | Cost |
 | ------------ | ------------------- | ----- | ---- |
-| Laser Pistol | Deadly. 1D6+6 DMG.  | 100'  | --   |
-| Laser Rifle  | Deadly. 1D6+12 DMG. | 100'  | --   |
+| Laser Pistol | Deadly. 1D6+2 DMG.  | 100'  | --   |
+| Laser Rifle  | Deadly. 1D6+6 DMG. | 100'  | --   |
 
 ### Weapon Traits
 
@@ -406,11 +406,7 @@ Crushing and penetrating weapons can mitigate the protection  provided  by  heav
 
 **Entangling**
 
-Grant a Boon to initiative.
-
-**Deadly**
-
-On a Damage Die *result* of 6, roll again and add that damage to your final result. This continues until a number that is not 6 is rolled. Apply any modifiers or other alterations to only the first roll. (A natural roll of 6 is irrelevant. The final damage derived from a dice is all that matters, not the die's face.)
+Grant -1 to Initiative.
 
 **Finesse**
 
@@ -470,3 +466,48 @@ Characters with relevant expertise may subtract their level from the roll.
 "L" means low, you take the smallest result of two dice
 "H" means high, you take the largest result of two dice 
 
+
+# other
+
+Personal Shield 
+Range: Personal 
+Duration: 1 turn/level 
+This belt-mounted generator envelops the Scientist in an amber field that both obscures his or her features and deflects attacks. The field grants an AC bonus of 6 against ranged attacks and a bonus of 4 against melee attacks.
+
+Stunning Field 
+Range: 120’ 
+Duration 1 turn/level 
+This handheld dish-and-antennae array emits a broad, wavy purplish beam. Up 
+to 2d8 Hit Dice of creatures in its path are stunned, falling to the ground to twitch 
+and convulse helplessly for the duration. Any attack against a stunned creature 
+gives it an immediate saving throw to end the effect early.
+
+Levitation Belt 
+Range: Personal 
+Duration: 1 turn/level 
+This Gadget, most often in the form of a belt aff 
+i 
+xed with copper wires and odd 
+leather bladders, allows the Scientist to levitate up or down vertically, at a rate of 
+up to 20’ per round. Horizontal movement is not possible, but the Scientist may 
+push along a solid surface without losing altitude.
+
+Light-Reversal Field 
+Range: 20’ 
+Duration: 2 turns 
+This Gadget eliminates all light within a 20’ radius, covering the entire area in 
+impenetrable darkness.
+
+Weakening Beam 
+Range: 240’ 
+Duration: 24 hours 
+This Gadget emits a sickly greenish ray that unerringly strikes its living target and 
+saps all muscular strength from it, giving it an effective Strength score of 3 (-3 to 
+hit and damage) for the duration.
+
+Nightray Lenses 
+Range: 120’ 
+Duration: 1 hour/level 
+This Gadget allows the Scientist to see clearly in any conditions, including smoke 
+or absolute darkness, for the duration. Even invisible creatures are effectively 
+visible.
