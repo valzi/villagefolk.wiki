@@ -1,4 +1,3 @@
-
 # Door Wizard
 
 Wizards of the Door
@@ -150,5 +149,3 @@ chance for borderline cases.
 You create a rectangular wall composed of 10' x 10' panels arranged in a flat plane.  You can conjure a total of [dice] panels.  You can orient it however you want.  It has [sum] Grit.  You can  control who and what can pass through the wall.  (For example, a wall of doors could be used as a  bridge; allies can run across safely while enemies would fall through suddenly open doors.)
 
 
-
- 

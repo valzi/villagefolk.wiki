@@ -65,11 +65,7 @@ Poisons:
 5. *Doom*: death after one exploration turn
 6. *Mage-bane*: unable to cast spells (new save allowed 1/day)
 7. *Sleep*: slumber for 8 hours (new save allowed if damaged)
-8. *Suggestion*: groggy, will obey general commands (Charisma Check needed)
-
-
-
-
+8. *Suggestion*: groggy, will obey general commands
 
 
 

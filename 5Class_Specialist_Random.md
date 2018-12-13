@@ -1,12 +1,4 @@
-﻿Jeff Rient's said:
-> Why try random advancement?  I can think of a few reasons why I like it:
-> - Rolling dice when you level up is fun.
-> - Players can access all sorts of kewl powerz without having to do a bunch of planning.
-> - Since said powerz show up by random die roll, you can sprinkle the chart with some doozies (or some sick power combos) without them coming up every dang game.
-> - As a player, not knowing how your PC is going to grow and change appeals to me.
-> - As a DM, not knowing what the PCs are even capable of keeps me on my toes.
-
-# Class: Specialist
+# Class: Random Specialist
 
 Gain +1 Stealth for each level up to Level 4.
 
@@ -34,37 +26,40 @@ Roll 2D6 twice on this list every time you level until level 5. At level 5 and a
 14. Paralyzing Poison
 15. Infiltration
 16. Draining Poison
-21. Recognize Poison
-22. Monkey Digits
-23. Frog Legs
-24. Cat Instincts
-25. Cat Legs
-26. Cat Feet
-27. Cat Eyes
-28. Cat Brain
-29. Worm Body
-30. Spider Legs
-17. Evaluate
-18. Winning Smile
-19. Fast Talk
-20. Flighty
-21. Prominence
-22. You Mean This?
-23. Code Language
-24. Urchin
-25. Mugger 1
-26. Quick Hands
-27. Mugger 2
-28. Bonded Tool
-29. Contacts
-30. Fence
-31. Forgery
-32. Lucky
-33. Watchful
-34. Tripping
-35. Bleed Them
-36. Ranged
-37. Dodge
+17. Recognize Poison
+18. Monkey Digits
+19. Frog Legs
+20. Cat Instincts
+21. Cat Legs
+22. Cat Feet
+23. Cat Eyes
+24. Cat Brain
+25. Worm Body
+26. Spider Legs
+27. Evaluate
+28. Winning Smile
+29. Fast Talk
+30. Flighty
+31. Prominence
+32. You Mean This?
+33. Code Language
+34. Urchin
+35. Mugger 1
+36. Quick Hands
+37. Mugger 2
+38. Bonded Tool
+39. Contacts
+40. Fence
+41. Forgery
+42. Lucky
+43. Watchful
+44. Tripping
+45. Bleed Them
+46. Ranged
+47. Dodge
+
+
+
 ## Assassinate
 
 For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.

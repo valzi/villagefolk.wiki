@@ -1,4 +1,4 @@
-﻿# Haven Turn
+# Haven Turn
 
 A **Haven Turn** (4 weeks) may be spent on one action per player and requires that the session starts at a settlement. 
 

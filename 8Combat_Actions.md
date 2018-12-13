@@ -1,4 +1,4 @@
-﻿## Combat Actions
+## Combat Actions
 
 A character may take 2 actions per combat round.
 

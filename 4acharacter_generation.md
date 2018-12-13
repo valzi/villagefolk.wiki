@@ -64,3 +64,6 @@
     4. Energy generation (water wheels to nuclear power)
 13. +1 weapon, made from strange metal. 
 14. Collar with spinal needle that causes the wearer to melee attack any within 30’ and gain +2 Attack and Damage -2 DEF.  To avoid attacking, wearer may Save once per round.
+
+
+
