@@ -1,4 +1,4 @@
-Bazaar of the Bizarre by Gabor Lux
+# Bazaar of the Bizarre by Gabor Lux
 
 | **Roll** | **Nature (1d2)** | **Persona**     | **Selling**        | **Complication (1d2)**           |
 | -------- | ---------------- | --------------- | ------------------ | -------------------------------- |
