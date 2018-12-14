@@ -73,5 +73,7 @@ Some adventures or other books might refer to an Attribute's "modifier" or "adju
 
 Technology. Esoteric knowledge, not education. 
 
+Social status /wealth
+
 
 
