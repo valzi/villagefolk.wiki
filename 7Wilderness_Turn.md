@@ -2,7 +2,7 @@
 
 Wilderness turns are used when traveling over a distance.
 
-## Daylight/Night
+### Daylight/Night
 
 - Actions at night are nearly impossible (except travelling on a road.) (You might choose to make an exception for a full moon.) 
 - When night travel occurs, increase the probability of a random encounter by one die face at night.
@@ -10,13 +10,13 @@ Wilderness turns are used when traveling over a distance.
   Spring/Fall - 11 hours of light
   Summer - 14 hours of light
 
-## Overland Sight
+### Overland Sight
 
 Characters can usually see for three miles around them, in open terrain. 
 
 This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
 
-## Wilderness Encounter Die
+### Wilderness Encounter Die
 
 The die is rolled when the party is exploring, hunting, resting, or traveling.
 
@@ -42,15 +42,15 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 
 \*If the PCs are moving slowly and cautiously, they will observe the Omen just before an Encounter begins. They might have time to douse their lights, hide, observe, or plan an ambush.
 
-### Omens
+#### Omens
 
 - Each encounter has an Omen. Someone in the party sees a mark (like a footprint or a clump of hair), discovers a scent, or hears a sound originating with the relevant creature. If the party decides to investigate, they might find the creature's lair or they might find the creature out and about.
 
 - As players learn to recognize Omens, they will be able to plan and manipulate encounters. Not all encounters are hostile; the usual Reaction rolls still apply.
 
-## Wilderness Actions
+### Wilderness Actions
 
-### Explore
+#### Explore
 
 - To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Travel Chart.) Then roll 1D6 to determine if unnoticed features of interest are discovered. A second exploration reveals everything, regardless of the roll, except well-hidden features.
 
@@ -64,12 +64,12 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 | ----------------------------------- | ----------- | ------ | ----------- |
 | **1D6 result required to discover** | 1-3         | 1-2    | 1           |
 
-### Forage for Food
+#### Forage for Food
 
 - Foraging does not take extra time or slow travel, but it may only be done once per 6 hours, per day.
 - Check INT of one party member (make the roll with 1 Bane) to gain 1d3 rations for the party.
 
-### Hunt
+#### Hunt
 
 1. Timekeeper rolls the Wilderness Encounter Die.
 2. Timekeeper notes 3 hours spent. 
@@ -77,7 +77,7 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 4. Resolve encounter, if it was rolled.
 5. Caller determines the party's next action.
 
-### Rest
+#### Rest
 
 1. PCs may attempt to determine if they are lost.
 2. Caller determines the watch schedule.
@@ -86,11 +86,11 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 5. Timekeeper tracks time spent and benefits from resting are gained. (See *Rest*.)
 6. Caller determines the party's next action.
 
-### Tracking
+#### Tracking
 
 A party member may spend 1D6 turns to find the source of tracks.
 
-### Travel
+#### Travel
 
 > For compatibility, note that the following rules work as if assuming that Player Characters have a base movement rate of 120' in B/X, LL, et cetera.
 >
@@ -103,7 +103,7 @@ A party member may spend 1D6 turns to find the source of tracks.
 5. The Referee describes terrain and locations as players move through, allowing players to react and describing the results. If an encounter with a possibly hostile creature or person occurs, follow the encounter procedure.
 6. Caller determines the party's next action.
 
-#### Navigation
+##### Navigation
 
 * If a landmark remains in sight while traveling from one hex to another, navigation will be accurate. A clear path or road counts as a landmark.
 
@@ -126,7 +126,7 @@ A party member may spend 1D6 turns to find the source of tracks.
 | ---- | ----------------------- |
 | 4-6  | The party wanders right |
 
-#### Travel Time Per Day
+##### Travel Time Per Day
 
 - A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
 
@@ -134,8 +134,7 @@ A party member may spend 1D6 turns to find the source of tracks.
 
 - They may push it and travel up to 16 hours. If they do, they gain Fatigue and may only travel 6 hours the next day.
 
-
-#### Travel Chart
+##### Travel Chart
 
 Hours to move 6 miles (the size of a standard hex.)
 
@@ -150,7 +149,7 @@ Hours to move 6 miles (the size of a standard hex.)
 | **Swamp**    | 6                  | 12          |
 | **Mountain** | 7                  | 6           |
 
-## Weather
+### Weather
 
 Roll D6 each morning/afternoon/evening.
 
@@ -168,7 +167,7 @@ Roll D6 each morning/afternoon/evening.
 | 3    | Wind           |
 | 4    | Precipitation  |
 
-### Descriptors
+#### Descriptors
 
 These words might be inspirational after you've rolled the weather. 
 

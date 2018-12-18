@@ -1,6 +1,8 @@
-# Classes
+## Classes
 
-## Unlocking Classes
+Choose a class.
+
+### Unlocking Classes
 
 When starting a campaign, everyone is a Jack or a Jill until another class has been unlocked.
 
