@@ -6,6 +6,15 @@ Without a pack, a character has only 3 Inventory Slots.
 
 Most items use 1 Slot each.
 
+### Encumbrance
+
+You may carry up to two items beyond the number of inventory slots you have. This causes encumbrance. 
+
+When you are encumbered: 
+* You always lose initiative.
+* You may not swim. If you try, you drown. 
+* You move slowly.
+
 ### During Combat
 
 To retrieve an item from inventory in combat, roll 1d4. If you roll a 1, you've found it. Otherwise, you've wasted your combat round.

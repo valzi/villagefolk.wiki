@@ -1,4 +1,4 @@
-# Hired Hands and Henchmen
+## Hired Hands and Henchmen
 
 ## Hired Hands
 

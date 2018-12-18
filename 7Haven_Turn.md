@@ -1,8 +1,8 @@
-# Haven Turn
+## Haven Turn
 
 A **Haven Turn** (4 weeks) may be spent on one action per player and requires that the session starts at a settlement. 
 
-## Procedure
+### Procedure
 
 1. Roll the Haven Encounter Die.
 2. Roll 1D6 for each Potential Drama to see how many times it advances.
@@ -12,7 +12,7 @@ A **Haven Turn** (4 weeks) may be spent on one action per player and requires th
 6. Each player decides on an action that does *not* replace regular play. (*Disallowed actions include things like robbing an adventure location, solving a mystery, etc. Characters should do things a player wouldn't normally roleplay.*)
 7. Referee describes rumors and news.
 
-## Haven Encounter Die
+### Haven Encounter Die
 
 1. Nothing.
 2. Nothing.
@@ -21,7 +21,7 @@ A **Haven Turn** (4 weeks) may be spent on one action per player and requires th
 5. Clue about next Haven Complication.
 6. Roll a Haven Complication. 
 
-## Haven Complications
+### Haven Complications
 
 These are abstract events (or failed events) in the region that the Referee must interpret.
 
@@ -38,7 +38,7 @@ These are abstract events (or failed events) in the region that the Referee must
 | 9    | Person slandered       |
 | 10   | Invasion           |
 
-## Haven Actions
+### Haven Actions
 
 Some Haven Actions may only be available in large cities. 
 
@@ -49,13 +49,13 @@ Some Haven Actions may only be available in large cities.
 - Those who know how to repair something can repair it.
 - Players can recover from debilitating injuries such as broken legs. 
 
-### ﻿Banking
+#### ﻿Banking
 
 You can put your money in the bank. Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. 
 
 10% death tax is applied when your money is withdrawn (by anyone you choose.)
 
-### Carousing
+#### Carousing
 
 1. Choose Debauchery, Lust, or Violence.
 2. Spend D6x100 SP in villages or D8x100 SP in towns or D10x100 SP in cities to earn that much XP.
@@ -66,7 +66,7 @@ You can put your money in the bank. Banks give a 2% yearly interest rate compoun
 - If a character cannot afford their roll, they automatically fail the Save and only gain XP equal to half the money spent.
 - PCs can cover a character’s missing cash, but Henchmen only do so to avoid the imprisonment of the PC on a successful Morale Check.
 
-#### Debauchery
+##### Debauchery
 
 | 1    | *Gambling/Theft* Gain 1D10X25 SP.                            |
 | ---- | ------------------------------------------------------------ |
@@ -90,7 +90,7 @@ You can put your money in the bank. Banks give a 2% yearly interest rate compoun
 | 19   | *Addiction*. Anytime you return to town you must (spending 50 SP x Level) on intoxicants.  If this is not possible, -2 on all rolls during that session. |
 | 20   | *Vandalism/loose tongue/public display/performance*. If you failed your Save, -1 reputation with whichever faction you like least. |
 
-#### Lust
+##### Lust
 
 | **D20** | **Lust**                                                     |
 | ------- | ------------------------------------------------------------ |
@@ -115,7 +115,7 @@ You can put your money in the bank. Banks give a 2% yearly interest rate compoun
 | 19      | Lose all easily sellable wealth (not equipment.)             |
 | 20      | You purchased a small but vicious animal that can fit in a small sack or purse. Stats: 3 Grit, +1 ATK. |
 
-#### Violence
+##### Violence
 
 | **D20** | **Violence**                                                 |
 | ------- | ------------------------------------------------------------ |
@@ -146,23 +146,23 @@ You can put your money in the bank. Banks give a 2% yearly interest rate compoun
 >Have a bath
 >Read poetry or hear it read
 
-### Enterprise
+#### Enterprise
 
 Enterprises cost 1000s to establish. 
 
-#### Income
+##### Income
 
 New Enterprises generate D4x100s Income each month. They also face a Threat that will cause D4x100s in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
 
-#### Growth
+##### Growth
 
 If an Enterprise ends a month with Profit, its Income and Threat dice both move up to the next larger type of die, to a maximum of D12.
 
-#### Liquidated Assets
+##### Liquidated Assets
 
 You can withdraw an investment or liquidate a business at the time of monthly income.
 
-### Hire a *Skilled* Henchman
+#### Hire a *Skilled* Henchman
 
 You earn XP equal to the amount spent.
 
@@ -173,7 +173,7 @@ Roll 2d6. On a 10+, you can choose 3; on a 7-9, choose 2. Otherwise, choose one.
 * The henchman has the entire skillset that is expected of him or her.
 * The henchman lacks troublesome personality quirks.
 
-### Philanthropy
+#### Philanthropy
 
 1. Choose a Faction to donate to. (it cannot be a business.) 
 2. Spend the minimum SP required by the Faction or more (in steps of 100 SP.) Gain 80% of the SP value as XP. The maximum you may spend 
@@ -184,7 +184,7 @@ There is a 2-in-6 chance of a Philanthropy Event. If one occurs, roll twice on t
 
 Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the first 500.
 
-#### Words table
+##### Words table
 
 1. art
 2. patronage
@@ -213,7 +213,7 @@ Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the firs
 25. minority
 26. embezzlement
 
-#### Mechanics Table
+##### Mechanics Table
 
 1. You spend double (up to the amount you own) because you feel good about yourself. The money is wasted on frivolity.
 2. Your deeds inspire zealous, incompetent followers: 1D6 followers per Maximum Henchmen score, minimum of one D6. Half will follow you into danger (Any attempt to stop them requires a Cha check with a Bane.)
@@ -229,15 +229,15 @@ Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the firs
 12. Gain 100% XP instead of 80%.
 13. +1 reputation with a local faction.
 
-### Training
+#### Training
 
-#### Skill Training
+##### Skill Training
 
 A player character will permanently gain a Skill if he or she successfully practices or studies it for one Haven Turn. Cost: 1,000sp for an easy skill and 4,000sp for a difficult skill.
 
 A player character will Master a Skill if he or she practices or studies it for two Haven Turns. An improved Skill grants two Boons to related rolls. Cost 8,000sp to master an easy skill and 12,000sp to master a difficult skill.
 
-#### Weapon Training
+##### Weapon Training
 
 This is only available for one category of weapon per PC.
 
@@ -245,30 +245,12 @@ An expert (cost of 1,000 x market price of weapon type) receives a +1 bonus to A
 
 A Master of a weapon type (2,000 x market price of weapon type) also gains a Boon when using it to accomplish maneuvers.
 
-#### Armor Training
+##### Armor Training
 
 A trained character gains +1 Defense when wearing a matching armor type.
 
 Cost of training is 3x the standard market cost of the armor. 
 
-### Property
+#### Property
 
 Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
-
-
-
-
-# delete the following
-
-#### Talents
-
-Each talent requires 3 months of training time, and costs 4,000 to acquire.
-
-**Penetrating Spells:** Saving Throws made against your spells suffer a Bane.
-**Spell Resistant:** Gain a Boon on any Saving Throw made against a spell.
-**Tough:** +3 hit points per future level.
-**Martial:** Allow Weapon Training with a second weapon.
-**Interceptor:** You may redirect one enemy attack per round to hit you instead of an ally.
-**Precise Shot:** Fire into melee without a chance of hitting allies.
-
-

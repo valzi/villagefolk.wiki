@@ -6,11 +6,10 @@ In light, PCs may not surprise monsters or NPCs except in special circumstances,
 
 ## Darkness
 
-- Monsters and NPCs can be surprised with a 2-in-6 chance.
-
-- All rolls, including defense rolls, gain two Banes.
-
+- Monsters and NPCs can be surprised with a 2-in-6 chance.
+- All rolls, including defense rolls, gain two Banes.
 - In the dark, Hired Hands must make a Morale check every turn.
+- Any action that would normally be aided by sight takes twice as long as usual. 
 
 ## Dimness
 
