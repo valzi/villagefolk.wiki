@@ -1,6 +1,10 @@
 ## Rest
 
-DMG to Attributes heals at 1 point per week if the entire week is spent resting in a safe location.
+DMG to Attributes heals at 1 point per week if the entire week is spent resting in proper care.
+
+For each day led than 7 that cats is left early, the chance of infection increases by 10%.
+
+Every 10sp less that is paid for proper care increases the chance for infection by an additional 10%.
 
 ### Long Rest
 

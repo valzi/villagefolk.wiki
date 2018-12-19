@@ -10,7 +10,7 @@ When Gaining an Injury the character rolls 1D6 for anatomy and 1D6 for severity 
 
 Injured characters may be revived after combat with 0 Grit. Any further damage to an Injured character results in immediate death.
 
-Injuries may be treated in a settlement. 
+Injuries may be treated with proper care in a settlement. 
 
 #### Injury Table
 
@@ -45,7 +45,9 @@ Your scar can be used to impress or intimidate. If it's more than a dent it can 
 
 ### Death and Debilitation
 
-If a player's character is dead or temporarily debilitated, the player should create a new character or take control of a Henchman, Hired Hand, or neutral character.
+If a player's character is dead or temporarily debilitated, their possessions are equally shared amongst the survivors, if they can procure them. 
+
+The player should create a new character or take control of a Henchman, Hired Hand, or neutral character. 
 
 
 

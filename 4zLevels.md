@@ -2,6 +2,8 @@
 
 ### Level Chart
 
+Note : 500xp to reach level 0.
+
 | **Level** | **Gain Class Template?** | **Attack** | **HD** | Saves | **XP Required** |
 | --------- | ------------------------ | ---------- | ------ | ----- | --------------- |
 | 1         | Yes                      | 11         | 1      | 4    | -               |

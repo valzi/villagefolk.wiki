@@ -1,9 +1,7 @@
 # Saves
 
-Shadow
 Darkness
 Humanity/undeath
-Doom
 Poison
 Lasers
 Explosives
