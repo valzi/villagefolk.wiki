@@ -582,6 +582,10 @@ Unhindered by magical/nonmagical terrain including water/fluids. Move as if walk
 **R:** 150' **T:** Direction **D:** 1 round
 Snuffs small flames or increases large flames. [Sum] HD or below creatures must Save or be knocked down. 
 
+### Heartstop
+
+Invest 4 MD to cause the target to save or die. 3 MD causes something eerie. Fewer than 2 MD causes a sense of dread or a skipped heartbeat.
+
 ### Invisibility
 
 **R:** Touch **T:** Object **D:** [Dice] turns while motionless + [sum] rounds in motion.
