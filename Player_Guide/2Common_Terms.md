@@ -12,8 +12,3 @@ X = multiplied by
 
 
 
-
-
-
-
- 
