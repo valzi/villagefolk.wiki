@@ -455,13 +455,5 @@ Characters with relevant expertise may subtract their level from the roll.
 | C          | Roll 3D6 under INT. Can teach proper use to anyone of INT 8 or over. |
 | D          | Only characters with INT 18 or over may use these artifacts. They cannot be used without a manual. |
 
-## Converting Weapons from Other Games
 
-1D4 = 2D6L 
-1D6 = 1D6
-1D8 = 2D6H
-1D10 = 3D6H
-1D12 = 4D6H
 
-"L" means low, you take the smallest result of two dice
-"H" means high, you take the largest result of two dice 
