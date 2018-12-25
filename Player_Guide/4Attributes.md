@@ -58,14 +58,3 @@ Personality, persuasiveness, deception, charm, provocation, intimidation.
 | **Maximum Henchmen**                | 0     | 1    | 2     |
 | **Hired Hand and Henchmen Loyalty** | 2d6-1 | 2d6  | 2D6+1 |
 | **Charm**                           | -1    | +0   | +1    |
-
-## Note about Modifiers/Adjustments
-
-Some adventures or other books might refer to an Attribute's "modifier" or "adjustment." This game does not ordinarily use those, but if needed, you may use this chart:
-
-| **Attribute**          | 6-   | 7-14 | 15+  |
-| ---------------------- | ---- | ---- | ---- |
-| **Attribute Modifier** | -1   | +0   | +1   |
-
-
-
