@@ -1,5 +1,6 @@
 ## Skills
 
+* Skills are usually derived from a class.
 * For each point of skill, grant a Boon to a relevant Check.
 
 

@@ -69,11 +69,3 @@ Some adventures or other books might refer to an Attribute's "modifier" or "adju
 
 
 
-### weird attributes
-
-Technology. Esoteric knowledge, not education. 
-
-Social status /wealth
-
-
-

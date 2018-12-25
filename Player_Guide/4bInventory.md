@@ -27,11 +27,11 @@ The first three slots may be instantly accessed without searching the character'
 
 ### Insignificant Items
 
-Insignificant items take no slots. Examples: subtle pieces of jewelry, coins (up to 100, then one slot per 100.) 
+Insignificant items use no slots. Examples: subtle pieces of jewelry, coins (up to 100, then one slot per 100.) 
 
 ### Small Items
 
-Small items of the same kind may be bundled (3 scrolls, 3 bottles, 5 torches, 6 candles) into 1 Slot.
+Small items of the same kind may be bundled (3 scrolls, 3 bottles, 3 torches, 6 candles) into 1 Slot.
 
 ### Bulky Items
 

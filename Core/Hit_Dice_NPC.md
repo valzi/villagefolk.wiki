@@ -1,9 +1,3 @@
-## PC Hit Dice
-
-Martial classes have a Hit Die (HD) of 1D6+1. Casters HD are 1D6-1. Everyone else uses 1D6 for each HD.
-
-Roll each PC's HD after each rest to determine their Grit. 
-
 ## NPC Hit Dice
 
 The number of HD a monster or NPC has may usually be considered *their level*. (Example: "a monster with 3 HD" is another way of saying "a level 3 monster.")
