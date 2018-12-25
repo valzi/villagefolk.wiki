@@ -1,8 +1,8 @@
 # Low Attribute Scores
 
-| Highest Attribute | 3-5    | 6-8   | 9-10 | \> 10   |
-| ----------------- | ------ | ----- | ---- | ------- |
-| **Roll 1d6**      | Thrice | Twice | Once | 0 times |
+| Highest Attribute | 3-5    | 6-8   | 9    |
+| ----------------- | ------ | ----- | ---- |
+| **Roll 1d6**      | Thrice | Twice | Once |
 
 #### 1-3 Beneficial Mutations
 
