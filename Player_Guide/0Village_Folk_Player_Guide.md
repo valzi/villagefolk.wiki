@@ -1,4 +1,4 @@
-# Village Folk: Classes and Equipment
+# Village Folk: Player Guide
 
 By Michael R. Bacon
 
