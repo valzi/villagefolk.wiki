@@ -1,4 +1,4 @@
-## Stealth
+# Stealth
 
 In a group, use the Stealth of the least stealthy character.
 

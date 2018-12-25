@@ -1,4 +1,4 @@
-### Low Attribute Scores
+# Low Attribute Scores
 
 | Highest Attribute | 3-5    | 6-8   | 9-10 | \> 10   |
 | ----------------- | ------ | ----- | ---- | ------- |

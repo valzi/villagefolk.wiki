@@ -1,3 +1,11 @@
+# Mortality
+
+## PC Hit Dice
+
+Martial classes have a Hit Die (HD) of 1D6+1. Casters' HD are 1D6-1. Everyone else uses 1D6 for each HD.
+
+Roll each PC's HD after each rest to determine their Grit for the day. 
+
 ## Damage
 
 Every **Damage** roll removes Grit from the victim in an amount equal to the result of the roll. When a victim has 0 Grit, the remaining damage is applied to Flesh instead. 

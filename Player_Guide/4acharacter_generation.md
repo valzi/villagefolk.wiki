@@ -1,4 +1,4 @@
-## Player Character Generation Procedure
+# Player Character Generation Procedure
 
 1. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Constitution, Intelligence.
 2. Choose a **Class** and gain whatever items are attached.
@@ -15,8 +15,10 @@
 - 10, add 3D20 to your age. 
 - 1, subtract 1D10 from your age.
 
-8. **Name** character.
-9. The party shares a debt of 10,000 SP. Ask the Referee about your debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your share of the debt as an initiation cost.
+8. You start with a backpack (which does not use a slot), a blanket, a waterskin, 2 rations, 1D6 SP and flint and tinder.
+9. **Name** character.
+10. A *new* party always starts with the basics: a full lantern, a rope, and 2 additional flasks of oil. Decide who will carry each object.
+11. The party shares a debt of 10,000 SP. Ask the Referee about your debtor. The debtor will seek to harm you if you don't continue your payments. Your next character will inherit your share of the debt as an initiation cost.
 
 
 
