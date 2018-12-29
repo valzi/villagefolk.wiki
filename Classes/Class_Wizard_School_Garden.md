@@ -77,17 +77,26 @@ You touch a tree or [sum] of smaller plants, and they  uproot and march to a new
 
 Garden Wizard spells are a mixed bag of area control, direct damage, and utility spells. This class is a solid all-rounder. The +1 to Attack and Defense while holding a quarterstaff, combined with spells like *whirling staff* and *magic missile*, makes the Garden Wizard a decent fighter, but they never reach the flashy levels of ludicrous power available to some of the other classes. Strangely enough, aside from *dengrigraphy*, they can't speak to plants. *Speak with plants* is a spell they need to adventure to learn.
 
-**Mishaps **
+## Mishaps
 
-1. MD only return to your pool on a 1-2 for 24 hours 
-2. Take 1D6 damage 
+1. MD only return to your pool on a 1-2 for 24 hours.
+
+2. Take 1D6 damage.
+
 3. Random mutation for 1D6 rounds, then Save. Permanent if you fail. 
-4. Plants wither for 5xD20 feet around you. 
-5. Save vs Fear against fire for the next 24 hours. 
-6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Paralysis or be entangled and slowed. 
-   **Doom of the Gardener **
+
+4. Plants wither for 5xD20 feet around you.
+
+5. Save vs Fear against fire for the next 24 hours.
+
+6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Paralysis or be entangled and slowed.
+
+## Doom of the Gardener
+
 7. Take sufficient fire damage to reduce you to zero Grit. 
+
 8. You can no longer read maps or symbolic representations of places, or non-magical languages. 
+
 9. Your memory fades. You cannot memorize spells. Save every hour or forget every detail of the previous few hours. 
    This doom can be averted by planting 10,000 trees by hand, and tending them as they grow to maturity. You may also journey to the Heart of the Forest, and battle the wild spirits within.
 

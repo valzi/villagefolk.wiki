@@ -10,6 +10,8 @@ Fatigue is gained as a result of exhausting activity.
 
 A character may have more than one Fatigue. 
 
+A long rest removes 1 Fatigue.
+
 Whenever Fatigue is gained, halve Grit, rounding down. 
 
 Fatigue applies a Bane to all rolls. (this effect does not stack.) A night's rest only removes one Fatigue.

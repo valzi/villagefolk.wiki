@@ -21,7 +21,7 @@ Every **Damage** roll removes Grit from the victim in an amount equal to the res
 - Flesh loss represents broken bones, torn and punctured flesh, blood loss, etc.
 - See *Constitution* in the *Attributes* section to determine how much Flesh a PC has.
 - When a character loses any amount of Flesh, use the *Death and Injury* system. 
-- Rest heals 1 Flesh per week.
+- Resting heals 1 Flesh per week.
 
 
 

@@ -8,11 +8,11 @@ Most items use 1 Slot each.
 
 ## Encumbrance
 
-You may carry up to two items beyond the number of inventory slots you have. This causes encumbrance. 
+You may carry up to two items beyond the number of inventory slots you have. This causes encumbrance.
 
-When you are encumbered: 
+When you are encumbered:
 * You always lose initiative.
-* You may not swim. If you try, you drown. 
+* You may not swim. If you try, you drown.
 * You move slowly.
 
 ## During Combat
@@ -23,11 +23,11 @@ Outside of combat, you may place an asterisk next to one item which you can plac
 
 ## Fast access
 
-The first three slots may be instantly accessed without searching the character's pack. If an item is in hand, it's in one of the first three slots. The remaining item is worn. 
+The first three slots may be instantly accessed without searching the character's pack. If an item is in hand, it's in one of the first three slots. The remaining item is worn.
 
 ## Insignificant Items
 
-Insignificant items use no slots. Examples: subtle pieces of jewelry, coins (up to 100, then one slot per 100.) 
+Insignificant items use no slots. Examples: subtle pieces of jewelry, coins (up to 100, then one slot per 100.)
 
 ## Small Items
 

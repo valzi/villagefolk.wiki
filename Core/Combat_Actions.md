@@ -1,6 +1,6 @@
 ## Combat Actions
 
-A character may take 2 actions per combat round.
+A character may take 2 actions per combat round. One of them is usually spent on movement.
 
 Withdrawing from combat requires spending both actions.
 

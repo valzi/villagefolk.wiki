@@ -4,7 +4,7 @@ Wilderness turns are used when traveling over a distance.
 
 ### Daylight/Night
 
-- Actions at night are nearly impossible (except travelling on a road.) (You might choose to make an exception for a full moon.) 
+- Actions at night are nearly impossible without a full moon (except travelling on a road.) 
 - When night travel occurs, increase the probability of a random encounter by one die face at night.
 - Winter - 8 hours of light
   Spring/Fall - 11 hours of light
@@ -22,25 +22,11 @@ The die is rolled when the party is exploring, hunting, resting, or traveling.
 
 The following tables show *typical* results on 1D6. You may wish to use different probabilities for specific locations.
 
-**Plains, Roads**
+| 1    | 2-3     | 4                                   | 5                              | 6         |
+| ---- | ------- | ----------------------------------- | ------------------------------ | --------- |
+| Omen | Nothing | Nothing or  Encounter in very dangerous terrain | Nothing or Encounter in dangerous terrain | Encounter |
 
-| 1    | 2                                                      | 3-5     | 6           |
-| ---- | ------------------------------------------------------ | ------- | ----------- |
-| Omen | Nothing (or progression of local events, if relevant.) | Nothing | Encounter\* |
-
-**Desert, Forest, Hills**
-
-| 1    | 2                                                      | 3-4     | 5-6         |
-| ---- | ------------------------------------------------------ | ------- | ----------- |
-| Omen | Nothing (or progression of local events, if relevant.) | Nothing | Encounter\* |
-
-**Jungle, Mountains, Swamp**
-
-| 1    | 2                                                      | 3       | 4-6         |
-| ---- | ------------------------------------------------------ | ------- | ----------- |
-| Omen | Nothing (or progression of local events, if relevant.) | Nothing | Encounter\* |
-
-\*If the PCs are moving slowly and cautiously, they will observe the Omen just before an Encounter begins. They might have time to douse their lights, hide, observe, or plan an ambush.
+If the PCs are moving slowly and cautiously when an encounter is rolled, they will observe an Omen just before an Encounter begins. They might have time to douse their lights, hide, observe, or plan an ambush, if they understand what is happening.
 
 #### Omens
 
@@ -52,17 +38,12 @@ The following tables show *typical* results on 1D6. You may wish to use differen
 
 #### Explore
 
-- To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Travel Chart.) Then roll 1D6 to determine if unnoticed features of interest are discovered. A second exploration reveals everything, regardless of the roll, except well-hidden features.
+- To explore the hex the characters are in, spend the same number of hours it would cost to move into the current hex (consult the Travel Chart.)
 
-1. Caller assigns party members to search parties.
-2. Timekeeper rolls the Wilderness Encounter Die.
-3. Referee determines whether the PCs find anything.
-4. Timekeeper records any resources recovered.
-5. Caller determines the party's next action.
-
-| **Undiscovered Feature**            | Not Obvious | Hidden | Well-hidden |
-| ----------------------------------- | ----------- | ------ | ----------- |
-| **1D6 result required to discover** | 1-3         | 1-2    | 1           |
+1. Timekeeper marks time spent and rolls the Wilderness Encounter Die.
+2. Referee describes hidden feature.
+3. Timekeeper records any resources recovered.
+4. Caller determines the party's next action.
 
 #### Forage for Food
 
@@ -129,9 +110,7 @@ A party member may spend 1D6 turns to find the source of tracks.
 ##### Travel Time Per Day
 
 - A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
-
 - They may travel up to 12 hours.
-
 - They may push it and travel up to 16 hours. If they do, they gain Fatigue and may only travel 6 hours the next day.
 
 ##### Travel Chart

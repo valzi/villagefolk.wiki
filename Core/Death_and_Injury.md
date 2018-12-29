@@ -27,11 +27,10 @@ A *maimed* body part is no longer functional. It might be removed or crippled.
 
 #### Severe Bleeding
 
-Severe bleeding causes -1 CON per Turn until the bleeding is stopped. (This Con may be healed at the usual rate for damaged Attributes.) Also roll 1D4 each round that the bleeding continues: on a 4, you die. 
-
-Anyone may attempt to stop bleeding as an action during combat. Also, at the moment battle ends, anyone may attempt to stop the bleeding. If they fail to do so, you die.
-
-Anyone may attempt to aid (Check INT) once per round, to attempt to reduce the bleeding (so you will only have to roll 1D4 once per *turn* instead of once per *round*) and then anyone may attempt to aid (Check INT) to attempt to stop the bleeding. A failure by a margin of 5 or more causes one damage to the victim.
+- Severe bleeding causes -1 CON per Turn until the bleeding is stopped. 
+- Roll 1D4 each round that the bleeding continues: on a 4, you die. 
+- Anyone may attempt aid (Check INT) once per round, to attempt to reduce the bleeding (so you will only have to roll 1D4 once per *turn* instead of once per *round*) and then anyone may attempt to aid (Check INT) to attempt to stop the bleeding. A failure by a margin of 5 or more causes one damage to the victim.
+- At the moment battle ends, one character may attempt aid. Failure results in death.
 
 ### Scars
 

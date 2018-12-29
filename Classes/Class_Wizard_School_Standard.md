@@ -23,7 +23,7 @@ Drawback: None.
 2. Lose the ability to cast spells for 3 days. 
 3. Lose the ability to cast spells permanently. 
 
-This doom can be eating the heart of a powerful magical creature, such as a High Elf or a dragon, or by marrying one. You can also fill your brain with 4 entirely new spells that have never been cast by anyone else.
+This doom can be averted by eating the heart of a powerful magical creature, such as a High Elf or a dragon, or by marrying one. You can also fill your brain with 4 entirely new spells that have never been cast by anyone else.
 
 ## Spell List
 
