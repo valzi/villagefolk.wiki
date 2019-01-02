@@ -87,3 +87,6 @@ Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 Avert Gardener Wizard doom by planting 10,000 trees by hand, and tending them as they grow to maturity or by journeying to the Heart of the Forest and battling the wild spirits within.
 
 Ordinary wizards may avert dooms by eating the heart of a powerful magical creature or by marrying one. You will then be able to fill your brain with 4 entirely new spells that have never been cast by anyone else.
+
+
+
