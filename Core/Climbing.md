@@ -2,9 +2,10 @@
 
 Roll 1D6 and check the chart to climb the next visible segment of the climb. If a new segment of the climb becomes visible, a second roll is required to progress further.
 
-Each Standard Turn spent studying the segment(up to 6 turns) will add +1 to the roll.
+- Each Standard Turn spent studying the segment(up to 6 turns) will add +1 to the roll.
 
-Climbing equipment grants +1. A rope (hanging from above in a way that helps the climb) grants +3.
+- Climbing equipment grants +1.
+- A rope (hanging from above in a way that helps the climb) grants +3.
 
 | Turns of Study | Normal Climb | Hard Climb | Expert Climb |
 | -------------- | ------------ | ---------- | ------------ |
@@ -16,30 +17,9 @@ Climbing equipment grants +1. A rope (hanging from above in a way that helps the
 | 5              | 5 in 6       | 4 in 6     | 3 in 6       |
 | 6              | Success      | 5 in 6     | 4 in 6       |
 
-The Referee should roll a D10 to see what percent of the climb is completed before a fall.
-
-> This is nearly the only roll I like to keep secret from my players. Roll it and cover the dice to create suspense, only revealing the roll after narrating the climb.
+The Referee should secretly roll a D10 to see what percent of the climb is completed before a fall.
 
 
 
 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 

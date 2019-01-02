@@ -20,7 +20,3 @@
 | +4       | Unarmored/Unarmed   |
 | +5       | Cheetah             |
 | +6       | Ghost               |
-
-\* Define these distances however you like. You may wish to make them less abstract by using a multiple of 10' for each, for example.
-
-

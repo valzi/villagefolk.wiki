@@ -82,6 +82,7 @@ Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 3. Save every hour or forget the last hour. Your skull cannot store spells.
 4. Lose the ability to cast spells for 1 day.
 5. Permanently lose the ability to cast spells.
+6. You are always pursued by a large, white wolf. You can fight it off but it always comes back within a day.
 
 Avert Gardener Wizard doom by planting 10,000 trees by hand, and tending them as they grow to maturity or by journeying to the Heart of the Forest and battling the wild spirits within.
 

@@ -4,15 +4,17 @@
 
 ## **Fatigue**
 
-Fatigue is gained as a result of exhausting activity.
-* getting fewer than 8 hours of sleep in a day.
-* traveling more than 12 hours in one day (+1 Fatigue per additional hour. A player character may check Constitution to resist gaining Fatigue from travel.) 
+Fatigue is gained as a result of exhausting activity such as
+* getting fewer than 8 hours of sleep in a day. (+2 Fatigue.)
+* pushing hard to travel an extra hex. (+2 Fatigue.)
 
-A character may have more than one Fatigue. 
+Fatigue may be avoided by checking Con.
+
+A character may have more than one Fatigue.
 
 A long rest removes 1 Fatigue.
 
-Whenever Fatigue is gained, halve Grit, rounding down. 
+Whenever Fatigue is gained, halve Grit, rounding down.
 
 Fatigue applies a Bane to all rolls. (this effect does not stack.) A night's rest only removes one Fatigue.
 
