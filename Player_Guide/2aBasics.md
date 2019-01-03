@@ -8,11 +8,11 @@
 
 ## Advice
 
-- Dice may fail. Good plans don’t roll.
+- Dice may fail. Good plans don’t need them.
 - Ask questions.
 - Take notes.
 - Work together.
-- Devise schemes.
+- Scheme.
 - Recruit allies.
 - Fight dirty.
 - Run.

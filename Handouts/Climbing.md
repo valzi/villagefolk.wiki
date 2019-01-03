@@ -1,4 +1,6 @@
-# Climbing
+# Climbing and Falling
+
+## Climbing
 
 Roll 1D6 and check the chart to climb the next visible segment of the climb. If a new segment of the climb becomes visible, a second roll is required to progress further.
 
@@ -19,7 +21,15 @@ Roll 1D6 and check the chart to climb the next visible segment of the climb. If 
 
 The Referee should secretly roll a D10 to see what percent of the climb is completed before a fall.
 
+## Falling
 
+Every 10 feet fallen beyond the first 10 feet incurs 1D6 damage. If falling more than 40 feet, also Save vs Crushing to avoid death.
+
+Hanging from a ledge reduces the calculated fall distance by 10 feet. Intentionally falling causes a Dexterity check; success reduces the calculated fall distance by 10 feet.
+
+## Breakage
+
+When falling more than 10' see *Breakage*.
 
 
 

@@ -60,21 +60,7 @@ Reaction Roll Result:
 9-11: The ghost has been quiet lately. A local shepherd snuck in to explore and saw a golden chalice, but got scared and ran off before he could grab it.
 6-8: No change
 3-5: The baron sent out some men-at-arms to investigate, but they never came back. (The ghost has killed them and reanimated them as zombies).
-2: Julie the Amazing went out to deal with the ghost, but she came back possessed with ghost powers, and has been roaming around town causing trouble when people least expect it.  
+2: Julie the Amazing went out to deal with the ghost, but she came back possessed with ghost powers, and has been roaming around town causing trouble when people least expect it. 
 
- 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 

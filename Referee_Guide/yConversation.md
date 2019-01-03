@@ -33,8 +33,8 @@ Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often inc
 | 0-4   | Reaction drops by 1 *category* or -1 to further communication rolls during *this* conversation. |
 | 4-6   | Uncooperative/uninterested/displeased.                       |
 | 7-9   | Neutral or meets halfway.                                    |
-| 10-11 | Cooperative/interested/pleased. +1 to next social action     |
-| 12+   | Better than hoped for. +1 to next communication, +1 to reaction, and gain one communication |
+| 10-11 | Cooperative/interested/pleased. +1 to next social action.    |
+| 12+   | Better than hoped for. +1 to next communication, +1 to reaction, and gain one communication. |
 
 
 

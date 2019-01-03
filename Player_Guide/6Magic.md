@@ -1,4 +1,4 @@
-# Magic Spells
+# Magic
 
 A spell may be caged in a skull, a scroll, or a spellbook. When a wizard's mind expands (usually by gaining a level), it provides space for another spell.
 
@@ -56,8 +56,6 @@ Rolling a 6 causes a Mishap.
 
 Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 
-
-
 ## Mishaps
 
 1. Flames within 30' of you blown out for 1d6 hours.
@@ -87,6 +85,20 @@ Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 Avert Gardener Wizard doom by planting 10,000 trees by hand, and tending them as they grow to maturity or by journeying to the Heart of the Forest and battling the wild spirits within.
 
 Ordinary wizards may avert dooms by eating the heart of a powerful magical creature or by marrying one. You will then be able to fill your brain with 4 entirely new spells that have never been cast by anyone else.
+
+## Identifying Magic Items
+
+A Wizard may spend one round to determine if an item is magical. Spending one hour to check INT will usually learn something more. Very powerful items, unusual items, or cursed items might require library research or laboratory experimentation to identify. 
+
+**Cursed items** hide their curse. A Wizard will often realize their knowledge about a cursed item is incomplete.
+
+**Potions** cannot be identified magically. Small sips provide clues.
+
+## Using Magic Items
+
+On each use, roll 1D6. On a 6, the magic will be gone, drained, or otherwise unusable after one final use.
+
+> When possible, devise a way to remove or drain the item which will allow a player to find a risky or difficult way to get it back or to sacrifice something to keep it usable.
 
 
 

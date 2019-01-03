@@ -4,8 +4,6 @@ Only roll at the moment the dice matter. Roll Stealth when you might be seen, no
 
 Roll when there's a chance a competent adventurer might fail and when there is a risk for failure.
 
-Do checks as a group. Have the character with the best chance of succeeding do the roll when possible and apply that result for the whole party. 
-
 ### Rolling Under
 
 *Rolling under* a number means "rolling under or equal to" the number.
@@ -16,13 +14,15 @@ Do checks as a group. Have the character with the best chance of succeeding do t
 
 3D20 means roll 3 twenty-sided dice and add the results together.
 
-1d3 can be simulated by rolling 1D6 and converting like so: 4=1, 5=2, and 6=3.
+1d3 can be simulated by rolling 1D6 and converting: 4=1, 5=2, and 6=3.
 
 1D100 can be simulated by rolling 2D10 and using one for the 10's place and one for the 1's place. A roll of 9 and 3 = 93. A roll of 0 and 0 = 100.
 
 ### Checks
 
 When attempting a risky or difficult task roll XD6 under the most appropriate stat. If the result is less than or equal to the stat, the check succeeds. If the roll is greater than the ability, the check fails.
+
+Do checks as a group. Have the character with the best chance of succeeding do the roll when possible and apply that result for the whole party. If the party finds a way to work together, make the same roll with a Boon.
 
 Usually, a Check represents an inability to accomplish task, not a one-time failure. However, sometimes a failure represents that the task wasn't completed under time pressure.
 
@@ -41,4 +41,6 @@ Removing 1D6 (or subtracting the result of 1D6 from a d20 roll) is called "givin
 ### Saving Throws
 
 A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect. To make a Saving Throw, roll 4D6 under the most relevant stat. (Boons and Banes may never be applied to a Save.)
+
+
 

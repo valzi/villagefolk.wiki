@@ -10,7 +10,5 @@ If a spell in a physical book you have purchased (a "module," "adventure," or "s
 
 The player who cast the spell rolls a D4. On a 4, the spell's effect ends this round. Otherwise, roll a D4 on the next round. If it's a 3 or 4, the spell's effect ends on that round. Continue increasing the chance of the spell ending each round until the spell has ended.
 
- 
 
- 
 

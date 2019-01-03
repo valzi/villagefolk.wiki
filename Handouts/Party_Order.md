@@ -1,4 +1,4 @@
-## Party Order
+# Party Order
 
 Two PCs fill a 10'x10' square.
 

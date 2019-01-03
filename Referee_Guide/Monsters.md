@@ -49,21 +49,3 @@ Defense 8 [aka AC 18], HD 4 (18hp), Att 1×touch (2D4 + paralysis), MV 60’ (20
 
 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
