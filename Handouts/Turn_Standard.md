@@ -1,4 +1,4 @@
-## Standard Turn
+# Standard Turn
 
 A **Standard Turn** (about ten minutes) is used in dungeons, cities, buildings, and so forth.
 
@@ -7,7 +7,7 @@ A **Standard Turn** (about ten minutes) is used in dungeons, cities, buildings, 
 4. If in an Adventure Location, roll the Adventure Location Encounter Die.
 4. If an encounter with a possibly hostile creature or person occurs, follow the encounter procedure.
 
-### Standard Encounter Die
+## Standard Encounter Die
 
 1. Nothing.
 2. Nothing. 
@@ -20,7 +20,7 @@ Ignore results that do not make sense, such as two torches being depleted within
 
 When the party is **noisy**, roll an additional time but only apply the second roll result if it is an encounter result.
 
-#### Omens
+### Omens
 
 Each encounter has an Omen. 
 

@@ -1,6 +1,6 @@
-## Hired Hands and Henchmen
+# Hired Hands and Henchmen
 
-### Hired Hands
+## Hired Hands
 
 - Hired Hands are ordinary, level 0 folk, not adventurers.
 - If forced to do anything dangerous, check their Morale. Regardless of success, remove one point from their Morale score afterward.
@@ -13,7 +13,7 @@ Example Hired Hand jobs:
 * Carry treasure
 * Manage pack animals
 
-#### Default Hired Hand
+### Default Hired Hand
 
 HD: 0. Grit: 5. ATK: 10. DEF: 10.
 
@@ -21,14 +21,14 @@ Morale: 6. ATR: 10 each (roll 3D6 if needed.)
 
 Random Profession + associated gear and dagger, club, or other minor implement of self-defense.
 
-### Henchmen
+## Henchmen
 
 - Henchmen are rare and usually sought for hire from factions whom the PC must have gained favor from.
 - A Henchman can replace a dead employer as a player character.
 - Henchmen require one half-share of the party's loot and XP.
 - Henchmen obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
 
-#### Henchmen Morale
+### Henchmen Morale
 
 - Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) 
 
@@ -41,7 +41,7 @@ Random Profession + associated gear and dagger, club, or other minor implement o
 
 > When a party contains only PCs, everyone has a full share. 4 PCs get one share each. If they're sharing 400 SP, they each get 100 SP. If they brought one Henchmen along, she gets a half share. The result of this is that each PC has 2 shares and she has 1. This makes a total of 9 shares. Divide 400 by 9 to determine the size of a share. It's 44. This means she gets 44 SP and each PC gets 88 SP.
 
-#### Default Henchman
+### Default Henchman
 
 HD: 1. Grit: 5. ATK: 11. DEF: 10.
 
@@ -49,7 +49,7 @@ Morale: 7. ATR: 10 each (roll 3D6 if needed.)
 
 Random Profession + associated gear and weapon.
 
-### Hiring Hired Hands and Henchmen
+## Hiring Hired Hands and Henchmen
 
 | **2D6** | **Hiring Reaction** |
 | ------- | ------------------- |
@@ -61,7 +61,7 @@ Random Profession + associated gear and weapon.
 
 *Insulted: Reactions of other potential employees in area penalized by 1. **Employee's morale gets +1 bonus.
 
-### Morale Adjustments
+## Morale Adjustments
 
 +1
 * if housed

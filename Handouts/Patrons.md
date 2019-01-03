@@ -1,10 +1,10 @@
-## Patrons
+# Patrons
 
 A Patron may be a personage of some meaningful influence (like a mafia boss, a king, a head of a cult, or Robin Hood) or a god (like the God of Flowering Weeds.)
 
 Patrons may be expected to take great offense at being sought out without offer of significant reward (often a Pledge or Tribute.)
 
-# Patronage
+## Patronage
 
 Brand new devotees of a **Patron** take the Patron's **Pledge** and are given the Patron's **Paraphernalia** to allow them to show their allegiance, when circumstances require. A character may only be Pledged to one Patron at a time. 
 
@@ -67,16 +67,16 @@ Charm anyone
  
 
  
+
  
+
  
+
  
+
  
+
  
+
  
- 
- 
- 
- 
- 
- 
- 
+
