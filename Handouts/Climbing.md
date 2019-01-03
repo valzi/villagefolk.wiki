@@ -27,7 +27,7 @@ Every 10 feet fallen beyond the first 10 feet incurs 1D6 damage. If falling more
 
 Hanging from a ledge reduces the calculated fall distance by 10 feet. Intentionally falling causes a Dexterity check; success reduces the calculated fall distance by 10 feet.
 
-## Breakage
+### Breakage
 
 When falling more than 10' see *Breakage*.
 

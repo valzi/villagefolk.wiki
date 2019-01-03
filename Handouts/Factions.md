@@ -12,10 +12,6 @@ This might mean a formal group, like a religious hierarchy or a city government.
 
 - A party's reputation with any one faction normally ranges from -5 to +5 and modifies the Reaction Roll by the same amount. (See *Reaction Roll*.)
 
-## Generation
-
-https://docs.google.com/document/d/12msnB7Jky8AKm_qQEP6f64XHtKMYlZBKC3w_pvhp4uA/edit?usp=sharing
-
 ## Earning Reputation
 
 ### Prerequisites
