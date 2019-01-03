@@ -1,4 +1,4 @@
-## Weather
+# Weather
 
 Roll D6 each morning/afternoon/evening.
 
@@ -16,7 +16,7 @@ Roll D6 each morning/afternoon/evening.
 | 3    | Wind           |
 | 4    | Precipitation  |
 
-#### Descriptors
+## Descriptors
 
 These words might be inspirational after you've rolled the weather. 
 

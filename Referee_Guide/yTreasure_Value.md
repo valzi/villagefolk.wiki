@@ -1,4 +1,4 @@
-### A Procedure for Fast Random Treasure Values
+# A Procedure for Fast Random Treasure Values
 
 by [John Bell](https://retiredadventurer.blogspot.com/2015/01/a-procedure-for-fast-random-treasure.html)
 

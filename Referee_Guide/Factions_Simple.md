@@ -1,4 +1,4 @@
-## Settlement Factions
+# Simple Factions
 
 | D12  | Faction                            |
 | ---- | ---------------------------------- |

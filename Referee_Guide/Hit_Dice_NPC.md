@@ -1,4 +1,4 @@
-## NPC Hit Dice
+# NPC Hit Dice
 
 The number of HD a monster or NPC has may usually be considered *their level*. (Example: "a monster with 3 HD" is another way of saying "a level 3 monster.")
 
