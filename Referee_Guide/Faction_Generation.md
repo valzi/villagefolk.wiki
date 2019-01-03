@@ -1,4 +1,6 @@
-# Simple Factions
+# Faction Generation
+
+## Simple Factions
 
 | D12  | Faction                            |
 | ---- | ---------------------------------- |
@@ -18,3 +20,6 @@
 ## Better Factions
 
 https://docs.google.com/document/d/12msnB7Jky8AKm_qQEP6f64XHtKMYlZBKC3w_pvhp4uA/edit?usp=sharing
+
+
+
