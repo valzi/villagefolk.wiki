@@ -35,3 +35,6 @@ Hail, rain, thunderhead, storm, drizzle, hazy, snowflakes.
 **Other**
 
 Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
+
+
+
