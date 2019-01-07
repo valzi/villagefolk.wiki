@@ -398,7 +398,7 @@ Wielding heavy weapons without training penalizes Initiative by +1.
 
 **Close**
 
-Close weapons automatically hit each round while grappling.
+Close weapons automatically hit each round while grappling. They also grant +1 to Attack when in the off-hand. 
 
 **Crushing**
 
