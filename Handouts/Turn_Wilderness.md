@@ -24,7 +24,7 @@
 
 ### Travel
 
-Travel or explore **4 hexes per day**, walking 12 hours per day.
+Travel or explore **4 hexes per day**, walking a total of 12 hours.
 
 When a hex is **explored**, the Referee must reveal a hidden feature, if it exists.
 
@@ -32,15 +32,16 @@ When a hex is **explored**, the Referee must reveal a hidden feature, if it exis
 
 **Rougher terrain** (jungle, mountain, swamp) counts as 3 hexes.
 
-| If                                                           | enter                |
-| ------------------------------------------------------------ | -------------------- |
-| **hunting**, gain 1d6 rations and                            | -2 fewer hexes today |
-| hunting where wildlife is sparse, gain 1d6 rations and       | -4 fewer hexes today |
-| **weather** is bad,                                          | -1 fewer hexes today |
-| **weather** is murderous,                                    | -2 fewer hexes today |
-| a **road** is ever used that day,                            | +1 more hex today    |
-| everyone is **riding** a decent horse,                       | +2 more hexes today  |
-| the party **keeps going** an extra 3 hours, gain 2 Fatigue per party member, 2 Fatigue per mount, and | +1 more hex today    |
+| If                                                           | enter                 |
+| ------------------------------------------------------------ | --------------------- |
+| **scouting**, gain 1d4 rations and gain Surprise.            | -1 fewer hexes today. |
+| **hunting**, gain 1d6 rations and                            | -2 fewer hexes today. |
+| **hunting where wildlife is sparse**, gain 1d6 rations and   | -4 fewer hexes today. |
+| **weather** is bad,                                          | -1 fewer hexes today. |
+| **weather** is murderous,                                    | -2 fewer hexes today. |
+| a **road** is used anytime that day,                         | +1 more hex today.    |
+| everyone is **riding** a decent horse,                       | +2 more hexes today.  |
+| the party **keeps going** an extra 3 hours, gain 2 Fatigue per party member, 2 Fatigue per mount, and | +1 more hex today.    |
 
 Each mount has a [Fatigue]-in-6 chance to die each day when carrying more than half of a full load.
 

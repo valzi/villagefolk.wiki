@@ -6,82 +6,82 @@
 
 ## Tools & Gear
 
-| Item                                        | SP   | Note  |
-| ------------------------------------------- | ---- | ----- |
-| Air Bladder                                 | 5    |       |
-| Bear Trap                                   | 20   |       |
-| Backpack                                    | 10   |       |
-| Bedroll                                     | 10   |       |
-| Bell, small                                 | 20   |       |
-| Bellows                                     | 10   |       |
-| Black Grease                                | 1    |       |
-| Block and Tackle                            | 30   |       |
-| Book (Blank)                                | 300  |       |
-| Book (Reading)                              | 600  |       |
-| Bottle/Vial (8 oz), bag of 3                | 1    |       |
-| Brush                                       | 5    |       |
-| Bucket                                      | 5    |       |
-| Caltrops (bag)                              | 10   |       |
-| Case, Leather for Scroll/Map                | 50   |       |
-| Case, Leather, Waterproofed, for Scroll/Map | 70   |       |
-| Playing cards                               | 3    |       |
-| Chain (10 ft)                               | 40   |       |
-| Chalk, bag of 10                            | 1    |       |
-| Chisel                                      | 5    |       |
-| Compass                                     | 30   |       |
-| Cookpots                                    | 10   |       |
-| Cowbell                                     | 2    |       |
-| Crowbar                                     | 10   |       |
-| Drill                                       | 10   |       |
-| Face Paint/Makeup                           | 10   |       |
-| Fishing Rod/Tackle                          | 10   |       |
-| Glass Marbles (bag)                         | 5    |       |
-| Glue (bottle)                               | 1    |       |
-| Grappling Hook                              | 10   |       |
-| Hammer                                      | 10   |       |
-| Horn                                        | 10   |       |
-| Hourglass                                   | 300  |       |
-| Incense (packet)                            | 10   |       |
-| Iron Tongs                                  | 10   |       |
-| Ladder (10')                                | 10   | Bulky |
-| Ladder, Folding (10')                       | 50   |       |
-| Large Sponge                                | 5    |       |
-| Lasso                                       |      |       |
-| Lens                                        | 100  |       |
-| Manacles                                    | 10   |       |
-| Metal File                                  | 5    |       |
-| Mirror (small, silver)                      | 200  |       |
-| Musical Instrument                          | 200  |       |
-| Nails, bag of 12                            | 5    |       |
-| Net                                         | 10   |       |
-| Oilskin Bag                                 | 5    |       |
-| Oilskin Trousers                            | 10   |       |
-| Padlock and Key                             | 20   |       |
-| Perfume                                     | 50   |       |
-| Pick                                        | 10   |       |
-| Pole (10')                                  | -    | Bulky |
-| Pole (10'), Collapsible                     | 250  |       |
-| Quill and Ink                               | 1    |       |
-| Rope, Hemp (50')                            | 10   | Bulky |
-| Rope, Silk (50')                            | 250  |       |
-| Sack                                        | 1    |       |
-| Saw                                         | 10   |       |
-| Shovel                                      | 10   |       |
-| Soap                                        | 1    |       |
-| Spike (iron)                                | 5    |       |
-| Spiked boots                                | 5    |       |
-| Spyglass                                    | 1000 |       |
-| Tar (Pot)                                   | 10   |       |
-| Tent (3 man)                                | 100  |       |
-| Tent (personal)                             | 50   |       |
-| Thief's tools                               | 200  |       |
-| Tongs                                       | 10   |       |
-| Trowel                                      | 10   |       |
-| Twine (300')                                | 5    |       |
-| Waterskin                                   | 5    |       |
-| Whip, 3', 1 DMG                             | 10   |       |
-| Whistle                                     | 5    |       |
-| Whistle, Bird                               | 20   |       |
+| Item                                        | SP   | Note               |
+| ------------------------------------------- | ---- | ------------------ |
+| Air Bladder                                 | 5    |                    |
+| Bear Trap                                   | 20   |                    |
+| Backpack                                    | 10   |                    |
+| Bedroll                                     | 10   |                    |
+| Bell, small                                 | 20   |                    |
+| Bellows                                     | 10   |                    |
+| Black Grease                                | 1    |                    |
+| Block and Tackle                            | 30   |                    |
+| Book (Blank)                                | 300  |                    |
+| Book (Reading)                              | 600  |                    |
+| Bottle/Vial (8 oz), bag of 3                | 1    |                    |
+| Brush                                       | 5    |                    |
+| Bucket                                      | 5    |                    |
+| Caltrops (bag)                              | 10   |                    |
+| Case, Leather for Scroll/Map                | 50   |                    |
+| Case, Leather, Waterproofed, for Scroll/Map | 70   |                    |
+| Playing cards                               | 3    |                    |
+| Chain (10 ft)                               | 40   |                    |
+| Chalk, bag of 10                            | 1    |                    |
+| Chisel                                      | 5    |                    |
+| Compass                                     | 30   |                    |
+| Cookpots                                    | 10   |                    |
+| Cowbell                                     | 2    |                    |
+| Crowbar                                     | 10   |                    |
+| Drill                                       | 10   |                    |
+| Face Paint/Makeup                           | 10   |                    |
+| Fishing Rod/Tackle                          | 10   |                    |
+| Glass Marbles (bag)                         | 5    |                    |
+| Glue (bottle)                               | 1    |                    |
+| Grappling Hook                              | 10   |                    |
+| Hammer                                      | 10   |                    |
+| Horn                                        | 10   |                    |
+| Hourglass                                   | 300  |                    |
+| Incense (packet)                            | 10   |                    |
+| Iron Tongs                                  | 10   |                    |
+| Ladder (10')                                | 10   | Bulky              |
+| Ladder, Folding (10')                       | 50   |                    |
+| Large Sponge                                | 5    |                    |
+| Lasso                                       |      |                    |
+| Lens                                        | 100  |                    |
+| Manacles                                    | 10   |                    |
+| Metal File                                  | 5    |                    |
+| Mirror (small, silver)                      | 200  |                    |
+| Musical Instrument                          | 200  |                    |
+| Nails, bag of 12                            | 5    |                    |
+| Net                                         | 10   |                    |
+| Oilskin Bag                                 | 5    |                    |
+| Oilskin Trousers                            | 10   |                    |
+| Padlock and Key                             | 20   |                    |
+| Perfume                                     | 50   |                    |
+| Pick                                        | 10   |                    |
+| Pole (10')                                  | -    | Bulky              |
+| Pole (10'), Collapsible                     | 250  |                    |
+| Quill and Ink                               | 1    |                    |
+| Rope, Hemp (50')                            | 10   | Bulky              |
+| Rope, Silk (50')                            | 250  |                    |
+| Sack                                        | 1    |                    |
+| Saw                                         | 10   |                    |
+| Shovel                                      | 10   |                    |
+| Soap                                        | 1    |                    |
+| Spike (iron)                                | 5    |                    |
+| Spiked boots                                | 5    |                    |
+| Spyglass                                    | 1000 |                    |
+| Tar (Pot)                                   | 10   |                    |
+| Tent (3 man)                                | 100  |                    |
+| Tent (personal)                             | 50   |                    |
+| Thief's tools                               | 200  |                    |
+| Tongs                                       | 10   |                    |
+| Trowel                                      | 10   |                    |
+| Twine (300')                                | 5    |                    |
+| Waterskin                                   | 5    | 0 Slots when empty |
+| Whip, 3', 1 DMG                             | 10   |                    |
+| Whistle                                     | 5    |                    |
+| Whistle, Bird                               | 20   |                    |
 
 A **spade** can dig a six cubic foot hole in an hour.
 
