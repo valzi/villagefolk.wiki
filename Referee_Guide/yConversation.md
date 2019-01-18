@@ -8,17 +8,17 @@ The players may whisper (or simply announce that their characters are whispering
 
 ## Note
 
-You may ignore everything in this section. This is a procedure to ease the Referee's task of running conversation interestingly and fairly. 
+You may ignore everything below. This is a procedure to ease the Referee's task of running conversation interestingly and fairly. 
 
-The following is not the limit of a conversation. Other factors may also influence a conversation.
+The procedure is not the limit of a conversation. Other factors may also influence a conversation.
 
 ## Reaction
 
-The first PC to engage in conversation makes a reaction roll: 2D6. 
+The first PC to engage in conversation makes a reaction roll with 2D6. 
 
 1. The result equals the number of communications the party may attempt before the NPC wants to end the conversation. The Referee should note this number down in a place visible to the players, if possible. (Example: If the NPC reacts with a 7, the party has 7 communications available.) 
 
-> If the players force a conversation after an NPC wishes to end it, the reaction will be reduced by 2 each round. If the reaction reaches 2, the NPC will end the conversation in annoyance, hostility, or violence.
+> If the players force a conversation after an NPC wishes to end it, the reaction will be reduced by 2 per interaction. If the reaction reaches 2, the NPC will end the conversation in annoyance, hostility, or violence.
 
 2. Compare the result to the reaction table to determine how the NPC reacts, as usual.
 
@@ -26,7 +26,7 @@ The first PC to engage in conversation makes a reaction roll: 2D6.
 
 Every communication belongs in one of the following categories: Simple, Giving, Taking. 
 
-Giving rolls often include a +1 or a Boon. Taking and Convincing rolls often include a -1 or a Bane. This depends on the generosity or audacity involved.
+Giving rolls often include a +1. Taking and Convincing rolls often include a -1. This depends on the generosity or audacity involved.
 
 | 2D6   | Result                                                       |
 | ----- | ------------------------------------------------------------ |

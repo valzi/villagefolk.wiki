@@ -27,7 +27,7 @@ Most items are of Standard quality.
 
 ## **Repair**
 
-Repair requires an appropriate craftsman and costs 30% of the item’s price *per break*.
+Repair requires an appropriate craftsman and costs 50% of the item’s price *per break*.
 
 > Alternate Breakage :
 >

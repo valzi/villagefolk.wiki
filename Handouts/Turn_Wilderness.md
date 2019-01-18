@@ -1,8 +1,12 @@
 # Wilderness
 
-- Each hex is 6x6 miles.
-- Characters can usually see for three miles around them, in open terrain.
-- This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
+- Each hex is 6 miles wide.
+
+## Visibility
+
+- Three miles in open terrain.
+- Reduced some terrain (such as a forest)
+- Increased in some terrain (such as on top of a mountain.)
 
 ## Wilderness Turn
 
@@ -18,19 +22,18 @@
 
 ### Resting in the Wilderness
 
-   1. Follow the Getting Lost procedure again. If successful, the party will know whether they are on track or lost.
-   2. Roll the Wilderness Encounter Die.
-   3. Gain the normal benefits of a Rest.
+1. Follow the Getting Lost procedure again. If successful, the party will know whether they are on track or lost.
+2. Roll the Wilderness Encounter Die.
+3. Gain the normal benefits of a Rest.
 
-### Travel
+## Travel
 
-Travel or explore **4 hexes per day**, walking a total of 12 hours.
+- Travel or explore **4 hexes per day**, walking a total of 12 hours.
 
-When a hex is **explored**, the Referee must reveal a hidden feature, if it exists.
+- When a hex is **explored**, the Referee must reveal a hidden feature, if it exists.
 
-**Rough terrain** (forest, desert, hill) counts as 2 hexes.
-
-**Rougher terrain** (jungle, mountain, swamp) counts as 3 hexes.
+- **Rough terrain** (forest, desert, hill) counts as 2 hexes.
+- **Rougher terrain** (jungle, mountain, swamp) counts as 3 hexes.
 
 | If                                                           | enter                 |
 | ------------------------------------------------------------ | --------------------- |
@@ -64,7 +67,7 @@ Each mount has a [Fatigue]-in-6 chance to die each day when carrying more than h
 
 **When lost**, the party randomly moves to a different hex adjacent to the one intended. Roll 1D6 to determine which.
 
-> It may take some time for a lost party to realise that it is moving in the wrong direction. Describe what they see. Don't give them hints.
+> It may take some time for a lost party to realise that it is moving in the wrong direction. Describe what they see. Don't give hints.
 
 | 1d6  | The party wanders |
 | ---- | ----------------------- |
@@ -86,7 +89,7 @@ If the PCs are moving slowly and cautiously when an encounter is rolled, they wi
 #### Omens
 
 - Each encounter has an Omen. The party sees a **mark** (like a footprint or a clump of hair), discovers a **scent**, or hears a **sound**. If the party decides to investigate, they might find the creature's lair or they might find the creature out and about.
-- The party may **follow** the Omen to its origin. Success may require a Check by a PC. Spend 1D6 Standard Turns.
+- The party may **follow** the Omen to its origin. Success may require a Check. Spend 1D6 Standard Turns.
 
 
 

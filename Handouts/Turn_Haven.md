@@ -1,6 +1,6 @@
 # Haven Turn
 
-A **Haven Turn** (4 weeks) may be spent on one action per player and requires that the session starts at a settlement. 
+A **Haven Turn** (2 weeks) may be spent on one action per player. A Haven Turn may only be taken at the end of a session.
 
 ## Procedure
 
@@ -19,7 +19,7 @@ A **Haven Turn** (4 weeks) may be spent on one action per player and requires th
 3. Nothing.
 4. End of an ongoing circumstance (including possible removal of a Potential Drama.)
 5. Clue about next Haven Complication.
-6. Roll a Haven Complication. 
+6. Roll a Haven Complication.
 
 ## Haven Complications
 
@@ -38,28 +38,52 @@ These are abstract events (or failed events) in the region that the Referee must
 | 9    | Person slandered       |
 | 10   | Invasion           |
 
-## Haven Actions
+## Free Haven Actions
 
-Some Haven Actions may only be available in large cities. 
+### Hire a *Skilled* Henchman
 
-- Training.
-- Carousing.
-- A Wizard can experiment with hallucinogenic drugs to expand their mind in a hurry, thereby gaining a random spell (but not a spell slot or Magic Die.) There is a 4 in 6 chance that it will be from their wizard school. There is a 2 in 6 chance to also lose 1 Intelligence permanently after the spell is gained.
-- Crafters (such as alchemists) can craft.
-- Those who know how to repair something can repair it.
-- Players can recover from debilitating injuries such as broken legs. 
+- Skilled Henchmen may only be hired from a friendly faction.
+- You earn XP equal to half the amount spent.
+
+
+Roll 2d6. On a 10+, you can choose 3; on a 7-9, choose 2. Otherwise, choose one.
+
+- The henchman is loyal to you.
+
+- The henchman is neither cowardly nor reckless.
+
+- The henchman has the entire skillset that is expected of him or her.
+
+- The henchman lacks troublesome personality quirks.
+
 
 ### Banking
 
-You can put your money in the bank. Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. 
+- Banks give a 2% yearly interest rate compounded monthly and allow you to withdraw cash in any major city. 
+- 10% death tax is applied when your money is withdrawn by your heir.
 
-10% death tax is applied when your money is withdrawn (by anyone you choose.)
+### Property
+
+Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
+
+### Repair
+
+The cost to pay to repair an item is usually half of its sale value.
+
+## Haven Actions
+
+- Some actions may only be available in large cities.
+- Doing a new activity that would be boring to regularly repeat might create a new action.
 
 ### Carousing
+
+#### Procedure
 
 1. Choose Debauchery, Lust, or Violence.
 2. Spend D6x100 SP in villages or D8x100 SP in towns or D10x100 SP in cities to earn that much XP.
 3. Save versus Poison then roll 1D20 on the appropriate table.
+
+#### Notes
 
 - Members of local organized crime may increase their expenditure by 50SP X their roll result.
 - If you roll more money than you have on hand you owe the difference to some sort of criminal unless another PC covers your expenses. 
@@ -146,13 +170,28 @@ You can put your money in the bank. Banks give a 2% yearly interest rate compoun
 >Have a bath
 >Read poetry or hear it read
 
+### Crafting
+
+Crafters (such as alchemists or stonemasons) can craft according to their ability. 
+
+The referee will choose both a dice difficulty and a materials cost. Roll and multiply to determine the amount spent on crafting.
+
+| Difficulty | Materials |
+| ---------- | --------- |
+| d4         | 10SP      |
+| d6         | 100SP     |
+| d8         | 1000SP    |
+| d10        | 10000SP   |
+
 ### Enterprise
 
-Enterprises cost 1000s to establish. 
+An Enterprise costs 1000sp to establish. This does not include any building or property costs.
 
 #### Income
 
-New Enterprises generate D4x100s Income each month. They also face a Threat that will cause D4x100s in Losses unless dealt with. If an Enterprise cannot pay its debts, it collapses.
+- New Enterprises generate D4x100sp Income each month.
+- They also face a Threat that will cause D4x100sp in Losses unless dealt with.
+- If an Enterprise cannot pay its debts, it collapses.
 
 #### Growth
 
@@ -162,25 +201,14 @@ If an Enterprise ends a month with Profit, its Income and Threat dice both move 
 
 You can withdraw an investment or liquidate a business at the time of monthly income.
 
-### Hire a *Skilled* Henchman
-
-You earn XP equal to the amount spent.
-
-Roll 2d6. On a 10+, you can choose 3; on a 7-9, choose 2. Otherwise, choose one.
-
-* The henchman is loyal to you.
-* The henchman is neither cowardly nor reckless.
-* The henchman has the entire skillset that is expected of him or her.
-* The henchman lacks troublesome personality quirks.
-
 ### Philanthropy
 
+#### Procedure
+
 1. Choose a Faction to donate to. (it cannot be a business.) 
-2. Spend the minimum SP required by the Faction or more (in steps of 100 SP.) Gain 80% of the SP value as XP. The maximum you may spend 
-
-Roll twice on the Words Table. Then explain how those words describe your philanthropy goals in one neighborhood. A village counts as one neighborhood.
-
-There is a 2-in-6 chance of a Philanthropy Event. If one occurs, roll twice on the Words Table and once on the Mechanics Table. Then help the Referee interpret the results. 
+2. Spend the minimum SP required by the Faction or more (in steps of 100 SP.) Gain 80% of the SP value as XP. The maximum you may spend
+3. Roll twice on the Words Table. Then explain how those words describe your philanthropy goals in one neighborhood. A village counts as one neighborhood.
+4. There is a 2-in-6 chance of a Philanthropy Event. If one occurs, roll twice on the Words Table and once on the Mechanics Table. Then help the Referee interpret the results.
 
 Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the first 500.
 
@@ -229,28 +257,45 @@ Gain +1 to the Mechanics Table roll for every 1,000 SP spent beyond the the firs
 12. Gain 100% XP instead of 80%.
 13. +1 reputation with a local faction.
 
+### Rest
+
+Players can recover from debilitating injuries such as broken legs.
+
+### Spells
+
+A Wizard can experiment with hallucinogenic drugs to expand their mind in a hurry, thereby gaining a random spell (but not a spell slot or Magic Die.)
+
+- 4 in 6 chance that it will be from their wizard school. 
+- 2 in 6 chance to also lose 1 Intelligence permanently after the spell is gained.
+
 ### Training
 
 #### Skill Training
 
-A player character will permanently gain a Skill if he or she successfully practices or studies it for one Haven Turn. Cost: 1,000sp for an easy skill and 4,000sp for a difficult skill.
+- Gain a Skill if practiced or studied for one Haven Turn. Cost: 1,000sp for an easy skill and 4,000sp for a difficult skill.
 
-A player character will Master a Skill if he or she practices or studies it for two Haven Turns. An improved Skill grants two Boons to related rolls. Cost 8,000sp to master an easy skill and 12,000sp to master a difficult skill.
+- Master a Skill if practiced or studied for two Haven Turns. An improved Skill grants two Boons to related rolls. Cost 8,000sp to master an easy skill and 12,000sp to master a difficult skill.
+
 
 #### Weapon Training
 
-This is only available for one category of weapon per PC.
+Limited to martial classes. 
 
-An expert (cost of 1,000 x market price of weapon type) receives a +1 bonus to ATK rolls for weapons of that category.
+This is only available for one category of weapon per PC. (Example: Axes.)
 
-A Master of a weapon type (2,000 x market price of weapon type) also gains a Boon when using it to accomplish maneuvers.
+- An expert (cost of 1,000 x market price of weapon type) receives a +1 bonus to ATK rolls for weapons of that category.
+
+- A Master of a weapon type (2,000 x market price of weapon type) also gains a Boon when using it to accomplish maneuvers.
+
 
 #### Armor Training
 
-A trained character gains +1 Defense when wearing a matching armor type.
+Limited to martial classes.
 
-Cost of training is 3x the standard market cost of the armor. 
+- A trained character gains +1 Defense when wearing a matching armor type. This bonus does not stack.
 
-### Property
+- Cost of training is 3x the standard market cost of the armor.
 
-Buy property or build structures on your property. Property ownership involves upkeep costs and land taxes.
+
+
+

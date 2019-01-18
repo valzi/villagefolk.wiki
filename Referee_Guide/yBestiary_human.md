@@ -93,9 +93,7 @@ Lowest HP Warriors have no armor, are armed with sticks, despise the others, and
 * Tax-collection.
 * Information-gathering
 
-**Details:**
-
-
+**Details:**
 
 > AC: Leather
 > Weapons 2 of the following: 1d4: 1. lasso 2. net 3. tar bomb 4. smoke bomb.
@@ -118,8 +116,6 @@ Lowest HP Warriors have no armor, are armed with sticks, despise the others, and
 - Steal books and artifacts from corpses.
 
 **Details**:
-
-
 
 > AC: leather or no armor
 >

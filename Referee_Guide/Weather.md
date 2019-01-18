@@ -1,13 +1,15 @@
 # Weather
 
-Roll D6 each morning/afternoon/evening.
+Roll 1D6 each morning/afternoon/evening.
 
 | D6   | Result                                            |
 | ---- | ------------------------------------------------- |
 | 6    | Bad.                                              |
-| 5    | A little worse than it was. Signs of bad weather. |
-| 4    | A little better than it was.                      |
+| 5    | Worse than it was. Signs of bad weather. |
+| 4    | Better than it was.                      |
 | 1-3  | Typical for the season and locale.                |
+
+Use the following table if nothing comes immediately to mind. 
 
 | 1D4  | Kind of change |
 | ---- | -------------- |
@@ -20,21 +22,13 @@ Roll D6 each morning/afternoon/evening.
 
 These words might be inspirational after you've rolled the weather. 
 
-**Cold**
+- **Cold**,- chilly, breezy.
 
-Chilly, breezy.
+- **Warm**,- hot, sunny, humid, sweltering.
 
-**Warm**
+- **Wet**, hail, rain, thunderhead, storm, drizzle, hazy, snowflakes.
 
-Hot, sunny, humid, sweltering.
-
-**Wet**
-
-Hail, rain, thunderhead, storm, drizzle, hazy, snowflakes.
-
-**Other**
-
-Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
+- Cloudy, windy, breezy, mild, clear, overcast, foggy, dry.
 
 
 

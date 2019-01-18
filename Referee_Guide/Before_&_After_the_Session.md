@@ -8,18 +8,12 @@
 
 ## Post-game procedure
 
-Collect session notes from note-taker.
-
 Ask questions:
-3. What was the best accomplishment?
+1. What was the best accomplishment?
+2. What do you want to accomplish next?
+3. What would improve the game?
 
-4. What do you want to accomplish next?
-5. What was the best shenanigan?
+Note-taker reads notes aloud. Ask if anything should be added.
 
-6. What did you enjoy most?
-
-7. What can I do better?
-
-
-
+Collect session notes from note-taker.
 

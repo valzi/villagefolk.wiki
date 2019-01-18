@@ -6,38 +6,21 @@ You were great at something normal once, but you burned some bridges and accrued
 
 ## Template
 
-**A: Desperate, Determined, Expert**
+**A: Desperate, Determined, Expert, Coward**
 
-## **Desperate**
+## Desperate
 
-+1 to all attributes.
++1 to one attribute of choice at character generation.
 
-## **Determined**
+## Determined
 
-Gain +1 to highest attribute and +1 to lowest attribute upon gaining a level. When attributes are tied, player chooses. Each Attribute may reach a maximum of 18. 
+Gain +1 to highest or lowest attribute (your choice) upon gaining a level. Each Attribute may reach a maximum of 18. 
 
-## **Expert**
+## Expert
 
 You are an absolute expert at your random failed profession. You often bypass related rolls. When you don't, you roll with a Boon.
 
+## Coward 
 
+Your HD are d8s instead of d6s.
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 

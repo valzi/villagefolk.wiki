@@ -176,7 +176,7 @@ You pierce a creature with a sharp object and draw all of the venom out, which t
 
 **R:** 50', within sight **T:** [sum] small objects **D:** Instant  
 
-Target teleports to your hand if unattended. If held, counts as three objects and target can make an easy Save.
+Target teleports to your hand if unattended. If held, one object counts as three objects and target can attempt a Save.
 
 ### Gate Sail
 
