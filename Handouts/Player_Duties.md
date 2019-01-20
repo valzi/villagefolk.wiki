@@ -9,12 +9,12 @@ Write these on index cards and randomly assign them to players. Then rotate role
 - Ensures the party quickly makes decisions and moves forward.
 - Relays party decisions to Referee so the Referee can take notes and prepare while the party schemes.
 
-**Mapper** Gains XP from sale of maps as treasure. (Valued for clarity, detail, aesthetic.)
+**Mapper** - Gains XP from sale of maps as treasure. (Valued for clarity, detail, aesthetic.)
 
 - Notes world details, especially adventure locations. A flowchart is often enough. 
 - These maps can often be sold/traded as valuable information to an interested party. Half XP will be gained from the sale and split among all party members.
 
-**Note-Taker** Gains 50 XP when a question can only be answered by notes.
+**Note-Taker** - Gains 50 XP when a question can only be answered by notes.
 
 - Writes a session log. This is usually just bullet points, though some organization can help.
 
