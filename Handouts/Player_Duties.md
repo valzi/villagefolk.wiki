@@ -12,7 +12,6 @@ Write these on index cards and randomly assign them to players. Then rotate role
 **Mapper** - Gains XP from sale of maps as treasure. (Valued for clarity, detail, aesthetic.)
 
 - Notes world details, especially adventure locations. A flowchart is often enough. 
-- These maps can often be sold/traded as valuable information to an interested party. Half XP will be gained from the sale and split among all party members.
 
 **Note-Taker** - Gains 50 XP when a question can only be answered by notes.
 
