@@ -2,6 +2,11 @@
 
 A Combat Round is about 6 seconds long.
 
+## Procedure
+
+1. Check initiative. (1d6. Each enemy type rolls together.) 
+2. Characters declare and resolve actions in order of lowest Initiative to highest.
+
 ## Combat Actions
 
 A character may take 2 actions per combat round. One of them is usually spent on movement.
@@ -22,7 +27,7 @@ To make an **Attack**, check [ATK - Enemy Defense Bonus.] If a successful attack
 
 ## Initiative
 
-Each character and each group of enemies rolls 1d6 at the beginning of each combat round to determine Initiative
+Each character and each group of enemies rolls 1d6 at the beginning of each combat round to determine Initiative. 
 
 Characters act individually in order of lowest Initiative roll result to highest. Characters act simultaneously on a tie. 
 

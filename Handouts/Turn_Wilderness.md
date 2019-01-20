@@ -13,25 +13,21 @@
 ### Travel Procedure
 
 1. The party determines where to travel.
-
 2. The Referee follows the Getting Lost procedure.
-
 3. The party rolls the Wilderness Encounter Die.
-
 4. The Referee describes the entered hex.
 
 ### Resting in the Wilderness
 
-1. Follow the Getting Lost procedure again. If successful, the party will know whether they are on track or lost.
-2. Roll the Wilderness Encounter Die.
-3. Gain the normal benefits of a Rest.
+1. Roll the Wilderness Encounter Die.
+2. Gain the normal benefits of a Rest.
+3. Follow the Getting Lost procedure again. If successful, the party will know whether they are on track or lost.
 
 ## Travel
 
-- Travel or explore **4 hexes per day**, walking a total of 12 hours.
+Travel or explore **4 hexes per day**, walking a total of 12 hours.
 
 - When a hex is **explored**, the Referee must reveal a hidden feature, if it exists.
-
 - **Rough terrain** (forest, desert, hill) counts as 2 hexes.
 - **Rougher terrain** (jungle, mountain, swamp) counts as 3 hexes.
 

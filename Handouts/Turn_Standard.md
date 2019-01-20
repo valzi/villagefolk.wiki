@@ -2,6 +2,8 @@
 
 A **Standard Turn** (about ten minutes) is used in dungeons, cities, buildings, and so forth.
 
+## Procedure
+
 2. Each PC describes their actions for one turn.
 3. The Referee describes the results.
 4. If in an Adventure Location, roll the Adventure Location Encounter Die.

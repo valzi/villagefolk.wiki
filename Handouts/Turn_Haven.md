@@ -1,6 +1,6 @@
 # Haven Turn
 
-A **Haven Turn** (2 weeks) may be spent on one action per player. A Haven Turn may only be taken at the end of a session.
+A **Haven Turn** (2 weeks) may only be taken at the end of a session.
 
 ## Procedure
 

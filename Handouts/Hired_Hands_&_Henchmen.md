@@ -28,14 +28,6 @@ Random Profession + associated gear and dagger, club, or other minor implement o
 - Henchmen require one half-share of the party's loot and XP.
 - Henchmen obey fair orders and act at the same time as their employer (a single PC.) They are bound to their employer and will not leave in order to complete long-term orders.
 
-### Henchmen Morale
-
-- Check Morale when the situation becomes nigh-intolerable. (Participating equally in a fight does not require a Morale check.) 
-
-- Check Morale at the completion of an adventure (such as a return from a dungeon). Any failed Morale check results in abandoning the party, never to risk their employment again, at least not without very special circumstances. 
-
-- After a Henchman has passed two Morale checks, they do not make any more unless mistreated/misused.
-
 
 > Note About Half Shares
 

@@ -8,6 +8,21 @@ The party shares XP for being the first party in the campaign to see each
 - village: d3 X100 XP
 - major, interesting hex feature: D4x100 XP
 
+Or use this from Neoclassical Geek Revival:
+
+| XP      | Destination            |
+| ------- | ---------------------- |
+| 50      | Local curiosity        |
+| 150     | Uncommon               |
+| 500     | Rarely visited         |
+| 1,500   | Unseen for years       |
+| 5,000   | Unseen for generations |
+| 15,000  | Legend                 |
+| 50,000  | Fable                  |
+| 150,000 | Myth                   |
+
+
+
 ## Alternative Experience Point Systems
 
 Use *one* of these to *replace* the standard XP-for-treasure system.
@@ -15,6 +30,10 @@ Use *one* of these to *replace* the standard XP-for-treasure system.
 ### Wilderness Exploration
 
 1D6 x 50 XP for each newly discovered wilderness location. Extra for major locations, as listed above.
+
+
+
+
 
 ### Dungeon Exploration
 
