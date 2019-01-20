@@ -4,7 +4,7 @@ Write these on index cards and randomly assign them to players. Then rotate role
 
 - 
 
-**Caller** - 100 bonus XP at end of session.
+**Caller** - Gain 100 XP at end of session.
 
 - Ensures the party quickly makes decisions and moves forward.
 - Relays party decisions to Referee so the Referee can take notes and prepare while the party schemes.
@@ -18,7 +18,7 @@ Write these on index cards and randomly assign them to players. Then rotate role
 
 - Writes a session log. This is usually just bullet points, though some organization can help.
 
-**Quartermaster** - 100 bonus XP at end of session.
+**Quartermaster** - Gain 100 XP at end of session.
 
 - Tracks consumables. Food, water, torches, pack animals.
 - Tracks damage applied to enemies and other NPCs.
