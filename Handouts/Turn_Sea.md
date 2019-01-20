@@ -192,7 +192,7 @@ Marines are fighters who wear leather armor.
 
 The ramming ship takes one 1d6 damage while the rammed ship sustains half the rammer’s HD (rounded down) damage.
 
-## Supply Table
+## Damage Table
 
 Roll on this table when a ship is badly damaged or after a long voyage. Repairs usually require an anchorage.
 
@@ -209,6 +209,3 @@ Roll on this table when a ship is badly damaged or after a long voyage. Repairs 
 | 9    | Out of fresh water. Unless it rains, lose 1d6 Crew HP each day after 3 days. Everyone dead by 6 days. |
 | 10   | Fire! If everything is going well, noticed immediately. Otherwise in 1d20 rounds. |
 
-
-
-## Sea Encounter Table
