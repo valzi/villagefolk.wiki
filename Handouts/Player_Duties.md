@@ -9,7 +9,7 @@ Write these on index cards and randomly assign them to players. Then rotate role
 - Ensures the party quickly makes decisions and moves forward.
 - Relays party decisions to Referee so the Referee can take notes and prepare while the party schemes.
 
-**Mapper** Gains XP from sale of maps.
+**Mapper** Gains XP from sale of maps as treasure. (Valued for clarity, detail, aesthetic.)
 
 - Takes notes to describe the world, especially adventure locations. A flowchart is often enough. 
 - These notes can often be sold/traded as valuable information to an interested party. Half XP will be gained from the sale and split among all party members.
