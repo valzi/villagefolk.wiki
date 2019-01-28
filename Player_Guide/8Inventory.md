@@ -2,13 +2,43 @@
 
 ## Inventory Slots
 
-Without a pack, a character has only 3 Inventory Slots. 
+Without a pack, a character has only 3 Inventory Slots.
 
-Most items use 1 Slot each.
+## Normal Items
+
+Normal items use 1 Slot each.
+
+## Insignificant Items
+
+Insignificant items use no slots. These are the *only* insignificant items:
+
+- under 1000 coins
+- jewelry (if worn)
+- normal clothing (if worn)
+- The first water flask
+- insignificant personal items (like handkerchiefs)
+
+## Bundle-able Items
+
+Unless noted otherwise, bundles can contain up to 3 of an item.
+
+These are the only items that may be bundled:
+
+- torches
+- candles
+- thrown weapons (throwing knives, javelins, throwing axes)
+- 12 iron spikes & mallet
+- Large Items
+
+Large or heavy items require more than one slot. Example: Plate armor.
+
+## Bulky Items
+
+Bulky Items such as statue chunks, rolled up carpets, or furniture will take up multiple slots and immediately cause a Bane to all rolls regardless of remaining empty slots.
 
 ## Encumbrance
 
-You may carry up to two items beyond the number of inventory slots you have. This causes encumbrance.
+You may use 2 Slots beyond the number granted on your character sheet. Doing so causes encumbrance.
 
 When you are encumbered:
 * You always lose initiative.
@@ -24,18 +54,6 @@ Outside of combat, you may place an asterisk next to one item which you can plac
 ## Fast access
 
 The first three slots may be instantly accessed without searching the character's pack. If an item is in hand, it's in one of the first three slots. The remaining item is worn.
-
-## Insignificant Items
-
-Insignificant items use no slots. Examples: subtle pieces of jewelry, coins (up to 100, then one slot per 100.)
-
-## Small Items
-
-Small items of the same kind may be bundled (3 scrolls, 3 bottles, 3 torches, 6 candles) into 1 Slot.
-
-## Bulky Items
-
-Bulky Items such as statue chunks, rolled up carpets, or furniture will take up multiple slots and immediately cause a Bane to all rolls regardless of remaining empty slots.
 
 
 

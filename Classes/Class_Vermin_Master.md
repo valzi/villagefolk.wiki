@@ -1,5 +1,22 @@
 # Class: Vermin Master
 
+
+* HD: 1D6. 
+
+**Best Attribute Score**
+
+* 6 or less: 
+
+* 7-14: 
+
+* 15 or more: 
+
+**Grit**
+
+1. 
+
+## Abilities
+
 For every Vermin Master template you have, you can call five vermin per day. Each vermin has Grit 1, Defense 0, Movement 5.
 
 Starting Equipment: 

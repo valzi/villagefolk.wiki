@@ -1,5 +1,22 @@
 ﻿# Wizard
 
+
+* HD: 1D6. 
+
+**Best Attribute Score**
+
+* 6 or less: 
+
+* 7-14: 
+
+* 15 or more: 
+
+**Grit**
+
+1. 
+
+## Abilities
+
 When you first gain a Wizard template, you must choose a school. You cannot change schools later.
 
 As you level, you will gain spells from your school’s spell list. You can learn and cast spells from outside your school by other methods.

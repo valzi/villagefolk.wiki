@@ -1,6 +1,6 @@
 # Conditions
 
-**Fatigue, Soaked, Cold, Overheated, Starvation, Famishment, and Thirst** use 1 Inventory slot each.
+**Fatigue, Soaked, Cold, Overheated, Starvation, Famishment, and Thirst** use 1 Inventory slot each and each applies 1 Bane to all rolls.
 
 ## **Fatigue**
 
@@ -16,7 +16,9 @@ A long rest removes 1 Fatigue.
 
 Whenever Fatigue is gained, halve Grit, rounding down.
 
-Fatigue applies a Bane to all rolls. (this effect does not stack.) A night's rest only removes one Fatigue.
+A night's rest only removes one Fatigue. 
+
+Multiple Fatigues do not cause multiple Banes. 
 
 ## **Soaked**
 
@@ -24,9 +26,10 @@ Soaked is caused by being very wet. Soaked thing may not be lit on fire.
 
 ## **Cold**
 
-Cold is caused by exposure to a very cold environment.
+Cold is caused by exposure to a very cold environment. Winter clothes prevent Cold (until they become wet.)
 
 ## **Overheated**
+
 Overheated is caused by exposure to a very hot environment.
 
 ## **Famished**

@@ -1,70 +1,53 @@
 # Martial Class: Blackguard
 
-You get **+3 Naked Grit** (see below) for every Blackguard template you possess.
+* HD: 1D6. 
+
+**Best Attribute Score**
+
+* 6 or less: 
+
+* 7-14: 
+
+* 15 or more: 
+
+**Grit**
+
+1. 
+
+## Abilities
 
 **Starting Equipment**: battleaxe, ugly scars
 
-## Templates
+1.
+Anytime you take damage in combat you enter a rage. 
 
-**A Rage, Demoralizing**
+While in a rage, you:
+- have +1 Attack, +1 Damage, and are immune to pain and fear.
 
-**B Feat of Strength**
+- cannot use ranged weapons. 
 
-**C Wicked**
+- cannot do anything defensive, curative, tactical, or cooperative. All you can do is attempt to kill things. 
 
-**D Cleave, Double Rage**
+- cannot stop fighting until you kill, subdue, or drive off all enemies. If one of your allies has injured you during this fight, they count as an enemy.
 
-## Naked Grit
+- you can will yourself to stop raging with a 1-in-6 chance of success, once per round. 
 
-This increases your maximum Grit, but only if you are unarmored. (Shields don't count as armor.) 
+2.
+- +3 Naked Grit. Naked Grit is added to maximum Grit when unarmored. (Shields don't count as armor.)
+- Enemies who have Morale lower than 12 gain a penalty to their Morale rolls equal to your level-1.
 
-## Rage
+3.
+- +3 Naked Grit.
+- Reroll a Strength check once per day.
 
-Anytime you take damage in combat you enter a rage. While in a rage, you have +1 Attack, +1 Damage, and are immune to pain and fear.
+4.
+- +3 Naked Grit.
+- Your ATK score is two points higher when attacking a target who is at least 2 HD fewer than your level.
 
-While in a rage, you cannot do anything defensive, curative, tactical, or cooperative. All you can do is attempt to kill things. 
+5.
+- +3 Naked Grit.
+- While raging, you have +2 Damage and +2 Attack. 
 
-You cannot stop fighting until you kill, subdue, or drive off all enemies. If one of your allies has injured you this fight, they count as an enemy.
+6.
+- You may attempt to stop raging with a 3-in-6 chance, once per round. 
 
-Alternatively, you can will yourself to stop raging with a 1-in-6 chance of success, once per round. 
-
-## **Demoralizing**
-
-Enemies who have a morale score of anything lower than 12 gain a penalty to their morale rolls equal to the number of Blackguard templates you possess.
-
-## **Feat of Strength**
-
-Your Strength score is 20 for 1 round, once per day.
-
-## **Wicked**
-
-Your ATK score is two points higher when attacking a target who has HD less than or equal to your level -2.
-
-## **Cleave**
-Whenever you reduce a creature to 0 Grit with an attack, you can make another attack with the same weapon against another creature in range.
-
-## **Double Rage**
-
-While in a rage, you now have +2 Attack, +2 Damage, and are immune to pain and fear.
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 

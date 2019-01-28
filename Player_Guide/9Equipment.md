@@ -110,17 +110,17 @@ Specialist Kits (alchemist’s kits, doctor’s bags, thief's tools and engineer
 
 | Item      | Cost |            |
 | --------- | ---- | ---------- |
-| Candle    | 1    | 6 per slot |
+| Candle    | 1    | 3 per slot |
 | Lantern   | 30   | 1 per slot |
 | Lamp Oil  | 5    | 1 per slot |
 | Tinderbox | 10   | 1 per slot |
-| Torch     | 1    | 4 per slot |
+| Torch     | 1    | 3 per slot |
 
 A Light Source depletes according to *Encounter Die* rolls and illuminates an area.
 
-**Candle**: 20' dim light. 6 per 1 slot. May be worn on a hat brim.
+**Candle**: 20' dim light. May be worn on a hat brim.
 
-**Lantern**: 40' bright light. 1 per slot. 1D3 fire damage if thrown. 1D6 damage on the second round. An oil flask refills a lantern and requires 1 slot.
+**Lantern**: 40' bright light. 1D3 fire damage if thrown. 1D6 damage on the second round. An oil flask refills a lantern and requires 1 slot.
 
 **Oil** is stored in the lantern. It may be thrown to start a fire. If it's worn instead of held, critical defense failures will light the wearer on fire.
 
@@ -315,7 +315,7 @@ Melee weapons cause 1D6 Damage + the player's Melee Damage score.
 | **Halberd**                           | Reach, Heavy            |      |
 | **War Hammer, Maul**                  | Crushing, Heavy         |      |
 | **Long Sword**                        | Deadly, Heavy |      |
-| **Battle Axe**                        | Overpowering, Heavy     |      |
+| **Battle Axe**                        | follow-through, Heavy   |      |
 
 ### Ranged Weapons
 

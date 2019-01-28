@@ -1,5 +1,22 @@
 # Class: Philosopher
 
+
+* HD: 1D6. 
+
+**Best Attribute Score**
+
+* 6 or less: 
+
+* 7-14: 
+
+* 15 or more: 
+
+**Grit**
+
+1. 
+
+## Abilities
+
 You gain +2 to Save vs Fear for each Philosopher template you possess.
 
 Starting Equipment: 3 books (any subjects), ink, quill, paper

@@ -11,7 +11,7 @@ Muscle. Physical power.
 | **STR**             | 6-       | 7-14   | 15+      |
 | ------------------- | -------- | ------ | -------- |
 | **Melee Damage**    | Weapon-1 | Weapon | Weapon+1 |
-| **Inventory Slots** | 8        | 10     | 12       |
+| **Inventory Slots** | 10       | 11     | 12       |
 
 ## Dexterity (DEX)
 

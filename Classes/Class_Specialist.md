@@ -1,5 +1,22 @@
 # Class: Specialist
 
+
+* HD: 1D6. 
+
+**Best Attribute Score**
+
+* 6 or less: 
+
+* 7-14: 
+
+* 15 or more: 
+
+**Grit**
+
+1. 
+
+## Abilities
+
 Starting Equipment: leather armor, lockpicks, dagger
 
 You gain +1 Stealth for each *Specialist Art* you possess.
