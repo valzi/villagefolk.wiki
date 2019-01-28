@@ -1,14 +1,7 @@
 # Martial Class: Blackguard
 
-* HD: 1D6. 
-
-**Best Attribute Score**
-
-* 6 or less: 
-
-* 7-14: 
-
-* 15 or more: 
+* HD: 1D6.
+* Starting Equipment: battleaxe, ugly scars
 
 **Grit**
 
@@ -16,21 +9,15 @@
 
 ## Abilities
 
-**Starting Equipment**: battleaxe, ugly scars
-
 1.
-Anytime you take damage in combat you enter a rage. 
+Anytime you take damage in combat you enter a rage and cannot stop fighting until you kill, subdue, or drive off all enemies. (If one of your allies has injured you during this fight, they count as an enemy.)
 
 While in a rage, you:
 - have +1 Attack, +1 Damage, and are immune to pain and fear.
-
 - cannot use ranged weapons. 
-
 - cannot do anything defensive, curative, tactical, or cooperative. All you can do is attempt to kill things. 
-
-- cannot stop fighting until you kill, subdue, or drive off all enemies. If one of your allies has injured you during this fight, they count as an enemy.
-
 - you can will yourself to stop raging with a 1-in-6 chance of success, once per round. 
+- roll 1d12 for damage instead of 1d6 when at 0 Grit.
 
 2.
 - +3 Naked Grit. Naked Grit is added to maximum Grit when unarmored. (Shields don't count as armor.)

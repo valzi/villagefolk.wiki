@@ -3,14 +3,6 @@
 
 * HD: 1D6. 
 
-**Best Attribute Score**
-
-* 6 or less: 
-
-* 7-14: 
-
-* 15 or more: 
-
 **Grit**
 
 1. 

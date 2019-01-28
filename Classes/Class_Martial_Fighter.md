@@ -2,22 +2,13 @@
 
 * HD: 1d6+1.
 
-**Strength Score**
-
-* 6 or less: 1-slot weapon.
-
-* 7-14: 2-slot weapon.
-
-* 15 or more: 3-slot weapon.
-
-**Grit**
-
-1. Chain armor and shield.
-2. Chain armor.
-3. Leather armor and shield.
-4. Leather armor.
-5. Brass knuckles.
-6. Fishing rod. Drunk folk tend to resent you.
+| Grit |                                               |
+| ---- | --------------------------------------------- |
+| 1    | Melee weapon that uses up to 3 slots. Shield. |
+| 2    | Melee weapon that uses up to 3 slots.         |
+| 3-4  | Melee weapon that uses up to 2 slots.         |
+| 5    | Melee weapon that uses up to 1 slots.         |
+| 6    | A second trinket.                             |
 
 ## Abilities
 
@@ -34,6 +25,7 @@
 * You get a Boon whenever rolling a combat maneuver.
 
 **Level 4**
+
 * Once per combat, succeed at a failed Defense or Attack roll.
 
 **Level 5**

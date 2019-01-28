@@ -6,82 +6,81 @@
 
 ## Tools & Gear
 
-| Item                                        | SP   | Note               |
-| ------------------------------------------- | ---- | ------------------ |
-| Air Bladder                                 | 5    |                    |
-| Bear Trap                                   | 20   |                    |
-| Backpack                                    | 10   |                    |
-| Bedroll                                     | 10   |                    |
-| Bell, small                                 | 20   |                    |
-| Bellows                                     | 10   |                    |
-| Black Grease                                | 1    |                    |
-| Block and Tackle                            | 30   |                    |
-| Book (Blank)                                | 300  |                    |
-| Book (Reading)                              | 600  |                    |
-| Bottle/Vial (8 oz), bag of 3                | 1    |                    |
-| Brush                                       | 5    |                    |
-| Bucket                                      | 5    |                    |
-| Caltrops (bag)                              | 10   |                    |
-| Case, Leather for Scroll/Map                | 50   |                    |
-| Case, Leather, Waterproofed, for Scroll/Map | 70   |                    |
-| Playing cards                               | 3    |                    |
-| Chain (10 ft)                               | 40   |                    |
-| Chalk, bag of 10                            | 1    |                    |
-| Chisel                                      | 5    |                    |
-| Compass                                     | 30   |                    |
-| Cookpots                                    | 10   |                    |
-| Cowbell                                     | 2    |                    |
-| Crowbar                                     | 10   |                    |
-| Drill                                       | 10   |                    |
-| Face Paint/Makeup                           | 10   |                    |
-| Fishing Rod/Tackle                          | 10   |                    |
-| Glass Marbles (bag)                         | 5    |                    |
-| Glue (bottle)                               | 1    |                    |
-| Grappling Hook                              | 10   |                    |
-| Hammer                                      | 10   |                    |
-| Horn                                        | 10   |                    |
-| Hourglass                                   | 300  |                    |
-| Incense (packet)                            | 10   |                    |
-| Iron Tongs                                  | 10   |                    |
-| Ladder (10')                                | 10   | Bulky              |
-| Ladder, Folding (10')                       | 50   |                    |
-| Large Sponge                                | 5    |                    |
-| Lasso                                       |      |                    |
-| Lens                                        | 100  |                    |
-| Manacles                                    | 10   |                    |
-| Metal File                                  | 5    |                    |
-| Mirror (small, silver)                      | 200  |                    |
-| Musical Instrument                          | 200  |                    |
-| Nails, bag of 12                            | 5    |                    |
-| Net                                         | 10   |                    |
-| Oilskin Bag                                 | 5    |                    |
-| Oilskin Trousers                            | 10   |                    |
-| Padlock and Key                             | 20   |                    |
-| Perfume                                     | 50   |                    |
-| Pick                                        | 10   |                    |
-| Pole (10')                                  | -    | Bulky              |
-| Pole (10'), Collapsible                     | 250  |                    |
-| Quill and Ink                               | 1    |                    |
-| Rope, Hemp (50')                            | 10   | Bulky              |
-| Rope, Silk (50')                            | 250  |                    |
-| Sack                                        | 1    |                    |
-| Saw                                         | 10   |                    |
-| Shovel                                      | 10   |                    |
-| Soap                                        | 1    |                    |
-| Spike (iron)                                | 5    |                    |
-| Spiked boots                                | 5    |                    |
-| Spyglass                                    | 1000 |                    |
-| Tar (Pot)                                   | 10   |                    |
-| Tent (3 man)                                | 100  |                    |
-| Tent (personal)                             | 50   |                    |
-| Thief's tools                               | 200  |                    |
-| Tongs                                       | 10   |                    |
-| Trowel                                      | 10   |                    |
-| Twine (300')                                | 5    |                    |
-| Waterskin                                   | 5    | 0 Slots when empty |
-| Whip, 3', 1 DMG                             | 10   |                    |
-| Whistle                                     | 5    |                    |
-| Whistle, Bird                               | 20   |                    |
+| Item                                        | SP   | Note                                             |
+| ------------------------------------------- | ---- | ------------------------------------------------ |
+| Air Bladder                                 | 5    |                                                  |
+| Bear Trap                                   | 20   |                                                  |
+| Backpack                                    | 10   |                                                  |
+| Bedroll                                     | 10   |                                                  |
+| Bell, small                                 | 20   |                                                  |
+| Bellows                                     | 10   |                                                  |
+| Black Grease                                | 1    |                                                  |
+| Block and Tackle                            | 30   |                                                  |
+| Book (Blank)                                | 300  |                                                  |
+| Book (Reading)                              | 600  |                                                  |
+| Bottle/Vial (8 oz), bag of 3                | 1    |                                                  |
+| Brush                                       | 5    |                                                  |
+| Bucket                                      | 5    |                                                  |
+| Caltrops (bag)                              | 10   |                                                  |
+| Case, Leather for Scroll/Map                | 50   |                                                  |
+| Case, Leather, Waterproofed, for Scroll/Map | 70   |                                                  |
+| Playing cards                               | 3    |                                                  |
+| Chain (10 ft)                               | 40   |                                                  |
+| Chalk, bag of 10                            | 1    |                                                  |
+| Chisel                                      | 5    |                                                  |
+| Compass                                     | 30   |                                                  |
+| Cookpots                                    | 10   |                                                  |
+| Cowbell                                     | 2    |                                                  |
+| Crowbar                                     | 10   |                                                  |
+| Drill                                       | 10   |                                                  |
+| Face Paint/Makeup                           | 10   |                                                  |
+| Fishing Rod/Tackle                          | 10   |                                                  |
+| Glass Marbles (bag)                         | 5    |                                                  |
+| Glue (bottle)                               | 1    |                                                  |
+| Grappling Hook                              | 10   |                                                  |
+| Hammer                                      | 10   |                                                  |
+| Horn                                        | 10   |                                                  |
+| Hourglass                                   | 300  |                                                  |
+| Incense (packet)                            | 10   |                                                  |
+| Ladder (10')                                | 10   | Bulky                                            |
+| Ladder, Folding (10')                       | 50   |                                                  |
+| Large Sponge                                | 5    |                                                  |
+| Lasso                                       |      |                                                  |
+| Lens                                        | 100  |                                                  |
+| Manacles                                    | 10   |                                                  |
+| Metal File                                  | 5    |                                                  |
+| Mirror (small, silver)                      | 200  |                                                  |
+| Musical Instrument                          | 200  |                                                  |
+| Nails, bag of 12                            | 5    |                                                  |
+| Net                                         | 10   |                                                  |
+| Oilskin Bag                                 | 5    |                                                  |
+| Oilskin Trousers                            | 10   |                                                  |
+| Padlock and Key                             | 20   |                                                  |
+| Perfume                                     | 50   |                                                  |
+| Pick                                        | 10   |                                                  |
+| Pole (10')                                  | -    | Bulky                                            |
+| Pole (10'), Collapsible                     | 250  |                                                  |
+| Quill and Ink                               | 1    |                                                  |
+| Rope, Hemp (50')                            | 10   | Bulky                                            |
+| Rope, Silk (50')                            | 250  |                                                  |
+| Sack                                        | 1    |                                                  |
+| Saw                                         | 10   |                                                  |
+| Shovel                                      | 10   |                                                  |
+| Soap                                        | 1    |                                                  |
+| Spike (iron)                                | 5    |                                                  |
+| Spiked boots                                | 5    |                                                  |
+| Spyglass                                    | 1000 |                                                  |
+| Tar (Pot)                                   | 10   |                                                  |
+| Tent (3 man)                                | 100  |                                                  |
+| Tent (personal)                             | 50   |                                                  |
+| Thief's tools                               | 200  |                                                  |
+| Tongs                                       | 10   |                                                  |
+| Trowel                                      | 10   |                                                  |
+| Twine (300')                                | 5    |                                                  |
+| Waterskin                                   | 5    | First one uses 0 slots. Also, 0 Slots when empty |
+| Whip, 3', 1 DMG                             | 10   |                                                  |
+| Whistle                                     | 5    |                                                  |
+| Whistle, Bird                               | 20   |                                                  |
 
 A **spade** can dig a six cubic foot hole in an hour.
 
@@ -168,19 +167,19 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 
 ## Animals
 
-| Chicken                | 1      |
-| ---------------------- | ------ |
-| Cow                    | 100    |
-| Dog, hunting           | 50     |
-| Dog, small but vicious | 20     |
-| Donkey/Pack Horse      | 300    |
-| Goat                   | 10     |
-| Hawk                   | 1000   |
-| Horse, riding          | 1000   |
-| Horse, war             | 10,000 |
-| Ox                     | 300    |
-| Pig                    | 30     |
-| Sheep                  | 15     |
+| Chicken           | 1      |
+| ----------------- | ------ |
+| Cow               | 100    |
+| Dog, hunting      | 50     |
+| Dog, small        | 20     |
+| Donkey/Pack Horse | 300    |
+| Goat              | 10     |
+| Hawk              | 1000   |
+| Horse, riding     | 1000   |
+| Horse, war        | 10,000 |
+| Ox                | 300    |
+| Pig               | 30     |
+| Sheep             | 15     |
 
 ## Lodging
 
@@ -232,7 +231,6 @@ Unless stated otherwise, characters set lanterns and torches down when starting 
 | ----------------- | -------- |
 | Guard, stationary | 30/month |
 | Driver            | 3/mile   |
-|                   |          |
 
 ### Mercenaries
 
@@ -289,7 +287,7 @@ Armor beyond light is usually funded or partially funded by a faction and marked
 
 **Dual Wielding**
 
-Each round when Dual Wielding, choose which weapon you attack with and obtain the defensive benefit of a reactive or close weapon.
+Each round when Dual Wielding, choose which weapon you attack with and obtain the defensive benefit of a [reactive] or [close] weapon.
 
 **Silver** weapons cost 10x the normal price and are Fragile.
 
@@ -300,22 +298,22 @@ Melee weapons cause 1D6 Damage + the player's Melee Damage score.
 | Name                                  | Traits                     | Cost |
 | ------------------------------------- | -------------------------- | ---- |
 | *1 slot, 1 hand*                      |                            | 5    |
-| **Dagger, bagh naka, brass knuckles** | Close                      |      |
+| **Dagger, bagh naka, brass knuckles** | [close]                    |      |
 | **Sickle**                            |                            |      |
-| **Garrote**                           | Close                      |      |
+| **Garrote**                           | [close]               |      |
 | **Staff**                             | +1 DEF                     |      |
-| **Sap**                               | Subdual, Shock             |      |
+| **Sap**                               | [subdual], [shock]         |      |
 | *2 slots, 1 hand*                     |                            | 10   |
-| **Spear**                             | Reach                      |      |
-| **Sword**                             | Finesse                    |      |
-| **Mace**                              | Crushing                   |      |
+| **Spear**                             | [reach]                    |      |
+| **Sword**                             | [finesse]                  |      |
+| **Mace**                              | [crushing]                 |      |
 | **Axe**                               | Cleaving                   |      |
-| **Flail**                             | Entangling                 |      |
+| **Flail**                             | [entangling]               |      |
 | *3 slots, 2 hands*                    |                            | 20   |
-| **Halberd**                           | Reach, Heavy            |      |
-| **War Hammer, Maul**                  | Crushing, Heavy         |      |
-| **Long Sword**                        | Deadly, Heavy |      |
-| **Battle Axe**                        | follow-through, Heavy   |      |
+| **Halberd**                           | [reach], [heavy]        |      |
+| **War Hammer, Maul**                  | [crushing], Heavy       |      |
+| **Long Sword**                        | [deadly], Heavy |      |
+| **Battle Axe**                        | [overpowering], [heavy] |      |
 
 ### Ranged Weapons
 
@@ -323,37 +321,37 @@ On a successful hit, ranged weapons cause 1D6 Damage.
 
 May be shot up to double their range, with a Bane to the ATK roll.
 
-Useless in melee. 
+Useless in melee.
 
 Crossbow note: Reload costs 1 Standard Turn.
 
 | Name                                             | Traits                     | Range | Cost |
 | ------------------------------------------------ | -------------------------- | ----- | ---- |
-| **Bow** (*Heavy*)                 |                            | 60'   | 15   |
-| **Crossbow** *(x2 damage, Heavy)* | Deadly           | 100'  | 60   |
-| **Quiver** *(contains arrows)*                   |                            |       | 15   |
-| **Throwing Knife**, **Tomahawk**                 | Reactive, (Light in Melee) | 20'   | 5    |
+| Bow                 |  | 60'   | 15   |
+| Longbow | [heavy] | 60' | 20 |
+| Crossbow | [heavy] x2 damage | 100'  | 60   |
+| Quiver *(contains arrows)*                   |                            |       | 15   |
+| Throwing Knife**, **Tomahawk                 | [reactive] [thrown] | 20'   | 5    |
+| Barbed net | [reactive] [entangling] [light] No damage | 10' | 15 |
 
 ### **Firearms**
-
-*Deadly*.
 
 Require a powder horn or flask. 
 
 When hit by a firearm, Save or lose your action(s) on the next combat round.
 
-3 rounds to **reload**.
+3 rounds to **reload**..0
 
 > Don't track plentiful **ammo**, only rare stuff. However, if something happens that would deplete/damage a lot of standard ammo at once, roll 1D6: on a 5-6, it's gone. On a 4, there's one shot left. On a 1-3, don't worry about it.
 
 > Consider making ammo charges (combined shot and powder.)
 
-| Name        | Traits                                                       | Range | Cost |
-| ----------- | ------------------------------------------------------------ | ----- | ---- |
-| Blunderbuss | Reactive. Deadly. 1D6 DMG. Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. Success results in half damage. | melee | --   |
-| Derringer   | Reactive. Deadly. Easily hidden.                             | melee | --   |
-| Musket      | 2-handed. Deadly.                                            | 100'  | --   |
-| Pistol      | Reactive. Deadly.                                            | 30'   | --   |
+| Name        | Tags                           | Range | Cost |
+| ----------- | ------------------------------ | ----- | ---- |
+| Blunderbuss | [reactive] [deadly] [accurate] | melee | --   |
+| Derringer   | [reactive] [deadly]            | melee | --   |
+| Musket      | [2-handed] [reactive] [deadly] | 100'  | --   |
+| Pistol      | [reactive] [deadly]            | 30'   | --   |
 
 ### Grenades
 
@@ -371,78 +369,89 @@ Each victim Saves instead of rolling ATK or DEF. Damage: 1D6 twice, keep higher.
 
 ### Ancient Lasers
 
-In most circumstances, a laser weapon will hit a target without making an Attack roll. 
-
-A character may spend an entire round attempting to avoid beams by making a Save. If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so forth.
-
 A cartridge holds 6 shots and uses one inventory slot.
-
-**Deadly**. On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled. After this happens, the cartridge will be depleted.
 
 | Name         | Traits              | Range | Cost |
 | ------------ | ------------------- | ----- | ---- |
-| Laser Pistol | Deadly. 1D6+2 DMG.  | 100'  | --   |
-| Laser Rifle  | Deadly. 1D6+6 DMG. | 100'  | --   |
+| Laser Pistol | [Accurate] [Deadly] 1D6+2 DMG. | 100'  | --   |
+| Laser Rifle  | [Accurate] [Deadly] 1D6+6 DMG. | 100'  | --   |
 
-### Weapon Traits
+### Weapon Tags
 
-**Heavy**
+**[accurate]**
 
-Roll 2D6 and keep the higher result for damage. Crossbows deal 1D6*2 damage.
+* Instead of the attacker rolling ATK or the defender rolling DEF, the defender must Save against Paralysis. (Against a laser, a character must spend an entire round to attempt the save.)
+* If there are multiple attackers, the save is normal versus the first, at -4 versus the second and so on.
 
-A non-martial character wielding a heavy weapon goes last in combat. 
+**[heavy]**
 
-Use 2 slots. 
+- Roll 2D6 and keep the higher result for damage. (Crossbows deal 1D6*2 damage.)
 
-Wielding heavy weapons without training penalizes Initiative by +1. 
+- A non-martial character wielding a heavy weapon goes last in combat.
 
-**Close**
+- Uses 2 slots.
 
-Close weapons automatically hit each round while grappling. They also grant +1 to Attack when in the off-hand. 
+- Wielding [heavy] weapons without training penalizes Initiative by +1.
 
-**Crushing**
 
-Crushing and penetrating weapons can mitigate the protection  provided  by  heavy  armor. When attacking foes in heavy armor these weapons reduce the enemy to a maximum of 5 DEF.
+**[close]**
 
-**Entangling**
+* Can be used while grappling. They also grant +1 to Attack when in the off-hand. 
 
-Grant -1 to Initiative.
+**[crushing]**
 
-**Finesse**
+* When attacking foes in heavy armor, a [crushing] weapon reduces the enemy to a maximum of 5 DEF.
 
-Allow a choice between normal combat, offensive combat (+2 ATK/-2 DEF) and Defensive combat (+2 DEF/-2 ATK.)
+**[deadly]**
 
-**Light**
+* On a Damage roll of 6, roll again and add the damage. This continues until a number that is not 6 is rolled. Now any ammo in the weapon is depleted.
 
-1D6-2 damage. (Minimum of 1.)
+**[entangling]**
 
-**Improvised**
+* Grants -1 to Initiative.
 
-1D6-3 damage. (Minimum of 1.) Hands are *improvised* weapons. 
+**[finesse]**
 
-**Overpowering**
+Allows a choice between 
 
-A killing blow with an overpowering weapon allows an additional attack against a nearby opponent.
+* normal combat
+* offensive combat (+2 ATK/-2 DEF)
+* defensive combat (+2 DEF/-2 ATK)
 
-**Reach**
+**[light]**
 
-Reach weapons can be used from the second rank of combat and may be 'set' to reactively receive a charge, giving up an attack but allowing a reactive attack that does 2x Damage to the first charging attacker.
+Roll 2D6 and keep the lower result for damage.
 
-**Reactive**
+**[Improvised]**
 
-When attacked while wielding a reactive weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
+* Roll 3D6 and keep lowest result for damage. 
+* (Hands are [improvised] weapons.) 
 
-**Shock**
+**[overpowering]**
 
- On a roll of maximum damage, the target falls unconscious. Targets with equal or greater hit dice can make a Saving Throw versus death to avoid being knocked out.
+* A killing blow allows an additional attack against a nearby opponent.
 
-**Subdual**
+**[reach]**
 
-Does disabling (nonfatal) damage.
+* Can be used from the second rank of combat.
+* May be 'set' to give up an attack action but allow a [reactive] attack that does 2x Damage to the first charging attacker.
 
-**Thrown**
+**[reactive]**
 
-*Reactive* and *reach* when thrown. Only 1D6-2 damage in melee. (Minimum of 1.)
+* When attacked while wielding a [reactive] weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
+
+**[shock]**
+
+* On a roll of maximum damage, the target falls unconscious.
+* (Targets with equal or greater hit dice can make a Saving Throw versus death to avoid being knocked out.)
+
+**[subdual]**
+
+* Does disabling (nonfatal) damage.
+
+**[thrown]**
+
+* [Reactive] and [reach] when thrown. [Light] when used as a melee weapon.
 
 ## Complicated Artifacts
 

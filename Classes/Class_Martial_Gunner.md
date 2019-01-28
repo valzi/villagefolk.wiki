@@ -1,23 +1,18 @@
 # Martial Class: Gunner
 
-
 * HD: 1D6. 
 
-**Best Attribute Score**
-
-* 6 or less: 
-
-* 7-14: 
-
-* 15 or more: 
+1 powder horn
 
 **Grit**
-
-1. 
+1. Blunderbuss and pistol and dagger
+2. Blunderbuss and dagger
+3. Blunderbuss and derringer
+4. Blunderbuss
+5. Pistol
+6. Fake pistol
 
 ## Abilities
-
-Starting Equipment:  1 pistol, rifle or blunderbuss, 1 powder horn, dagger 
 
 1.
 - +1 Grit.
