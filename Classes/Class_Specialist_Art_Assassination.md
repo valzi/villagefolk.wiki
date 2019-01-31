@@ -1,71 +1,85 @@
-﻿# Art of Assassination
+# Class: Assassin
 
-You gain the *Read Mood* skill when you take your first *Assassination* template.
+| Grit | Additional items                               |
+| ---- | ---------------------------------------------- |
+| 1    | leather armor, specialist kit, dagger, garrote |
+| 2    | leather armor, specialist kit, dagger          |
+| 3-4  | specialist kit, dagger                         |
+| 5    | specialist kit                                 |
+| 6    | 1 extra trinket                                |
 
-**1: Assassinate, Ambush, Poison**
+Saving throws against devices succeed on a 1-2 on 1D6.
 
-**2: Embarrassing Secret, Paralyzing Poison**
+Trained in (able to use the tags of) the first 2 weapon types you use. (You can veto a weapon type, if needed.)
 
-**3: Infiltration, Draining Poison, Detect Poison, Poison Research**
+Trained in light armor.
 
-Starting Equipment: *see the Thief Class* and a dark brown hood.
+HD: 1d6.
 
-## Assassinate
+## Abilities
 
-For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
+- +1 Stealth
+- *Empathy* skill.
+- For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
+- A party with an assassin is more likely to surprise enemies (3-in-6.)
 
-## Ambush
+**Level 2**
 
-A party with an assassin is more likely to surprise enemies (3 in 6)
+* +1 Stealth
 
-## Poison
+- Spend 25 SP of common ingredients and one day to create a single-use vial of poison that deals 1D6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+  
 
-Using 25 SP of common ingredients and one day, you can create a single-use vial of poison that deals 1D6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+  **Any Poison** allows a save to avoid the effect and usually work only on living creatures approximately human-sized or less.
 
-**Any Poison** allows a save to avoid the effect and usually work only on living creatures approximately human-sized or less.
+  
 
-**Applying any poison to a weapon** requires a poison kit, a Standard Turn, and a 2-in-6 check to see if the poison is used up. Each time the Assassin hits with a poisoned weapon, another 2-in-6 check should be made to see if the poison application has worn off.
+  **Applying any poison to a weapon** requires a poison kit, a Standard Turn, and a 2-in-6 check to see if the poison is used up. Each time the Assassin hits with a poisoned weapon, another 2-in-6 check should be made to see if the poison application has worn off.
 
-**Poison may also be extracted from a poisonous slain creature** with a successful 2-in-6 check and one day. 
+  **Poison may also be extracted from a poisonous slain creature** with a successful 2-in-6 check and one day.
 
-## Embarrassing Secret
+**Level 3**
 
-Once per session, recall learning of an embarrassing secret about an NPC. The Referee will describe it to you.
+* +1 Stealth
 
-## Paralyzing Poison
+* Paralyzing Poison
+  Using 40 sp of ingredients purchased from criminal contacts and one day, you can create paralyzing poison, which paralyzes targets for 1D6 minutes on a failed Save. New Save per Standard Turn.
 
-Using 40 sp of ingredients purchased from criminal contacts and one day, you can create paralyzing poison, which paralyzes targets for 1D6 minutes on a failed Save. New Save per Standard Turn.
+**Level 4**
 
-## Infiltration
+* +1 Stealth
 
-You may declare that you are leaving the area then later declare yourself to have been one of the minor NPCs present all along, friend or enemy. You can also just walk back in undisguised.
+* Draining Poison
+  Roll 1D4 to learn which 2 ability scores your poisons can drain.
 
-## Draining Poison
 
-Roll 1D4 to learn which 2 ability scores your poisons can drain.
+  1\.STR 2. DEX 3. CON 4. INT
 
-1\.STR 2. DEX 3. CON 4. INT
 
-Using 80 sp of ingredients purchased from criminal contacts and one day, you can create draining poison which deals 2D6 damage to whichever ability score you choose (from the two options that you have) for 1D6 hours.
+  Using 80 sp of ingredients purchased from criminal contacts and one day, you can create draining poison which deals 2D6 damage to whichever ability score you choose (from the two options that you have) for 1D6 hours.
 
-## Recognize Poison
+**Level 5**
 
-May recognize common, detectable poisons on a successful INT roll.
+- An Assassin may spend a Haven Turn and 1000 SP to randomly research a new poison type from the list below. A Haven Turn and 2000 SP allow a choice rather than a roll.
 
-## Poison Research
+  Poisons:
 
-An Assassin may spend a Haven Turn and 1000 SP to randomly research a new poison type from the list below. A Haven Turn and 2000 SP allow a choice rather than a roll.
+  1. *Anticoagulant*: if further wounded, takes 1d6 bleed damage per round (save ends)
+  2. *Blindness*: target is struck blind (new save allowed 1/day)
+  3. *Debilitation*: -2 physical penalty, +1 damage from any attacks
+  4. *Delirium*: unable to focus, hallucinations, actions have random targets
+  5. *Doom*: death after one exploration turn
+  6. *Mage-bane*: unable to cast spells (new save allowed 1/day)
+  7. *Sleep*: slumber for 8 hours (new save allowed if damaged)
+  8. *Suggestion*: groggy, will obey general commands
 
-Poisons:
+**Level 6**
 
-1. *Anticoagulant*: if further wounded, takes 1d6 bleed damage per round (save ends)
-2. *Blindness*: target is struck blind (new save allowed 1/day)
-3. *Debilitation*: -2 physical penalty, +1 damage from any attacks
-4. *Delirium*: unable to focus, hallucinations, actions have random targets
-5. *Doom*: death after one exploration turn
-6. *Mage-bane*: unable to cast spells (new save allowed 1/day)
-7. *Sleep*: slumber for 8 hours (new save allowed if damaged)
-8. *Suggestion*: groggy, will obey general commands
+- You can recognize even rare poisons (this may require a successful INT Check.)
+
+**Level 7+**
+
+- Increase one Attribute score by 1.
 
 
 
