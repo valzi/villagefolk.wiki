@@ -1,71 +1,58 @@
-# Art of Burglary
+# Class: Burglar
 
-You gain the *Burglar Skill* when you take your first Burglary template.
+| Grit | Additional items                               |
+| ---- | ---------------------------------------------- |
+| 1    | leather armor, specialist kit, dagger, garrote |
+| 2    | leather armor, specialist kit, dagger          |
+| 3-4  | specialist kit, dagger                         |
+| 5    | specialist kit                                 |
+| 6    | 1 extra trinket                                |
 
-**1: Monkey Digits, Frog Legs, Cat Instincts**
+Saving throws against devices succeed on a 1-2 on 1D6.
 
-**2: Cat Legs, Cat Feet, Cat Eyes**
+Trained in (able to use the tags of) the first 2 weapon types you use. (You can veto a weapon type, if needed.)
 
-**3: Cat Brain, Worm Body, Spider Legs**
+Trained in light armor.
 
-Starting Equipment: *see the Thief Class* and [something].
+HD: 1d6.
 
-## Monkey Digits
+*Burglar Skill* 
 
-Climbing something that anyone could climb is done with a Boon, even without tools.
+## Abilities
 
-Climbing with tools allows you to climb silently and grants a second Boon.
+- +1 Stealth
+- You always climb with a Boon.
+- Climbing with tools grants silence and a second Boon.
 
-## Frog Legs
+**Level 2**
 
-You can jump twice as far as one would expect, sometimes even farther.
+- +1 Stealth
+- Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
 
-## Cat Instincts
+**Level 3**
 
-+2 DEF when wearing no armor.
+- +1 Stealth
+- You can jump twice as far as one would expect, sometimes even farther.
+- Treat your falls as if they were 20' shorter.
 
-## Cat Legs
+**Level 4**
 
-Gain a Boon when making acrobatic Combat Maneuver rolls.
+- +1 Stealth
+- +2 DEF when wearing no armor.
+- Gain a Boon when making acrobatic Combat Maneuver rolls.
 
-## Cat Feet
+**Level 5**
 
-Treat your falls as if they were 20' shorter.
+- You can maneuver your body to seem larger than it is and to fit into tight spaces. This allows you to go where others cannot, to make a rope loosely bound around you to seem tight, etc.
 
-## Cat Eyes
+**Level 6**
 
-Dimness allows normal vision for you (though colors are as grey for you as for anyone else.) Darkness allows as much vision as if you held a candle (as a normal human in Dimness.)
+- You may climb a sheer surface with a successful Check, even without tools.
+- You instantaneously see the best way to move across gaps/obstacles. (This means you may see and use a path that others would not consider and it means that you can often bypass a Check to move through difficult terrain.)
 
-## Cat Brain
+**Level 7+**
 
-You instantaneously see the best way to move across gaps/obstacles. (This means you may see and use a path that others would not consider and it means that you can often bypass a Check to move through difficult terrain.)
-
-## Worm Body
-
-You can maneuver your body to seem larger than it is and to fit into tight spaces. This allows you to go where others cannot, to make a rope loosely bound around you to seem tight, etc.
-
-## Spider Legs
-
-You may climb a sheer surface with a successful Check, even without tools.
+- Increase one Attribute score by 1.
 
 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
