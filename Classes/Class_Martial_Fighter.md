@@ -18,7 +18,7 @@ HD: 1d6.
 
 ## Abilities
 
-* +1 to Attack rolls.
+* +1 to ATK.
 
 >Example: A battleaxe has
 >- [overpowering] A killing blow allows an additional attack against a nearby opponent.
@@ -26,25 +26,27 @@ HD: 1d6.
 
 **Level 2**
 
-* +1 to Attack rolls.
+* +1 to ATK.
 * Gain 1 Boon to every combat maneuver.
 
 **Level 3**
 
-* +1 to Attack rolls.
+* +1 to ATK.
 * Add +Level to Morale checks for those who are in your charge. 
 
 **Level 4**
 
+* +1 to ATK.
 * If you make eye contact with an NPC, make a CHA check to assess how many sapients it has killed: none, one, or more. You can try again once every 10 minutes. Experts can hide their killcount (causing a Bane to this Check or disallowing a check.)
 
 **Level 5**
 
-* Observing an NPC allows you to determine how many HD it has (roughly equivalent to level.)
+* +1 to ATK.
+* Hitting an NPC in combat or observing an NPC for 5 uninterrupted minutes allows you to determine how many HD it has (roughly equivalent to level.)
 
 **Level 6**
 
-* +1 to Attack rolls.
+* +1 to ATK.
 
 **Level 7+**
 
