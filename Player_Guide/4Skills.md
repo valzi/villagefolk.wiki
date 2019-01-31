@@ -21,7 +21,10 @@
 - **Legerdemain** - Palming of small objects, vocal impersonation, and other tricks of disguise.
 - **Piloting** - The use of watercraft and other vehicles.
 - **Education** - Deep knowledge of academic subjects such as strange languages, history, and religion.
-- **Stealth** - Move and act quietly and stealthily, even in dim light. 
+- **Stealth** - Move silently, hide, or pickpocket
+  Roll when you might be seen, not when you first fade into the shadows. 
+  In a group, use the Stealth of the least stealthy character.
+  A stealthy character moving in dim light can scout ahead to prevent the party from being surprised.
 - **Survival** - identification of useful plants, animals and an understanding of animal and monster behaviour.  Skin and otherwise collect treasure from hunted beasts effectively.  Ignore the negative effects of environmental extremes. 
 - **Tinker** - familiarity with small mechanical devices and an understanding about how to work with and around them.  Useful for picking locks and disarming mechanical traps.
 

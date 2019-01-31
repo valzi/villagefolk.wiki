@@ -1,23 +1,25 @@
 # Class: Jack/Jill
 
-* HD: 1D6. 
+| Grit | Additional items           |
+| ---- | -------------------------- |
+| 1    | Dagger. 4 extra trinkets.  |
+| 2    | Dagger.  3 extra trinkets. |
+| 3-4  | Dagger. 2 extra trinkets.  |
+| 5    | Dagger. 1 extra trinket.   |
+| 6    | Dagger.                    |
 
-**Best Attribute Score**
+trained in daggers.
 
-* 6 or less: 
-
-* 7-14: 
-
-* 15 or more: 
-
-**Grit**
-
-1. 
+HD: 1D6+1.
 
 ## Abilities
 
-1.
-- Gain +1 to highest or lowest attribute each level, including level 1. (Maximum of 18.)
-- You are an absolute expert at a random failed profession. You often succeed at related tasks without a roll. Otherwise, you roll with 2 Boons.
-- Your HD are d8s instead of d6s.
+- You are an absolute expert at a random profession (derived by negotiation based on your trinkets.) 
+  You often succeed at related tasks without a roll. Otherwise, you roll with 2 Boons.
+- 1 Boon to all combat maneuvers.
+- +1 Stealth skill.
+
+## Leveling
+
+Gain +1 to highest or lowest attribute each level, including level 1. (Maximum of 18.)
 

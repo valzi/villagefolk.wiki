@@ -17,10 +17,12 @@ Muscle. Physical power.
 
 Agility, reflexes, balance, poise, speed.
 
-| **DEX**     | 6-   | 7-14 | 15+  |
-| ----------- | ---- | ---- | ---- |
-| **Stealth** | +0   | +1   | +2   |
-| **Defense** | -1   | +0   | +1   |
+| **DEX**     | 6-   | 7-14                | 15+                 |
+| ----------- | ---- | ------------------- | ------------------- |
+| **Stealth** | +0   | +1 to Stealth Skill | +2 to Stealth Skill |
+| **Defense** | -1   | +0                  | +1                  |
+
+
 
 ## Constitution (CON)
 
@@ -46,6 +48,7 @@ Example checks:
 | ------------------------------------ | ---- | ---- | ---- |
 | **Areas of Specialized Knowledge**\* | 1    | 2    | 3    |
 | **Initiative**                       | -1   | +0   | +1   |
+| **Literacy**                         | No   | Semi | Full |
 
 \***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When character knowledge is relevant to the game, roll INT to see if your character knows about the topic.
 

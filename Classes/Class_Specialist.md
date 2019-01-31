@@ -1,41 +1,47 @@
 # Class: Specialist
+| Grit | Additional items                               |
+| ---- | ---------------------------------------------- |
+| 1    | leather armor, specialist kit, dagger, garrote |
+| 2    | leather armor, specialist kit, dagger          |
+| 3-4  | specialist kit, dagger                         |
+| 5    | specialist kit                                 |
+| 6    | 1 extra trinket                                |
 
+Saving throws against devices succeed on a 1-2 on 1D6.
 
-* HD: 1D6. 
+Trained in (able to use the tags of) the first 2 weapon types you use. (You can veto a weapon type, if needed.)
 
-**Best Attribute Score**
+Trained in light armor.
 
-* 6 or less: 
-
-* 7-14: 
-
-* 15 or more: 
-
-**Grit**
-
-1. 
+HD: 1d6.
 
 ## Abilities
 
-Starting Equipment: leather armor, lockpicks, dagger
+- 
 
-You gain +1 Stealth for each *Specialist Art* you possess.
+**Level 2**
 
-## Templates
+- 
 
-**A: Take a 1 template from any Art** and gain **Silent Movement**.
+**Level 3**
 
-**B: Take a 1 or 2 template from any Art**.
+-  
 
-**C: Take a 1, 2, or 3 template from any Art**.
+**Level 4**
 
-**D: Take a 1, 2, or 3 template from any Art**.
+- 
 
-## Silent Movement
+**Level 5**
 
-Stealth checks that attempt to do no more than move silently usually succeed without a roll.
+- 
 
+**Level 6**
 
+- 
+
+**Level 7+**
+
+- Increase one Attribute score by 1.
 
 
 

@@ -1,42 +1,54 @@
 # Martial Class: Fighter
 
-* HD: 1d6+1.
-
-| Grit |                                               |
+| Grit | Additional items                              |
 | ---- | --------------------------------------------- |
-| 1    | Melee weapon that uses up to 3 slots. Shield. |
+| 1    | Melee weapon that uses up to 3 slots, shield. |
 | 2    | Melee weapon that uses up to 3 slots.         |
 | 3-4  | Melee weapon that uses up to 2 slots.         |
 | 5    | Melee weapon that uses up to 1 slots.         |
-| 6    | A second trinket.                             |
+| 6    | 1 extra trinket.                              |
+
+Saving throws against poison and area effects succeed on a 1-2 on 1D6.
+
+Trained in (able to use the tags of) the first 4 weapon types you use. (You can veto a weapon type, if needed.)
+
+Trained in light and medium armor.
+
+HD: 1d6.
 
 ## Abilities
 
-**Level 1**
+* +1 to Attack rolls.
 
-* When a melee damage die rolls a 6, you can make another attack (against anything in range at that moment.)
+>Example: A battleaxe has
+>- [overpowering] A killing blow allows an additional attack against a nearby opponent.
+>- [heavy] Roll 2D6 and keep the higher result for damage.
 
 **Level 2**
-* Add +Level to Hired Hand (but not Henchman) Morale checks. 
-* +2 to Attack rolls.
+
+* +1 to Attack rolls.
+* Gain 1 Boon to every combat maneuver.
 
 **Level 3**
 
-* You get a Boon whenever rolling a combat maneuver.
+* +1 to Attack rolls.
+* Add +Level to Morale checks for those who are in your charge. 
 
 **Level 4**
 
-* Once per combat, succeed at a failed Defense or Attack roll.
+* If you make eye contact with an NPC, make a CHA check to assess how many sapients it has killed: none, one, or more. You can try again once every 10 minutes. Experts can hide their killcount (causing a Bane to this Check or disallowing a check.)
 
 **Level 5**
 
-* Once per enemy turn, you can attack when an enemy leaves your melee range.
+* Observing an NPC allows you to determine how many HD it has (roughly equivalent to level.)
 
 **Level 6**
 
-* Observing an NPC allows you to determine how many HD it has (roughly equivalent to level.)
+* +1 to Attack rolls.
 
-* If you make eye contact, make a CHA check to learn how many sapients the NPC has killed: none, one, or more. You can try again once per 10 minutes. Experts can hide their killcount (Bane to this Check or no check allowed.)
+**Level 7+**
+
+* Increase one Attribute score by 1.
 
 
 

@@ -40,7 +40,7 @@ Removing 1D6 (or subtracting the result of 1D6 from a d20 roll) is called "givin
 
 ### Saving Throws
 
-A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect. To make a Saving Throw, roll 4D6 under the most relevant stat. (Boons and Banes may never be applied to a Save.)
+A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect. To make a Saving Throw, roll 1D6. If you roll a 1, you succeed.
 
 
 
