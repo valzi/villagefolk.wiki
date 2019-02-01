@@ -1,67 +1,78 @@
-﻿# Wizard
+# Class: Wizard
 
-
-* HD: 1D6. 
-
-**Best Attribute Score**
-
-* 6 or less: 
-
-* 7-14: 
-
-* 15 or more: 
-
-**Grit**
-
-1. 
-
-## Abilities
-
-When you first gain a Wizard template, you must choose a school. You cannot change schools later.
-
-As you level, you will gain spells from your school’s spell list. You can learn and cast spells from outside your school by other methods.
-
-You gain +1 Magic Die (MD) and +1 Spell Slot for each Wizard template you possess, to a maximum of 4 each.
+| Grit | Additional items |
+| ---- | ---------------- |
+| 1    |                  |
+| 2    |                  |
+| 3-4  |                  |
+| 5    |                  |
+| 6    | 1 extra trinket  |
 
 Starting Equipment: spellbook, ink, quill. Some wizard schools may give additional items.
 
-## Templates
+Choose a Wizard school.
 
-**A: +2 Spells (roll 1D6 on your spell list), Spell Breeding**
+Saving throws against magic succeed on a 1-2 on 1D6.
 
-**B: +1 Spell (roll 1D8 on your spell list), Book Casting**
+Trained in (able to use the tags of) the first 1 weapon type you use. (You can veto a weapon type, if needed.)
 
-**C: +1 Spell (roll 1D10 on your spell list), Friendly Spell**
+Not trained in any armor.
 
-**D: Master of Magics**
+HD: 1d6-1.
 
-## **Spell Breeding**
+## Abilities
 
-You can attempt to combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
+- +2 Spells (roll 1D6 on your wizard school's spell list. You can learn and cast spells from outside your school by other methods.)
 
-1. a random spell from your spell list (roll 1D10)
+- +1 Magic Die (MD) 
 
-2. a random spell from a random spell list
+  > Each magic die is 1d6. Choose how many MD to invest in a spell when casting one. The result of the spell depends on the number of [dice] and their [sum]. If a MD rolls a 1-3, it returns to your pool to be used again. Otherwise, you lose it until you get a night of sleep.
 
-When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for:
+- You can attempt to combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
 
-1. every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
+  1. a random spell from your spell list (roll 1D10)
+  2. a random spell from a random spell list
 
-2. the number of Wizard templates you possess
+  When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for:
 
-3. each ritual preparation you describe to the GM
+  1. every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
+  2. the number of Wizard templates you possess
+  3. each ritual preparation you describe to the GM
+  4. the number of times you'd previously cast the spells you are combining
 
-4. the number of times you'd previously cast the spells you are combining
+**Level 2**
 
-## **Book Casting**
-You can cast from a scroll or a spellbook in a way that does not consume the scroll. This allows you to cast directly from your spellbook without loading the spell into your brain first. You do not gain the bonus MD that consuming a scroll generates. You must declare you are casting a spell from a book before initiatives are rolled for the turn. You automatically go last in the initiative round, and you automatically fumble the spell if you take any damage during the round. The spell vanishes from the scroll or book and returns the next morning.
+- +1 Spell (roll 1D8 on your spell list)
+- +1 Magic Die (MD)
+- You can cast from a scroll or a spellbook in a way that does not consume the scroll. This allows you to cast directly from your spellbook without loading the spell into your brain first. You do not gain the bonus MD that consuming a scroll generates. You must declare you are casting a spell from a book before initiatives are rolled for the turn. You automatically go last in the initiative round, and you automatically fumble the spell if you take any damage during the round. The spell vanishes from the scroll or book and returns the next morning.
 
-## **Friendly Spell**
-Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
+**Level 3**
 
-## **Master of Magics**
+- +1 Spell (roll 1D10 on your spell list)
+- +1 Magic Die (MD)
+- Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
 
-Learn up to 6 spells from your school’s spell list.
+**Level 4**
+
+- +1 Spell (roll 1D10 on your spell list)
+- +1 Magic Die (MD)
+- Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
+
+**Level 5**
+
+- +1 Spell (roll 1D10 on your spell list)
+- +1 Magic Die (MD)
+- Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
+
+**Level 6**
+
+- +1 Spell (roll 1D10 on your spell list)
+- +1 Magic Die (MD)
+- Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
+
+**Level 7+**
+
+- Increase one Attribute score by 1.
 
 ## Spell Mutations
 
@@ -93,6 +104,3 @@ Learn up to 6 spells from your school’s spell list.
 
 **Spell Fusion**. Your spell has fused with another spell in your head, rolled at random. Fireball + cure light wounds becomes cureball. Charm person + heat metal becomes charm fire (and once you befriend a fire, it will do favors for you). Cure wounds + cause wounds becomes summon miniature black hole (because that's like dividing by zero or something). If there is no other spell in your head to fuse with, your spell dies of loneliness.
 
-
-
- 
