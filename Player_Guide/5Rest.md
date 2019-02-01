@@ -2,7 +2,7 @@
 
 ### Satisfying Lunch
 
-A Satisfying Lunch spends 1 hour (6 Standard Turns) and requires water and a ration. It restores 1D6+Level Grit.
+A Satisfying Lunch spends 1 hour (6 Standard Turns) and one HD. It requires water and a ration. It restores 1 HD of Grit.
 
 ### Long Rest
 

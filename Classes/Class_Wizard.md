@@ -8,13 +8,13 @@
 | 5    |                  |
 | 6    | 1 extra trinket  |
 
-Starting Equipment: spellbook, ink, quill. Some wizard schools may give additional items.
+Starting Equipment: spellbook (10 spell slots), writing tools.
 
 Choose a Wizard school.
 
 Saving throws against magic succeed on a 1-2 on 1D6.
 
-Trained in (able to use the tags of) the first 1 weapon type you use. (You can veto a weapon type, if needed.)
+Trained in (able to use the tags of) daggers and staves. 
 
 Not trained in any armor.
 
@@ -22,29 +22,35 @@ HD: 1d6-1.
 
 ## Abilities
 
-- +2 Spells (roll 1D6 on your wizard school's spell list. You can learn and cast spells from outside your school by other methods.)
+- 2 Spells (roll 1D6 on your wizard school's spell list. You can learn and cast spells from outside your school by other methods.)
 
-- +1 Magic Die (MD) 
+- 1 Magic Die (MD)  (Each magic die is 1d6. Choose how many MD to invest in a spell when casting one. The result of the spell depends on the number of [dice] and their [sum]. If a MD rolls a 1-3, it returns to your pool to be used again. Otherwise, you lose it until a full night's rest.)
 
-  > Each magic die is 1d6. Choose how many MD to invest in a spell when casting one. The result of the spell depends on the number of [dice] and their [sum]. If a MD rolls a 1-3, it returns to your pool to be used again. Otherwise, you lose it until you get a night of sleep.
+- 1 Mind Spell Slot
 
-- You can attempt to combine two spells into one new spell. Both spells need to be stored on separate scrolls initially. This process takes 1 week of uninterrupted work. You can combine the spells to produce one of the following:
+- You can move spells between your mind and your spellbook immediately after a long rest.
 
-  1. a random spell from your spell list (roll 1D10)
-  2. a random spell from a random spell list
+- Spells cannot be copied. (Spells are alive and are not made of words on a page.)
 
-  When the process is complete, Save or suffer a Mishap. Gain a +1 bonus to Save for:
+- Spells typically remain in a dead Wizard's skull for some time before escaping and may be extracted in a laboratory.
 
-  1. every 1 sp spent on reagents, inks, magical artifacts, incense, or other tools of your trade
-  2. the number of Wizard templates you possess
-  3. each ritual preparation you describe to the GM
-  4. the number of times you'd previously cast the spells you are combining
+- A scroll holds 1 spell, and 3 scrolls fit in 1 Inventory Slot. Casting from a scroll or from a page in a book
+
+- **Spell Mutation** - You may spend one Haven Turn to combine two spells to create:
+
+  1. a random spell from your spell list (roll 1D10).
+  2. a random spell from a random spell list.
+
+  Then Save or suffer a Mishap.
+
+* A sheet of paper (a scroll or a page of a book) containing a spell may be disintegrated to cast a spell. This invests one free MD into the spell. Spells cast this way do not return to their Wizard. Instead, they search for something to inhabit or a way to manifest. If they can't do this quickly enough, they're expended into the environs as energy, and they lose their sentience.
 
 **Level 2**
 
 - +1 Spell (roll 1D8 on your spell list)
 - +1 Magic Die (MD)
-- You can cast from a scroll or a spellbook in a way that does not consume the scroll. This allows you to cast directly from your spellbook without loading the spell into your brain first. You do not gain the bonus MD that consuming a scroll generates. You must declare you are casting a spell from a book before initiatives are rolled for the turn. You automatically go last in the initiative round, and you automatically fumble the spell if you take any damage during the round. The spell vanishes from the scroll or book and returns the next morning.
+- +1 Mind Spell Slot
+- A spell may be expended to allow a Wizard to consult the spell instead of  applying its regular effect. [Sum] = number of minutes it will converse. It may not be rational or especially helpful.
 
 **Level 3**
 
@@ -56,23 +62,27 @@ HD: 1d6-1.
 
 - +1 Spell (roll 1D10 on your spell list)
 - +1 Magic Die (MD)
+- +1 Mind Spell Slot
 - Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
 
 **Level 5**
 
 - +1 Spell (roll 1D10 on your spell list)
 - +1 Magic Die (MD)
+- +1 Mind Spell Slot
 - Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
 
 **Level 6**
 
 - +1 Spell (roll 1D10 on your spell list)
 - +1 Magic Die (MD)
+- +1 Mind Spell Slot
 - Choose 1 spell you know and have frequently cast. Apply one of the mutations to the spell from the list below.
 
 **Level 7+**
 
 - Increase one Attribute score by 1.
+- +1 Mind Spell Slot
 
 ## Spell Mutations
 

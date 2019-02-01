@@ -1,52 +1,10 @@
 # Magic
 
-A spell may be caged in a skull, a scroll, or a spellbook. When a wizard's mind expands (usually by gaining a level), it provides space for another spell.
-
-## Storing Spells
-
-A Wizard's **skull** contains a number of spell slots equal to the wizard's level. 
-
-Spells typically remain in a dead Wizard's skull for one day before escaping and may be extracted in a laboratory.
-
-A **spellbook** holds up to **10** spells.
-
-A **scroll** holds **1** spell, and 3 scrolls fit in 1 Inventory Slot. 
-
-**Any number of spells can be moved** to and from scrolls or spellbooks or a wizard's skull in an hour. Spells **cannot be copied**. They are alive, not words on a page.
-
 ## Spell Research
 
 No one sells spellbooks or scrolls unless they're full of trashy spells ([like these](https://coinsandscrolls.blogspot.com/2017/09/osr-1d50-discount-spells.html).) They're too rare and too valuable.
 
-Spells may be gained by a wizard who:
-
-- Expands the mind to make room for a spell to move in, by leveling up.
-- Transfers spells out of a dead wizard's skull.
-- Steals a wizard's spellbook and scrolls.
-- Captures a spirit.
-- Spends a *Haven Turn* taking hallucinogenic drugs to expand your mind in a hurry, thereby gaining a random spell. 4 in 6 chance that it will be from your wizard school. 2 in 6 chance to also lose 1 Intelligence permanently.
-
 ## Spellcasting
-
-### Casting from your own skull
-
-1 Magic Die (MD) is 1D6. A wizard gains a MD at levels 1, 2, 3,and 4.
-
-[**Dice**] = the number of Magic Dice (MD) invested. [**Sum**] = sum of the values rolled on those dice. These variables will be referred to by spells. 
-
-2. **Roll** invested [dice].
-3. [Dice] that show **1-3 return** to the wizard.
-4. Spells and MD return to their Wizard's skull after a Long Rest. 
-
-### Casting from a scroll or book
-
-A sheet of paper (a scroll or a page of a book) containing a spell may be disintegrated to cast a spell. This invests one free MD into the spell.
-
-Spells cast this way do not return to their Wizard. Instead, they search for something to inhabit or a way to manifest. If they can't do this quickly enough, they're expended into the environs as energy, and they lose their sentience.
-
-### Consult a Spell
-
-A spell may be expended to allow a Wizard to consult the spell instead of  applying its regular effect. [Sum] = number of minutes it will converse. It may not be rational or especially helpful.
 
 ### Mishaps and Doom
 

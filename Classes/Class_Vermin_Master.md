@@ -17,7 +17,7 @@
 
 ## Abilities
 
-For every Vermin Master template you have, you can call five vermin per day. Each vermin has Grit 1, Defense 0, Movement 5.
+You can call [Level]x5 vermin per day. Each vermin has Grit 1, Defense 0, Movement 5.
 
 Starting Equipment: 
 
@@ -35,7 +35,7 @@ Starting Equipment:
 
 Pick a type of vermin, for example: rats, spiders, snakes, pigeons, or small swarms of bees. You can speak to them, and they can speak to you, and they treat you with respect (+1 to reaction rolls) but do not obey you. (Supernatural relations of your vermin can speak to you but might not be respectful.) 
 
-You can call out for vermin almost anywhere. Doing so takes ten minutes, and you are limited to 5 vermin (your *Vermin Cap*) for each Vermin Master template per day.
+You can call out for vermin almost anywhere. Doing so takes ten minutes, and you are limited to 5 vermin (your *Vermin Cap*) for each level per day.
 
 ## **Vermin Commander**
 
@@ -43,7 +43,7 @@ You can command your vermin to attack a target, dealing 1 Grit damage per vermin
 
 ## **Vermin Blessing**
 
-You take on some aspect of your vermin (rat agility, spiderclimb, snake venom, bee sting - negotiate with the Referee.) Abilities are *active* (not passive) and most may only be used X times per day, where X is the number of Vermin Master templates you have.
+You take on some aspect of your vermin (rat agility, spiderclimb, snake venom, bee sting - negotiate with the Referee.) Abilities are *active* (not passive) and most may only be used [Level] times per day. 
 
 ## **Summon Dire Vermin**
 

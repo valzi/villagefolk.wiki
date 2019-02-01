@@ -630,6 +630,10 @@ Understand any communication. This allows reading ancient languages and interpre
 
 Resist intense environmental conditions. This applies to storms, temperature, magic spells, etc. It grants a Boon to related Saving Throws and decreases related damage die results by 1.
 
+
+
+
+
 ### Scrying
 
 **R:** Unlimited **T:** Someone you've seen before **D:** [Dice rounds]
@@ -770,4 +774,15 @@ reemergence occurs automatically when the spell ends.
 
 Roll 2D20 and set them aside. These are the next 2 D20 rolls. The player decides which is used first. 
 
+Type1NInja spells
 
+
+
+### Battlescars
+R: Touch T: Creature D: [sum] hours
+Target is covered in battlescars. Gain +[dice] CHA, respect from some people, and disgust from others. If cast with 4 [dice], the duration may be permanent. Unwilling creatures get a Save. 
+
+### Say It Ain’t So
+
+R: Touch T: Creature D: [dice] days
+Target must Save or say the opposite of what it wants to communicate.

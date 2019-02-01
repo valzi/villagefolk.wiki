@@ -20,6 +20,7 @@ HD: 1d6.
 
 ## Abilities
 
+- You can always access every item in your inventory, and may draw/use a second item per turn. 
 - You gain 1 blueprint (see below) for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
 - When you have access to a market that meets your needs, you may spend 3dx100 SP (x = expense as determined by the referee) to buy whatever parts are missing, if they're available. Then craft your object.
 
@@ -28,6 +29,8 @@ HD: 1d6.
 - You may spend 3dx*100 SP (x = expense as determined by the referee) to repair an item.
 
   There is a 1-in-6 chance of finding a repairable broken item when searching an area that the referee believes might contain such a thing.
+
+- Once per session, digging through trash, you can get another trinket.
 
 **Level 3**
 

@@ -20,14 +20,15 @@ HD: 1d6.
 
 - +1 Stealth
 - *Empathy* skill.
-- For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
 - A party with an assassin is more likely to surprise enemies (3-in-6.)
+- No penalty to making melee attacks in the dark. (All other darkness rules still apply.)
+- For every non-trivial fact (something you can't learn from glancing around) you know about your target, you have +1 Attack and deal +1 Damage on a surprise attack to a max of +6. Usable once per combat.
 
 **Level 2**
 
 * +1 Stealth
 
-- Spend 25 SP of common ingredients and one day to create a single-use vial of poison that deals 1D6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot, can’t stack damage.
+- Spend 25 SP of common ingredients and one day to create a single-use vial of poison that deals +1D6 damage applied to a weapon or in a spiked food or drink. 3 vials/slot.
   
 
   **Any Poison** allows a save to avoid the effect and usually work only on living creatures approximately human-sized or less.

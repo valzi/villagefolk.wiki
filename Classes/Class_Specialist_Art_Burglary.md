@@ -23,6 +23,8 @@ HD: 1d6.
 - +1 Stealth
 - You always climb with a Boon.
 - Climbing with tools grants silence and a second Boon.
+- Gain 3 more inventory slots.
+- You have expert balance. You may dash across narrow beams. A rope may require a DEX check.
 
 **Level 2**
 

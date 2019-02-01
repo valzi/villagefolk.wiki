@@ -28,7 +28,7 @@ HD: 1D6.
 
 **Level 3**
 
-- When bracing your body against a stable object and spending 2 rounds to prepare, receive +1 damage per damage die for the first shot. (This counts toward exploding damage.)
+- When bracing your body against a stable object and spending 2 rounds to prepare, receive +1 damage per damage die for the first shot. (The modified result may cause exploding damage.)
 
 **Level 4**
 
@@ -40,7 +40,7 @@ HD: 1D6.
 
 **Level 6**
 
-* +1 damage to all firearm damage dice. (This counts toward exploding damage.)
+* +1 damage to all firearm damage dice. (The modified result may cause exploding damage.)
 
 **Level 7+**
 

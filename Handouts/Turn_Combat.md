@@ -41,15 +41,15 @@ A character may hold their action to brace for a reactive attack or a character 
 
 Instead of attacking, a PC may attempt a combat maneuver against an enemy.
 
-1. Roll a Check (usually Dexterity, Strength, or Attack.)
+1. Roll a Check (usually Attack, Dexterity, or Strength.)
 2. If it fails, the enemy prevents the maneuver, putting the PC in a disadvantageous situation if possible.
 
 > Shoving, tripping, disarming, grappling, pushing back, slipping past. 
 
-### Notes
+### Grapple
 
 - When a grapple is in progress, the grappler must follow the combat maneuver procedure again each combat round to maintain the grapple. 
-- Anyone involved in a grapple who is armed with a [close] weapon is granted a successful attack each combat round.
+- Anyone *involved* in a grapple who is armed with a [close] weapon is granted a successful attack each combat round.
 
 ## Morale
 
