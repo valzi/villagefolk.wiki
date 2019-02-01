@@ -1,36 +1,52 @@
-# Art of Conning
+# Class: Con Artist
 
-You gain the *Tongue* skill when you take your first Conning template.
+| Grit | Additional items                               |
+| ---- | ---------------------------------------------- |
+| 1    | leather armor, specialist kit, dagger, garrote |
+| 2    | leather armor, specialist kit, dagger          |
+| 3-4  | specialist kit, dagger                         |
+| 5    | specialist kit                                 |
+| 6    | 1 extra trinket                                |
 
-**1: Evaluate, Winning Smile**
-**2: Fast Talk, Flighty**
-**3: Prominence, You Mean *This*?**
+Saving throws against devices succeed on a 1-2 on 1D6.
 
-Starting Equipment: *see the Thief Class* and a fancy outfit.
+Trained in (able to use the tags of) the first 2 weapon types you use. (You can veto a weapon type, if needed.)
 
-## Evaluate
+Trained in light armor.
 
-You know the market value of any mundane item. Unique items may require an INT Check to evaluate.
+HD: 1d6.
 
-## Winning Smile
+*Tongue* skill
 
-As long as no bloodshed has taken place and you are the one doing the talking, you get a +1 bonus to all reaction rolls 
+## Abilities
 
-## Fast Talk
+- As long as no bloodshed has taken place and you are the one doing the talking, you get a +1 bonus to all reaction rolls. 
 
-You are an expert blatherer, liar, punner, and trickster. You can persuade any number of people of that whatever you are saying is true for 1D6 minutes, provided it is not obviously untrue. Sober, angry, and intelligent people get a Save to negate. When the effect ends, they realize whatever you've been saying is utter nonsense. They'll be very angry with you and immune to any future use of your Fast Talk ability.
+**Level 2**
 
-## Flighty
+- You can persuade any number of people that whatever you are saying is true for 1D6 minutes, if it is not obviously untrue. Sober, angry, and intelligent people Save to negate.
 
-If you choose not to attack in a round your DEF is the same as if you were playing Plate armor. This only applies if you can see your enemies. 
+  When the effect ends, everyone realizes whatever you've been saying is utter nonsense. They'll be very angry with you and immune to your fast talk.
 
-## Prominence
+**Level 3**
 
-Once per round, you can choose to be the most prominent person in a group or the least prominent person in a group. (This does not affect stealth.)
+- If you choose to spend the entire combat round evading, your DEF is the same as if you were wearing Plate armor. This only applies if you can see your enemies. 
 
-## You Mean This?
+**Level 4**
 
-Once per session, you can remove one non-obvious item from a person that mostly trusts you and has spent at least 10 minutes near you in the past hour. Not their sword or their hat, but a key, a trinket, or a letter, or half the wealth they carry. Before the hour is up, you need to tell them that you've taken it. Basically, you retroactively steal a thing.
+- Once per round, you can choose to be the most prominent person in a group or the least prominent person in a group. (This does not affect Stealth.)
+
+**Level 5**
+
+- You know the market value of any mundane item. Unique items may require an INT Check to evaluate.
+
+**Level 6**
+
+- 
+
+**Level 7+**
+
+- Increase one Attribute score by 1.
 
 
 

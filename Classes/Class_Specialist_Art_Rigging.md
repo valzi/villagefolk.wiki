@@ -1,42 +1,60 @@
-﻿# Art of Rigging
+# Class: Rigger
 
-Riggers are crafters and modifiers of all things non-magical. Some are smiths, some carpenters, some architects, some leatherworkers, some chemists. They’re always on the watch for useful things that don’t necessarily *seem* useful, and for things to deconstruct for their wonderful bits.
+| Grit | Additional items                               |
+| ---- | ---------------------------------------------- |
+| 1    | leather armor, specialist kit, dagger, garrote |
+| 2    | leather armor, specialist kit, dagger          |
+| 3-4  | specialist kit, dagger                         |
+| 5    | specialist kit                                 |
+| 6    | 1 extra trinket                                |
 
-You gain 1 blueprint (see below) for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
+Screwdriver.
 
-**1: Craft**
+Saving throws against devices succeed on a 1-2 on 1D6.
 
-**2: Repair, Salvage**
+Trained in (able to use the tags of) the first 2 weapon types you use. (You can veto a weapon type, if needed.)
 
-**3: Improve, Modify**
+Trained in light armor.
 
-Starting Equipment: *see the Thief Class*, and screwdriver.
+HD: 1d6.
 
-## **Craft**
+## Abilities
 
-When you have access to a market that meets your needs, you may spend 3dx100 SP (x = expense as determined by the referee) to buy whatever parts are missing, if they're available. Then craft your object.
+- You gain 1 blueprint (see below) for each Engineer template you possess. Use the process for rolling on the blueprint tables to create each blueprint.
+- When you have access to a market that meets your needs, you may spend 3dx100 SP (x = expense as determined by the referee) to buy whatever parts are missing, if they're available. Then craft your object.
 
-## **Repair**
+**Level 2**
 
-You may spend 3dx*100 SP (x = expense as determined by the referee) to repair an item.
+- You may spend 3dx*100 SP (x = expense as determined by the referee) to repair an item.
 
-There is a 1-in-6 chance of finding a repairable broken item when searching an area that the referee believes might contain such a thing.
+  There is a 1-in-6 chance of finding a repairable broken item when searching an area that the referee believes might contain such a thing.
 
-## **Salvage**
+**Level 3**
 
-You can deconstruct objects for materials and components. Check INT to avoid breaking half of what you take from an unfamiliar object. 
+- You can deconstruct objects for materials and components. Check INT to avoid breaking half of what you take from an unfamiliar object. 
 
-## **Improve**
+**Level 4**
 
-Improve any item by one point (only once per item) by paying 200% of the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 400SP.) 
+- Improve any item by one point (only once per item) by paying 200% of the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 400SP.) 
 
-## **Modify**
+**Level 5**
 
-Alter items you own if you have learned a way to do so. Blueprints often provide access to a process for modifying items.
+- Alter items you own if you have learned a way to do so. Blueprints often provide access to a process for modifying items.
+  **Blueprint modifications provide ways to do things that only an expert engineer would understand.**
 
-If you can reasonably detail how you use materials to modify an item, you've modified an item. Anyone can do this, not just engineers. For example: "I'm going to use my glue to attach my string to my pole" results in a string on the end of a pole.
+  > If you can reasonably detail how you use materials to modify an item, you've modified an item. Anyone can do this, not just engineers. For example: "I'm going to use my glue to attach my string to my pole" results in a string on the end of a pole.
 
-Blueprint modifications are different. They provide ways to do things that only an expert engineer would understand.
+  
+
+**Level 6**
+
+- 
+
+**Level 7+**
+
+- Increase one Attribute score by 1.
+
+
 
 ## Blueprint Generation
 
@@ -108,25 +126,3 @@ Object: Disease/Spoilage
 A plan to build a glove that extracts contaminants from the blood of the hand of the wearer into a 10ml vial. The glove reduces the effect of any poison the wearer suffers by 1/2 when it's in use.
 
 Components might include bits of plants or preserved animal bits that can suck, leech, or absorb liquid, piercing objects that might be formed into a syringe or needle, a vial or something similar, a glove, leather, fabric, metal, etc.
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 

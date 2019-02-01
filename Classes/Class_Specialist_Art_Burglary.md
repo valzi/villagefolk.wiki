@@ -39,7 +39,7 @@ HD: 1d6.
 
 - +1 Stealth
 - +2 DEF when wearing no armor.
-- Gain a Boon when making acrobatic Combat Maneuver rolls.
+- Gain a Boon when making an acrobatic Combat Maneuver.
 
 **Level 5**
 
