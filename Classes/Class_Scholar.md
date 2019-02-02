@@ -27,7 +27,7 @@ Your ATK doesn't increase when you level.
 
 **Level 2**
 
-- Gain 1 school.
+- Gain 1 random school.
 - +1 INT. You only have a 1-in-6 chance of being surprised.
 
 **Level 3**
@@ -56,13 +56,13 @@ Your ATK doesn't increase when you level.
 
 - XP for selling rare information about new cultures encountered. Information must be something that is useful to others but not widely known.
 
-| Information Type | Expected XP |
-| ---------------- | ----------- |
-| Trivia           | 10          |
-|                  | 50          |
-| Social standards | 100         |
-| Theology         | 500         |
-| Legal and moral  | 1,000       |
+| Information Type           | Expected XP |
+| -------------------------- | ----------- |
+| Trivia                     | 10          |
+| Social Structure/Etiquette | 50          |
+| Moral/Legal                | 100         |
+| Theology                   | 500         |
+| Archeological              | 1,000       |
 
 - You know how to compose yourself and seem like you belong, no matter the social scene. 
 
