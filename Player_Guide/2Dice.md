@@ -30,17 +30,25 @@ For example, STR might be checked to attempt to push a heavy or stuck object wit
 
 #### Banes and Boons
 
-Adding 1D6 is called "giving the player a Bane."
+Adding 1D6 to a check is called "giving the player a Bane."
 
-Removing 1D6 (or subtracting the result of 1D6 from a d20 roll) is called "giving the player a Boon."
+Removing 1D6 from a check is called "giving the player a Boon."
 
 - Normal - 4d6. Something that an ordinary person has a chance of doing.
 - Difficult - 5D6 or 6D6. Tasks that the average person is sure to fail
 - Skilled Tasks - 7D6. An expert has a chance of success.
 
-### Saving Throws
+### Saving Throw
 
-A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect. To make a Saving Throw, roll 1D6. If you roll a 1, you succeed.
+A successful **Saving Throw** (**Save**) is a last chance to decrease or cancel a negative effect. To make a Saving Throw, roll 1D6.
+
+| Saving Throw | Caster Success | Martialist Success | Specialist Success |
+| ------------ | -------------- | ------------------ | ------------------ |
+| Area effect  | 1              | 1-2                | 1                  |
+| Magic        | 1-2            | 1                  | 1                  |
+| Poison       | 1              | 1-2                | 1                  |
+| Tech         | 1              | 1                  | 1-2                |
+
 
 
 

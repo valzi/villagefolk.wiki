@@ -14,7 +14,7 @@ Choose a Wizard school.
 
 Saving throws against magic succeed on a 1-2 on 1D6.
 
-Trained in (able to use the tags of) daggers and staves. 
+Trained in (able to use the tags of) staves or daggers and throwing knives. 
 
 Not trained in any armor.
 

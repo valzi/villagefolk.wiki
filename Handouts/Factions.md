@@ -7,10 +7,8 @@ This might mean a formal group, like a religious hierarchy or a city government.
 ## Reputation
 
 - A party has a reputation with each Faction they've come in contact with or have exerted influence over based on their direct actions, as well as inadvertently (possibly through rumors and gossip.) 
-
 - Gaining reputation with one faction often means a loss of reputation with other factions.
-
-- A party's reputation with any one faction normally ranges from -5 to +5 and modifies the Reaction Roll by the same amount. (See *Reaction Roll*.)
+- A party's reputation with any one faction normally ranges from -3 to +3 and modifies the Reaction Roll by the same amount. (See *Reaction Roll*.)
 
 ## Earning Reputation
 
