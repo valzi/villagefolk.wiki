@@ -62,6 +62,16 @@ Your ATK doesn't increase when you level.
 
 ## Schools
 
+1. Anthropology
+2. Archeology
+3. Art
+4. Cookery
+5. Diplomacy
+6. Economy
+7. Exploration
+8. Social Engineering
+9. Zoology
+
 ### Anthropology
 
 - XP for selling rare information about new cultures encountered. Information must be something that is useful to others but not widely known.
@@ -90,17 +100,17 @@ Your ATK doesn't increase when you level.
 - Gain a very incomplete [Monster-Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html). Gain XP for each step toward finishing the book.
 - Experiment with monster recipes and then profit from them (sell a recipe book, start a restaurant a constantly-changing menu of fashionable gourmet dinners) for XP.
 
-### Diplomat
+### Diplomacy
 
 - Gain 1d6x100 XP for each person of interest (aristocrat, public official, legend) you ally yourself with.
 - You can get and hold a crowd's attention for as long as you're speaking. Your voice carries over distances of up to a mile. If you shout, you can distract people in earshot, who get disadvantage on whatever they're doing. This only works if it's surprising.
 - If you've spent more than an hour in someone's company or read sufficient biographical information you have a 2-in-6 to predict their reaction to any given event.
 
-### Economist
+### Economy
 
 * 1D6x100 XP for establishing a trade route.
 
-### Explorer, Wilderness
+### Exploration
 
 The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also, for being the first party in the campaign to make general notes about each visited
 
@@ -109,7 +119,7 @@ The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also
 - village: d3 X100 XP
 - major, interesting hex feature: D4x100 XP. (d8x100 if it's rarely been seen. d10x100 if it hasn't been seen by this generation.)
 
-### Social Engineer
+### Social Engineering
 
 * 1D6x1000 XP for starting a war.
 * Can produce poison that will permanently ruin a water source.
