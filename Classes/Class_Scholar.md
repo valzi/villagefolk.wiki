@@ -121,15 +121,14 @@ The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also
 
 ### Social Engineering
 
-* 1D6x1000 XP for starting a war.
-* 1D6x1000 XP for ending a war that you weren't involved in starting.
+* Start a war or end a war that you weren't involved in starting. Earns XP equal to your patron's payment (usually 1D6x1000 SP.)
 * Can produce poison that will permanently ruin a water source.
 
 ### Theology
 
 * Money donated by people you convert to the worship of your Patron counts for XP and is divided into shares like treasure. 
 
-* At 10, 100, 1,000, and 10,000 (NPC) converts, gain +1 reputation with your patreon. 
+* At 10, 100, 1,000, and 10,000 (NPC) converts, gain +1 reputation with your patreon.
 
 ### Zoology
 
