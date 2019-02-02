@@ -47,7 +47,6 @@ HD: 1d6.
 
   > If you can reasonably detail how you use materials to modify an item, you've modified an item. Anyone can do this, not just engineers. For example: "I'm going to use my glue to attach my string to my pole" results in a string on the end of a pole.
 
-  
 
 **Level 6**
 
@@ -129,3 +128,23 @@ Object: Disease/Spoilage
 A plan to build a glove that extracts contaminants from the blood of the hand of the wearer into a 10ml vial. The glove reduces the effect of any poison the wearer suffers by 1/2 when it's in use.
 
 Components might include bits of plants or preserved animal bits that can suck, leech, or absorb liquid, piercing objects that might be formed into a syringe or needle, a vial or something similar, a glove, leather, fabric, metal, etc.
+
+
+
+
+
+# Other ideas to slot in or delete
+
+**Dungeon Architect:** With your toolbox, you can:
+
+1. make a trap or other mechanism trigger when a specific condition is met, or at a chosen time.
+2. secure doors so they can't be opened without breaking them down, as a Lock spell.
+3. hide features of constructed environments (like a door or arrow slot in a wall, or grease or a rune on a floor.)
+4. break down or erect 10' of mundane walls, or excavate an equivalent amount of material (roughly a 5' cube.)
+
+**Stonespeaker:** You can deduce the goings-on in a room by analyzing the layout and the scuffs on the floors, walls, and furniture. In a room, you may ask a question of the space like a Speak With Dead spell. Do this only once per room.
+
+**Juryrigger**
+
+- With a day's work, you can build a device that replicates the effect of a device you have access to. It works once, then falls to pieces. 
+- You can also alter an item that hasn't been created this way, doubling its function for d6 rounds, after which it falls to pieces.
