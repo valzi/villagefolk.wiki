@@ -1,12 +1,12 @@
 # Class: Scholar
 
-| Grit | Additional items                              |
-| ---- | --------------------------------------------- |
-| 1    | Dagger, 3 books (any subjects), writer's kit. |
-| 2    | 2 books (any subjects), writer's kit.         |
-| 3-4  | 1 book (any subject), writer's kit.           |
-| 5    | Writer's kit.                                 |
-| 6    | 1 extra trinket.                              |
+| Grit | Additional items                               |
+| ---- | ---------------------------------------------- |
+| 1    | Dagger, 3 books (any subjects), scholar's kit. |
+| 2    | 2 books (any subjects), scholar's kit.         |
+| 3-4  | 1 book (any subject), scholar's kit.           |
+| 5    | Scholar's kit.                                 |
+| 6    | 1 extra trinket.                               |
 
 Bonus to saving throws against magic.
 
@@ -18,11 +18,21 @@ HD: 1d6-1 (minimum result of 1.)
 
 Your ATK doesn't increase when you level.
 
+## Scholar's Kit
+
+- A Scholar's Kit uses 1 item slot and contains small items. When a player names a specific item, they will find it if it is a fairly reasonable match for one of the Scholar's Schools (see below.)  
+
+  > A scholar’s kit would certainly include writing materials, chalk, charcoal for rubbings, and a magnifying glass.
+
+- Rarer, valuable or less likely items require a Wisdom check and GM approval. 
+
+- A kit starts with 10 points and is reduced by 1 point each time an item is used. A kit may be replenished by spending 10SP in an area that would contain the needed supplies.
+
 ## Abilities
 
 - You are automatically fully literate, regardless of INT.
-- You automatically know anything which would be known by a generally well-educated, well-informed person, and you are fluent in all the languages spoken in nearby lands. (Identify magic or technological objects, interpret old things, recognize cultural clues, etc.) 
-- Check INT for more specialized knowledge. Banes may apply for especially obscure knowledge. 
+- You automatically know anything which would be known by a generally well-educated, well-informed person, and you are fluent in all the languages spoken in nearby lands. (Identify magic or technological objects, interpret old things, recognize cultural clues, etc.)
+- Check INT for more specialized knowledge. Banes may apply for especially obscure knowledge.
 - Choose a School.
 
 **Level 2**
@@ -77,8 +87,8 @@ Your ATK doesn't increase when you level.
 
 ### Cookery
 
-- Experiment with ***monster*** recipes and then profit from them (sell a recipe book, start a restaurant a constantly-changing menu of fashionable gourmet dinners) for XP.
-- Gain a very incomplete Monster-Menu-All. Gain XP for each step toward finishing the book.
+- Gain a very incomplete [Monster-Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html). Gain XP for each step toward finishing the book.
+- Experiment with monster recipes and then profit from them (sell a recipe book, start a restaurant a constantly-changing menu of fashionable gourmet dinners) for XP.
 
 ### Diplomat
 
