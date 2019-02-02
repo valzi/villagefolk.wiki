@@ -122,6 +122,7 @@ The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also
 ### Social Engineering
 
 * 1D6x1000 XP for starting a war.
+* 1D6x1000 XP for ending a war that you weren't involved in starting.
 * Can produce poison that will permanently ruin a water source.
 
 ### Theology
