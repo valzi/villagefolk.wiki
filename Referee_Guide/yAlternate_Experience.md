@@ -1,6 +1,6 @@
 # Alternate Experience Systems
 
-## Additional XP for Exploration
+## Exploration, Specific Wilderness
 
 The party shares XP for being the first party in the campaign to see each
 - city: 1000 XP
@@ -21,21 +21,11 @@ Or use this from Neoclassical Geek Revival:
 | 50,000  | Fable                  |
 | 150,000 | Myth                   |
 
-
-
-## Alternative Experience Point Systems
-
-Use *one* of these to *replace* the standard XP-for-treasure system.
-
-### Wilderness Exploration
+### Exploration, General Wilderness 
 
 1D6 x 50 XP for each newly discovered wilderness location. Extra for major locations, as listed above.
 
-
-
-
-
-### Dungeon Exploration
+### Exploration, Dungeon
 
 Exploring a dungeon room gives the party 10 xp to split for each previous dungeon room explored for the first time this expedition.
 
