@@ -41,7 +41,10 @@ Your ATK doesn't increase when you level.
 
 **Architecture:** You can make accurate mental maps and sketch them perfectly. You know the general plan of any building you see, as well which walls are load-bearing, and where the designer may have hidden secrets. *Tools:* Measuring tape, calipers, level, mapping paper, set of pens
 
-**Art:** You can paint something unique or previously undiscovered in 1 hour of safe, uninterrupted work and access to the subject. A painting becomes treasure when it is sold, granting XP to the party. 500SP is the average value. *Tools:* Portable canvases, paint set, brush set
+**Art:** You can paint something unique or previously undiscovered in 1 hour of safe, uninterrupted work and access to the subject. 
+A painting becomes treasure when it is sold, granting XP to the party. 500SP is the average value.
+The party can move at full speed while mapping if you're the mapper.
+*Tools:* Portable canvases, paint set, brush set
 
 **Etiquette:** You know how to compose yourself and seem like you belong, no matter the social scene. *Tools:* Sewing kit, makeup set, 2 sets of fancy clothing
 
