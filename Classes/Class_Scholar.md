@@ -99,7 +99,7 @@ XP gained from a school is split amongst the party equally.
 
 ### Cookery
 
-- Gain a very incomplete [Monster-Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html). 
+- Gain a very incomplete [Monster-Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html). (Just include the tempting possibilities, not the dangers, but with a warning that there *are* dangers.)
 - Gain XP for each step toward finishing the book. Experiment with monster recipes and then profit from them (sell a recipe book, start a restaurant a constantly-changing menu of fashionable gourmet dinners) for XP.
 
 ### Diplomacy

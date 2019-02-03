@@ -1,12 +1,12 @@
-## Specialist
+# Specialist
 
 Criminal contact
 
-## Martial
+# Martial
 
 Helmet
 
-## Caster
+# Caster
 
 
 
@@ -298,5 +298,31 @@ What do you know everything about?
 | 2P   | Jewellery |
 | 3P   | Artwork   |
 | 4P   | Furniture |
-| 5P   |           |
+| 5P   |       |
 | 6P   | Flowers   |
+
+# Princesses and Pillagers Zoeloogy
+
+| **d66**  | **Background**                   | **d66**  | **Background**                      |
+| -------- | -------------------------------------------------------- | -------- | ----------------------------------------------------------- |
+| ***1-*** | ***Factory  labor***          | ***4-*** | ***Self-employed***                     |
+| 11   | Brewing  (mash rake (I), bottle of beer)  | 41   | Baker  (rolling pin (I), loaf of bread)      |
+| 12   | Brickwork  (trowel (L), 1d4 bricks)   | 42   | Blacksmith  (hammer (M), tongs)      |
+| 13   | Meatpacking  (cleaver (I), sausage)   | 43   | Farmer  (pitchfork (H), bucket)      |
+| 14   | Oil  (metal pipe (I), flask of kerosene)  | 44   | Fisherman  (fillet knife (L), net)       |
+| 15   | Steel  (fire iron (I), jar of slag)   | 45   | Logger  (felling axe (H), wood saw)      |
+| 16   | Textile  (spindle (L), 50’ yarn)      | 46   | Rancher  (cattle prod (M), horseshoe)    |
+| ***2-*** | ***Manual  labor***           | ***5-*** | ***Professional***                  |
+| 21   | Construction  (hammer (M), plumb bob)     | 51   | Doctor  (scalpel (L), bottle of laudanum)    |
+| 22   | Farming  (hoe (I), handkerchief)      | 52   | Engineer  (monkey wrench (L), blueprints)    |
+| 23   | Maintenance  (broom (I), vial of arsenic) | 53   | Lawyer  (derringer (F), briefcase)       |
+| 24   | Mining  (pickaxe (M), small fossil)   | 54   | Minister  (sword cane (M), holy book)    |
+| 25   | Railroad  (hammer (M), 1d4 iron spikes)   | 55   | Student  (pocketknife (L), textbook)     |
+| 26   | Shipping  (adze (M), caulking iron)   | 56   | Teacher  (meterstick (I), tobacco pipe)      |
+| ***3-*** | ***Domestic  work***          | ***6-*** | ***Other***                     |
+| 31   | Clerk  (penknife (L), pen and ink)    | 61   | Artisan  (carving knife (L), finished craft) |
+| 32   | Coachman  (whip (M), overcoat)        | 62   | Artist  (easel leg (I), charcoals)       |
+| 33   | Cook  (butcher knife (L), steel pot)      | 63   | Criminal  (revolver (F), 1000 ball bearings) |
+| 34   | Footman  (pocketknife (L), serving tray)  | 64   | Cowboy  (revolver (F), ten-gallon hat)   |
+| 35   | Maid  (broom (I), feather duster)     | 65   | Police  oﬃcer (truncheon (M), handcuﬀs)      |
+| 36   | Nurse  (parasol (I), children’s toy)      | 66   | Postal  worker (letter opener (L), mailbag)  |
