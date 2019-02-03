@@ -72,7 +72,8 @@ XP gained from a school is split amongst the party equally.
 6. Economy
 7. Exploration
 8. Social Engineering
-9. Zoology
+9. War
+10. Zoology
 
 ### Anthropology
 
@@ -90,7 +91,7 @@ XP gained from a school is split amongst the party equally.
 ### Archeology
 
 * You immediately recognize what culture an object is from and can estimate its age. You can recite related history as well. Obscure information requires an INT check.
-* Double XP for identified and researchable (2-in-6 chance) treasure from extinct cultures.
+* 1d4x100 additional XP for treasure from which ancient secrets are learned.
 
 ### Art
 
@@ -110,7 +111,7 @@ XP gained from a school is split amongst the party equally.
 ### Economy
 
 * Appraise almost anything and get the best price that a buyer would be willing to pay. Requires an INT check for lesser-known items.
-* 1D6x100 XP for establishing a trade route.
+* 1D6x100 XP for establishing a trade route or for ensuring a merchant trip through dangerous territory is completed.
 
 ### Exploration
 
@@ -123,13 +124,18 @@ XP gained from a school is split amongst the party equally.
 
 ### Social Engineering
 
-* Can produce poison that will permanently ruin a water source.
-* Start a war or end a war that you weren't involved in starting. Earns XP equal to your patron's payment (usually 1D6x1000 SP.)
+Find a patron who wishes you to assassinate or burgle. Gain XP equal to the payment.
 
 ### Theology
 
 * At 10, 100, 1,000, and 10,000 (NPC) converts, gain +1 reputation with your patron (either a religious leader or a god itself.)
+
 * Money donated by your converts counts for XP and is divided into shares like treasure. 
+
+* ### War
+
+  - Can produce poison that will permanently ruin a water source.
+  - Start a war or end a war that you weren't involved in starting. Earns XP equal to your patron's payment (usually 1D6x1000 SP.)
 
 ### Zoology
 
