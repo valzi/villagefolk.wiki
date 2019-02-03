@@ -87,6 +87,7 @@ Your ATK doesn't increase when you level.
 
 ### Archeology
 
+* 
 * Double XP for identified and researchable (2-in-6 chance) treasure from extinct cultures.
 
 ### Art
@@ -132,3 +133,4 @@ Your ATK doesn't increase when you level.
 
 - You can calm bestial monsters on a 1-in-6 if they are hostile, and tame them on a further 1-in-6. Failure removes their calm. You can also detect their HD and a clue about their abilities.
 - Take a monster's corpse apart, take notes. Sell the notes as treasure (and gain XP.) A well-preserved corpse is worth thrice as much as the notes are. A living monster is worth 6 times as much as the notes.
+
