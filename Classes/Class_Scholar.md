@@ -20,7 +20,7 @@ Your ATK doesn't increase when you level.
 
 ## Scholar's Kit
 
-- A Scholar's Kit uses 1 item slot and contains small items. When a player names a specific item, they will find it if it is a fairly reasonable match for one of the Scholar's Schools (see below.)  
+- A Scholar's Kit uses 1 item slot and contains small items. When a player names a specific item, they will find it if it is a fairly reasonable match for one of the Scholar's Schools (see below.)
 
   > A scholar’s kit would certainly include writing materials, chalk, charcoal for rubbings, and a magnifying glass.
 
@@ -97,7 +97,8 @@ Your ATK doesn't increase when you level.
 
 ### Cookery
 
-- Gain a very incomplete [Monster-Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html). Gain XP for each step toward finishing the book.
+- Gain a very incomplete [Monster-Menu-All](https://coinsandscrolls.blogspot.com/2017/08/monster-menu-all-part-1-ad-monster.html). 
+- Gain XP for each step toward finishing the book.
 - Experiment with monster recipes and then profit from them (sell a recipe book, start a restaurant a constantly-changing menu of fashionable gourmet dinners) for XP.
 
 ### Diplomacy
@@ -109,6 +110,7 @@ Your ATK doesn't increase when you level.
 ### Economy
 
 * 1D6x100 XP for establishing a trade route.
+* Appraise almost anything and get the best price that a buyer would be willing to pay. Requires an INT check for lesser-known items.
 
 ### Exploration
 
