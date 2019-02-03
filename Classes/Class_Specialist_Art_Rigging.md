@@ -51,11 +51,3 @@ HD: 1d6.
 **Level 7+**
 
 - Increase one Attribute score by 1.
-
-
-
-
-
-
-
-# Other ideas to slot in or delete
