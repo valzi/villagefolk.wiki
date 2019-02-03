@@ -62,6 +62,8 @@ Your ATK doesn't increase when you level.
 
 ## Schools
 
+XP gained from a school is split amongst the party equally.
+
 1. Anthropology
 2. Archeology
 3. Art
@@ -93,7 +95,7 @@ Your ATK doesn't increase when you level.
 ### Art
 
 - The party can move at full speed while mapping if you're the mapper.
-- You can paint something unique or previously undiscovered in 1 hour of safe, uninterrupted work with access to the subject. A painting becomes treasure when it is sold, granting XP to the party. 500SP is the average value.
+- You can paint something unique or previously undiscovered in 1 hour of safe, uninterrupted work with access to the subject. A painting becomes treasure when it is sold, granting XP. 500SP is the average value.
 
 ### Cookery
 
@@ -113,7 +115,7 @@ Your ATK doesn't increase when you level.
 ### Exploration
 
 * Gain daily rumors about places of interest when in a settlement. Detect whether any rumor contains untruth.
-* The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also, for being the first party in the campaign to make general notes about each visited
+* 1D6 x 50 XP for each newly discovered wilderness location. Also, for being the first party in the campaign to make general notes about each visited
   - city: 1000 XP
   - town: 500 XP
   - village: d3 X100 XP
