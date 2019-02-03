@@ -114,12 +114,14 @@ Your ATK doesn't increase when you level.
 
 ### Exploration
 
-The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also, for being the first party in the campaign to make general notes about each visited
+* The party shares 1D6 x 50 XP for each newly discovered wilderness location. Also, for being the first party in the campaign to make general notes about each visited
 
-- city: 1000 XP
-- town: 500 XP
-- village: d3 X100 XP
-- major, interesting hex feature: D4x100 XP. (d8x100 if it's rarely been seen. d10x100 if it hasn't been seen by this generation.)
+  - city: 1000 XP
+  - town: 500 XP
+  - village: d3 X100 XP
+  - major, interesting hex feature: D4x100 XP. (d8x100 if it's rarely been seen. d10x100 if it hasn't been seen by this generation.)
+
+* Gain daily rumors about places of interest when in a settlement. Detect whether any rumor contains untruth.
 
 ### Social Engineering
 
