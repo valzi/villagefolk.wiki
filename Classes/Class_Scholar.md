@@ -87,7 +87,7 @@ Your ATK doesn't increase when you level.
 
 ### Archeology
 
-* 
+* You immediately recognize what culture an object is from and can estimate its age. You can recite related history as well. Obscure information requires an INT check.
 * Double XP for identified and researchable (2-in-6 chance) treasure from extinct cultures.
 
 ### Art
