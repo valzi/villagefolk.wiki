@@ -8,13 +8,13 @@
 | 5    | specialist kit                                 |
 | 6    | 1 extra trinket                                |
 
-Saving throws against devices succeed on a 1-2 on 1D6.
+HD: 1d6.
 
-Trained in (able to use the tags of) the first 2 weapon types you use. (You can veto a weapon type, if needed.)
+Saving throws against devices succeed on a 1-2 on 1D6.
 
 Trained in light armor.
 
-HD: 1d6.
+Trained in (able to use the tags of) 1 weapon.
 
 *Burglar Skill* 
 
