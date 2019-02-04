@@ -3,7 +3,7 @@
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
 | 1    | leather armor, specialist kit, dagger, garrote |
-| 2    | leather armor, specialist kit, dagger          |
+| 2    | leather armor, specialist kit, garrote         |
 | 3-4  | specialist kit, dagger                         |
 | 5    | specialist kit                                 |
 | 6    | 1 extra trinket                                |
