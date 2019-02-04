@@ -16,7 +16,10 @@ Trained in light armor.
 
 Trained in (able to use the tags of) 1 weapon.
 
-- +1 Stealth at levels 1, 3, 5, 7, and 9.
+Tag: 
+
++1 Stealth at levels 1, 3, 5, 7, and 9.
+
 - +3  Inventory Slots.
 - Always climb with a Boon.
 - You're acrobatic and well-balanced. (Boon to related Checks.)

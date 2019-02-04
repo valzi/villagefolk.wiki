@@ -14,9 +14,11 @@ Saving throws against poison and area effects succeed on a 1-2 on 1D6.
 
 Trained in light and medium armor.
 
-Trained in (able to use the tags of) 1 weapon.
+Trained in (able to use the tags of) 1 weapon type.
 
-- Gain free training in one weapon type per level.
+Tag: 
+
+- +1 weapon type per level (including level 1.)
 - +1 to ATK per level.
 - Add Level/2 (round down) to Morale checks for those who are directly in your charge.
 
