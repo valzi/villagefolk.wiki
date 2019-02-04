@@ -21,9 +21,8 @@ Tag:
 +1 Stealth at levels 1, 3, 5, 7, and 9.
 
 - +3  Inventory Slots.
-- Always climb with a Boon.
-- You're acrobatic and well-balanced. (Boon to related Checks.)
-- Dimness allows normal vision for you. Darkness allows as much vision as if you held a candle (as a normal human in dim light.)
+- Boon to climbing and acrobatics.
+- See normally in dim light and dimly in darkness.
 
 
 
