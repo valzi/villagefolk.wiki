@@ -1,4 +1,4 @@
-# Class: Assassin
+# Assassin
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |

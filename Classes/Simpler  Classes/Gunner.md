@@ -1,4 +1,4 @@
-# Martial Class: Gunner
+# Gunner
 
 Start with 1 powder horn.
 
@@ -17,38 +17,20 @@ Saving throws against poison and area effects succeed on a 1-2 on 1D6.
 
 Trained in light armor.
 
-Trained in (able to use the tags of) 1 weapon type.
+Trained in (able to use the tags of) guns.
 
 Tag: 
 
-- Trained in all firearms.
-- If you fire a gun at a stationary target over 30' away and miss, your next ATK roll against the target gains a Boon.
-
-**Level 2**
-
 - +1 to Initiative.
 - Reloading a firearm only requires one round.
-- You may attempt a Combat Maneuver and make an Attack on the same turn.
-
-**Level 3**
-
-- When bracing your body against a stable object and spending 2 rounds to prepare, receive +1 damage per damage die for the first shot. (The modified result may cause exploding damage.)
-
-**Level 4**
-
-- If no one is looking in your direction, you can draw your gun and shoot it before anyone reacts (granting you surprise.) (This does not grant the party surprise.)
-
-**Level 5**
-
-- If you make a charge attack (or any other startling attack) with a gun and kill your target, enemies who can see the attack must Check Morale.
+- If you fire a gun at a stationary target over 30' away and miss, your next ATK roll against the target gains a Boon.
+- When bracing your body against a stable object for 2 rounds to prepare, +1 per damage die for the first shot. (The modified result may cause exploding damage.)
+- If no one is looking toward you, you can draw your gun and shoot it before anyone reacts. 
+- If you make a startling attack with a gun and kill your target, enemies who can see the attack must Check Morale.
 
 **Level 6**
 
 * +1 damage to all firearm damage dice. (The modified result may cause exploding damage.)
-
-**Level 7+**
-
-* Increase one Attribute score by 1.
 
 ## Firearms
 

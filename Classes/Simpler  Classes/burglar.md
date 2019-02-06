@@ -1,4 +1,4 @@
-# Class: Burglar
+# Burglar
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -18,7 +18,7 @@ Trained in (able to use the tags of) 1 weapon.
 
 Tag: *Appraisal*.
 
-* +1 Stealth at levels 1, 3, 5, 7, and 9.
++1 Stealth at levels 1, 3, 5, 7, and 9.
 * +3  Inventory Slots.
 * Boon to climbing and acrobatics.
 * See normally in dim light and dimly in darkness.

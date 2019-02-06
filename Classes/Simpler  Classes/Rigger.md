@@ -1,4 +1,4 @@
-# Class: Rigger
+# Rigger
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -18,34 +18,17 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: *Engineer*
 
-- Use your specialist kit to:
-  - make a trap or other mechanism trigger when a specific condition is met.
-  - secure doors so they can't be opened without breaking them down (as a Lock spell.)
-  - hide features of constructed environments (like a door or arrow slot in a wall, or grease or a rune on a floor.)
+- Use a Specialist Kit to:
+  - make a mechanism trigger upon a specific condition.
+  - secure doors (as a Lock spell.)
+  - hide architectural features (a door, a slot in a wall, a rune on a floor.)
   - break down 10' of mundane walls or excavate a 5' square feet.
-
-**Level 2**
-
-- You can always access every item in your inventory, and may draw/use a second item per turn.
-
-**Level 3**
-
-- You may spend half of an item's value to repair it. This might require an INT check. Some items might be too alien, difficult, or destroyed to repair. 
-
-**Level 4**
-
-- You can analyze a room to deduce what has happened in it. (You may ask a question about the area. Do this only once per room.)
-
-**Level 5**
-
-- With a day's work, you can build a device that replicates the effect of a device you have access to. It works once, then falls to pieces. 
-- You can also alter an item that hasn't been created this way, doubling its function for d6 rounds, after which it falls to pieces.
-
+- Quick access to every inventory Slot. May draw/use a second item per combat round.(This doesn't grant extra actions.) 
+- You may spend half of an item's value to repair it. (This might require an INT check. Also, some items may be too alien, difficult, or destroyed to repair.) 
+- Spend a day to build a device that replicates the effect of a device you have access to. Most such devices will work once, then fall apart.
+- You can alter a device that hasn't been created this way, doubling its function for d6 rounds, after which it falls apart.
 
 **Level 6**
 
-- Improve any item by one point (only once per item) by paying 200% of the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 400SP.) 
+- Improve any item by one point (only once per item) by paying triple the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 1,200SP.)
 
-**Level 7+**
-
-- Increase one Attribute score by 1.

@@ -1,4 +1,4 @@
-# Martial Class: Duelist
+# Duelist
 
 | Grit | Additional items          |
 | ---- | ------------------------- |
@@ -18,45 +18,23 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: 
 
-**Duelist abilities *only* work when the Duelist is in melee and threatened by a single opponent to defend against that round.**
+- +1 Initiative per level. 
 
-Starting Equipment: Sword, dagger (or pistol if pistols are readily available), gambeson, pipe and tobacco.
+**The following abilities *only* work when the Duelist is in melee and threatened by only 1 opponent that round.**
 
-+1 Initiative. 
+- +4 ATK.
 
-+2 ATK.
+- +2 DEF. 
 
-After successfully defending against an attack, make a free attack with a Bane.
+- After successfully defending against an attack, make a free attack with a Bane.
 
-**Level 2**
-
-+2 DEF. 
-
-**Level 3**
-
-+1 Initiative. 
-
-+2 ATK.
-
-**Level 4**
-
-+1 Initiative.
-
-Roll an extra damage die on an ATK roll of 1.
-
-**Level 5**
-
-+1 Initiative. 
-
-Roll an extra damage die on an ATK roll of 4 or less. Additionally, an ATK roll of 1 will (in normal circumstances) kill any opponent with fewer HD than your level. 
+- Roll an extra damage die on an ATK roll of 1.
 
 **Level 6**
 
-The Duelist can use Duelist skills even when fighting up to 2 opponents.
+- The Duelist can use Duelist skills even when fighting up to 2 opponents.
 
-**Level 7+**
-
-- Increase one Attribute score by 1.
+- Roll an extra damage die on an ATK roll of 4 or less. Additionally, an ATK roll of 1 will (in normal circumstances) kill any opponent with fewer HD than your level. 
 
 ## Mechanical Notes
 

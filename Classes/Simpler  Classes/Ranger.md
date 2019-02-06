@@ -1,4 +1,4 @@
-# Martial Class: Ranger
+# Ranger
 
 | Grit | Additional items                                 |
 | ---- | ------------------------------------------------ |
@@ -18,38 +18,16 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: *Wilderness*.
 
-* You can collect trophies from corpses and wear them. Each uses an inventory slot and any creature of the same species as a (recognizable) worn trophy must Save vs Fear or decrease Morale by 2 and make a Morale check.
-
-**Level 2**
-
-Keep track of the number of HD of the largest monster your party has ever killed while you were in the party. Once per day, you can cause one of your physical attacks to deal +X damage, where X is equal to that HD.
-
-- You can decide to use this ability just *before* rolling damage.
-
-**Level 3**
-
-You can train a mundane animal that is horse-sized or smaller. 
-
-- Unlike other pet-owners, the ranger doesn't need to spend an action to command their companion. It shares initiative with its Ranger. 
-- It understands slightly more complicated commands than the average pet would.
-
-**Level 4**
-
-You can trigger an encounter with the local wildlife by putting out bait and waiting one turn. There is a 4-in-6 chance that it goes for the bait before noticing you.
-
-When a random encounter occurs outside, you can view the terrain map and choose starting positions from choices the GM will offer.
-
-You have a Boon on checks to find food in the wilderness.
-
-**Level 5**
-
-“Monster Omens” come up twice as often (2-in-6 chance) on wandering monster checks. 
-
-When tracking something, you can glean useful details about it.
+- Wear trophies from corpses. Each uses 1 inventory slot. Any creature of the same species as a (recognizable) worn trophy must Save or decrease Morale by 2 and make a Morale check.
+- Once per day, one of your melee attacks  deals +X damage. (X = HD of strongest slain monster.) Announce this before rolling damage. 
+- Train a mundane animal, horse-sized or smaller. Free action to command companion. Understands slightly more (simple) commands than the average pet would.
+- Trigger an encounter with local wildlife with bait and one turn. 4-in-6 chance of focusing on the bait first.
+- When a random encounter occurs outside, choose starting positions.
+- “Monster Omens” occur twice as often (2-in-6 chance) on wandering monster checks. 
 
 **Level 6**
 
-Tame a strange and unusual beast that has been subdued. Beasts must have fewer HD than the your level and you must spend 1 week per HD of the beast and pass an INT check in order to successfully tame a beast, even after it is subdued.
+Tame a strange and unusual beast. Must have fewer HD than you and you must spend 1 week per HD of the beast and pass a CHA check. 
 
 
 
