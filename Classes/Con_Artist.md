@@ -22,7 +22,10 @@ Tag: *Presence*.
 - You can persuade any number of people that whatever you are saying is true for 1D6 minutes, if it is not obviously untrue. (Sober, angry, or intelligent people Save to ignore.) Then everyone becomes angry and immune to later attempts.
 - If you can see your enemies and you choose to spend an entire combat Round evading, your DEF is the same as if you were wearing Plate armor.
 - Once per Round, you can choose to be the most prominent person in a group or the least prominent person in a group. (This does not affect Stealth.)
-- You know the market value of any mundane item. Unique items may require an INT Check to evaluate.
+
+## Level 6
+
+Make a CHA Check to buy and sell things at their actual value. A result of 1-2 on the Check results in a further discount of 10%.
 
 
 

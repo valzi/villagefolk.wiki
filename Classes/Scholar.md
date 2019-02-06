@@ -56,10 +56,6 @@ Your ATK doesn't increase when you level.
 
 - Gain 1 random school.
 
-**Level 7+**
-
-- Increase one Attribute score by 1.
-
 ## Schools
 
 XP gained from a school is split amongst the party equally.

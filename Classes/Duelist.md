@@ -30,7 +30,7 @@ Tag:
 
 - Roll an extra damage die on an ATK roll of 1.
 
-**Level 6**
+## Level 6
 
 - The Duelist can use Duelist skills even when fighting up to 2 opponents.
 

@@ -22,7 +22,7 @@ Agility, reflexes, balance, poise, speed.
 | **Stealth** | +0   | +1 to Stealth Skill | +2 to Stealth Skill |
 | **Defense** | -1   | +0                  | +1                  |
 
-
+A normal Stealth roll is 4d6.
 
 ## Constitution (CON)
 

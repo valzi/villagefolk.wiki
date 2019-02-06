@@ -28,7 +28,7 @@ Tag:
 - If no one is looking toward you, you can draw your gun and shoot it before anyone reacts. 
 - If you make a startling attack with a gun and kill your target, enemies who can see the attack must Check Morale.
 
-**Level 6**
+## Level 6
 
 * +1 damage to all firearm damage dice. (The modified result may cause exploding damage.)
 

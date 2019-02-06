@@ -28,7 +28,9 @@ Tag: *Engineer*
 - Spend a day to build a device that replicates the effect of a device you have access to. Most such devices will work once, then fall apart. This costs the full value of the item you're replicating.
 - You can alter a device that hasn't been created this way, doubling its function for d6 rounds, after which it falls apart. This costs the full value of the item you're replicating.
 
-**Level 6**
+## Level 6
 
-- Improve any item by one point (only once per item) by paying triple the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 1,200SP.)
+Improve any item by one point (only once per item) by paying triple the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 1,200SP.)
+
+
 

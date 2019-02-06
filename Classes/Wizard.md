@@ -26,7 +26,7 @@ Tag: *Educated*.
 - +1 Mind Spell Slot for levels 1-4.
 - A spell may be cast to consult the spell instead of  applying its regular effect. [Sum] = number of minutes it will converse (the Referee will use a timer.) It may not be rational or especially helpful.
 
-**Level 6**
+## Level 6
 
 - Choose 3 spells you know and have frequently cast. Apply one of the mutations from the list below to each spell.
 

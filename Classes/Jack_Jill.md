@@ -26,3 +26,9 @@ Tag:
 
 Gain +1 to highest or lowest attribute each level, including level 1. (Maximum of 18.)
 
+## Level 6
+
+May immediately flee a combat before it starts.
+
+
+
