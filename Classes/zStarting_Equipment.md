@@ -1,12 +1,12 @@
-# Specialist
+﻿## Specialist
 
 Criminal contact
 
-# Martial
+## Martial
 
 Helmet
 
-# Caster
+## Caster
 
 
 
@@ -287,7 +287,7 @@ Helmet
 
 
 
-# Curio collector
+## Curio collector
 
 Magnifying glass.
 
@@ -301,7 +301,7 @@ What do you know everything about?
 | 5P   |       |
 | 6P   | Flowers   |
 
-# Princesses and Pillagers Zoeloogy
+## Princesses and Pillagers Zoeloogy
 
 | **d66**  | **Background**                   | **d66**  | **Background**                      |
 | -------- | -------------------------------------------------------- | -------- | ----------------------------------------------------------- |

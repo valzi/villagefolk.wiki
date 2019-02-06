@@ -1,4 +1,4 @@
-# Duelist
+## Duelist
 
 | Grit | Additional items          |
 | ---- | ------------------------- |
@@ -36,7 +36,7 @@ Tag:
 
 - Roll an extra damage die on an ATK roll of 4 or less. Additionally, an ATK roll of 1 will (in normal circumstances) kill any opponent with fewer HD than your level. 
 
-## Mechanical Notes
+### Mechanical Notes
 
 Ensuring that the duelist is in a small space with an enemy is essential. Two people can stand side by side in a 10'x10' area, so pushing fights into corridors, stairwells, alongside furniture, etc will become important. Attention to spatial details will become secondhand to a successful player of a Duelist.
 

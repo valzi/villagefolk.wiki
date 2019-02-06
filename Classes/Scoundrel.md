@@ -1,4 +1,4 @@
-# Scoundrel
+## Scoundrel
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -28,7 +28,7 @@ Tag: *Locksmith*.
 
 - You will notice anyone sneaking or hiding if at all possible. Enemies usually may not surprise the party.
 
-## Bonded Items
+### Bonded Items
 Gain a skill named after the item. (If your item is a whip, gain the *Whip* skill.) 
 
 Once per day, automatically succeed at something beyond what a normal adventurer could do with the Signature Item. It must be doable by the foremost expert on the use of that object. (*Not* magical. Does not cause extra damage in combat.) 
@@ -44,7 +44,7 @@ Once per day, automatically succeed at something beyond what a normal adventurer
   7. Needle & Thread. Attach a mirror to your sleeve. Attach a hooked vial of poison to your wrist bone. Create disguises. 
   8. Paintbrush. Invent fingerprinting. Tickle a giants feet so gently that it simply shifts its feet in reaction instead of waking up.
 
-## Criminal Contacts
+### Criminal Contacts
 These low-class, unleveled thugs, mountebanks and pickpockets are not adventurers or servants. So long as they remain unoffended, they will provide free information.
 
 You will owe each contact a favor if their reaction roll is less than Neutral. If the reaction roll is awful, you'll need to take care of the favor before they're ready to be helpful.

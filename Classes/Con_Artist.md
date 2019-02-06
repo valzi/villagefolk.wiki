@@ -1,4 +1,4 @@
-# Con Artist
+## Con Artist
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |

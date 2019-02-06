@@ -1,4 +1,4 @@
-# Burglar
+## Burglar
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |

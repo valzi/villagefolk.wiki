@@ -1,8 +1,8 @@
-# Arnold Necromancer
+﻿## Arnold Necromancer
 
 You can cast speak with dead at will.
 
-## Restrictions
+### Restrictions
 
 • You cannot cast spells if you recovered HP in
 the last 3 rounds.
@@ -12,12 +12,12 @@ Perks
 • When you cast them, “raise ____” spells have
 the 'sustainable' keyword.
 
-## Perks
+### Perks
 • When you cast them, “raise ____” spells have
 the 'sustainable' keyword.
 • You can cast speak with dead at will.
 
-## Spell List
+### Spell List
 
 1. Essential Salts
 2. Explode Corpse
@@ -32,12 +32,12 @@ the 'sustainable' keyword.
 11. Doom Song
 12. Raise Skin Kite
 
-## Legendary Spells
+### Legendary Spells
 
 1. Revenant
 2. Lichdom (up to DM)
 
-## Mishaps
+### Mishaps
 
 1. Gain 1 Trauma.
 2. Take 1d6 damage.
@@ -52,7 +52,7 @@ the 'sustainable' keyword.
     gain a contact in the afterlife (a demon, a
     psychopomp, or a death).
 
-## Doom
+### Doom
 
   One way to escape this doom is to eat the heart of
   an immortal creature. Another way is to journey
@@ -86,9 +86,9 @@ the 'sustainable' keyword.
      destroy them, they will pursue you, and they
      will be joined by those that they kill.) 
 
-## Spells
+### Spells
 
-### Death Mask
+#### Death Mask
 R: touch T: humanoid corpse D: permanent
 You touch a corpse and the face peels off like a mask, while the rest of the corpse quickly rots into dust.
 When you (and only you) wear the mask, you will look and sound like the person whose face you're
@@ -96,21 +96,21 @@ wearing, but only to sentient people (no effect on animals, spirits, or construc
 uselessness after [sum] days. If [dice] is at least 4, the mask is permanent. This spell consumes the
 corpse.
 
-### Death Scythe
+#### Death Scythe
 
 R: touch T: corpse D: [dice] * 30 min
 The corpse disintegrates as you pluck a black scythe from its center of mass. This scythe is a scythe +1 (a
 Heavy weapon) that deals double damage to creatures of the same type. (For example, a scythe made
 from a troll corpse would deal double damage to trolls.) This spell consumes the corpse. 
 
-### Doom Song
+#### Doom Song
 R: 50' T: creature D: concentration splittable
 Target creature takes [sum] damage. On each subsequent turn, the damage increases by +1d6 and
 repeats (this stacks).
 (Remember that concentration spells end if the target moves out of range or line of sight, and that
 concentration ends if you take any damage or major distraction) 
 
-### Essential Salts
+#### Essential Salts
 R: touch T: corpse D: 0
 You reduce a corpse into a coarse grit that can be stored in a tiny (3 per inventory slot) pouch or vial. You
 can cast speak with dead to speak with the spirit as many times as you want (normally you are limited to
@@ -118,7 +118,7 @@ one attempt per corpse). This requires you to spread the salt out on a flat surf
 get blown away or mixed in with mundane sand. fter several conversations, spirits tend to regain much
 of their memory, personality, and goals. This spell consumes the corpse. 
 
-### Explode Corpse
+#### Explode Corpse
 
 R: 50' T: corpse D: 0 splittable
 Target corpse explodes, dealing [sum] * 2 damage in a 20' diameter, up to a maximum dependent on the
@@ -131,12 +131,12 @@ size of the corpse. This spell affects undead.
 Dexterity check for half damage. Normal corpses and undead you control automatically fail their save.
 This spell consumes the corpse. 
 
-### False Life
+#### False Life
 R: touch T: creature D: 0
 Creature is healed for [sum] * 2 HP, up to [sum] points higher than their normal maximum HP. Creature's
 healed in this way gain the Curse of False Life, and cannot regain HP by any means for [dice] days. 
 
-### Fear
+#### Fear
 R: 50' T: creature D: [sum] rnd splittable
 Creature is Afraid of you. NPCs make a morale check, while PCs make a Save vs Fear.
 
@@ -149,14 +149,14 @@ Creature is Afraid of you. NPCs make a morale check, while PCs make a Save vs Fe
 >1. If you are safe (not threatened, out of sight), you can spend a standard action reducing the duration of the fear by 1d6 rounds.
 >2. If you damage the object of your Rear, the Fear is immediately dispelled. If an NPC is Afraid of something, it will try to run away. If left to it's own devices, it will hide in the adjacent room/area that is most safe and return to combat when the duration is up. NPCs resist Fear with a morale check, made as a group. 
 
-### Raise Zombie
+#### Raise Zombie
 
 HD as base creature, HP +50%, Def 10, Slam 1d6, Move 6, Int 0, Mor 20. Zombies that are killed have a 50%
 chance to regain 1 HP at the start of their next turn; this ability is usable only once but refreshes if the
 zombie is healed above 1 HP. These stats are for a human-sized zombie. Zombies can fly if the base
 creature can fly. 
 
-### Raise Crawling Claw
+#### Raise Crawling Claw
 HD 0, Def 12, Claw 1d2 + Choke, Climb 9, Int 5, Mor 20, Stealth 10. *Choke – Target is unable to breathe or
 speak.
 You know how to carve an eye rune into the crawling claw (a one hour process). If you do, you can close
@@ -164,11 +164,11 @@ your eyes and touch the claw's opposite hand. If you do this, you can see throug
 10 minutes (but you cannot control the crawling claw except verbally). When you stop looking through
 the eye rune, the crawling claw disintegrates.
 
-### Raise Skeleton
+#### Raise Skeleton
 HD as base creature, Def 14, Weapon or Claw 1d6, Move 12, Int 0, Mor 20. Double damage from
 bludgeoning. These stats are for a human-sized skin skeleton.
 
-### Raise Skin Kite
+#### Raise Skin Kite
 
 HD as base creature, Def 10, Whip 1d6, Fly 12, Int 5, Mor 20. Carrying capacity: 40 lbs. These stats are for a
 human-sized skin kite.
@@ -176,13 +176,13 @@ You can carve a mouth rune into a skin kite (a one hour process), which allows y
 through the skin kite (as if you were the skin kite). You must be able to see both the skin kite and the skin
 kite's target. After casting a spell through a skin kite, the skin kite disintegrates.
 
-### Raise Zombie
+#### Raise Zombie
 HD as base creature, HP +50%, Def 10, Slam 1d6, Move 6, Int 0, Mor 20. Zombies that are killed have a 50%
 chance to regain 1 HP at the start of their next turn; this ability is usable only once but refreshes if the
 zombie is healed above 1 HP. These stats are for a human-sized zombie. Zombies can fly if the base
 creature can fly.
 
-### Revenant
+#### Revenant
 
 R: touch T: player corpse D: 10 minutes
 A dead PC immediately returns to life as an undead, exactly as they were when they died (except for new
@@ -190,7 +190,7 @@ injuries they may have gained in the process of dying). Their HP is 2[sum], up t
 HP. You cannot use this spell against any PC who died more than 10 minutes ago. When the duration
 elapses, the PC disintegrates. 
 
-### Rot
+#### Rot
 R: touch T: object D: 0
 Creatures take [dice] * 2 damage, save for half, and show physical (but not mechanical) signs of aging
 (white hair, wrinkles, but no loss of strength). Objects are aged according to how many dice are invested.
@@ -203,7 +203,7 @@ Undead are not damaged, and are instead healed for [sum] + [dice] HP.
 
 
 
-# Skerples Necromancer
+## Skerples Necromancer
 
 Vaguely based on Arnold K's [Necromancer](http://goblinpunch.blogspot.ca/2016/09/the-glog-wizards.html), but heavily adapted.
 
@@ -225,7 +225,7 @@ The drawback to this school could become an issue if the necromancer is searched
 
 Necromancer cantrips are very powerful but, in all 3 instances, potentially dangerous. Some spirits might stick around if they are casually called back to answer questions. Inviting spirits into a corpse is asking for trouble. And fueling your spells with your own HP makes lichdom very tempting.
 
-## Spell List
+### Spell List
 
 In this setting, spells are creatures. They're spirits that live in a wizard's brain and burst out, doing their duty and then taking a brief vacation. While most wizard schools breed spells specifically, necromancers might keep a cadre of ghosts. Some necromancers cast their own ancestors as spells; some trap escaped ghosts and wield them in a form of holy penance. 
 Many spells on this list require a bit of GM improvisation. The spells are much less straightforward than a traditional spell list. They are also dangerous to both the caster and their companion. Raise ye not up what ye cannot put down.****
@@ -354,7 +354,7 @@ There's no bonus for using more [dice] to cast this spell, but it can straight-u
 
 This is one of the most powerful spells a wizard can cast because it allows the caster to directly edit reality and set future events. The necromancer could doom a nation with a single spell. Of course, there's no protection from the consequences of a wrathful leader, especially one who has nothing to lose.
 
-## Mishaps
+### Mishaps
 
 1. MD only return to your pool on a 1-2 for 24 hours 
 2. Take 1d6 damage 
@@ -363,20 +363,20 @@ This is one of the most powerful spells a wizard can cast because it allows the 
 5. 1d6 nearby corpses raise as zombies and attack you for 1d6 rounds. 
 6. You die. Save vs Intelligence every hour to find your way back to your body.
 
-## Doom of the Necromancer
+### Doom of the Necromancer
 
 1. You die and spend the next 1d6 days wandering Creation as a disembodied, feeble spirit. Your body will rot after 2 days unless it is preserved in some way: pickling, embalming, freezing, or desiccation. If you inhabit a rotting body, you become undead. 
 2. You become undead, permanently. If you were already undead, you instead lose 6 HP permanently.
 3. By direct decree of the Authority, all corpses in 20 miles rise as zombies and skeletons and attempt to kill you. If you have been particularly notorious, they will be accompanied by 2 [Bell Exorcists ](https://coinsandscrolls.blogspot.ca/2017/09/osr-class-bell-exorcists.html)and a [demon](https://coinsandscrolls.blogspot.ca/2017/10/osr-only-good-demon-is-good-demon.html.) Average: 3d20 skeletons, with 1d6 lieutenants, monsters, and commanders as appropriate. Anyone they kill joins them. They will pursue you to the ends of the earth. 
    This doom can be avoided by eating the heart of an immortal creature, or journeying into hell and make a bargain to serve the Authority, or becoming a Lich. 
 
-## Becoming a Lich
+### Becoming a Lich
 
 You need to breed and research 8 specific spells. The spells don't do anything alone, but they modify your soul to withstand the terrors of undeath with your mind intact. You are essentially breeding and then grafting spells onto your soul.
 
 Since no active liches will teach you the spells they used, and records of spell development are fragmentary at best, each lich must forge their own path. Some succeed; many fail, and fade away into half-mad shadows or disappear screaming into Hell. Other liches become trapped in living worlds of madness and memory, unable to accept their new form or the the changing times. History is full of Immortal Tyrants; they never quite manage to rule the empires they desire. 
 
-## Ritual Ingredient List
+### Ritual Ingredient List
 
 1. Salt
 2. Ash
@@ -389,7 +389,7 @@ Since no active liches will teach you the spells they used, and records of spell
 9. A dried frog in a pouch
 10. Powdered teeth
 
-# Gus Necromancer
+## Gus Necromancer
 
 Take 3 skills and then 1 per level.
 
@@ -399,13 +399,13 @@ Take 3 skills and then 1 per level.
 | Tier 3 | **Greater Reanimation** – Necromancer may build and reanimate undead thralls of limited intelligence and will of up to 1 HD per level of spell slot dissipated. **Banishment** – The necromancer may drive off and hold hostile undead at bay with his will alone.  Necromancers turn undead as a cleric of ½ his or her level.  This ability will not destroy undead, only cause them to flee or cover defensively. |
 | Tier 4 | **Raise Dead** – Necromancer reach through the veil of death and return souls to their mortal bodies.  A person less than 5 days dead can be raised by the necromancer with this ability.  This action takes a session of downtime, and requires a roll under Constitution on the part of both the necromancer and subject.  A failure by the necromancer means a permanent 1 point Constitution loss to the necromancer, while a failure by the resurrection’s subject results in permanent death.  Individuals raised by necromancers are effectively undead, suffering the effects of turning and damage from holy water, as well as the inability to heal by non-magical means and a permanent loss of 1D6/2 Constitution.**Lich Process** – A Necromancer may begin the process of transforming themselves into a Lich at this level of power.  This should be treated as spell research of the Maximum level, with failure resulting in the Necromancer’s destruction/death and success transformation into to a near immortal undead creature.**Legerdemain 3 in 6** |
 
-## Spells
+### Spells
 
-### Legerdemain
+#### Legerdemain
 
 The skill of fast talk and deception, an individual successfully using this skill may concoct disguises, take on fake accents and manipulate the emotions of their targets.  Successful use of the skill will allow a user to conceal their true identity or disguise themselves, avoiding potential reputation related penalties, and even calm a violent situation (unless combat has already begun) or mend a poor reaction roll. If a character with legerdemain successfully attempts to manipulate or fast talk their target this causes another reaction roll with a bonus equal to ½ the manipulator’s legerdemain skill.   
 
-### **Reanimation**
+#### **Reanimation**
 
 By investing a greater or smaller portion of their magical energy a necromancer may create and command undead thralls.  By giving up one or more spell slots the Necromancer may empower undead servants, entirely loyal but very unintelligent and inclined towards evil and mayhem.  The basic undead thrall is something akin to a zombie or skeleton, but by investing greater or lesser amounts of power they may be given special abilities and intelligence.  A basic thrall will have AC 17, and one attack with a trained attack bonus structure for Hit Dice.
 
@@ -426,15 +426,15 @@ By investing a greater or smaller portion of their magical energy a necromancer 
 | 2 Spell Level            | Heavy Armor (AC 18)                                       |
 | 3 Spell Level            | Normal Weapon Immunity                                    |
 
-## Skills and Abilities
+### Skills and Abilities
 
 A Necromancer’s first and most basic spell is **Momento Mori**, and in addition to this basic spell the Necromancer gains one of the following spells, determined randomly.
 
-### Momento Mori
+#### Momento Mori
 
 Be performing a short ritual the Necromancer wraps herself in a lasting enchantment, which will endure until a single ‘dissipation’ result on the event die.  Suffused with the essence of death, the necromancer makes undead nearby accepting of her presence.  It is not clear if this is a form of invisibility or simply a charm that calms the angry dead, but undead creatures will generally ignore the Necromancer and any of her own undead thralls while the necromancer is under the effect of this spell, unless they attack or otherwise make efforts to make themselves known.  Sentient and powerful undead (Over 4 HD) may still detect the caster, as if she had a 5 in 6 stealth skill. 
 
-### Other Spells
+#### Other Spells
 
 In addition to **Momento Mori** a starting Necromancer will have one of the following spells scribed in her spellbook:
 
@@ -447,7 +447,7 @@ In addition to **Momento Mori** a starting Necromancer will have one of the foll
 | 5    | **Darkness** – The necromancer can create globe of darkness that obscures all light within a 10’ radius that will last for three rolls of the ‘dissipate’ result on the random encounter check.  This darkness is impervious to normal light sources, can will extinguish magic lights (both spells consuming one another).  The spell may be cast on the eyes of a living creature, and if they fail to save vs. spells will result in blindness. |
 | 6    | **Miasma of Fear** – Pulling the vaguest reflections and whispers of existence from nearby spirits the necromancer creates a region around themselves (a 10’ square centered on the caster) that reeks of death and whispers with the agonies of the death.  Any living, natural creature entering the miasma (including the caster’s allies) must save vs. spells or flee for 1D6/2 rounds.  The miasma does not move with the caster but will persist for one dissipation roll. |
 
-# Inventor Necromancer
+## Inventor Necromancer
 
 Necromancy is a dangerous art. Loading deaths-spells into a living brain is often fatal. Many apprentice necromancers are disassembled and reused by their more cautious masters. 
 
@@ -469,7 +469,7 @@ Your Inventor Necromancer Components take up two inventory slots. They can be re
 
 You are technically a spellcaster, but your spells are slow, fiddly, and obscure. You never cast them during combat. Unless you multiclass, you have no spell slots or magic dice. Your spellbook is a combination notebook, recipe book, and engineering reference manual. You are probably a little bit mad and entirely self-confident. 
 
-## **Emergency Invention**
+### **Emergency Invention**
 
 You can create a device to solve one particular problem. It uses up both your Inventor Necromancer Components. The device can imitate any existing mundane tool or item. It lasts for 1 hour per Inventor Necromancer template. Examples:
 
@@ -481,7 +481,7 @@ You can create a device to solve one particular problem. It uses up both your In
 
 -acid to dissolve a lock
 
-## Masterwork Inventions
+### Masterwork Inventions
 
 The devices below are unique. Your Inventor Necromancer created them and only they can use them. If damage or destroyed, the invention can be rebuilt with 100gp in components, at least one corpse, and 24 hrs of work (spread over several days if necessary).  
 
@@ -489,17 +489,17 @@ If you work on a specific project, you can either deliberately create one of the
 
 **1. The Memory Pipe** 
 
-An elaborate hookah pipe connected to a cloth tube and a sharp steel needle. Stab it into the forehead of a corpse and smoke its memories. For [# of Inventor Necromancer templates] hours, you gain all the skills, languages, and memories of the corpse. You do not gain any spells or supernatural abilities. If the creature was magical or particularly strong-willed, Save or gain some aspect of the creature's personality for the duration. If the creature was over 100 years old, Save or take 1d6 Wisdom damage. The corpse must be fresh (within 2 hours of death unless preserved) to gain the full benefit. If you smoke an old corpse, you gain a few random glimpses or skills, but nothing immediately useful.
+An elaborate hookah pipe connected to a cloth tube and a sharp steel needle. Stab it into the forehead of a corpse and smoke its memories. For [## of Inventor Necromancer templates] hours, you gain all the skills, languages, and memories of the corpse. You do not gain any spells or supernatural abilities. If the creature was magical or particularly strong-willed, Save or gain some aspect of the creature's personality for the duration. If the creature was over 100 years old, Save or take 1d6 Wisdom damage. The corpse must be fresh (within 2 hours of death unless preserved) to gain the full benefit. If you smoke an old corpse, you gain a few random glimpses or skills, but nothing immediately useful.
 
 **2. Ectoplasma Cannon**
 
-A large tube of metal with a crossbow grip. Aim at a ghost and make a range attack roll. If you succeed, deal 1d6 damage. If the ghost is reduced to [# of Inventor Necromancer templates]+1d6 HP or less, you also suck it into your cannon. You can unleash all the ghosts from the cannon to deal 1d6 damage to anything between the cannon and a point up to 200' away. At the point, it deals [# of ghosts]x1d6 damage in a 20' radius, spreading around corners as a fireball. The cannon can hold a maximum of 4 ghosts. Particularly powerful spirits may count as multiple ghosts.
+A large tube of metal with a crossbow grip. Aim at a ghost and make a range attack roll. If you succeed, deal 1d6 damage. If the ghost is reduced to [## of Inventor Necromancer templates]+1d6 HP or less, you also suck it into your cannon. You can unleash all the ghosts from the cannon to deal 1d6 damage to anything between the cannon and a point up to 200' away. At the point, it deals [## of ghosts]x1d6 damage in a 20' radius, spreading around corners as a fireball. The cannon can hold a maximum of 4 ghosts. Particularly powerful spirits may count as multiple ghosts.
 
 **3. Undead Gladiator**
 
 A skeleton clad in iron with chainsaw hands. A zombie in shrieking iron, crude and vicious. A six-legged beast with toothed hands and cruel spikes. Whatever you've created, it's deadly, hardy, and single-minded. Tell it to follow you and it follows. It can climb but not swim. 
 
-HD: 1 (8 [# of Inventor Necromancer templates] HP)
+HD: 1 (8 [## of Inventor Necromancer templates] HP)
 
 Wants: to smash the living. Only the living. 
 
@@ -513,7 +513,7 @@ Damage: 1d8+1. Damage type varies depending on how you've built your monster.
 
 **4. Artificial Life Engine**
 
-A gold insect with hooked limbs. You can create up to [# of Inventor Necromancer templates] implants. If placed on a dying creature (any number of Fatal Wounds), the Artificial Life Engine restores them to their maximum HP. The creature returns to a gray half-life. They lose 1d6 from all stats (roll individually). 1 pint of blood or one small living creature, like a bird or a rat, must be placed into the Artificial Life Engine per day or it ceases to function, killing the creature it supported. Creatures supported by the Artificial Life Engine do not age. They heal 1 point of damage per day.
+A gold insect with hooked limbs. You can create up to [## of Inventor Necromancer templates] implants. If placed on a dying creature (any number of Fatal Wounds), the Artificial Life Engine restores them to their maximum HP. The creature returns to a gray half-life. They lose 1d6 from all stats (roll individually). 1 pint of blood or one small living creature, like a bird or a rat, must be placed into the Artificial Life Engine per day or it ceases to function, killing the creature it supported. Creatures supported by the Artificial Life Engine do not age. They heal 1 point of damage per day.
 
 **5. Flesh Sculpting Ray**
 
@@ -549,15 +549,15 @@ Damage: 1d6 (if Warrior servants), 0 otherwise.
 
 10. Unnatural Healing Oils**
 
-Made from essential salts, vital fluids, alchemically reduced marrow and powdered memories. You can create 3 doses from a humanoid corpse and can only carry 3 doses at any given time. Each dose heals [# of Inventor Necromancer templates]x1d4 HP. Flesh healed appears grey and bloodless. Wounds are sealed with wire and crude staples. Healing by this method does not make a creature undead, but it does make them something close to it. 
+Made from essential salts, vital fluids, alchemically reduced marrow and powdered memories. You can create 3 doses from a humanoid corpse and can only carry 3 doses at any given time. Each dose heals [## of Inventor Necromancer templates]x1d4 HP. Flesh healed appears grey and bloodless. Wounds are sealed with wire and crude staples. Healing by this method does not make a creature undead, but it does make them something close to it. 
 
-## **Masterwork Upgrade**
+### **Masterwork Upgrade**
 
 Choose a Masterwork Invention you already own. Work with the GM to increase its effects. Examples: your Ectoplasma Cannon can draw the souls from low-level undead as well. Your Soul Transfer Helmets can be used to extract intelligence from helpless targets. Your Unliving Armour can fire a bone projectile. 
 
 
 
-# Gavin Necromancer
+## Gavin Necromancer
 
 Necromancer
 Requirements: None

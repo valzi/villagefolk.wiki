@@ -1,4 +1,4 @@
-# Assassin
+## Assassin
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -38,7 +38,7 @@ Tag: *Empathy*.
   7. *Sleep*: slumber for 8 hours (new save allowed if damaged)
   8. *Suggestion*: groggy, will obey general commands
 
-## Poison Rules
+### Poison Rules
 
 **Applying poison to a weapon** requires a Specialist Kit and a Standard Turn. There is a 2-in-6 chance this depletes the poison. There is also a 2-in-6 chance that each use of the weapon depletes the applied poison.
 
