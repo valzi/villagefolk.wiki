@@ -26,6 +26,7 @@ Tag: *Appraisal*.
 
 ## Level 6
 
+- +1 Attack.
 - +1 Stealth.
 - +3  Inventory Slots.
 

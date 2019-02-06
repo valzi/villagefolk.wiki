@@ -26,6 +26,7 @@ Tag: *Locksmith*.
 ## Level 6
 
 - +1 Stealth.
+- +1 Attack.
 - Once per day, re-roll a failed roll. 
 
 ## Bonded Items

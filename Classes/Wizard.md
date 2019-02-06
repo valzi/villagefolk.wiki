@@ -28,6 +28,7 @@ Tag: *Educated*.
 
 ## Level 6
 
+- +1 Attack.
 - Choose 3 spells you know and have frequently cast. Apply one of the mutations from the list below to each spell.
 
 ## Details

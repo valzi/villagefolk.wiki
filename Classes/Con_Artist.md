@@ -26,6 +26,7 @@ Tag: *Presence*.
 
 ## Level 6
 
+- +1 Attack.
 - +1 Stealth.
 - Make a CHA Check to buy and sell things at their actual value. A result of 1-2 on the Check results in a further discount of 10%.
 

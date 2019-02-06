@@ -54,6 +54,7 @@ Your ATK doesn't increase when you level.
 
 **Level 6**
 
+- +1 Attack.
 - Gain 1 random school.
 
 ## Schools

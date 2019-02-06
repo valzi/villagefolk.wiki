@@ -29,6 +29,7 @@ Tag: *Empathy*.
 
 ## Level 6
 
+- +1 Attack.
 - +1 Stealth.
 - Spend a Haven Turn and 1000 SP to randomly research a new poison type from the list below. A Haven Turn and 2000 SP allow a choice rather than a roll. Ingredients are black market and their cost is 2d8x10SP.
   1. *Anticoagulant*: if further wounded, takes 1d6 bleed damage per round (save ends)

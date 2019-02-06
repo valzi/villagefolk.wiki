@@ -28,7 +28,8 @@ Gain +1 to highest or lowest attribute each level, including level 1. (Maximum o
 
 ## Level 6
 
-May immediately flee a combat before it starts.
+- +1 Attack.
+- May immediately flee a combat before it starts.
 
 
 

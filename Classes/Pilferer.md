@@ -28,6 +28,7 @@ Tag: *Pickpocket*.
 
 ## Level 6
 
+- +1 Attack.
 - +1 Stealth.
 - You can remove one non-obvious item from a person that mostly trusts you, if you spend at least 10 minutes with them, waiting for the right moment. (You probably can't take their sword or their hat, but a key, a trinket, or a letter, or half the wealth they carry.)
 
