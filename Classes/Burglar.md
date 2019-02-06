@@ -18,8 +18,7 @@ Trained in (able to use the tags of) 1 weapon.
 
 Tag: *Appraisal*.
 
-+1 Stealth at levels 1, 3, 5, 7, and 9.
-
+* +1 Stealth.
 * Boon to climbing, acrobatics, and lockpicking.
 * See normally in dim light and dimly in darkness.
 * You know the market value of any mundane item, art, or antique. Unique items may require an INT Check to evaluate (and to remember something  of their history.)
@@ -27,7 +26,8 @@ Tag: *Appraisal*.
 
 ## Level 6
 
-+3  Inventory Slots.
+- +1 Stealth.
+- +3  Inventory Slots.
 
 
 

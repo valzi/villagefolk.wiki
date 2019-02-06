@@ -18,13 +18,15 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: *Locksmith*.
 
+- +1 Stealth.
 - Propose a bonded item type to your GM or roll a D8 on the table below. Gain one. It's an extension of yourself. (It may be replaced by another object of the same kind if you lose or destroy it.)
 - You have one contact from 1 criminal organization per Level. Negotiate where they live with the Referee. Write all of this on your sheet.
 - You will notice anyone sneaking or hiding if at all possible. Enemies usually may not surprise the party.
 
 ## Level 6
 
-Once per day, re-roll a failed roll. 
+- +1 Stealth.
+- Once per day, re-roll a failed roll. 
 
 ## Bonded Items
 Gain a skill named after the item. (If your item is a whip, gain the *Whip* skill.) 

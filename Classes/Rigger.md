@@ -18,6 +18,7 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: *Engineer*
 
+- +1 Stealth.
 - Use a Specialist Kit to:
   - make a mechanism trigger upon a specific condition.
   - secure doors (as a Lock spell.)
@@ -30,7 +31,8 @@ Tag: *Engineer*
 
 ## Level 6
 
-Improve any item by one point (only once per item) by paying triple the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 1,200SP.)
+- +1 Stealth.
+- Improve any item by one point (only once per item) by paying triple the market value of the item. (For example, a weapon that would sell for 400SP can increase its ATK by paying a cost of 1,200SP.)
 
 
 

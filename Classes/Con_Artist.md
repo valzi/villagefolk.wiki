@@ -18,6 +18,7 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: *Presence*.
 
+- +1 Stealth.
 - As long as no bloodshed has taken place and you're doing the talking, +1 to Reaction rolls. 
 - You can persuade any number of people that whatever you are saying is true for 1D6 minutes, if it is not obviously untrue. (Sober, angry, or intelligent people Save to ignore.) Then everyone becomes angry and immune to later attempts.
 - If you can see your enemies and you choose to spend an entire combat Round evading, your DEF is the same as if you were wearing Plate armor.
@@ -25,7 +26,8 @@ Tag: *Presence*.
 
 ## Level 6
 
-Make a CHA Check to buy and sell things at their actual value. A result of 1-2 on the Check results in a further discount of 10%.
+- +1 Stealth.
+- Make a CHA Check to buy and sell things at their actual value. A result of 1-2 on the Check results in a further discount of 10%.
 
 
 

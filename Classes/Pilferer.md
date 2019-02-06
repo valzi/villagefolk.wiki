@@ -19,18 +19,17 @@ Trained in (able to use the tags of) 1 weapon type.
 Tag: *Pickpocket*.
 
 
+- +1 Stealth.
 - An urchin apprentice. Does not count toward your maximum hirelings.
-
-
 - When you hit someone in melee, you may make a DEX Check to attempt to steal something they are not holding.
-
 - You have Quick Slots equal to half of your total slots.
 - Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.
 - For every combat round in which you do nothing other than watch someone, get two Boons to your next ATK or Maneuver roll against them. Only works against the same target once per combat.
 
 ## Level 6
 
-You can remove one non-obvious item from a person that mostly trusts you, if you spend at least 10 minutes with them, waiting for the right moment. (You probably can't take their sword or their hat, but a key, a trinket, or a letter, or half the wealth they carry.)
+- +1 Stealth.
+- You can remove one non-obvious item from a person that mostly trusts you, if you spend at least 10 minutes with them, waiting for the right moment. (You probably can't take their sword or their hat, but a key, a trinket, or a letter, or half the wealth they carry.)
 
 ## Urchin Rules
 - 1 Grit. *Street smart*. 
