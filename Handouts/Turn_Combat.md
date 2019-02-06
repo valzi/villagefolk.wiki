@@ -9,21 +9,28 @@ A Combat Round is about 6 seconds long.
 
 ## Combat Actions
 
-A character may take 2 actions per combat round. One of them is usually spent on movement.
+A character may move (up to 30') and do an action on their turn in a combat round. (A Combat Manuever may be added to the attack of the player desires.) 
 
-Withdrawing from combat requires spending both actions.
+Withdrawing from combat prevents attack and any other movement. 
 
-Attempting a Combat Maneuver requires spending both actions.
-
-Characters may not make two attacks on the same turn.
-
-Example Actions: moving up to 30’, making an attack, casting a spell, using a magic item, using a special ability, opening or closing a door, standing up, retrieving a weapon from the ground.
+Example Actions: attack, cast a spell, use a magic item, use a special ability, open or close a door, stand up, retrieve a weapon from the ground.
 
 ## Attack
 
 A character's Attack (ATK) is derived from the **Level Chart**. It starts at 11.
 
 To make an **Attack**, check [ATK - Enemy Defense Bonus.] If a successful attack is made, roll your weapon's **Damage**.
+
+## Combat Maneuvers
+
+When making an Attack, a PC may also describe an attempt to do something additional that does not cause damage. (Shoving, tripping, disarming, grappling, pushing back, slipping past, etc.) 
+
+If the attack fails, the enemy prevents the maneuver, putting the PC in an equally disadvantageous situation. 
+
+### Grapple
+
+- When a grapple is in progress, the grappler must follow the combat maneuver procedure again each combat round to maintain the grapple. 
+- Anyone *involved* in a grapple who is armed with a [close] weapon is granted a successful attack each combat round.
 
 ## Initiative
 
@@ -35,21 +42,7 @@ Creatures often have modified Initiative based on physical speed and lack of hes
 
 ### Holding Action
 
-A character may hold their action to brace for a reactive attack or a character may hold their attack until after enemy ranged weapons have been fired.
-
-## Combat Maneuvers
-
-Instead of attacking, a PC may attempt a combat maneuver against an enemy.
-
-1. Roll a Check (usually Attack, Dexterity, or Strength.)
-2. If it fails, the enemy prevents the maneuver, putting the PC in a disadvantageous situation if possible.
-
-> Shoving, tripping, disarming, grappling, pushing back, slipping past. 
-
-### Grapple
-
-- When a grapple is in progress, the grappler must follow the combat maneuver procedure again each combat round to maintain the grapple. 
-- Anyone *involved* in a grapple who is armed with a [close] weapon is granted a successful attack each combat round.
+A character may hold their action to brace for a reactive attack or a character may wait until after enemy ranged weapons have been fired.
 
 ## Morale
 

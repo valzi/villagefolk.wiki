@@ -22,10 +22,12 @@ A character may not gain any XP beyond what is necessary to attain the next leve
 | 4         | 11      | 14          | 4      | 8,000           |
 | 5         | 11      | 15          | 5      | 11,000          |
 | 6         | 12      | 16          | 6      | 15,000          |
-| 7         | 12      | 17          | 6      | 19,000          |
-| 8         | 12      | 18          | 6      | 23,000          |
-| 9         | 12      | 19          | 6      | 27,000          |
-| 10        | 12      | 20          | 6      | 31,000          |
+| 7         | 12      | 17          | 7      | 19,000          |
+| 8         | 12      | 18          | 8      | 23,000          |
+| 9         | 12      | 19          | 9      | 27,000          |
+| 10        | 12      | 20          | 10     | 31,000          |
+
+Max Grit: 18.
 
 > Note : PCs start at level 1. The XP requirement for level 1 is intended for NPCs.
 
