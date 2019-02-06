@@ -25,8 +25,8 @@ Tag: *Engineer*
   - break down 10' of mundane walls or excavate a 5' square feet.
 - Quick access to every inventory Slot. May draw/use a second item per combat round.(This doesn't grant extra actions.) 
 - You may spend half of an item's value to repair it. (This might require an INT check. Also, some items may be too alien, difficult, or destroyed to repair.) 
-- Spend a day to build a device that replicates the effect of a device you have access to. This costs the full value of the item you're replicating. Most such devices will work once, then fall apart.
-- You can alter a device that hasn't been created this way, doubling its function for d6 rounds, after which it falls apart.
+- Spend a day to build a device that replicates the effect of a device you have access to. Most such devices will work once, then fall apart. This costs the full value of the item you're replicating.
+- You can alter a device that hasn't been created this way, doubling its function for d6 rounds, after which it falls apart. This costs the full value of the item you're replicating.
 
 **Level 6**
 
