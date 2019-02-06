@@ -1,4 +1,4 @@
-## Pilferer
+# Pilferer
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -29,7 +29,7 @@ Tag: *Pickpocket*.
 
 You probably can't take their sword or their hat, but a key, a trinket, or a letter, or half the wealth they carry.
 
-### Urchin Rules
+## Urchin Rules
 - 1 Grit. *Street smart*. 
 - Willing to do a bit more than a Hired Hand, so long as the urchin is learning.
 - Give your urchin an equal share of your treasure (including XP) if you'd like a backup character.

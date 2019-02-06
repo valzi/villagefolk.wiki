@@ -1,4 +1,4 @@
-## Gunner
+# Gunner
 
 Start with 1 powder horn.
 
@@ -32,7 +32,7 @@ Tag:
 
 * +1 damage to all firearm damage dice. (The modified result may cause exploding damage.)
 
-### Firearms
+## Firearms
 
 Require a powder horn or flask. 
 

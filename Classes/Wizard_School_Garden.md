@@ -1,10 +1,10 @@
-﻿## Garden Wizard
+﻿# Garden Wizard
 
 Everyone's favorite kind of [wizard](https://coinsandscrolls.blogspot.ca/2017/07/osr-class-wizards.html.) If you live in a feudal society where crop failure can result in total existence failure, having someone around who can talk to plants, move trees, and get crops to grow is incredibly valuable. Nobles sponsor them; up-and-coming merchants and landowners want to marry them. Peasants leave them gifts and come to them with all sorts of problems. Alone, among wizards, they are beloved.
 Except by [druids](http://goblinpunch.blogspot.ca/2014/09/7-myths-everyone-believes-about-druids.html.) The garden is the antithesis of the forest. Gardens are shrines to domesticated plants. A big wheat field is impressive, but a garden is a tiny segment of the wilderness made perfect and smooth. Dogs are tamed wolves. Gardens are tamed forests. We tell stories about how real life ought to be, and we build gardens to make nature the way it ought to be.
 Some ideas stolen from [here](http://goblinpunch.blogspot.ca/2014/01/even-more-monastic-wizards.html.)
 
-#### School: Garden Wizard
+### School: Garden Wizard
 
 **Perk: **You gain +1 Attack stat and +1 Defense while wielding a quarterstaff. You start with a quarterstaff, a spade, and a good pair of boots. 
 
@@ -17,7 +17,7 @@ A "good pair of boots" takes up one inventory slot, but provides bonuses to clim
 3. You can sleep anywhere, in any position, with a few moments notice. You can set environmental conditions that will wake you, such as “sunrise” or “rain.” 
    The garden wizard cantrips aren't very impressive, but changing the form of plants is more useful than you might think. Hand someone a rose, then change it to a brilliant blue (to match their eyes.) How many people could resist that? Also, the radius of growth is based on your actual level, not the number of wizard templates, so if you reach level 6 you'll cover over 100 square miles. Garden wizards this potent are very, very rare.
 
-### Garden Wizard Spell List
+## Garden Wizard Spell List
 
 **1. Clarity**
 
@@ -77,7 +77,7 @@ You touch a tree or [sum] of smaller plants, and they  uproot and march to a new
 
 Garden Wizard spells are a mixed bag of area control, direct damage, and utility spells. This class is a solid all-rounder. The +1 to Attack and Defense while holding a quarterstaff, combined with spells like *whirling staff* and *magic missile*, makes the Garden Wizard a decent fighter, but they never reach the flashy levels of ludicrous power available to some of the other classes. Strangely enough, aside from *dengrigraphy*, they can't speak to plants. *Speak with plants* is a spell they need to adventure to learn.
 
-### Mishaps
+## Mishaps
 
 1. MD only return to your pool on a 1-2 for 24 hours.
 
@@ -91,7 +91,7 @@ Garden Wizard spells are a mixed bag of area control, direct damage, and utility
 
 6. Plants erupt from your fingers and toes. Everyone within 50’ must Save vs Paralysis or be entangled and slowed.
 
-### Doom of the Gardener
+## Doom of the Gardener
 
 7. Take sufficient fire damage to reduce you to zero Grit. 
 

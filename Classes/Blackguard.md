@@ -1,4 +1,4 @@
-## Blackguard
+# Blackguard
 
 | Grit | Additional items                                          |
 | ---- | --------------------------------------------------------- |
@@ -27,7 +27,7 @@ Tag:
 
 - You may attempt to stop raging with a 4-in-6 chance, once per round.
 
-### Rage Rules 
+## Rage Rules 
 You
   * +2 Attack, +2 Damage, and are immune to psychological effects.
   * cannot stop fighting until all enemies are incapacitated or gone. (An ally who has injured you during this fight is an enemy.)

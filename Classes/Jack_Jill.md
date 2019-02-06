@@ -1,4 +1,4 @@
-## Jack/Jill
+# Jack/Jill
 
 | Grit | Additional items           |
 | ---- | -------------------------- |
@@ -18,7 +18,7 @@ Trained in daggers.
 
 Tag: 
 
-### Abilities
+## Abilities
 
 - You are an absolute expert at your random profession. (Related tasks gain 2 Boons.) 
 - +1 Boon to all combat maneuvers.
