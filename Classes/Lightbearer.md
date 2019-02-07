@@ -33,3 +33,6 @@ Tag: *Innocent*
 
 - Bane to violent actions in combat is removed.
 - +1 to Morale Checks.
+
+
+
