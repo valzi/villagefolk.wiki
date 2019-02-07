@@ -32,4 +32,4 @@ Tag: *Innocent*
 ## Level 6
 
 - Bane to violent actions in combat is removed.
-- +2 to Morale Checks.
+- +1 to Morale Checks.
