@@ -1,4 +1,4 @@
-# Class: []
+# [Class]
 
 | Grit | Additional items |
 | ---- | ---------------- |
