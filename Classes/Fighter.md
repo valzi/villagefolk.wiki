@@ -25,3 +25,4 @@ Tag:
 ## Level 6
 
 Saving throws against poison and area effects succeed on a 1-3 on 1d6.
+
