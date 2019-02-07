@@ -18,7 +18,7 @@ Trained in (able to use the tags of) 1 weapon type.
 
 Tag: 
 
-* You have 3-in-6 chance to act when surprised.
+* You have [level]-in-6 chance to act when surprised.
 * Enemies reduce Morale by 1 and then check Morale when you make your first kill in a combat. 
 * +1 Strength.
 * When you take damage in combat, enter a rage. (See Rage Rules, below.) 

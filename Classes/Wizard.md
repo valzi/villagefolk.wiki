@@ -24,7 +24,7 @@ Tag: *Educated*.
 - +1 Spell per level (1D10 on your wizard school's spell list. Learn and cast spells from outside your school by other methods.)
 - +1 Magic Die (MD) per level.
 - +1 Mind Spell Slot for levels 1-4.
-- A spell may be cast to consult the spell instead of  applying its regular effect. [Sum] = number of minutes it will converse (the Referee will use a timer.) It may not be rational or especially helpful.
+- A spell may be cast to consult the spell instead of applying its regular effect. [Sum] = number of minutes it will converse (the Referee will use a timer.) It may not be rational or especially helpful. (See the Magic Die rules below for a definition of [Sum].)
 
 ## Level 6
 
@@ -101,7 +101,7 @@ Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 
 **Improved Area of Effect**. The spell affects a wider area, or more targets.
 
-**Improved Duration**. The spell improves its duration. 
+**Improved Duration**. The spell lasts longer.
 
 **Improved Applicability**. The spell affects a broader category of targets. (Charm person becomes charm biped.)
 

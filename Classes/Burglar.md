@@ -22,7 +22,7 @@ Tag: *Appraisal*.
 * Boon to climbing, acrobatics, and lockpicking.
 * See normally in dim light and dimly in darkness.
 * You know the market value of any mundane item, art, or antique. Unique items may require an INT Check to evaluate (and to remember something  of their history.)
-* Pay 1/10 of a real object's value, then forge it on a successful INT roll. This requires access to the object or detailed information about it.
+* Create a forgery of an object by paying 1/10 of its value and making an INT Check. This requires access to the object or detailed information about it.
 
 ## Level 6
 

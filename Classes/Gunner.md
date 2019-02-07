@@ -1,15 +1,13 @@
 # Gunner
 
-Start with 1 powder horn.
-
-| Grit | Additional items                                |
-| ---- | ----------------------------------------------- |
-| 1    | Musket or blunderbuss, pistol, and a derringer. |
-| 2    | Blunderbuss and dagger                          |
-| 3    | Blunderbuss and derringer                       |
-| 4    | Blunderbuss                                     |
-| 5    | Pistol                                          |
-| 6    | Fake pistol                                     |
+| Grit | Additional items                         |
+| ---- | ---------------------------------------- |
+| 1    | 3 Blunderbusses, derringer, powder horn. |
+| 2    | Blunderbuss, dagger, powder horn.        |
+| 3    | Blunderbuss, derringer, powder horn.     |
+| 4    | Blunderbuss, powder horn.                |
+| 5    | Pistol, powder horn.                     |
+| 6    | Fake pistol, powder horn.                |
 
 HD: 1D6.
 
@@ -64,4 +62,4 @@ When hit by a firearm, Save or lose your action(s) on the next combat round.
 
 **[reactive]**
 
-- When attacked while wielding a [reactive] weapon the defender will receive an automatic, additional attack before the attacker can complete their own attack.
+- When attacked while wielding a [reactive] weapon the defender will receive an automatic, additional attack with that weapon before the attacker can complete their own attack.

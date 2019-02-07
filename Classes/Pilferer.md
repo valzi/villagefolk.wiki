@@ -20,7 +20,7 @@ Tag: *Pickpocket*.
 
 
 - +1 Stealth.
-- An urchin apprentice. Does not count toward your maximum hirelings.
+- You have an urchin apprentice who does not count toward your maximum hirelings.
 - When you hit someone in melee, you may make a DEX Check to attempt to steal something they are not holding.
 - You have Quick Slots equal to half of your total slots.
 - Throwing a small item (such as a dagger or machete) as an attack grants a Boon to the ATK roll.

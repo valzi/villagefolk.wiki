@@ -37,7 +37,7 @@ Once per day, automatically succeed at something beyond what a normal adventurer
   **Sample Bonded items**
 
   1. Whip. Swing from a chandelier. Yoink a little golden statue.
-  2. Hammer and Chisel. Create beautiful art. Provide components for contraptions. Alter architecture. Shape bone to make prosthetics, false teeth (with a capsule inside.) Perfectly imitate the ancient reliefs in the dungeon.
+  2. Hammer and Chisel. Create beautiful art. Provide components for contraptions. Alter architecture. Shape bone to make prosthetics, false teeth (with a capsule inside.) Perfectly imitate the ancient reliefs and other wall-markings in the dungeon.
   3. Cane. Strike to startle, stun, knockout, parry; throw to lodge in a gap to hold things apart.
   4. Glue. Piece together a smashed pot. Scale an unscalable wall.
   5. Playing Cards. Cheat. Throw a card to place it. Shurikens count as cards. Damage or sever twine. Place false evidence or a message. 

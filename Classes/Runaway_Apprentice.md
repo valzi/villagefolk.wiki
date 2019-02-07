@@ -1,4 +1,4 @@
-# Jack/Jill
+# Runaway Apprentice
 
 | Grit | Additional items           |
 | ---- | -------------------------- |
@@ -12,7 +12,7 @@ HD: 1D6+1.
 
 Saving throws succeed on a 1-2 on 1D6.
 
-Trained in light armor.
+Untrained in any armor.
 
 Trained in daggers.
 
@@ -29,7 +29,8 @@ Gain +1 to highest or lowest attribute each level, including level 1. (Maximum o
 ## Level 6
 
 - +1 Attack.
-- May immediately flee a combat before it starts.
+- Gain a second expert random profession.
+- May immediately flee a combat before it starts, even without initiative, even when surprised.
 
 
 
