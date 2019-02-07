@@ -1,4 +1,4 @@
-# Link-boy or Lantern-girl
+# Lightbearer
 
 | Grit | Additional items                                             |
 | ---- | ------------------------------------------------------------ |
