@@ -30,3 +30,6 @@ Examples: unsafe construction, traps concealed in underground structures, geolog
 
 - +1 Boon to underground movement.
 - Pickaxe does normal (1d6) damage against anyone. 
+
+
+
