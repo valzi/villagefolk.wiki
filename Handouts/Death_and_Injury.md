@@ -4,7 +4,7 @@ If any Attribute drops to 0, the character is dead.
 
 ### Flesh Loss
 
-When your character loses any Flesh, make a Saving Throw. Success indicates **Injury**. Failure indicates death. Additionally, if the Save is succeeded by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
+When your character loses any Flesh, make a Saving Throw. Success indicates **Injury**. Failure indicates death. Additionally, if the Save is successful by a margin of only 1 or 2 points, gain a **Scar** in the affected area (see below.)
 
 When Gaining an Injury the character rolls 1D6 for anatomy and 1D6 for severity on the table below. 
 
