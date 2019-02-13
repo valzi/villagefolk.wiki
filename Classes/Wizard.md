@@ -21,7 +21,7 @@ Tag: *Educated*.
 - Choose a Wizard school. Note its cantrips, perks, drawbacks, mishaps, and dooms. 
 - +1 Spell per level (1D10 on your school's spell list. Learn and cast spells from outside your school by other methods.)
 - +1 Magic Die (MD) per level.
-- +1 Mind Spell Slot for levels 1-4.
+- 4 slots for spells (in your mind.) 
 - A spell may be cast to consult the spell instead of applying its regular effect. [Sum] = number of minutes it will converse (the Referee will use a timer.) It may not be rational or especially helpful. (See the Magic Die rules below for a definition of [Sum].)
 
 ## Level 6
