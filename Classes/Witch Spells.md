@@ -257,7 +257,9 @@ Level: M1
 Range: Referee’s discretion
 Duration: 2d6 turns
 Tis spell magically holds a door or
-gate in position for the spell’s duration (or until dispelled). Creatureswith magic resistance can shatter thespell without much eﬀort. 
+gate in position for the spell’s duration (or until dispelled). Creatures
+with magic resistance can shatter the
+spell without much eﬀort. 
 
 ## Knock
 Level: M2
@@ -272,7 +274,8 @@ by normal magic.
 
 ## Sleep
 
-Level: M1
+Level: M1
+
 Range: 240 ft.
 
 Duration: Referee’s discretion
@@ -286,12 +289,14 @@ Table 32 : Affected by Sleep
 | ---------------- | -------------- |
 | Less than 1 to 1 | 2d6+3          |
 | 1+ to 2+         | 2d6            |
-| 3 to 4+1         | 1d6            |
+| 3 to 4+1         | 1d6            |
+
 
 ## Sleep
     Time to Cast: 1 round
     Cost: lose 1 HP
-    Effect: touched target must Save or fall asleep. If the target is not alert and nobody but you can see them, they don't get a Save. Only works on living creatures that naturally sleep. If the creature dies by your hand, or the hand of an ally, while it is still sleeping, you lose an additional 1d6 HP.
+    Effect: touched target must Save or fall asleep. If the target is not alert and nobody but you can see them, they don't get a Save. Only works on living creatures that naturally sleep. If the creature dies by your hand, or the hand of an ally, while it is still sleeping, you lose an additional 1d6 HP.
+
 
 ### Sleep
 
@@ -311,14 +316,16 @@ beginning with those nearest the target. The magic affects only creatures that n
     Chance to Work: 20% + 10% per Weather Witch template
     Time to Cast: instant
     Cost: lose 1 HP
-    Effect: you disappear. You can only do this if no one is paying attention to you and you have both feet on the ground. People can be looking near you, but they can't be watching you. You must reappear within 1 minute in any place you could have plausibly walked or run to. You can't fit through the bars of a jail cell, but you could walk through the open cell door, under the eyes of the guards, even if someone is blocking the way. You can use this ability any number of times per day.
+    Effect: you disappear. You can only do this if no one is paying attention to you and you have both feet on the ground. People can be looking near you, but they can't be watching you. You must reappear within 1 minute in any place you could have plausibly walked or run to. You can't fit through the bars of a jail cell, but you could walk through the open cell door, under the eyes of the guards, even if someone is blocking the way. You can use this ability any number of times per day.
 
 
 
 
 
 
-
+
+
+
 
 
 
@@ -347,13 +354,16 @@ The following chart shows how exact of an answer should be given by the Referee.
 \5-6: Clear answer, obvious people or creatures, no real trickery, still somewhat encoded.
 \7+: Exact answer, no room for interpretation.
 
-Every time you perform your mancy, the maximum X-in-6 chance you have goes down. On your second try, any roll of 6 becomes 5. On your third try, any roll of 6 or 5 becomes 4, etc. The chance resets each morning.
+Every time you perform your mancy, the maximum X-in-6 chance you have goes down. On your second try, any roll of 6 becomes 5. On your third try, any roll of 6 or 5 becomes 4, etc. The chance resets each morning.
+
 
 ## Bewitch
 Base Chance to Work: 60% + 10% per Weather Witch template
 Time to Cast: 1 round
 Cost: lose 1 HP
-Effect: Stare into a person's eyes (or an animal smart enough to be trained to do tricks). They must Save. If they fail, they regard you as a good friend for 1d6 minutes and will, in a slow and dopey semi-aware state, obey any requests that do not directly harm them. When the effect ends, they will realized they've been bewitched (if superstitious) or shrug it off as a strange coincidence (if not). In either case, they might be very annoyed. If you made them do anything embarrassing or harmful, they are immune to future Bewitching.
+Effect: Stare into a person's eyes (or an animal smart enough to be trained to do tricks). They must Save. If they fail, they regard you as a good friend for 1d6 minutes and will, in a slow and dopey semi-aware state, obey any requests that do not directly harm them. When the effect ends, they will realized they've been bewitched (if superstitious) or shrug it off as a strange coincidence (if not). In either case, they might be very annoyed. If you made them do anything embarrassing or harmful, they are immune to future Bewitching.
+
+
 
 # Emblem Spells
 
@@ -549,3 +559,19 @@ This doom can be avoided by pulling the millstone-in-the-pond trick in Clearsigh
 
 
 
+# 1d12 Mundane Magics/Cantrips?
+
+1. Mend: Cause an object to repair itself. There is a level in 6 chance that this spell will work. On a failure, this spell cannot be cast on the same object again until the sun has risen again. Such repairs typically don't last because the spell only repairs as well as the caster could repair such an object and it fades with time. This fix will last for 1d4 days of use for this object if the caster is unknowledgeable about the kind of craft the object was constructed with. If the caster is knowledgeable, the fix will last 1d6 days of use.
+2. Find: So long as you have a piece of something or someone, you can find them. To do this, you must spend an hour binding the piece to a compass, necklace, or other makeshift directional devices. After which point, the device will gently point in the approximate direction of the target.
+3. Animate: Cause a small object no bigger than a peasant's chair to come to life for a Turn (10 minutes). There is a level in 8 chance that the object will naturally obey your spoken commands. If not this object will require convincing. Objects keep their tendency towards pliancy or rebellion even after this spell has worn off. They retain their personality if animated again. Thus, casters of this spell are known to carry around loyal objects that they can rely on.
+4. Call Wind: Cause a favorable wind to come your way. On a hot day, this might be a cool breeze. On a ship this might be a gentle push int he right direction. There is a level in 4 chance of this spell succeeding. On a failure, you may not cast it again until the next sunrise or until a drastic change in the weather has occurred.
+5. Ease: Remove a level of exhaustion from a creature and add it to yourself.
+6. Douse: You know the direction of the nearest source of water. This spell requires use of a peculiarly shaped stick or dousing rod. If there are multiple sources of water there is a level in 4 chance that this spell will point you in the direction of the most easily attained water.
+7. Predict Weather: You have knowledge of the next week's weather. There s a level in 6 chance of this being a perfect prediction. On a failure, 1d4 days of weather prove to be different than expected.
+8. Heal: You cause a creature you can touch to regain 1 HP and give them Advantage on their next save against a physical malady. This spell requires use of herbs that you have prepared. Each dose takes an hour to prepare and 1 sp in reagents. A target of this spell can only be effected once every 24 hours.
+9. Evil Eye: A creature you see gets a dose of bad luck. PCs lose 1 Luck. if they are the target. In the next 24 hours something goes wrong for this person. Milk is spoiled. The target might step on a rake. Ect. This can only be used on the same creature once every 24 hours. There is a level in 6 chance that this bad luck takes effect immediately. 
+10. Tonic: You prepare a tonic with 1 gp of reagents and an hour's work. This tonic allows the person to drink it to gain Advantage on their next check, regrow a little lost hair, remove a little pain from their joints, etc. Each person can only receive the benefits of this tonic once every 24 hours and a person who uses this tonic daily for more than a week find that it begins to deliver diminishing returns, dwindling to nothing.
+11. Speak to Beast: You understand the language of an animal. Mind you, it is only that animal. So should you cast this on a squirrel, you would only be able to understand squirrels. This spell can only be cast once every 24 hours and it lasts for 24 hours.
+12. Clean: You make a thing or person clean. Each target can only be affected by this spell once every 24 hours.
+13. Ease: Remove a level of exhaustion from a creature and add it to yourself.
+14. Speak with the Dead: You enable a corpse you touch to regain the power of speech for a Turn (10 minutes). This can only be cast on a target once per day.

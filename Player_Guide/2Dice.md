@@ -1,6 +1,6 @@
 ## Dice
 
-Only roll at the moment the dice matter. Roll Stealth when you might be seen, not when you first fade into the shadows. Roll Tinkering when first operating your invention, not while building it.
+Only roll at the moment the die matters. Roll Stealth when you might be seen, not when you first fade into the shadows. Roll Tinkering when first operating your invention, not while building it.
 
 Roll when there's a chance a competent adventurer might fail and when there is a risk for failure.
 

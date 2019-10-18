@@ -1,62 +1,32 @@
 # Healing/Protection
 
-## Cure
+## Cure/Curse
 
 R: touch T: 1 creature or [dice] acres of land D: -
 
 - Restore [sum] grit to 1 creature *or*
-- By applying your age-old remedies to a creature or an area of land, you cure it of natural diseases, infections and ails. For incurable afflictions such as age or permanent damage, it will alleviate pains for a [sum]. Parasites on the target's body must save or be driven out, any curses inflicted with equal or less dice than you spend are lifted. Applying your remedy takes [dice] hours.
-
-## Cure (Cause) Disease
-
-Level: C3
-Range: Touch
-Duration: Instantaneous
-
-- As a Cure Disease spell, the recipient is cured of all diseases—including those magically inﬂicted.
-- As a Cause Disease spell, the recipient is inﬂicted with a disease to
-  be determined by the Referee. 
-
-## Reinvigorate
-
-**R:** touch **T:** creature **D:** Instant
-Target creature heals [sum] Grit.
-
-## Diagnose 
-
-You know a way to cure a disease, a curse, a spiritual affliction, or a poison. It won't always be easy.
+- Cure land or creature of natural diseases. For incurable afflictions such as age or permanent damage, it will alleviate pains for [sum] days. Curses inflicted with equal or less dice than you spend are lifted. Applying your remedy spends [dice] hours *or*
+- Curse to do the opposite of either previous effect.
 
 ## Diagnose
 
 Time to Cast: 1hr
-Cost: lose 1d6 HP
-Effect: You know a way to cure a disease, a curse, a spiritual affliction, or a poison.
-Roll 1d10.
-/1. Cure is impossible (decapitation).
-/2-4. Cure is difficult but possible (the blood of an albino donkey, the tears of a virtuous raven, a stone from a lost temple).
-/5-6. Cure is possible to achieve shortly (a rare local plant, a 1hr ritual with multiple participants).
-/7-8. Cure is trivial (a common plant, a 10 minute ritual chant).
-/9. Cure is instant (a pressure point, a single word).
-/10. Cure is instant but the target will die in 1d6 days. You can choose to offer the target a choice.
 
-## Mending
+Roll 1d10 + [dice]
+/1. Cure is impossible.
+/2. Cure is instant but the target will die in 1d6 days. You can choose to
+/3-5. Cure is difficult but possible (the blood of an albino donkey, the tears of a virtuous raven, a stone from a lost temple.)
+/6-7. Cure is in reach (a rare local plant, a 1hr ritual with multiple participants).
+/8-9. Cure is in hand (a common plant, a 10 minute ritual chant).
+/10. Cure is instant (a pressure point, a single word).
 
-R: Touch T: Object D: 0
 
-An object made of stone, clay, metal, wood, or fiber can be repaired, restoring it to the state before it was damaged. The size of the object that can be mended is dependent on the [dice] invested.
-
-- 1D: Can be held in the hand.
-- 2D: Can be held in both hands.
-- 3D: Waist height.
-- 4D: As big as a person.
-
- Using this spell a second time on the same object carries a 1-in-6 chance of breaking the object completely, increasing by 1 each time it is mended. Complex items (clockwork, etc) begin with a 3-in-6 chance of breaking upon casting.
 
 ## Spare the Dying
 
 R: Touch T: Creature D: [dice] hours
 
-The target, upon hitting death's door, can cling to life for [dice] hours, so long as they are not injured again. The caster must save against poison each hour or take 1d6 damage from shouldering the target's pain. (Often works immediately after death.) 
+The target, just before or after death, can live for [dice] hours, if not injured again. The caster must save against poison each hour or take 1d6 damage from shouldering the target's pain.
 
 ## Purify Food and Water
 
@@ -64,15 +34,13 @@ The target, upon hitting death's door, can cling to life for [dice] hours, so lo
 
 Removes poison or causes good food/drink to spoil and become rancid.
 
-## Ward of harm
+## Ward of Harm 
 
-(Occult abjuration)
-Level: Witch 2 Components: V,S
-Range: Touch Casting time: 8 seg
-Duration: 6 rounds Saving throw: None
-Area of effect: 20 ft radius centred on
+Range: Touch.
+Duration: 6 rounds
+Target: 20 ft radius around
 caster
-This spell has three variants, and the caster must choose which variant applies at the time of casting. Ward of fire allows creatures in the area of effect to automatically pass their saving throws against fire and heat based effects for the spell's duration; Ward of ice allows them to pass their saves against cold; Ward of lightning allows them to pass their saving throws against electrical attacks and lightning. Rumours persist of further variants of this spell.
+Creatures in the area of effect automatically pass Saving Throws against (the caster chooses before casting) fire/heat or cold or electricity/lightning.
 
 ## Resist Weather
 
@@ -84,29 +52,17 @@ Resist intense environmental conditions. This applies to storms, temperature, ma
 
 ## Control Weather
 
-Spend MD to cause the following effects. Effects are cumulative. Changing the weather takes 1d4+2 rounds. Weather effects can’t go beyond realistic regional extremes. 
+Effects are cumulative. Weather effects can’t go beyond realistic regional extremes. Changing the weather takes 1d4+2 rounds.
 
-​    \- 1MD - Change the temperature to a seasonal extreme.
+​- 1MD - Change the temperature to a seasonal extreme.
 
-​    \- 2MD - Change the temperature to an unseasonal extreme.
+​- 2MD - Change the temperature to an unseasonal extreme.
 
-​    \- 1MD - Change the wind speed by 10 mph
-
-​    \- 1MD - Add, remove, or intesify precipitiation
-
-​    \- 1MD - Heavy clouds, fog, mists, etc.
-
-​    \- 1MD - Lightning
-
-​    \- 3MD - Magical storm (raining frogs, blood, etc)
-
-## Control Weather
-
-**R:** 0 **T:** Self **D:** [Dice] hours
-
-Command the weather in a general manner, such as summoning powerful wind, covering the sky in clouds, or causing a downpour. Limited by what is appropriate in this location and in this season. 
-
-The weather will be horrible in the affected locale [sum] hours after the effect ends.
+​- 1MD - Change the wind speed by 10 mph
+- 1MD - Add, remove, or intesify precipitiation
+- 1MD - Heavy clouds, fog, mists, etc.
+- 1MD - Lightning
+- 3MD - Magical storm (raining frogs, blood, etc)
 
 ## Darkness
 
@@ -115,21 +71,15 @@ Creates darkness in an area.
 
 ## Kindle Flame
 
-Chance to Work: 60% + 10% per Weather Witch template
 Time to Cast: 1 round
-Cost: lose 1 HP
-Effect: target fire leaps to a nearby flammable object. It must have been able to reach it if a stiff breeze was blowing.This could be a torch igniting a coat sleeve, a candle igniting a tablecloth, or a campfire igniting a tent. The fire does not deal any damage in the round it leaps, but deals normal damage afterwards.
+
+Target fire leaps to a nearby flammable object. It must have been able to reach it if a strong wind was blowing.
 
 ## Shatter
 
 **R:** 0 **T:** 25' area **D:** Instant
-Brittle objects of up to 1lb must Save or shatter within 25' radius.
+Brittle objects of up to [dice] pounds must Save or shatter within 25' radius.
 
-## Silence
-
-**R:** 50' **T:** Creature or 15' area **D:** [Sum] turns.
-
-Save or be enveloped by a 15' sphere of silence.
 
 ## Fog
 
@@ -143,35 +93,39 @@ Obscures anything beyond 5' away. Sunlight, wind, or heat dissipate the fog in 1
 
 [dice]x20‘ cone  area  concentration  
 
-All sounds are cancelled within the area of this spell. Creatures are deafened until the spell ends or they leave the spell's area. 
-
-## Cacophony
-
-**R:** 100'  **T:** point **D:** [sum] hours
-
-You send a small orb of force to a point you designate. The spell creates an incredibly loud clattering, wailing, and whistling when it detonates. Creatures within [sum]x5' must Save or be stunned for one round. It is audible in clear air up to a mile away. You can designate [dice] conditions under which the orb will detonate. You could say "now", "if anyone steps on it" or "if water Touches it". The conditions must be obvious and must occur within 5' of the orb. When the spell's duration expires, you can choose to have the orb detonate or vanish silently. The orb is solid, and can be moved or thrown.
+All sounds are cancelled within the area of this spell. Creatures are deafened until the spell ends or they leave the spell's area.
 
 ## Circle of Noise
 
-**R:** 100' **T:** area **D:** [sum] rounds
+**R:** 100' **T:** 20' area **D:** [sum] rounds
 
-A circle of crackling white light 20' in radius appears at a point you designate. Creatures inside the circle must Save or be deafened for [sum] rounds. If [sum] is greater than 12, they are permanently deafened. Creatures inside the circle cannot hear anything outside the circle, and creatures outside the circle cannot hear anything inside the circle.
+Creatures inside the circle must Save or be deafened for [sum] rounds. If [sum] is greater than 12, they are permanently deafened. Creatures inside the circle cannot hear anything outside the circle, and creatures outside the circle cannot hear anything inside the circle.
+
+## Gum Earplugs
+
+**R:** 100' **T:** 20' area **D:** Instant
+
+Creatures in the circle must Save or wet, sticky gum will plug their ears, blocking all sound. They may pull the gum out by spending:
+
+- 1 MD - 1 round.
+- 2 MD - 1 turn. 
+- 3 MD - 1 day. 
+- 4 MD - it replenishes itself. 
 
 ## Control Water
 
 R: 50’ T: a bucket’s worth of water D: concentration 
-Control a small amount of water within 50’. At one [die]: (a) propel a small boat, (b) carry a small item through the water, (c) allow someone to swim at 2x speed, (d) force someone to swim at half speed, (e) splash something no more than 5' away, (f) dry something that is wet, (g) freeze a small amount of water, (h) cool a hot cup of tea. Each [dice] you invest increases the effects.
+Control a small amount of water within 50’. Each [dice] you invest increases the effect.
+
+At 1 [die]: propel a small boat, carry a small item through the water, allow someone to swim at 2x speed, force someone to swim at half speed, splash something no more than 5' away, dry something that is wet, freeze a small amount of water, cool a hot cup of tea. 
 
 # Combat
 
 ## Sleep
 
-put [sum]+[dice] HD of creatures to sleep for [sum] turns, starting with those of the lowest HD.
+Put [sum]+[dice] HD of creatures to sleep for [sum] turns, starting with those of the lowest HD.
 
-## Calm
 
-R: 30' T: [sum] animals D: [sum] minutes
-You soothe the emotions of nearby animals, preventing them from panicking, fleeing, or aggressing. They will obey commands that they would if they were not panicked (such as from their owner). This has a minor effect on crowds of higher creatures, but cannot target specific ones.
 
 ## Piercing Look
 
@@ -181,11 +135,8 @@ Target must make an immediate morale check at -4 or flee in fear.
 
 ## Fear
 
-(Occult illusion/phantasm)
-Level: Witch 3 Components: V,S,M
-Range: Nil Casting time: 4 seg.
-Duration: Special Saving throw: Neg.
-Area of effect: Cone, 60 ft long, 5 ft diameter at origin, 30 ft diameter at terminus, originating from caster
+Range: Cone, 60 ft long (5 ft diameter at origin, 30 ft diameter at terminus) 
+Duration: instant
 
 Except as noted above, this is the 4th level arcane spell Fear.
 
@@ -213,10 +164,6 @@ Can be cast directly on a creature or [sum]10' x 10' surfaces. Creatures moving 
 
 # Social
 
-## Bewitch
-
-On a failed CHA save, increase the reaction of a creature by [dice] steps for [sum] minutes. You have advantage on all Negotiation checks you make with them
-
 ## Obedient Beast
 
 (Occult enchantment/charm)
@@ -225,28 +172,25 @@ Range: 30 ft Casting time: 3 seg
 Duration: 1d6 rounds Saving throw: Neg.
 Area of effect: 1d6 hit dice of creatures
 
-While under this spell, animals will typically lie down and take no action unless physically harmed or caused to make a saving throw (in which case the spell is broken). Trained creatures, such as dogs or horses, obey any verbal commands that they understand as if the caster were their owner, and disregard their real owner for the duration of the spell. 
+While under this spell, animals will typically lie down and take no action unless physically harmed or caused to make a saving throw (in which case the spell is broken). Trained creatures, such as dogs or horses, obey any verbal commands that they understand as if the caster were their owner, and disregard their real owner for the duration of the spell.
 
-## Fascinate
+## Calm Animals
 
-Chance to Work: 100%
-Time to Cast: 1 round
-Cost: lose 1 HP
-Effect: you perform fascinating actions with your hands: card tricks, strange gestures, mysterious movements, the revelation of trinkets, the reading of palms. Whatever it is, you can keep a non-hostile crowd fascinated for 1 hour per Weather Witch template you possess. This ability also works on one type of animal chosen from the following list: birds, mammals, cats (cats are always separate), murderous fish, small fish, snakes and lizards.
+R: 30' T: [sum] animals D: [sum] minutes
+You soothe the emotions of nearby animals, preventing them from panicking, fleeing, or aggressing. They will obey commands that they would if they were not panicked (such as from their owner). This has a minor effect on crowds of creatures, but cannot target specific ones.
 
-## Charm, Lesser
+Or increase the reaction of a group of animals by [dice] steps for [sum] minutes.
+
+## Charm Person
+
+Range: 120 ft. Duration: Until dispelled.
+This spell affects living bipeds of human size or smaller. Save or consider the caster a close friend.
+
+## Charm Group
 
 R: 30' **T:** [Dice] creatures **D:** [Dice] turns
 
 Hostile creatures become neutral, neutral creatures become friendly, and friendly creatures become infatuated. Friendly creatures will be open to serving the sorcerer, given some basic incentive, and infatuated creatures require no incentive. Affects a number of levels worth of creatures equal to sorcerer level.
-
-## War Cape
-
-**R:** **T:** **D:**
-
-touch  self  [sum] minutes  
-
-You summon a cape. Anyone near the person wearing the cape (including the wearer) firmly believes they are a great warrior, leader, and tactician. The effect ends if the wearer takes damage.
 
 ## Embed Memory
 
@@ -521,4 +465,16 @@ Gold you target becomes liquid and flows like thick soup. It is cold to the Touc
 
 Coins will leap up and obey your single-word commands. Affects all unattended coins in 30' of you and lasts 1 hour. Coins can be commanded to follow you, hide in crevices, or serve as rollers for heavy statues, but they are mindless and feeble.
 
+## Mending
+
+R: Touch T: Object D: 0
+
+An object made of stone, clay, metal, wood, or fiber can be repaired, restoring it to the state before it was damaged. The size of the object that can be mended is dependent on the [dice] invested.
+
+- 1D: Can be held in the hand.
+- 2D: Can be held in both hands.
+- 3D: Waist height.
+- 4D: As big as a person.
+
+ Using this spell a second time on the same object carries a 1-in-6 chance of breaking the object completely, increasing by 1 each time it is mended. Complex items (clockwork, etc) begin with a 3-in-6 chance of breaking upon casting.
 

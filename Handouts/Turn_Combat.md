@@ -9,7 +9,7 @@ A Combat Round is about 6 seconds long.
 
 ## Combat Actions
 
-A character may move (up to 30') and do an action on their turn in a combat round. (A Combat Manuever may be added to the attack of the player desires.) 
+A character may move (up to 30') and do an action on their turn in a combat round. (A Combat Maneuver may be added to the attack if the player desires.) 
 
 Withdrawing from combat prevents attack and any other movement. 
 
