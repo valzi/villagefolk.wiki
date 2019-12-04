@@ -23,9 +23,9 @@ To make an **Attack**, check [ATK - Enemy Defense Bonus.] If a successful attack
 
 ## Combat Maneuvers
 
-When making an Attack, a PC may also describe an attempt to do something additional that does not cause damage. (Shoving, tripping, disarming, grappling, pushing back, slipping past, etc.) 
+When making an Attack, a PC may also describe an attempt to do something additional that does not cause damage. (Shoving, tripping, disarming, grappling, pushing back, slipping past, etc.)
 
-If the attack fails, the enemy prevents the maneuver, putting the PC in an equally disadvantageous situation. 
+If the attack fails, the enemy prevents the maneuver, putting the PC in an equally disadvantageous situation.
 
 ### Grapple
 
