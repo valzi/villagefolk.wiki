@@ -19,7 +19,7 @@ Every **Damage** roll removes Grit from the victim in an amount equal to the res
 ### Flesh
 
 - Flesh loss represents broken bones, torn and punctured flesh, blood loss, etc.
-- When a character loses any amount of Flesh, use the *Death and Injury* system.
+- When a character loses any amount of Flesh, see *Death and Injury*.
 
 
 
