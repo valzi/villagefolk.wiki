@@ -1,4 +1,4 @@
-﻿# Ranger
+## Ranger
 
 | Grit | Additional items                                 |
 | ---- | ------------------------------------------------ |
@@ -25,7 +25,7 @@ Tag: *Wilderness*.
 - When a random encounter occurs outside, choose starting positions.
 - “Monster Omens” occur twice as often (2-in-6 chance) on wandering monster checks. 
 
-## Level 6
+### Level 6
 
 Tame a strange and unusual beast. Must have fewer HD than you and you must spend 1 week per HD of the beast and pass a CHA check. 
 

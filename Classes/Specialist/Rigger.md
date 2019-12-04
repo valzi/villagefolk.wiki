@@ -1,4 +1,4 @@
-# Rigger
+## Rigger
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -29,7 +29,7 @@ Tag: *Engineer*
 - Spend a day to build a device that replicates the effect of a device you have access to. Most such devices will work once, then fall apart. This costs the full value of the item you're replicating.
 - You can alter a device that hasn't been created this way, doubling its function for d6 rounds, after which it falls apart. This costs the full value of the item you're replicating.
 
-## Level 6
+### Level 6
 
 - +1 Attack.
 - +1 Stealth.

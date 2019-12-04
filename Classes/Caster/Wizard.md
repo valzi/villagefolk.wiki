@@ -1,4 +1,4 @@
-# Wizard
+## Wizard
 
 | Grit | Additional items          |
 | ---- | ------------------------- |
@@ -24,14 +24,14 @@ Tag: *Educated*.
 - 4 slots for spells (in your mind.) 
 - A spell may be cast to consult the spell instead of applying its regular effect. [Sum] = number of minutes it will converse (the Referee will use a timer.) It may not be rational or especially helpful. (See the Magic Die rules below for a definition of [Sum].)
 
-## Level 6
+### Level 6
 
 - +1 Attack.
 - Choose 3 spells you know and have frequently cast. Apply one of the mutations from the list below to each spell.
 
-## Rules
+### Rules
 
-### Identification
+#### Identification
 
 You may spend one hour to determine if an item is magical. Spending another hour will usually learn something more (check INT.) Very powerful items, unusual items, or cursed items might require library research or laboratory experimentation to identify. 
 
@@ -39,7 +39,7 @@ You may spend one hour to determine if an item is magical. Spending another hour
 
 **Potions** cannot be easily identified. Small sips provide clues.
 
-### Magic Die (MD)
+#### Magic Die (MD)
 
 Each magic die is 1d6. Choose how many MD to invest in a spell when casting one. The result of the spell depends on the number of **[dice]** and their **[sum]**. If a MD rolls a 1-3, it returns to your pool to be used again. Otherwise, you lose it until a full night's rest.
 
@@ -47,13 +47,13 @@ Roll invested [dice].
 [Dice] that show 1-3 return to you.
 Spells and MD return to your skull after a Long Rest.
 
-### Spell Transferral
+#### Spell Transferral
 
 - You can *move* spells between your mind and your spellbook with an hour of effort and writing tools. Spells cannot be *copied*. (They are alive and are not just words on a page.)
 - Spells typically remain in a dead Wizard's skull for some time before escaping and may be extracted in a laboratory.
 - A scroll holds 1 spell, and 3 scrolls fit in 1 Inventory Slot. Casting from a scroll or from a page in a book destroys the paper the spell is contained by and invests 1 free MD. Spells cast this way do not return to you.
 
-## Mishaps and Dooms
+### Mishaps and Dooms
 
 After a spell is cast, a Mishap or Doom may occur.
 
@@ -61,7 +61,7 @@ Rolling a 6 causes a Mishap.
 
 Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 
-### Mishaps (d12)
+#### Mishaps (d12)
 
 1. Flames within 30' of you blown out for 1d6 hours.
 2. Can only see blind creatures for 1d6 hours.
@@ -77,7 +77,7 @@ Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 12. Cannot act for 1d6 rounds.
 13. 1d4: 1. Nose falls off. 2. Arm falls off. 3. Leg falls off. 4. You lose your shadow (it will hunt you from now on.) 
 
-### Dooms (d6)
+#### Dooms (d6)
 
 1. Reduce Grit to 0.
 2. Cannot read maps, symbols or languages. You can still read magic.
@@ -91,7 +91,7 @@ Rolling doubles causes a Doom. A character can only ever suffer three Dooms.
 1. planting 10,000 trees by hand, and tending them as they grow to maturity or by journeying to the Heart of the Forest and battling the wild spirits within.
 2. eating the heart of a powerful magical creature or by marrying one. You will then be able to fill your brain with 4 entirely new spells that have never been cast by anyone else.
 
-## Spell Mutations
+### Spell Mutations
 
 **Improved Effect**. The spell does more of whatever it does. 5D6 damage becomes 6D6, charm becomes obsession. 
 

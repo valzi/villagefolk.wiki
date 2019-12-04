@@ -1,4 +1,4 @@
-#  Fighter
+##  Fighter
 
 | Grit | Additional items                                             |
 | ---- | ------------------------------------------------------------ |
@@ -22,7 +22,7 @@ Tag:
 - +1 to ATK per level.
 - Add Level/2 (round down) to Morale checks for those who are directly in your charge.
 
-## Level 6
+### Level 6
 
 Saving throws against poison and area effects succeed on a 1-3 on 1d6.
 

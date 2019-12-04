@@ -1,4 +1,4 @@
-# Runaway Apprentice
+## Runaway Apprentice
 
 | Grit | Additional items           |
 | ---- | -------------------------- |
@@ -18,7 +18,7 @@ Trained in daggers.
 
 Tag: 
 
-## Abilities
+### Abilities
 
 - You are an absolute expert at your random profession. (Related tasks gain 2 Boons.) 
 - +1 Boon to all combat maneuvers.
@@ -26,7 +26,7 @@ Tag:
 
 Gain +1 to highest or lowest attribute each level, including level 1. (Maximum of 18.)
 
-## Level 6
+### Level 6
 
 - +1 Attack.
 - Gain a second expert random profession.

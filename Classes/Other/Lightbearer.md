@@ -1,4 +1,4 @@
-# Lightbearer
+## Lightbearer
 
 | Grit | Additional items                                             |
 | ---- | ------------------------------------------------------------ |
@@ -26,10 +26,11 @@ Tag: *Innocent*
 - 2-in-6 chance to notice things without intentionally examining them. (You might notice a hidden door without spending a turn to examine the wall.) You are only surprised with a 1-in-6.
 - Most monsters and NPCs will assume that you are unimportant and not a threat. (This isn't always a benefit.)
 - You are adept at avoiding peril. When a Saving Throw reduces danger you instead ignore the danger entirely.
-- Appear to be an everyday urchin in the city: +3 stealth. Elsewhere, any cover provides +1 stealth.
+- Appear to be an everyday urchin in the city: +3 stealth. Elsewhere, any cover provides +1 stealth.
 
-## Level 6
+
+### Level 6
 
 - +1 to Morale Checks.
 - Saving throws against Area effects, Magic, and Tech succeed on a 1-2 on 1D6.
--
+

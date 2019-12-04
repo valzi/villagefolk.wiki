@@ -1,14 +1,14 @@
-# Witch Spells
+## Witch Spells
 
 Every witch has:
 
-### Hidden Language
+#### Hidden Language
 
 R: Touch  T: Surface  D: 10 hours 
 
 The caster may inscribe a message in a language that has been forgotten by grown-ups. It may be read only by the very young, the incredibly old, the simple-minded, and other witches. If 2 [dice] are used, the writing will be permanent.
 
-### Speak with Dead
+#### Speak with Dead
 
 R: touch T: corpse or other remains D: 10 minutes
 
@@ -22,25 +22,25 @@ You can communicate with ghosts and lingering spirits. The quality of spirit is 
 Ghosts are imprints of an individual, and so do not possess all of that person's knowledge, nor are they able to provide incredibly specific information unless it was incredibly important to the target.
 
 
-## Blink
+### Blink
 
 You disappear for up to one minute, and reappear up to [dice] * 50 feet away at will.
 
-## Blight
+### Blight
 
 One creature makes a CON save or suffers [sum] * 2 damage. Plants get no save. Can destroy [dice] * 100ft radius of foliage or a small copse of trees.
 
-## Blight
+### Blight
 R: touch T: [sum] acres of land D: -
 Inflict or lift a blight, which significantly diminishes crop growth, befouls wells, turns milk sour, weakens animals and children, lowers fertility of both soil and people. Any creature born under a Blight must save or roll a permanent mutation.
 
-# Blight
+### Blight
 Chance to Work: 60% + 10% per Weather Witch template
 Time to Cast: 1 round
 Cost: lose 1 HP
 Effect: target domesticated animal, target field, or target deliberately gardened plant will die in 1d20 hours. You can only use this ability once per day. If you fail to use it on a target, the target is immune until the next new moon.
 
-## Crop ward (Reversible)
+### Crop ward (Reversible)
 (Occult enchantment/charm)
 Level: Witch 1 Components: V,S,M
 Range: Touch Casting time: 1 turn
@@ -48,35 +48,35 @@ Duration: 1 season Saving throw: None
 Area of effect: 1 acre
 This spell protects crops from pests, weeds and other natural hazards. Material components for the spell cost a total of 10 gp. The reverse, Crop blight, will leave no healthy crop at all; the wilted, sickly plants that will grow are inedible and have no market value.
 
-## Hypnotize
+### Hypnotize
 
 As long as you maintain eye contact with a target, they follow simple commands, checking CHA every round. If they fail 3 times, plant a geas-suggestion in their mind.
 
-## Lucky Charm
+### Lucky Charm
 
 Use a rare root (5sp) to make a charm. You imbue [dice+Level] charges into the charm. Anyone with the charm can expend one charge to gain a Boon to any roll.
 
-## Scrying
+### Scrying
 R: [sum]/2 miles T: reflective surface D: [sum] minutes
 Link one visible reflective surface to another reflective surface that you are  aware of within range. The two images become windows *to each other.* For each die invested beyond the first, another sense may travel through. (If you know that a tavern is within your range, it is reasonable to assume that there are spoons.) You may switch between target surfaces in exchange for [dice] minutes from the duration of the spell.
 
 
 
-## Borrow
+### Borrow
 R: [dice] miles T: animal D: [sum] minutes
 You release your own spirit from your body and inhabit an animal. You can steer it but cannot cause it to act against its survival instinct. The larger or more intelligent the animal, the harder it is to control. While borrowing, your own body appears dead.
 
-## Witch's Egg
+### Witch's Egg
 R: 0 T: self D: [dice] minutes
 You produce a chicken egg which, when broken, bursts in a cloud of sulphurous smoke, with a [sum]' radius. Any creature caught in the cloud must save or be affected by a [dice]*2 poison. The cloud blocks vision and hangs around for the duration of the spell. If the egg is not broken when the spell duration ends it hatches into a normal, full-grown chicken.
 
-## Sleeping Hex
+### Sleeping Hex
 R: touch T: 1 creature D: see description
 You touch a creature, and it must save with a [dice] penalty. If it fails, it falls alseep for [sum]*10 minutes. After that, it can save without penalty. If it fails again, it continues sleeping for the same amount of time, and then wakes. A kiss always immediately breaks a sleeping hex.
 
 
 
-## Contact
+### Contact
 
 R: 100 miles / Varies T: Magical being D: Until dispelled.
 
@@ -87,7 +87,7 @@ Craft:
 A small engraved or painted icon of the target.
 
 
-## Warp Spasm
+### Warp Spasm
 
 R: 15' T: Being D: Instant
 
@@ -99,7 +99,7 @@ Wishbone charms, ready to be snapped.
 
 
 
-## Memory Fog
+### Memory Fog
 
 R: Touch T: Being D: Permanent
 
@@ -111,7 +111,7 @@ Tattoo of an eye with an X pupil on the palm.
 
 
 
-## Burning Cloud
+### Burning Cloud
 
 R: 20' T: Area D: [sum] turns
 
@@ -124,7 +124,7 @@ A rough red-gold powder, warm to the touch.
 
 
 
-## Produce Flame
+### Produce Flame
 
 R: 40' (when thrown) T: self D: as below
 
@@ -142,7 +142,7 @@ Creates a flame of [sum] damage. The size of the fire is determined by the dice 
 
 
 
-## Magic Circle
+### Magic Circle
 
 R: As drawn T: Spirit D: Until broken
 
@@ -152,7 +152,7 @@ Gain +1 [dice] if the circle is made with salt, iron flakes, or whatever substan
 
 Gain +2 [dice] if the circle is inscribed with the target's true name.
 
-## Call Upon A Local God
+### Call Upon A Local God
 
 R: 100'  T: Folk  D: 0
 
@@ -164,7 +164,7 @@ A local god appears, and you gain + [dice] to your reaction roll when conversing
 
 
 
-## Augury
+### Augury
 
 R: Touch T: Creature D: 0
 
@@ -176,7 +176,7 @@ In reading the entrails of sacrificed animals, you look for an omen of what is t
 
 
 
-## Allure (Reversible)
+### Allure (Reversible)
 
 Level: Witch 1 Components: V,S,M
 
@@ -195,7 +195,7 @@ Allure enhances the caster's persuasiveness with regard to the target creature. 
 
 
 
-## Darkness
+### Darkness
 
 (Occult transmutation/alteration)
 Level: Witch 2 Components: V,S
@@ -203,7 +203,7 @@ Range: 120 ft Casting time: 4 seg
 Duration: 3 tn + 1tn/lvl Saving throw: Neg.
 Area of effect: 20 ft radius globe
 
-## Raven spy 
+### Raven spy 
 
 (Occult conjuration/summoning)
 
@@ -219,7 +219,7 @@ example, in some tropical jungles the caster might conjure a parrot.
 
 
 
-## Charm Monster
+### Charm Monster
 Level: M4
 Range: 60 ft.
 Duration: Until dispelled
@@ -227,7 +227,7 @@ Tis spell operates in the same manner as Charm Person, but can aﬀect
 more powerful monsters. Up to 3d6
 monsters of fewer than 3 HD are affected. 
 
-## Charm Person
+### Charm Person
 
 Level: M1
 Range: 120 ft.
@@ -242,7 +242,7 @@ throw allowed), the unfortunate creature falls under the caster’s inﬂuence.
 
 
 
-## Hold Person
+### Hold Person
 Level: C2, M3
 Range: 180 ft. (C), 120 ft. (M)
 Duration: 90 min. (C), 1 hour + 10
@@ -252,7 +252,7 @@ throw applies) or may instead target a
 single creature who must make their
 save at a -2 penalty. 
 
-## Hold Portal
+### Hold Portal
 Level: M1
 Range: Referee’s discretion
 Duration: 2d6 turns
@@ -261,7 +261,7 @@ gate in position for the spell’s duration (or until dispelled). Creatures
 with magic resistance can shatter the
 spell without much eﬀort. 
 
-## Knock
+### Knock
 Level: M2
 Range: 60 ft.
 Duration: Instantaneous
@@ -270,9 +270,9 @@ doors, gates, and portals within its
 range, including those held or locked
 by normal magic. 
 
-## Charm Door
+### Charm Door
 
-## Sleep
+### Sleep
 
 Level: M1
 
@@ -292,7 +292,7 @@ Table 32 : Affected by Sleep
 | 3 to 4+1         | 1d6            |
 
 
-## Sleep
+### Sleep
     Time to Cast: 1 round
     Cost: lose 1 HP
     Effect: touched target must Save or fall asleep. If the target is not alert and nobody but you can see them, they don't get a Save. Only works on living creatures that naturally sleep. If the creature dies by your hand, or the hand of an ally, while it is still sleeping, you lose an additional 1d6 HP.
@@ -312,7 +312,7 @@ The magic is indiscriminate and must affect the indicated number of creatures
 beginning with those nearest the target. The magic affects only creatures that normally sleep but no saving throw is allowed. 
 
 
-## Step Out
+### Step Out
     Chance to Work: 20% + 10% per Weather Witch template
     Time to Cast: instant
     Cost: lose 1 HP
@@ -329,7 +329,7 @@ beginning with those nearest the target. The magic affects only creatures that n
 
 
 
-## Mancy
+### Mancy
 Chance to Work: 100%, see below
 Time to Cast: 1hr
 Cost: lose HP equal to Divination Dice roll + bonuses.
@@ -357,7 +357,7 @@ The following chart shows how exact of an answer should be given by the Referee.
 Every time you perform your mancy, the maximum X-in-6 chance you have goes down. On your second try, any roll of 6 becomes 5. On your third try, any roll of 6 or 5 becomes 4, etc. The chance resets each morning.
 
 
-## Bewitch
+### Bewitch
 Base Chance to Work: 60% + 10% per Weather Witch template
 Time to Cast: 1 round
 Cost: lose 1 HP
@@ -365,7 +365,7 @@ Effect: Stare into a person's eyes (or an animal smart enough to be trained to d
 
 
 
-# Emblem Spells
+## Emblem Spells
 
 **Bookworm Emblem Work - Friends in Low Places**
 
@@ -373,7 +373,6 @@ R: N/A T: Being D: Session
 
 The Bookworm may summon aid from the mythos people she has familiarity with. Barring any usual circumstances (finding oneself in another plane, for example), help will arrive in d6 hours and will remain until the end of the job, the session, or it becomes too dangerous. Caster gets only one free use of this spell: a further favor must be fulfilled before it can be cast again
 
-### 
 
 **Librarian Emblem Work - Shielded from their Eyes**
 
@@ -402,7 +401,7 @@ This spell summons a witch's cauldron over a fire, filled with a bubbling potion
 R: 30' T: 1 creature D: -
 Turn a creature of into a harmless, tiny animal, like a newt or a frog. if it has more HD than [dice]*2, it can save to get better after [sum] hours. If it fails, it can only be turned back by a true love's kiss. Alternatively, turn yourself into any creature with [dice]*2 HD or less for [sum] minutes.
 
-# Perks
+## Perks
 
 *Perk:* A Maiden weighs as much as a duck, as she is not yet grounded by her knowledge and wisdom. This means she floats on water, and can be lifted very easily.
 
@@ -429,7 +428,7 @@ You can detect magic, supernatural effects, and general weirdness. 100' range fo
 **Limited Immunity**
 Choose one source of damage from the following list: 1. steel and iron melee weapons, 2. lead and iron ranged shot, 3. arrows, 4. fire, 5. drowning and cold water, 6. cold weather, 7. hot weather, 8. teeth, claws, and venom of mammals, 9. teeth, claws, and venom of fish, 10. magic and sorcery (other than your own).  You are completely immune to it.
 
-# Drawbacks
+## Drawbacks
 
 *Drawback:* Your legs aren't what they used to be, unfortunately, and the days you could eat anything without a worry in the world have been over for a while. Suffer a penalty of 2 to Movement.
 
@@ -449,7 +448,7 @@ Choose one source of damage from the following list: 1. steel and iron melee wea
 
 **Drawback:**  You get -2 to reaction rolls when interacting with wizards, politicians, academics religious leaders, fundamentalists of all stripes, and people with not nearly enough sense. You get no reaction bonus, not even from Charisma, when dealing with other witches. 
 
-# Cantrips
+## Cantrips
 
 1. You ask small creatures like birds, bats, beetles and mice simple questions. Sometimes they might have a useful answer, often they will just ask for breadcrumbs.
 2. You make a square foot of plants flourish.
@@ -483,7 +482,7 @@ Choose one source of damage from the following list: 1. steel and iron melee wea
 
 3: You can silently summon your familiar. This may take a few minutes if they are far away. A note on familiars: familiars are ordinary animals that can be sent out to do ordinary animal things. they cannot speak and you are not mind linked, but they are smarter than usual and will tell you what they might see or do in their own way.  
 
-# Attentions
+## Attentions
 
 1. Local fairies have noticed your presence. They won't pass up on the opportunity to mess with you. Your saves for the remainder of the day suffer a penalty of 2. If you put out a cup of milk for the fairies, you may save to prevent this.
 2. Local spirits are upset at you disturbing their rest, so they are going to disturb yours. Replenish no health or WD next time you rest. A sacrifice of food and flowers allows you to save to prevent this.
@@ -512,7 +511,7 @@ Choose one source of damage from the following list: 1. steel and iron melee wea
 5. The Crooked Man
 6. The Thousand Eyes
 
-## To remove an attention
+### To remove an attention
 
 1. Pound of flesh - sacrifice 1d6 HP.
 2. Lay low, lay low - You may not cast at above 1 WD for the rest of the day.
@@ -525,7 +524,7 @@ Choose one source of damage from the following list: 1. steel and iron melee wea
 
 
 
-# Alterations
+## Alterations
 
 1. You become hateful of the simple-minded, and easily fall into the habit of spiting them out if bitterness. When dealing with people less intelligent than you, reroll any rolls for social situations and take the worse result (intimidation is exempt from this).
 2. Your bubbling vitriol for others in general turns you physically ugly and gives you a most bizarre appearance. Roll two mutations, and take the most weird-looking result. Do this twice.
@@ -559,7 +558,7 @@ This doom can be avoided by pulling the millstone-in-the-pond trick in Clearsigh
 
 
 
-# 1d12 Mundane Magics/Cantrips?
+## 1d12 Mundane Magics/Cantrips?
 
 1. Mend: Cause an object to repair itself. There is a level in 6 chance that this spell will work. On a failure, this spell cannot be cast on the same object again until the sun has risen again. Such repairs typically don't last because the spell only repairs as well as the caster could repair such an object and it fades with time. This fix will last for 1d4 days of use for this object if the caster is unknowledgeable about the kind of craft the object was constructed with. If the caster is knowledgeable, the fix will last 1d6 days of use.
 2. Find: So long as you have a piece of something or someone, you can find them. To do this, you must spend an hour binding the piece to a compass, necklace, or other makeshift directional devices. After which point, the device will gently point in the approximate direction of the target.

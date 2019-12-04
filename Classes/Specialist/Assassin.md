@@ -1,4 +1,4 @@
-# Assassin
+## Assassin
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -27,7 +27,7 @@ Tag: *Empathy*.
   - *Paralyzing* poison (40 SP of black market ingredients. Paralyzes target for 1D6 hours on a failed Save. New Save per Standard Turn.)
   - *Draining* Poison (80 SP of black market ingredients. Roll 1D4 to learn which 2 ability scores your poisons can drain 2D6 points of for 1d6 hours: 1\.STR 2. DEX 3. CON 4. INT.)
 
-## Level 6
+### Level 6
 
 - +1 Attack.
 - +1 Stealth.

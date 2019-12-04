@@ -1,4 +1,4 @@
-# Con Artist
+## Con Artist
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -26,7 +26,7 @@ Tag: *Presence*.
 - If you can see your enemies and you choose to spend an entire combat Round evading, your DEF is the same as if you were wearing Plate armor.
 - Once per Round, you can choose to be the most prominent person in a group or the least prominent person in a group. (This does not affect Stealth.)
 
-## Level 6
+### Level 6
 
 - +1 Attack.
 - +1 Stealth.

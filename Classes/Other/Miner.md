@@ -1,4 +1,4 @@
-# Miner
+## Miner
 
 | Grit | Additional items         |
 | ---- | ------------------------ |
@@ -26,7 +26,7 @@ Examples: unsafe construction, traps concealed in underground structures, geolog
 * You are better at moving underground than other characters. +1 Boon to attempts to maneuver over steep, slippery or unstable surfaces or to squeeze through narrow gaps.
 * When using a pick-axe to fight monsters made of stone, clay, metal, and so on, you ignore any damage resistance or reduction that monster has. Your pick-axe always does normal (1d6) damage against things made of stone, metal, etc and is never halved, reduced or ignored. It is an improvised weapon against anyone else. (Treat a pick-axe as a two-handed axe.)
 
-## Level 6
+### Level 6
 
 - +1 Boon to underground movement.
 - Pickaxe does normal (1d6) damage against anyone. 

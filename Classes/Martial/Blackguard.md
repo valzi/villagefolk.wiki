@@ -1,4 +1,4 @@
-# Blackguard
+## Blackguard
 
 | Grit | Additional items                                          |
 | ---- | --------------------------------------------------------- |
@@ -23,12 +23,12 @@ Tag:
 * +1 Strength.
 * When you take damage in combat, enter a rage. (See Rage Rules, below.) 
 
-## Level 6
+### Level 6
 
 - You may attempt to stop raging with a 4-in-6 chance, once per round.
 - Raging now grants +3 ATK and +3 DMG.
 
-## Rage Rules
+### Rage Rules
 
 You
   * +2 Attack, +2 Damage, and are immune to psychological effects.

@@ -1,4 +1,4 @@
-# Burglar
+## Burglar
 
 | Grit | Additional items                               |
 | ---- | ---------------------------------------------- |
@@ -24,7 +24,7 @@ Tag: *Appraisal*.
 * You know the market value of any mundane item, art, or antique. Unique items may require an INT Check to evaluate (and to remember something  of their history.)
 * Create a forgery of an object by paying 1/10 of its value and making an INT Check. This requires access to the object or detailed information about it.
 
-## Level 6
+### Level 6
 
 - +1 Attack.
 - +1 Stealth.
