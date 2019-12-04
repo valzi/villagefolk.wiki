@@ -19,7 +19,7 @@ Trained in (able to use the tags of) 1 weapon.
 Tag: *Empathy*.
 
 - +1 Stealth.
-- A party containing an assassin is more likely to surprise enemies (3-in-6.)
+- A party containing an assassin is more likely to surprise enemies (3-in-6. +1 if there are 2 or more assassins.)
 - No penalty to making melee attacks in the dark. (All other darkness rules still apply.)
 - For every non-trivial fact you know about your target, +1 ATK and +1 Damage on a surprise attack to a max of +6.
 - Spend 1 day + required ingredients to create a single-use vial of poison to be applied to a weapon or used to spike food or drink. Begin with recipes for:

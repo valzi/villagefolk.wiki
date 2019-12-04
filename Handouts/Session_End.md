@@ -11,7 +11,7 @@
 |--- |--- |
 |You don't know where you are.|1-25|
 |You know where you are.|1-50|
-|An exit is near|1-75|
+|An exit is near.|1-75|
 
 -10% for the average PC level.
 

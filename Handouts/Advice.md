@@ -1,3 +1,5 @@
+# The Basics
+
 ## The Loop
 
 1. The referee describes the situation.
@@ -15,6 +17,4 @@
 - Fight dirty.
 - Run.
 - When you die, make a new character.
-
-
 

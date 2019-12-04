@@ -18,7 +18,7 @@ Description.
 
 Special attacks and other points of information are listed under the monster.
 
-## Hit Dice
+## Hit Dice (HD)
 
 Hit Dice can be used to determine the Grit of an NPC or a monster. (See below.) 
 
@@ -54,13 +54,13 @@ Every NPC or Monster has a Defense Bonus. This number is subtracted from the Att
 
 In whatever oldschool RPG book you might find a monster or NPC in, the "AC" listed is a way of describing the monster's Defense. 
 
-If the book uses ascending AC (meaning that higher numbers are better), the AC is the monster's Defense. Subtract 10 to find the Defense Bonus.
+If the book uses ascending AC (meaning that higher numbers are better), subtract 10 to find the Defense Bonus.
 
-> Exception: Lamentations of the Flame Princess increases the base ascending AC from 10 to 12. To convert AC in Lamentations of the Flame Princess to Defense, subtract 2.
+> Exception: Lamentations of the Flame Princess increases the base ascending AC from 10 to 12. To convert AC in Lamentations of the Flame Princess to Defense, subtract 12.
 
 ### Converting Descending AC to Ascending AC
 
-If a monster or NPC's AC is descending, subtract the number from 19 (if it uses Original or B/X AC) or from 20 (if it uses 1st edition or 2nd edition AC) to find its ascending equivalent.
+If a monster or NPC's AC is descending, subtract the number from 19 (if it uses Original or B/X AC) or from 20 (if it uses 1st edition or 2nd edition AC) to find its Ascending AC. Then follow the instructions above.
 
 ## Example monster
 
@@ -68,7 +68,7 @@ If a monster or NPC's AC is descending, subtract the number from 19 (if it uses 
 
 *10’ cubes of jelly. Absorb debris and living creatures.*
 
-Defense 8 [aka AC 18], HD 4 (18 Grit), Att 1×touch (2D4 + paralysis), MV 60’ (20’), ML 12
+Defense 8 [aka AC 18], HD 4 (12 Grit), Att 1×touch (2D4 + paralysis), MV 60’ (20’), ML 12
 
 - **Surprise:** On a roll of 1-4, due to near-invisibility.
 - **Paralysis:**  For 2D4 turns (**save vs Paralysis**.)

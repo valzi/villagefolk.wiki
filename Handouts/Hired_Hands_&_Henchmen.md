@@ -62,7 +62,7 @@ Random Profession + associated gear and weapon.
 * if provided extra comforts
 
 -1 per
-* insult to them
+* insulted
 * unnecessary danger faced
 
 -2 for

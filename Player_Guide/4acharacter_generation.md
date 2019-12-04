@@ -2,7 +2,7 @@
 
 1. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Constitution, Intelligence, and Charisma.
 2. Choose a **Class** and gain whatever items are attached.
-3. Gain 1HD of Flesh and 1 HD of Grit. 
+3. Gain 1HD of Flesh and 1 HD of Grit.
 4. Roll for your background **Profession**. *Gain whatever skills and items are attached.*
 5. Note stats derived from Attributes. (See *Attributes*.)
 6. If you have low Attribute Scores, roll on the the table below.

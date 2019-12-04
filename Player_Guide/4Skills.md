@@ -4,7 +4,7 @@
 * For each point of skill, grant a Boon to a relevant Check.
 
 
-> Picking a simple lock would normally be a 6D6 Dexterity Check. A Tinker skill of 3 grants 3 Boons (reducing the difficulty to 3D6.)
+> Picking this particular lock is a difficult 6D6 Dexterity Check. A Tinker skill of 3 grants 3 Boons. Now it is a 3D6 Dexterity Check.)
 
 ## Skill List
 

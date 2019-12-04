@@ -35,7 +35,7 @@ Adding 1D6 to a check is called "giving the player a Bane."
 Removing 1D6 from a check is called "giving the player a Boon."
 
 - Normal - 4d6. Something that an ordinary person has a chance of doing.
-- Difficult - 5D6 or 6D6. Tasks that the average person is sure to fail
+- Difficult - 5D6 or 6D6. Tasks that the average person is sure to fail.
 - Skilled Tasks - 7D6. An expert has a chance of success.
 
 ### Saving Throw

@@ -4,7 +4,7 @@
 | ----------------- | ------ | ----- | ---- |
 | **Roll 1d6**      | Thrice | Twice | Once |
 
-#### 1-3 Beneficial Mutations
+#### 1-3 Beneficial Mutations (Roll 1d10.)
 
 1. Ambidextrous
 2. Double jointed
@@ -17,7 +17,7 @@
 9. Cold resistance
 10. Heat resistance
 
-#### 4-6 Artifacts
+#### 4-6 Artifacts (Roll 1d12.)
 
 1. Oxygen tank
 2. Respiratory Filters
@@ -41,7 +41,7 @@
     3. Security system
     4. Energy generation (water wheels to nuclear power)
 11. +1 weapon, made from strange metal.
-12. Collar with spinal needle that causes the wearer to melee attack any within 30’ and gain +2 Attack and Damage -2 DEF.  To avoid attacking, wearer may Save once per round.
+12. Collar with spinal needle that causes the wearer to melee attack any within 30’ and gain +2 Attack and Damage.  To avoid attacking, wearer may Save once per round.
 
 
 

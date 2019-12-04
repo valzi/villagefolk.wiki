@@ -8,29 +8,23 @@ If a player rolls a 20 when defending, check the armor for Breakage.
 
 ## Other Situations
 
-When crushing damage is applied to an item, check for Breakage.
+When crushing damage is applied to an item it's probably broken. If the referee is uncertain, check for Breakage.
 
 When falling more than 10' or when a pack or other container is damaged, check every Fragile item for Breakage.
 
 ## Breakage Check
 
-Roll 1D6 to check an item for Breakage. On the first break, the item becomes Damaged. On the second break, the item is useless.
+Roll 1D6 to check an item for Breakage. On the first break, the item becomes Damaged. On the second break, the item is useless and irreparable.
 
 * **Damaged** items immediately break without a dice roll.
   * A damaged weapon does -1 damage.
   * Damaged armor's DEF is halved.
-* **Fragile** items break on a 4-6.
 * **Standard** items break on a 5-6.
+* **Fragile** items break on a 4-6.
 * **Sturdy** items break on a 6.
-
-Most items are of Standard quality.
 
 ## **Repair**
 
-Repair requires an appropriate craftsman and costs 50% of the item’s price *per break*.
-
-> Alternate Breakage :
->
-> On a roll of 1 in combat the wielder of a weapon has fumbled and may either elect to break their weapon, making it unusable until repaired (if possible) or take an immediate counter attack from the opponent they are facing.
+A damaged item may be repaired by an appropriate craftsman. This usually costs 50% of the item’s price.
 
 

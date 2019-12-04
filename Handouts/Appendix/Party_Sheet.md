@@ -2,16 +2,14 @@
 
 ## Reputation
 
-A party has a reputation with each Faction they've come in contact with or have exerted influence over based on their direct actions, as well inadvertently, possibly through rumors and gossip spread about the party.
+A party's reputation with any one faction ranges from -3 to +3.
 
-A party's reputation with any one faction ranges from -5 to +5. This number modifies Reaction Rolls with members of the faction.
+(Example: The Goblins of Mount Daggermouth. +3. Awe of magic prowess.
 
-(Example: The Goblins of Mount Daggermouth 4 (Awe of magic prowess.)
-
-| Faction or person name | Reputation | Primary reasons for reputation |
-| ---------------------- | ---------- | ------------------------------ |
-|                        |            |                                |
-|                        |            |                                |
+| Faction or person name | Reputation | Primary reason for reputation |
+| ---------------------- | ---------- | ----------------------------- |
+|                        |            |                               |
+|                        |            |                               |
 
 ## Unlocked Classes
 

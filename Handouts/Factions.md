@@ -21,7 +21,7 @@ Some factions will refuse to deal with anyone
 * reputed for violence.
 * wearing brightly-colored clothing
 * wearing leather
-* etc
+* etc.
 
 ### Methods
 
@@ -30,7 +30,7 @@ Standard ways to earn reputation with a faction include:
 * Allies and Enemies. Every 2 points of reputation with a Faction gains +1 point with their allies and -1 point with their enemies.
 * Donation/Tithe/Dues.
 * Mission/Favor/Agenda Advancement.
-* *Patronage*.  Reputation beyond +5 requires the character to seek patronage within the faction (immediately reducing reputation with all other factions to 2. This reputation may be rebuilt.)
+* *Patronage*.  Gaining reputation beyond +5 requires the character to seek patronage within the faction (immediately reducing reputation with all other factions to 2. This reputation may be rebuilt.)
 
 ## Spending Reputation
 
@@ -38,7 +38,7 @@ A player character may reduce Reputation points with a faction in exchange for r
 
 1 Reputation point is roughly equivalent to resources or favors valued at 1,000 SP. These resources and favors are only available on exchange for reputation and may require additional payment.
 
-A player may request anything from a faction and the GM will decide whether the player has enough reputation to gain access to it and whether the request will spend Reputation Points. The GM must inform the player before the decision to spend the reputation is made. 
+A player may request anything from a faction and the GM will decide whether the player has enough reputation to gain access to it and whether the request will spend Reputation Points. The GM must inform the player before the decision to spend the reputation is made.
 
 ### Examples:
 

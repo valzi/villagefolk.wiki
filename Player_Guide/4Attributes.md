@@ -24,12 +24,11 @@ Agility, reflexes, balance, poise, speed.
 
 A normal Stealth roll is 4d6.
 
-
 ## Academics
 
 Mental precision, rationality, memory, concentration, education.
 
-Example checks:  
+Example checks:
 
 - The player asks a question the character might know the answer to.
 - The PC tries to pressure a spell into acting against its nature.
@@ -39,7 +38,7 @@ Example checks:
 | **Areas of Specialized Knowledge**\* | 1    | 2    | 3    |
 | **Literacy**                         | No   | Semi | Full |
 
-\***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When the Referee *requires* it, Check INT to see if your character knows about the topic.
+\***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When the Referee *requires* it, Check INT to see if your character knows about the topic. If so, write it on your sheet.
 
 ## Allure
 
@@ -49,7 +48,7 @@ Allure, leadership, first impressions.
 | ----------------------------------- | ----- | ---- | ----- |
 | **Maximum Henchmen**                | 0     | 1    | 2     |
 | **Hired Hand and Henchmen Loyalty** | 2d6-1 | 2d6  | 2D6+1 |
-| **Reaction Rolls**                           | -1    | +0   | +1    |
+| **Reaction Rolls**                  | -1    | +0   | +1    |
 
 
 
