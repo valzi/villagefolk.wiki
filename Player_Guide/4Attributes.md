@@ -2,8 +2,6 @@
 
 Each Attribute has some associated Stats shown on the tables below.
 
-> When needed, NPC or monster Attributes are HD+10, altered according to Referee discretion. 
-
 ## Strength
 
 Muscle. Physical power.
@@ -24,14 +22,14 @@ Agility, reflexes, balance, poise, speed.
 
 A normal Stealth roll is 4d6.
 
-## Academics
+## Education
 
-Mental precision, rationality, memory, concentration, education.
+Mental precision, rationality, memory, concentration, knowledge.
 
 Example checks:
 
 - The player asks a question the character might know the answer to.
-- The PC tries to pressure a spell into acting against its nature.
+- The PC tries to maneuver a spell into acting against its nature.
 
 | **ACA**                              | 6-   | 7-14 | 15+  |
 | ------------------------------------ | ---- | ---- | ---- |
@@ -40,11 +38,11 @@ Example checks:
 
 \***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When the Referee *requires* it, Check INT to see if your character knows about the topic. If so, write it on your sheet.
 
-## Allure
+## Charisma
 
-Allure, leadership, first impressions.
+First impressions and leadership.
 
-| **CHA**                             | 6-    | 7-14 | 15+   |
+| ALL                                 | 6-    | 7-14 | 15+   |
 | ----------------------------------- | ----- | ---- | ----- |
 | **Maximum Henchmen**                | 0     | 1    | 2     |
 | **Hired Hand and Henchmen Loyalty** | 2d6-1 | 2d6  | 2D6+1 |

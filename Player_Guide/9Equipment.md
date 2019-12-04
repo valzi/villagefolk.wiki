@@ -1,8 +1,8 @@
 # Equipment
 
-* Prices are in silver pennies. 
-* Payments for properties like ships, real estate, and so on usually takes the form of trade goods, favors, or oaths of fealty rather than coins.
-* Bundleable items can fit 3 instances of the item in one Inventory Slot.
+* Prices are in SP (silver pennies.) 
+* Payments for properties like ships, real estate, and so on usually take the form of trade goods, favors, or oaths of fealty rather than coins.
+* Bundle-able items can fit 3 instances of the item in one Inventory Slot.
 
 ## Tools & Gear
 

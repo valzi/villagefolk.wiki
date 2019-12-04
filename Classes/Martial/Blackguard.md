@@ -8,7 +8,7 @@
 | 6    | Bagh naka or brass knuckles.                              |
 | 7    | 1 extra trinket.                                          |
 
-HD: 1D6 (1d10 if unarmored.)
+HD: 1D6 (+3 if unarmored.)
 
 Saving throws against poison and area effects succeed on a 1-2 on 1D6.
 
