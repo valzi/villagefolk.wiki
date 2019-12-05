@@ -1,6 +1,6 @@
 # Player Character Generation Procedure
 
-1. Roll **Attribute** scores. 3D6 five times, in order. Strength, Dexterity, Education,  and Charisma.
+1. Roll **Attribute** scores. 3D6 four times, in order. Strength, Dexterity, Education,  and Charisma.
 2. Note stats derived from Attributes. (See *Attributes*.)
 3. You wear a backpack (which does not use an inventory slot), and it contains a blanket, a waterskin, 2 rations and flint and tinder.
 4. Choose a **Class** and gain the corresponding item(s).

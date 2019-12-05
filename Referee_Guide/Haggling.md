@@ -30,12 +30,11 @@ If an NPC allows a player to haggle, you may follow this procedure.
 - Magic Items SELL for 50 silver per syllable.
 - Magic Items COST 100 silver per syllable to purchase.
 
-The utility of the item is of little consequence;
-most of the haggling is about what to NAME it.
+The utility of the item is of little consequence; the haggling is about what to NAME it.
 
 PCs: “How much will you give me for The Charred Hammer of Smoke and Ashes?” 
 
-Merchant: “You mean a Fire Hammer? 150.” 
+Merchant: “You mean a Fire Hammer? 150.”
 
 PCs: “Oh come now! It’s at least a Flaming Greathammer! 250 gold bare minimum”
 

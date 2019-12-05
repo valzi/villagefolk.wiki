@@ -4,9 +4,9 @@ Roll 1D6 each morning/afternoon/evening.
 
 | D6   | Result                                            |
 | ---- | ------------------------------------------------- |
-| 6    | Bad.                                              |
-| 5    | Worse than it was. Signs of bad weather. |
-| 4    | Better than it was.                      |
+| 6    | Drastically worse than before.                                              |
+| 5    | Worse than before. Signs of bad weather. |
+| 4    | Better than before.                      |
 | 1-3  | Typical for the season and locale.                |
 
 Use the following table if nothing comes immediately to mind. 

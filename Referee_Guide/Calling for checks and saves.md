@@ -1,0 +1,1 @@
+Only roll at the moment the dice matter. Roll when a character might be seen, not when a character is first attempting to be stealthy.

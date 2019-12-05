@@ -12,7 +12,7 @@ Normal items use 1 Slot each.
 
 Insignificant items use no slots. These are the *only* insignificant items:
 
-- under 1000 coins
+- under 100 coins
 - jewelry (if worn)
 - normal clothing (if worn)
 - The first water flask

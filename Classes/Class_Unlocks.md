@@ -1,6 +1,8 @@
+
+
 # Unlocking Classes
 
-**Runaway Apprentice** is unlocked at the start of a campaign.
+When starting a campaign, everyone is a **Runaway Apprentice** until another class has been unlocked.
 
 All other classes may only be chosen (at character creation) if they have been unlocked.
 
@@ -22,7 +24,7 @@ All other classes may only be chosen (at character creation) if they have been u
 | joins a criminal organization                                | Scoundrel              |
 | births/seeds a supernatural child                            | Sorcerer               |
 | sells their soul (to someone who can actually collect it)    | Warlock                |
-|                                                              | Witch                  |
+| kills a witch or steals a witch's spellbook                  | Witch                  |
 | kills a wizard or steals a wizard's spellbook                | Wizard                 |
 
 If you're not sure if your plan will unlock a class, ask the Referee before you try it.

@@ -1,4 +1,4 @@
-# Village Folk: Player Guide
+# Village Folk Player Guide
 
 By Michael R. Bacon
 

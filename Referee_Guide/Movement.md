@@ -13,5 +13,3 @@ Moving at a fast pace prevents mapping.
 
 Movement in a combat round is usually up to about 40' per Combat Round.
 
-
-

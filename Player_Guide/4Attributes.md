@@ -31,14 +31,14 @@ Example checks:
 - The player asks a question the character might know the answer to.
 - The PC tries to maneuver a spell into acting against its nature.
 
-| **ACA**                              | 6-   | 7-14 | 15+  |
+| **EDU**                              | 6-   | 7-14 | 15+  |
 | ------------------------------------ | ---- | ---- | ---- |
 | **Areas of Specialized Knowledge**\* | 1    | 2    | 3    |
 | **Literacy**                         | No   | Semi | Full |
 
-\***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When the Referee *requires* it, Check INT to see if your character knows about the topic. If so, write it on your sheet.
+\***Areas of specialized knowledge** include foreign languages, specific kinds of technology, lore, etc. When the Referee *requires* it, Check EDU to see if your character knows about the topic. If so, write it on your sheet.
 
-## Charisma
+## Charisma (Presence? ) 
 
 First impressions and leadership.
 

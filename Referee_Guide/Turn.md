@@ -1,6 +1,6 @@
 # Turns
 
-Inventory, light, food, and even Grit aren't worth tracking if time isn't tracked.
+Inventory, light, food, and even Grit aren't worth tracking if time isn't also tracked.
 
 ## Turns/Rounds
 

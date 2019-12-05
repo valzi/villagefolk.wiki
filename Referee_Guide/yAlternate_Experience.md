@@ -2,46 +2,15 @@
 
 ## Exploration, Specific Wilderness
 
-The party shares XP for being the first party in the campaign to see each
+50 XP for each newly discovered wilderness location. For being the first party in the campaign to see a particular:
 - city: 1000 XP
-- town: 500 XP
-- village: d3 X100 XP
-- major, interesting hex feature: D4x100 XP
-
-Or use this from Neoclassical Geek Revival:
-
-| XP      | Destination            |
-| ------- | ---------------------- |
-| 50      | Local curiosity        |
-| 150     | Uncommon               |
-| 500     | Rarely visited         |
-| 1,500   | Unseen for years       |
-| 5,000   | Unseen for generations |
-| 15,000  | Legend                 |
-| 50,000  | Fable                  |
-| 150,000 | Myth                   |
-
-### Exploration, General Wilderness 
-
-1D6 x 50 XP for each newly discovered wilderness location. Extra for major locations, as listed above.
-
-### Exploration, Dungeon
-
-Exploring a dungeon room gives the party 10 xp to split for each previous dungeon room explored for the first time this expedition.
-
-> 10 rooms at once = 0+10+20+30+40+50+60+70+80+90 = 450xp.
-
+- town: 400 XP
+- village: 200 XP
+- major, interesting Wilderness feature: D6x100 XP
+
 ### Antique Collection
 
 Only award XP for the value of artifacts recovered, not for mundane items and coins.
-
-### Mercantilism
-
-1D6x100 XP for establishing a trade route.
-
-### Chaos
-
-1D6x1000 XP for starting a war.
 
 ### Cult
 

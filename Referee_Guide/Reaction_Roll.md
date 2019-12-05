@@ -26,7 +26,7 @@ These are general feelings, not a concrete, defined response. Characters must re
 
 The Reaction Roll is modified by the party's Reputation, by the immediate context (did the party just come from a house full of screams? -1. Are they dressed in fine clothes? +1.), or by larger context (has the party spent huge amounts of money locally? +1.)
 
-Do not award more than +1 or -1 for any single factor. 
+Do not award more than +1 or -1 for a lone factor. 
 
 
 

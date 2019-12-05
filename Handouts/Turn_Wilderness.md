@@ -5,7 +5,7 @@
 ## Visibility
 
 - Three miles in open terrain.
-- Reduced some terrain (such as a forest)
+- Reduced in some terrain (such as in forest. )
 - Increased in some terrain (such as on top of a mountain.)
 
 ## Wilderness Turn
