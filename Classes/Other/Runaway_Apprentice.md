@@ -10,7 +10,7 @@
 
 HD: 1D6+1.
 
-Saving throws succeed on a 1-2 on 1D6.
+All saving throws succeed on a 1-2 on 1D6.
 
 Untrained in any armor.
 
