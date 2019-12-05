@@ -1,1 +1,1 @@
-Each class is Martial, Specialist, Caster, or Other.
+Each class is categorized as Martial, Specialist, Caster, or Other.
